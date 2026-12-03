@@ -26,6 +26,8 @@
 
 **Batch 63 Functional Requirements paragraph reconciliation:** All 85 non-empty blocks in the original 03_FUNCTIONAL_REQUIREMENTS.md member have explicit dispositions in BATCH_COMPLETION_REPORTS/BATCH_63_BATCH01_FUNCTIONAL_REQUIREMENTS_PARAGRAPH_RECONCILIATION.md. The canonical FR specification was expanded into explicit, testable requirement contracts while preserving later approved requirement families. Batch 01 progress is now 233/598 blocks; 365 remain.
 
+**Batch 64 Non-Functional Requirements paragraph reconciliation:** All 63 non-empty blocks in the original 04_NON_FUNCTIONAL_REQUIREMENTS.md member have explicit dispositions in BATCH_COMPLETION_REPORTS/BATCH_64_BATCH01_NON_FUNCTIONAL_REQUIREMENTS_PARAGRAPH_RECONCILIATION.md. The canonical NFR specification now expresses all 46 historical NFR identifiers as quality contracts and preserves benchmark-dependent targets without inventing measurements. Batch 01 progress is now 296/598 blocks; 302 remain.
+
 ## Batch 02 — Civilization City foundation
 **Historical source:** `JARVIS_Documentation_Batch_02.zip` (15 entries).  
 **Canonical destinations:**
