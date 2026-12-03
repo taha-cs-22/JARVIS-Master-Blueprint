@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 408 tracked files (Batch 77; integrity inventory contains 407 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 409 tracked files (Batch 78; integrity inventory contains 408 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -155,3 +155,8 @@ All 35 source blocks have explicit dispositions; 34 resolved and one ID-format e
 ## Batch 77 — Batch 02 Central Citadel blueprint reconciliation
 
 All 51 source blocks have explicit dispositions and are resolved against the current JVC-00 detailed blueprint. All seven neighborhoods and seven primary buildings remain; Command Tower facilities do not create duplicate authority. Batch 02 progress: 292/592 reviewed; 281 resolved, 11 owner-decision items remain. Batch 01 remains closed; this is not final release approval.
+
+
+## Batch 78 — Batch 02 Intelligence District blueprint reconciliation
+
+All 75 source blocks have explicit dispositions and are resolved. Canonical JVC-01 now contains structured research/evidence contracts, role profiles and external research safety. Batch 02 progress: 367/592 reviewed; 356 resolved, 11 owner-decision items remain. Batch 01 remains closed; this is not final release approval.
