@@ -99,7 +99,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "GitHub recursive tree verified at 4d249d2da93754d4b08ff4d05d47276157ee4744; 357 blob entries before this content-only metadata update.",
+  "inventory_basis": "GitHub recursive tree verified at 11b62d1f6851821f0b03610c97b066b05b38c5fb; 357 blob entries before this content-only metadata update.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,
@@ -116,7 +116,8 @@
     "Strengthened OpenCode Read Order with mandatory full-document reading and explicit security/P3 gate.",
     "Added detailed blueprints for JVC-05 Governance, JVC-06 Infrastructure, JVC-07 Exploration, JVC-08 Resilience, JVC-09 Assets, JVC-10 External Relations, JVC-11 Living Systems, JVC-12 World Network and JVC-Infinity Expansion Frontier.",
     "Expanded CAP-001 through CAP-017 and CAP-020 through CAP-023 and CAP-026 into detailed capability contracts; CAP-018, CAP-019, CAP-024, CAP-025 and CAP-027 were expanded in the preceding batch.",
-    "All 27 canonical capability dossiers now contain purpose, scope, ownership, interfaces/dependencies, authority boundaries, failure behavior and acceptance criteria."
+    "All 27 canonical capability dossiers now contain purpose, scope, ownership, interfaces/dependencies, authority boundaries, failure behavior and acceptance criteria.",
+    "Expanded ADR-0001 through ADR-0009 with decision context, alternatives, constraints, consequences and revisit conditions."
   ],
   "detailed_district_blueprint_files": 14
 }

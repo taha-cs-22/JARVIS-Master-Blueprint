@@ -52,3 +52,8 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - Expanded CAP-001 through CAP-017 and CAP-020 through CAP-023 and CAP-026 from short summaries into detailed capability contracts.
 - Together with the previously expanded CAP-018, CAP-019, CAP-024, CAP-025 and CAP-027, all 27 canonical dossiers now include purpose, ownership, scope, dependencies/interfaces, governance boundaries, failure behavior and acceptance criteria.
 - Dossiers remain design contracts and do not authorize implementation.
+
+
+## 2026-12-03 — Architecture decision record hardening
+- Expanded ADR-0001 through ADR-0009 into explicit decision records with context, accepted choice, alternatives, consequences, hard constraints and revisit conditions.
+- Reaffirmed locked user decisions and separated design acceptance from implementation authorization.
