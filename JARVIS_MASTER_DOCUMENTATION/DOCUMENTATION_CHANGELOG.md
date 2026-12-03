@@ -34,3 +34,9 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - Expanded Civilization City Master Blueprint v2.0 with the complete district directory, layers, transit, buildings, special systems, read-model authority boundary, privacy, resource governance and acceptance criteria.
 - Expanded CAP-018 Personal Data Sovereignty, CAP-019 Evidence and Truth Provenance, CAP-024 Universal Context Continuity, CAP-025 Capability Lifecycle and Compatibility, and CAP-027 JARVIS Meta-Architecture.
 - Corrected manifest inventory count to the verified pre-update GitHub tree; no raw incident evidence or host-security artifacts were added.
+
+
+## 2026-12-03 — City and requirements deepening
+- Added detailed district blueprints for JVC-02 Creation, JVC-03 Simulation Worlds and JVC-04 Civilization, including neighborhoods, building roles, workflows, governance, dependencies, resources, failure modes and acceptance.
+- Expanded canonical Functional Requirements and Non-Functional Requirements indexes to cover all approved capability groups and locked experience/runtime constraints.
+- Strengthened OpenCode Read Order to require full reading of the expanded specifications and explicit host-security/P3 gates.

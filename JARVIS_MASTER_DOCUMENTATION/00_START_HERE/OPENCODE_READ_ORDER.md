@@ -1,25 +1,39 @@
 # OpenCode Read Order
 
-## 1 — Authority and product intent
-Root README; Start Here README; Documentation Index; Master Status; Documentation Rules; OpenCode Implementation Contract; Master Capability Registry; OpenCode First-Run Checklist; ADR-0001 through ADR-0009; Product Vision; Product Requirements; Functional Requirements; Non-Functional Requirements; Product/Functional ID Traceability.
+This is a mandatory reading sequence, not a suggestion to skim filenames. Read the full documents and follow their references. When a file is marked summary/index, follow its linked detailed specification.
 
-## 2 — Architecture and experience
-System Context; Master System Architecture; Architecture Principles; Service Ownership; Cross-Capability Integration Matrix; Voice-first experience; Identity/Persona; Egyptian Arabic specification; Approval Language Semantics; STT/TTS Evaluation; Wake/Audio Privacy; Dialogue State Machine; Energy Core; Visual Presence and Idea Workspace; Desktop Workspaces; Accessibility; Universal Device Ecosystem; Universal Visual Presentation Engine; Human Experience Acceptance Plan.
+## 1 — Authority and product intent
+Root README; `00_START_HERE/README.md`; Documentation Index; Master Status; Documentation Rules; OpenCode Implementation Contract; Master Capability Registry; OpenCode First-Run Checklist; ADR-0001 through ADR-0009; Product Vision and Non-Negotiables; Product Requirements Detailed; Functional Requirements and Detailed Requirements; Non-Functional Requirements and Detailed Requirements; requirement traceability.
+
+## 2 — Master architecture and experience
+System Context and External Actors; Master System Architecture; Architecture Principles and Invariants; Service Ownership and System Boundaries; Cross-Capability Integration Matrix; Voice-First Conversational Experience; Assistant Identity/Persona/Voice Governance; Egyptian Arabic STT/TTS Evaluation; Wake Word/Audio/Privacy Pipeline; Voice Runtime and Dialogue State Machine; Energy Core and Visual Interaction; Visual Presence and Idea Workspace; Desktop Workspaces and Navigation; Accessibility/Notifications/Presence; Universal Interface and Device Ecosystem. Treat the three visibility modes as locked and the three presentation forms as a separate adaptive layer.
 
 ## 3 — Civilization City
-Civilization City Master Blueprint; canonical District/Neighborhood Directory; all district blueprints; Master Building Catalog; Building ID and Registry Convention; all 14 BUILDING_BLUEPRINTS files; City Layers/Coordinates; Activity/Weather/Event Model; Directors/Agent Population; Transit/Exploration; Civilization OS/Economy/History; Special City Systems; City Projection Read Models; Product Factory.
+Civilization City Master Blueprint v2.0; district/neighborhood directory; all district files in `03_CIVILIZATION_BLUEPRINT/DISTRICTS/`; specifically read detailed blueprints for JVC-00 Central Citadel, JVC-01 Intelligence, JVC-02 Creation, JVC-03 Simulation Worlds and JVC-04 Civilization, then the remaining district blueprints and JVC-Infinity Frontier. Read Building ID/Registry Convention; Building Blueprint and Lifecycle Standard; all 14 files in `BUILDING_BLUEPRINTS/`; City Layers and Spatial Coordinates; City Activity/Weather/Event Model; City Directors/Agent Population/Governance; City Transit/Exploration; Civilization OS Economy/Transit/History; City Projection Read Models; City Building Interaction/Dashboards; Special City Systems; Product Factory. Do not treat the City as execution authority.
 
 ## 4 — Capability dossiers
-Read all 27 files in `19_CAPABILITY_DOSSIERS/` using its README index. Each dossier is a concise canonical contract; follow its links into full subsystem specifications.
+Read all 27 dossiers indexed in `19_CAPABILITY_DOSSIERS/README.md`, CAP-001 through CAP-027. For each, follow the referenced subsystem documents. Pay particular attention to CAP-018 Data Sovereignty, CAP-019 Evidence/Truth Provenance, CAP-024 Context Continuity, CAP-025 Capability Lifecycle/Compatibility and CAP-027 Meta-Architecture. Dossiers do not replace detailed subsystem contracts.
 
-## 5 — Runtime, intelligence and tools
-All Technical/Data Architecture documents; Logical API Operation and Event Catalog; API/Event Contracts and Failure Semantics; Tool Registry; API/IPC/Error; Observability; Storage/Indexing/Cache/Retention; Windows Runtime Startup; Deployment Profiles/Recovery; Installation/Updates; Rendering Performance; Resource Monitoring; Batch 07/08 original source documents; Batch 07–08 Current Decision Reconciliation; Runtime Architecture Expanded Addendum; Runtime Architecture; Model Gateway; Agent Workforce/Team Topology; Mission Lifecycle; Work Package contracts; all six Domain Playbooks and six Tool Catalogs; Dataset/Reference Governance; Domain Benchmark Task Catalog and Evaluation Protocol; Domain Reference Library; Knowledge Verification; Decision Intelligence; Opportunity Discovery; Venture Studio; Engineering Lab; Threat Protection; Personal Growth.
+## 5 — Intelligence, agents, missions and specialist worlds
+Professional Domain Intelligence Framework and all six domain playbooks/tool catalogs; dataset/reference catalog governance; benchmark task catalog and evaluation protocol; Agent Workforce and Organization; agent roles/team topology/independent review; Model Gateway and Inference Strategy; Mission and Work Package Lifecycle; Personal Operating System; Personal OS goals/projects/commitments; Opportunity Discovery; Business Intelligence/Venture Studio; Engineering/Experimental Lab; Threat Intelligence/Digital Protection; Personal Growth/Mastery; Knowledge Verification; Decision Intelligence; Human Attention Management.
 
-## 6 — Data, governance and resilience
-Data Classification and Flow Matrix; Data Sovereignty; Data Sovereignty Operations/Retention Runbook; Memory; Evidence Provenance; Temporal Intelligence; Knowledge Graph; Context Continuity; Digital Legacy; Security/Governance documents; Capability Lifecycle and Compatibility Migration Playbook; Meta-Architecture; Approval/Action-Gate contracts; Digital Twin; Reality Versioning and Branch Merge Policy; Systemic Risk; Infrastructure; Windows Runtime; Device Integration; Resource Budgets; Recovery.
+## 6 — Data, memory, knowledge and evolution
+Memory/Knowledge Architecture; Universal Knowledge Graph; Evidence Provenance; Temporal Intelligence and Time Model; Personal Data Sovereignty and Memory; Digital Legacy and Knowledge Preservation; Universal Context Continuity; Digital Twin and Continuous Evolution; What-if Scenario Engine; Reality Versioning and Branch Management; Reality Branch Lifecycle and Merge Policy; Systemic Risk and Cascade Analysis; Meta-Architecture. Understand provenance, freshness, confidence, sensitivity, authority and branch isolation.
 
-## 7 — Implementation planning and validation
-Phase 07 reuse/candidate evaluation; Implementation Blueprint; Master Dependency Sequence; OpenCode Phased Handoff; OpenCode Work Package Execution Protocol; Work Package Standard; Quality Gates; Master Acceptance Catalog; Capability Acceptance Matrix; all diagrams; all 47 JSON Schemas and catalog; Traceability; Cross-Document Validation Checklist; Completeness; Consistency; Open Decisions; Release Manifest.
+## 7 — Security, governance and infrastructure
+Read all documents under `03_TECHNICAL_DATA_ARCHITECTURE/`, `04_SECURITY_GOVERNANCE_RELIABILITY/`, `05_INFRASTRUCTURE_DEPLOYMENT_RESOURCE_ARCHITECTURE/`, `08_SECURITY_AND_GOVERNANCE/`, and `09_INFRASTRUCTURE_AND_RESOURCES/`. Include identity/access, policy/approval, zero-trust tools, secrets/supply chain, privacy/retention, audit, incident response, backup/recovery, Windows background runtime, Desktop attach/reconnect, workers, storage, network, providers, resource scheduling, installation/update, device integration and rollback.
+
+## 8 — Contracts, diagrams, schemas and validation
+Logical API Operation/Event Catalog; API/IPC/Error Contracts; Tool Registry; Event Envelope/Catalog; Policy/Approval/Action Gate; Agent/Mission/Work Package; Memory/Knowledge/Evidence; Device Context/Handoff; Resource Budget/Cost; Capability Version/Compatibility. Read all diagrams and all 47 JSON Schemas plus schema catalog. Read requirement traceability, acceptance catalog, quality gates, cross-document validation checklist, completeness/consistency reports, open decisions and release manifest.
+
+## 9 — Implementation planning and OpenCode gates
+Phase 07 repository reuse and candidate assessments; Implementation Blueprint; component adoption strategy; Work Package and Approval Standard; Quality Gates and Runtime Acceptance; Runtime Architecture; Intelligence/Model Gateway; Agent Workforce/Orchestration; Memory/Knowledge Architecture; Master Dependency Sequence; Roadmap; OpenCode Phased Handoff; OpenCode Work Package Execution Protocol; first-run checklist.
 
 ## Mandatory behavior
-Read complete relevant documents, not just titles. Verify current code and environment before claiming implementation. Approved design is not implementation authorization. Present exact scope, dependencies, risks, tests, rollback, and approval request before coding. Stop at security/host safety gates. Never silently resolve conflicts or change locked product invariants.
+- Read complete relevant documents, not just titles or generated summaries.
+- Resolve conflicts using the authority order in the OpenCode Implementation Contract; record unresolved conflicts and ask the human owner.
+- Verify current code, repository state, host security and environment before claiming implementation.
+- Approved design is not implementation authorization.
+- Present exact work-package scope, exclusions, dependencies, data classes, permissions, resource/cost budget, tests, evidence, rollback and stop conditions before coding.
+- Stop at security/host safety gates. Do not resume P3/Sandbox until the separate security validation and explicit approval.
+- Never silently change locked product decisions, policies, permissions, identity or approval behavior.
