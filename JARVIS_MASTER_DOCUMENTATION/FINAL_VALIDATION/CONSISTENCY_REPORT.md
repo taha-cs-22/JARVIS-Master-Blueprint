@@ -50,3 +50,7 @@ Validate links/paths, unique IDs, ADR-to-registry mappings, requirement-to-accep
 - ADR-0010, ADR-0012, ADR-0014 and ADR-0015 were expanded into full decision contracts. All 18 current ADRs now have expanded records; statuses and approval boundaries remain unchanged.
 - Ten registered historical ZIP copies were rechecked from the user's Library. All matched registered sizes, SHA-256 values and entry counts, with unique internal paths. The two large Batch 07 cumulative copies were byte-identical.
 - These checks establish archive integrity and improved ADR depth only. They do not complete paragraph-level source reconciliation, full semantic consistency analysis or implementation acceptance.
+
+## Batch 07–08 source identity caveat
+
+A follow-up Git-blob comparison found that all ten checked Batch 07–08 Markdown files in the current GitHub repository are byte-different from their corresponding original ZIP members. This does not prove semantic loss; formatting, newline, normalization or editorial changes may account for differences. The repository now records the source and current blob hashes in the Batch 56 report. Until text-level diffs and paragraph-level reconciliation are complete, the current files must be treated as expanded canonical integrations, not byte-identical historical copies.
