@@ -1,3 +1,9 @@
+## 2026-12-03 — Batch 87: Batch 04 Technical and Data Architecture source mapping
+- Verified the original Batch 04 archive (38,975 bytes, 15 entries) and BATCH_MANIFEST.json.
+- Mapped all 14/14 listed source files to same-path canonical technical/data documents; verified 9,354 manifest-compatible word tokens and inventoried 405 non-empty source blocks.
+- Inspected canonical section outlines and documented the remaining paragraph-level semantic reconciliation work; no semantic closure is claimed.
+- Documentation-only; no implementation, provider, host configuration, purchase, cloud deployment or permission change. PR #1 remains Draft and unmerged.
+
 ## 2026-12-03 — Batch 86: Batch 03 Voice and Human Experience reconciliation
 - Reconciled all 298 non-empty blocks across the ten new Batch 03 source documents.
 - Verified the original BATCH_03_MANIFEST.json 10/10 for paths, byte sizes, whitespace word counts and SHA-256; total source words 6,860.
