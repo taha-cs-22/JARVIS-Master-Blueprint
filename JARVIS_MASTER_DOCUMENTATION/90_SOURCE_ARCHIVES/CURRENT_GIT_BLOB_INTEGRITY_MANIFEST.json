@@ -1784,8 +1784,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_MANIFEST.json",
-      "git_blob_sha": "8dc24bae09888612e5dc4c207dbba4ab5861cb5c",
-      "size_bytes": 11441
+      "git_blob_sha": "395ff544517740660ad5ced8ab4305726fb763c8",
+      "size_bytes": 11650
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/COMPLETENESS_REPORT.md",
@@ -1819,8 +1819,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md",
-      "git_blob_sha": "d01e6478a6751f4629a9a83faf100fd52080e7ce",
-      "size_bytes": 4916
+      "git_blob_sha": "80a358569f6d2f6a2acefbc3cd4ea5de86ad3a08",
+      "size_bytes": 5263
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/PHASE_07/00_PHASE_07_INDEX.md",
@@ -1902,7 +1902,7 @@
   "current_entry_count": 377,
   "snapshot_note": "Entry hashes are refreshed for the Batch 55 working-branch snapshot. baseline_tree_sha and baseline_tracked_files retain the original 374-file baseline as historical lineage; they are not the current branch tree identity.",
   "last_refreshed_branch": "docs/adr-expansion-2026-12-03",
-  "last_verified_commit_before_integrity_refresh": "30fcf13fbe2f5a3c136fe5df5d4a28b0a81ce719",
+  "last_verified_commit_before_integrity_refresh": "9d60569b6ced8c7e5968867ceaec920c9a1549c5",
   "last_refreshed_on": "2026-12-03",
-  "refresh_note": "Batch 56 refreshed touched ADR, changelog, documentation manifest, validation run, consistency report and release manifest blob hashes/sizes; added Batch 56 report. Untouched entries carried forward from the previously verified inventory. This file excludes only itself."
+  "refresh_note": "Batch 56 touched ADR, changelog, documentation manifest, validation run, consistency report and release manifest hashes/sizes refreshed; Batch 56 report added. ADR cross-reference smoke check is recorded. Untouched entries carried forward from the previously verified inventory. This file excludes only itself."
 }
