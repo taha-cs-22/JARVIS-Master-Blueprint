@@ -2,7 +2,7 @@
 
 <badge>NOT FINAL / NOT RELEASED</badge>
 
-**Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private, `main`).  
+**Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
 **Current inventory at this manifest update:** 387 tracked files (Batch 57; integrity inventory contains 386 entries and self-excludes this file).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
@@ -22,7 +22,8 @@
 - Manifest file count and direct-directory counts are maintained from the Git tree.
 - All 47 JSON Schema files were fetched and parsed as JSON; all declare Draft 2020-12.
 - Seven key navigation documents passed local relative-link checks with no missing targets.
-- JVC-04/JVC-11 district taxonomy mismatch was reconciled.\n- Batch 56 rechecked all ten ZIP copies against the archive register; two large Batch 07 cumulative copies were byte-identical. This verifies archive integrity, not paragraph-level semantic reconciliation.
+- JVC-04/JVC-11 district taxonomy mismatch was reconciled.
+- Batch 56 rechecked all ten ZIP copies against the archive register; two large Batch 07 cumulative copies were byte-identical. This verifies archive integrity, not paragraph-level semantic reconciliation.
 - See `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md`.
 
 ## Required before final release
