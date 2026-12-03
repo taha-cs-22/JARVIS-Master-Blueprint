@@ -1,53 +1,156 @@
 {
- "manifest_version":"1.2",
- "project":"JARVIS Master Blueprint",
- "repository":"taha-cs-22/JARVIS-Master-Blueprint",
- "branch":"main",
- "updated":"2026-12-03",
- "status":"design-baseline-published-source-import-pending",
- "current_head":"448fa1fd8b94331768d3624f8332c7a15f7b05f5",
- "tracked_file_count_verified":108,
- "provenance_policy":{"originals":"preserve-verbatim-when-available","reconstructed":"label-explicitly","newly_authored":"identify-as-newly-authored","design_approval":"not-implementation-authorization"},
- "published_document_sets":[
-  {"directory":"00_START_HERE","files":6},
-  {"directory":"01_PRODUCT_FOUNDATION","files":1},
-  {"directory":"02_MASTER_ARCHITECTURE","files":1},
-  {"directory":"03_CIVILIZATION_BLUEPRINT","files":5},
-  {"directory":"03_TECHNICAL_DATA_ARCHITECTURE","files":15},
-  {"directory":"04_VOICE_AND_EXPERIENCE","files":2},
-  {"directory":"04_SECURITY_GOVERNANCE_RELIABILITY","files":13},
-  {"directory":"05_INTELLIGENCE_AND_AGENTS","files":4},
-  {"directory":"05_INFRASTRUCTURE_DEPLOYMENT_RESOURCE_ARCHITECTURE","files":17},
-  {"directory":"06_MISSIONS_AND_OPERATIONS","files":1},
-  {"directory":"07_DATA_MEMORY_AND_KNOWLEDGE","files":3},
-  {"directory":"07_IMPLEMENTATION_BLUEPRINT_AND_DEPENDENCY_SEQUENCING","files":4},
-  {"directory":"08_RUNTIME_INTELLIGENCE_AND_AGENT_WORKFORCE","files":5},
-  {"directory":"08_SECURITY_AND_GOVERNANCE","files":1},
-  {"directory":"09_INFRASTRUCTURE_AND_RESOURCES","files":1},
-  {"directory":"10_SIMULATION_AND_EVOLUTION","files":2},
-  {"directory":"11_VISUAL_AND_SPATIAL_ENGINE","files":1},
-  {"directory":"12_IMPLEMENTATION_ROADMAP","files":1},
-  {"directory":"13_TESTING_AND_ACCEPTANCE","files":1},
-  {"directory":"14_OPERATIONS_AND_RECOVERY","files":1},
-  {"directory":"15_ARCHITECTURE_DECISIONS","files":1},
-  {"directory":"16_DIAGRAMS","files":1},
-  {"directory":"17_SCHEMAS_AND_CONTRACTS","files":1},
-  {"directory":"18_REQUIREMENT_TRACEABILITY","files":1},
-  {"directory":"PHASE_07","files":13},
-  {"directory":"FINAL_VALIDATION","files":2},
-  {"directory":"90_SOURCE_ARCHIVES","files":1},
-  {"root_files":["README.md","JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_CHANGELOG.md","JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_MANIFEST.json"]
-  }
- ],
- "last_documentation_commits":[
-  "e1ca550a11a1f4779bb647d9c9c9925e10f6ff9e",
-  "41c406fb58669133eeae5e0ccdec8a290d6540df",
-  "21c9d5b6dc7d24a6cfeb68c74c51a993b5f04a10",
-  "6b498e20eec202c6ae3f38e27b21f144e9998d84",
-  "ce6bd83b5dd5cacdf6e4f24dee2eaab88805e504",
-  "c9d75ce460218884d678b82b6a07d21ed8ec6d81",
-  "448fa1fd8b94331768d3624f8332c7a15f7b05f5"
- ],
- "source_archives":{"register":"90_SOURCE_ARCHIVES/SOURCE_ARCHIVE_REGISTER.md","batches_01_to_08":"located-and-hashed-in-user-library","github_import_status":"PENDING"},
- "pending":["Verbatim import of original archive documents","Full detailed city and capability blueprints","Specialist domain playbooks, tools, projects and benchmarks","Complete schemas, APIs, events and diagrams","Expanded requirement traceability","Cross-document consistency/link validation","Per-file checksums and final release snapshot"]
+  "manifest_version": "1.2",
+  "project": "JARVIS Master Blueprint",
+  "repository": "taha-cs-22/JARVIS-Master-Blueprint",
+  "branch": "main",
+  "updated": "2026-12-03",
+  "status": "design-baseline-published-source-import-pending",
+  "tracked_file_count_verified": 108,
+  "provenance_policy": {
+    "originals": "preserve-verbatim-when-available",
+    "reconstructed": "label-explicitly",
+    "newly_authored": "identify-as-newly-authored",
+    "design_approval": "not-implementation-authorization"
+  },
+  "published_document_sets": [
+    {
+      "directory": "00_START_HERE",
+      "files": 6
+    },
+    {
+      "directory": "01_PRODUCT_FOUNDATION",
+      "files": 1
+    },
+    {
+      "directory": "02_MASTER_ARCHITECTURE",
+      "files": 1
+    },
+    {
+      "directory": "03_CIVILIZATION_BLUEPRINT",
+      "files": 5
+    },
+    {
+      "directory": "03_TECHNICAL_DATA_ARCHITECTURE",
+      "files": 15
+    },
+    {
+      "directory": "04_VOICE_AND_EXPERIENCE",
+      "files": 2
+    },
+    {
+      "directory": "04_SECURITY_GOVERNANCE_RELIABILITY",
+      "files": 13
+    },
+    {
+      "directory": "05_INTELLIGENCE_AND_AGENTS",
+      "files": 4
+    },
+    {
+      "directory": "05_INFRASTRUCTURE_DEPLOYMENT_RESOURCE_ARCHITECTURE",
+      "files": 17
+    },
+    {
+      "directory": "06_MISSIONS_AND_OPERATIONS",
+      "files": 1
+    },
+    {
+      "directory": "07_DATA_MEMORY_AND_KNOWLEDGE",
+      "files": 3
+    },
+    {
+      "directory": "07_IMPLEMENTATION_BLUEPRINT_AND_DEPENDENCY_SEQUENCING",
+      "files": 4
+    },
+    {
+      "directory": "08_RUNTIME_INTELLIGENCE_AND_AGENT_WORKFORCE",
+      "files": 5
+    },
+    {
+      "directory": "08_SECURITY_AND_GOVERNANCE",
+      "files": 1
+    },
+    {
+      "directory": "09_INFRASTRUCTURE_AND_RESOURCES",
+      "files": 1
+    },
+    {
+      "directory": "10_SIMULATION_AND_EVOLUTION",
+      "files": 2
+    },
+    {
+      "directory": "11_VISUAL_AND_SPATIAL_ENGINE",
+      "files": 1
+    },
+    {
+      "directory": "12_IMPLEMENTATION_ROADMAP",
+      "files": 1
+    },
+    {
+      "directory": "13_TESTING_AND_ACCEPTANCE",
+      "files": 1
+    },
+    {
+      "directory": "14_OPERATIONS_AND_RECOVERY",
+      "files": 1
+    },
+    {
+      "directory": "15_ARCHITECTURE_DECISIONS",
+      "files": 1
+    },
+    {
+      "directory": "16_DIAGRAMS",
+      "files": 1
+    },
+    {
+      "directory": "17_SCHEMAS_AND_CONTRACTS",
+      "files": 1
+    },
+    {
+      "directory": "18_REQUIREMENT_TRACEABILITY",
+      "files": 1
+    },
+    {
+      "directory": "PHASE_07",
+      "files": 13
+    },
+    {
+      "directory": "FINAL_VALIDATION",
+      "files": 2
+    },
+    {
+      "directory": "90_SOURCE_ARCHIVES",
+      "files": 1
+    },
+    {
+      "root_files": [
+        "README.md",
+        "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_CHANGELOG.md",
+        "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_MANIFEST.json"
+      ]
+    }
+  ],
+  "last_documentation_commits": [
+    "e1ca550a11a1f4779bb647d9c9c9925e10f6ff9e",
+    "41c406fb58669133eeae5e0ccdec8a290d6540df",
+    "21c9d5b6dc7d24a6cfeb68c74c51a993b5f04a10",
+    "6b498e20eec202c6ae3f38e27b21f144e9998d84",
+    "ce6bd83b5dd5cacdf6e4f24dee2eaab88805e504",
+    "c9d75ce460218884d678b82b6a07d21ed8ec6d81",
+    "448fa1fd8b94331768d3624f8332c7a15f7b05f5"
+  ],
+  "source_archives": {
+    "register": "90_SOURCE_ARCHIVES/SOURCE_ARCHIVE_REGISTER.md",
+    "batches_01_to_08": "located-and-hashed-in-user-library",
+    "github_import_status": "PENDING"
+  },
+  "pending": [
+    "Verbatim import of original archive documents",
+    "Full detailed city and capability blueprints",
+    "Specialist domain playbooks, tools, projects and benchmarks",
+    "Complete schemas, APIs, events and diagrams",
+    "Expanded requirement traceability",
+    "Cross-document consistency/link validation",
+    "Per-file checksums and final release snapshot"
+  ],
+  "last_verified_commit": "1c34f54c71ca62af1cb078598cb6a935f8ec6bf6"
 }
