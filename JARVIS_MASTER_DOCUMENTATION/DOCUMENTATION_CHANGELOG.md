@@ -1,3 +1,10 @@
+## 2026-12-03 — Batch 86: Batch 03 Voice and Human Experience reconciliation
+- Reconciled all 298 non-empty blocks across the ten new Batch 03 source documents.
+- Verified the original BATCH_03_MANIFEST.json 10/10 for paths, byte sizes, whitespace word counts and SHA-256; total source words 6,860.
+- Mapped identity/persona, Egyptian Arabic, local wake/audio privacy, STT/TTS evaluation, dialogue/context/approval, Energy Core, desktop workspaces, Universal Visual Presentation, accessibility/notifications and human acceptance to canonical specifications.
+- Preserved benchmark-gated STT/TTS selection and locked identity, visibility and approval boundaries.
+- Closed Batch 03 source accounting with zero unaccounted blocks. Documentation-only; no voice engine/provider, microphone, runtime, cloud service, purchase, deployment or permission change. PR #1 remains Draft and unmerged.
+
 ## 2026-12-03 — Batch 85: Batch 02 Documentation Index and Manifest reconciliation
 - Reconciled all 11 non-empty blocks in the original Batch 02 Documentation Index.
 - Verified the original Batch_02_MANIFEST.json field-by-field: 13/13 listed source paths exist and 13/13 whitespace-delimited word counts match.
