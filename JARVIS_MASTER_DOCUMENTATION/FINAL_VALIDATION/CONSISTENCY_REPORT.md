@@ -23,7 +23,7 @@
 JVC-04 Civilization District is the canonical registry/lifecycle/agent-society/economy/history/archives district. JVC-11 Living Systems District is the user-directed Personal OS/learning/mastery/attention/accessibility/routines district. The district/neighborhood directory was updated to align with the detailed district and building blueprints. This resolves a prior taxonomy mismatch in the directory's JVC-04/JVC-11 mission and neighborhood blocks.
 
 ## Phase 07 and source provenance
-The Phase 07 master and focused documents define candidate-only technology evaluation, adapter boundaries, work packages, benchmark and approval gates. OpenJarvis, Hindsight production backend, Pipecat/LiveKit, openWakeWord, faster-whisper, OpenHands SDK, Qdrant and Composio remain candidates/conditional options—not approved adoptions. Historical Batch 01–08 source archives are registered with hashes; source-to-canonical mapping exists, while paragraph-level reconciliation remains open.
+The Phase 07 master and focused documents define candidate-only technology evaluation, adapter boundaries, work packages, benchmark and approval gates. OpenJarvis, Hindsight production backend, Pipecat/LiveKit, openWakeWord, faster-whisper, OpenHands SDK, Qdrant and Composio remain candidates/conditional options—not approved adoptions. Registered Batch 01–08 source reconciliation is complete: Batch 01–06 source blocks have explicit dispositions, and the ten Batch 07–08 Markdown source documents were manually compared in full with canonical counterparts. Substantive content is preserved; formatting/serialization differences only; byte identity is not claimed. OD-031/OD-032 remain owner decisions.
 
 ## Optional voice identity boundary
 Speaker recognition/voice identity is an explored optional feature only. It is not approved or locked, remains disabled by default, and cannot act as authentication, authorization or approval. Any future enrollment requires explicit user decision and privacy review.
@@ -53,9 +53,14 @@ Validate links/paths, unique IDs, ADR-to-registry mappings, requirement-to-accep
 
 ## Batch 07–08 source identity caveat
 
-A Git-blob comparison found all ten checked Batch 07–08 Markdown files are byte-different from their original ZIP members. A manual full-text comparison of all ten confirmed the same substantive sections, requirements, decisions and acceptance content; observed differences are Markdown formatting/serialization only. Content reconciliation for these ten documents is complete, but byte identity is not claimed. Paragraph-level source reconciliation for Batch 01–06 and other historical material remains open.
+A Git-blob comparison found all ten checked Batch 07–08 Markdown files are byte-different from their original ZIP members. A manual full-text comparison of all ten confirmed the same substantive sections, requirements, decisions and acceptance content; observed differences are Markdown formatting/serialization only. Content reconciliation for these ten documents is complete, but byte identity is not claimed. Source reconciliation for the registered Batch 01–08 historical set is complete; independent repository validation and OD-031/OD-032 remain open.
 
 
 ## Batch 57 source inventory
 
 Six registered Batch 01–06 ZIPs were reverified against the archive register. The deduplicated source set contains 78 unique Markdown members and six unique JSON manifests, representing 2,407 raw paragraph blocks and 63,661 whitespace-delimited words. This is an inventory baseline only; paragraph-level semantic reconciliation and conflict resolution remain incomplete. See `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTORY_BASELINE.md`.
+
+
+## Batch 90 source reconciliation status
+
+Batch 01–08 source reconciliation is complete for the registered archive set. Batch 01–06 have source-block disposition reports; ten Batch 07–08 Markdown documents have full manual content comparison with formatting/serialization-only differences. No byte-identity claim is made. The 11 Batch 02 owner decisions OD-031/OD-032 remain open. Final consistency validation is still pending.
