@@ -4,7 +4,7 @@
 |---|---|---|
 | Start | 00_START_HERE | Status, rules, capability registry, OpenCode handoff |
 | Product | 01_PRODUCT_FOUNDATION | Vision and detailed requirements |
-| Architecture | 02_MASTER_ARCHITECTURE | Boundaries, services and integration |
+| Architecture | 02_MASTER_ARCHITECTURE | Detailed planes, service ownership, authority, runtime and data flow |
 | Civilization | 03_CIVILIZATION_BLUEPRINT | City, districts, neighborhoods, 87 buildings, events, transit, economy |
 | Technical | 03_TECHNICAL_DATA_ARCHITECTURE | Runtime, services, data, memory, APIs, events and failure semantics |
 | Voice/experience | 04_VOICE_AND_EXPERIENCE | Egyptian Arabic, voice, presence, Idea Workspace, accessibility, optional speaker recognition design |

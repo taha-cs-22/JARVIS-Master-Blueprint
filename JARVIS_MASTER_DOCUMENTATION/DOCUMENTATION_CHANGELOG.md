@@ -93,3 +93,8 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 ## 2026-12-03 — Inventory refresh and voice identity boundary
 - Refreshed master status, completeness/consistency reports and manifest to the verified 360-file Git tree.
 - Recorded optional speaker recognition as an explored but unapproved feature, disabled by default; separated it from authentication, authorization and approval.
+
+
+## 2026-12-03 — Detailed master architecture blueprint
+- Added a normative master architecture document defining six ownership domains, architectural planes, shared services, state/authority ownership, request-to-outcome flow, agent/tool execution, data lineage, runtime topology, resource scheduling, failure semantics, security boundaries and acceptance criteria.
+- Linked the detailed architecture into the OpenCode mandatory read order and documentation index.
