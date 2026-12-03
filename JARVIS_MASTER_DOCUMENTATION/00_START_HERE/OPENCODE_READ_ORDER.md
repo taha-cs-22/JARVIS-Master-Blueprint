@@ -1,7 +1,7 @@
 # OpenCode Read Order
 
 ## 1 — Authority and product intent
-Root README; Start Here README; Documentation Index; Master Status; Documentation Rules; OpenCode Implementation Contract; Master Capability Registry; ADR-0001 through ADR-0009; Product Vision; Product Requirements; Functional Requirements; Non-Functional Requirements; Product/Functional ID Traceability.
+Root README; Start Here README; Documentation Index; Master Status; Documentation Rules; OpenCode Implementation Contract; Master Capability Registry; OpenCode First-Run Checklist; ADR-0001 through ADR-0009; Product Vision; Product Requirements; Functional Requirements; Non-Functional Requirements; Product/Functional ID Traceability.
 
 ## 2 — Architecture and experience
 System Context; Master System Architecture; Architecture Principles; Service Ownership; Cross-Capability Integration Matrix; Voice-first experience; Identity/Persona; Egyptian Arabic specification; Approval Language Semantics; STT/TTS Evaluation; Wake/Audio Privacy; Dialogue State Machine; Energy Core; Visual Presence and Idea Workspace; Desktop Workspaces; Accessibility; Universal Device Ecosystem; Universal Visual Presentation Engine; Human Experience Acceptance Plan.
