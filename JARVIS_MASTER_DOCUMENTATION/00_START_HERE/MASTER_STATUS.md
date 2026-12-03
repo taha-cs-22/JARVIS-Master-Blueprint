@@ -1,6 +1,6 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 394 tracked files; 393 integrity entries (self-excluded).  
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 395 tracked files; 394 integrity entries (self-excluded).  
 **Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level; Batch 61 reconciled all 79 Product Vision source blocks. Paragraph-level semantic reconciliation and final release validation remain open; not released.
 
 ## Locked and approved product decisions
@@ -93,3 +93,10 @@ Paragraph-level reconciliation against original Batch 01–06 archives and other
 - Expanded the canonical FR specification into explicit, testable contracts and preserved later approved requirement families separately from historical IDs.
 - Added the normative functional acceptance rule and linked the Batch 63 report from the source crosswalk.
 - Batch 01 progress: 233/598 inventoried source blocks reconciled; 365 remain.
+
+
+## Batch 64 — Batch 01 Non-Functional Requirements paragraph reconciliation
+
+- Reconciled all 63 non-empty blocks in the original Batch 01 Non-Functional Requirements source member; every block has an explicit disposition.
+- Expanded the canonical NFR specification and preserved all 46 historical NFR identifiers; quantitative thresholds remain benchmark-dependent.
+- Batch 01 progress: 296/598 inventoried source blocks reconciled; 302 remain.
