@@ -140,7 +140,7 @@
     "json_schema_meta_validation": "pending",
     "json_schema_instance_validation": "pending",
     "validation_run_report": "VALIDATION_RUN_2026-12-03.md",
-    "current_git_blob_integrity_manifest": "Refresh required after Batch 90 and final-validation document updates.",
+    "current_git_blob_integrity_manifest": "Refresh required after the final Batch 90 manifest correction.",
     "core_system_specifications": "Eight core specifications expanded in Batch 54; cross-document semantic validation remains pending",
     "experience_city_accessibility_depth": "Seven specifications expanded in Batch 55; cross-document semantic validation and platform-level accessibility verification remain pending",
     "archive_provenance_recheck": "10/10 Library ZIP copies matched registered size, SHA-256, entry count and unique paths; two large Batch 07 cumulative copies were byte-identical. Ten Batch 07–08 Markdown documents were manually content-reconciled; all substantive content is preserved, with formatting-only differences.",
@@ -186,7 +186,7 @@
     "batch_05_security_governance_reconciliation": "CLOSED: 281/281 non-empty blocks across 12 new Batch 05 source documents have explicit canonical dispositions. Archive verified at 64,850 bytes, 28 entries, SHA-256 5bd8254c0f8eeba604ef313750b6aff31204abbcb4dcb7e94617fb0fce3d7512; embedded manifest lists 12 paths and 5,787 regex-style words. Suggest autonomy, scoped approval, least privilege, privacy, zero-trust execution and release evidence gates preserved.",
     "batch_05_source_reconciliation": "CLOSED: 281/281 non-empty blocks across 12 new Batch 05 security/governance/reliability source documents have explicit canonical dispositions; all 12 manifest paths and the 5,787 regex-style word count verified. No host security remediation is implied.",
     "batch_06_infrastructure_resource_reconciliation": "CLOSED: 220/220 non-empty blocks across 16 new Batch 06 source documents have explicit canonical dispositions. Archive verified at 105,405 bytes, 45 entries, SHA-256 2c828d6306ced599389b65076d8abc88bed139b16b9a9d6b2c04d62d405d1b9f; all 16 new paths present. Manifest regex word count 10,140 and inventory whitespace word count 10,898 reproduced.",
-    "batch_03_index_version_reconciliation": "CLOSED: all 13 non-empty blocks in the distinct updated Batch 03 Documentation Index source member have explicit dispositions. Batch 03 total is 311/311 distinct blocks (298 new specifications plus 13 index blocks), matching the Batch 01–06 inventory total."
+    "batch_03_index_version_reconciliation": "CLOSED: 13/13 non-empty blocks in the distinct updated Batch 03 Documentation Index source member have explicit dispositions. Batch 03 total is 311/311 distinct blocks (298 new specifications plus 13 index blocks), matching the Batch 01–06 inventory total."
   },
   "pending": [
     "Batch 01–06 historical source-block accounting is closed at 2,407/2,407 distinct blocks. Eleven explicit Batch 02 owner decisions remain under OD-031/OD-032. Complete independent repository validation: full link/anchor, unique-ID, traceability, contradiction/dependency, schema meta/instance, API/event consumer, benchmark/reference, license/consent, reproducible release snapshot and human review.",
