@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 427 tracked files (Batch 90; integrity inventory contains 426 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 428 tracked files (Batch 90; integrity inventory contains 427 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -240,3 +240,8 @@ The Batch 03 cumulative archive contains a distinct 13-block Documentation Index
 ## Batch 90 — Selected static validation evidence
 
 The 47 JSON Schema files were re-fetched and statically inspected: 47/47 parse as JSON, all declare Draft 2020-12, all top-level $id values are unique/non-empty, no $ref-family keywords are present, 59 required arrays resolve to properties, 66 enum arrays are non-empty and 24 regex patterns compile. Seven key navigation documents had zero missing local relative file/directory targets. These bounded checks do not replace official meta-schema validation, instance fixtures or a full-repository link/anchor scan.
+
+
+## Consolidated Batch 01–08 source closure record
+
+See BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_RECONCILIATION_CLOSURE.md for the consolidated source totals, evidence, open owner decisions and remaining independent release gates. This report closes historical source reconciliation only; final release remains blocked pending the listed validation and human approval gates.
