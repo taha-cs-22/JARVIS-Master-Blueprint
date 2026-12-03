@@ -6,7 +6,7 @@
   "branch": "main",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 378,
+  "tracked_file_count": 379,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 9,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
@@ -38,7 +38,7 @@
     "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY": 4,
     "JARVIS_MASTER_DOCUMENTATION/19_CAPABILITY_DOSSIERS": 28,
     "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 4,
-    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 13,
+    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 14,
     "JARVIS_MASTER_DOCUMENTATION": 2,
     "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 7,
     "JARVIS_MASTER_DOCUMENTATION/PHASE_07": 14,
@@ -72,7 +72,8 @@
     "51-52",
     "53",
     "54",
-    "55"
+    "55",
+    "56"
   ],
   "provenance": {
     "historical_archives": "Batch 01-08 ZIPs located/materialized/hashed in user Library",
@@ -95,7 +96,7 @@
     "city_district_directory_alignment": "reconciled",
     "detailed_district_blueprints": "12 districts plus Expansion Frontier present",
     "capability_dossier_depth": "27 dossiers expanded; semantic review still pending",
-    "adr_depth": "ADR-0001..ADR-0009, ADR-0011, ADR-0013 and ADR-0016..ADR-0018 expanded; ADR-0010, ADR-0012, ADR-0014 and ADR-0015 remain at their prior documented depth",
+    "adr_depth": "All ADR-0001..ADR-0018 now have expanded decision records; statuses remain unchanged and no implementation authorization is implied.",
     "voice_identity_status": "optional design documented; pending user decision; disabled by default",
     "voice_experience_source_coverage": "Batch 03 source-derived detailed specifications and acceptance plan expanded",
     "phase_07_detail": "candidate, adapter, work-package, roadmap, verification, governance and provenance documents expanded",
@@ -107,7 +108,8 @@
     "validation_run_report": "VALIDATION_RUN_2026-12-03.md",
     "current_git_blob_integrity_manifest": "created in same release commit; self-excludes only its own blob",
     "core_system_specifications": "Eight core specifications expanded in Batch 54; cross-document semantic validation remains pending",
-    "experience_city_accessibility_depth": "Seven specifications expanded in Batch 55; cross-document semantic validation and platform-level accessibility verification remain pending"
+    "experience_city_accessibility_depth": "Seven specifications expanded in Batch 55; cross-document semantic validation and platform-level accessibility verification remain pending",
+    "archive_provenance_recheck": "10/10 Library ZIP copies matched registered byte sizes, SHA-256 values, entry counts and unique internal paths; two large Batch 07 cumulative copies were byte-identical. Paragraph-level source reconciliation remains pending."
   },
   "pending": [
     "Paragraph-level source-to-decision reconciliation against original Batch 01-08 archives",
@@ -118,7 +120,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "Tracked-file inventory carried forward from the 377-file Batch 54 snapshot; Batch 55 adds one completion report (378 tracked files total). The current Git blob integrity manifest excludes only itself.",
+  "inventory_basis": "Tracked-file inventory updated for Batch 56: 379 tracked files total. The current Git blob integrity manifest excludes only itself.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,
@@ -153,7 +155,9 @@
     "Expanded Runtime Lifecycle and Recovery, Evidence Provenance and Temporal Knowledge, Reality Versioning and Systemic Risk, Model Gateway and Inference Strategy, Mission and Work Package Lifecycle, Capability Version and Compatibility Contracts, Agent Workforce and Organization, and Threat Intelligence and Digital Protection.",
     "Added Batch 54 core systems expansion completion report; preserved explicit approval, privacy, provenance, compatibility, resource and recovery boundaries.",
     "Expanded Universal Interface and Device Ecosystem, Personal Operating System, JVC-02 Creation District, JVC-09 Assets District, JVC-10 External Relations District, Product Vision and Non-Negotiables, and CAP-026 Universal Accessibility.",
-    "Added Batch 55 completion report; district overview files now serve as detailed charter/navigation entry points linked to canonical detailed district blueprints."
+    "Added Batch 55 completion report; district overview files now serve as detailed charter/navigation entry points linked to canonical detailed district blueprints.",
+    "Expanded ADR-0010, ADR-0012, ADR-0014 and ADR-0015 into detailed decision contracts without promoting their decision statuses.",
+    "Added Batch 56 archive provenance recheck: all ten registered ZIP copies passed size, SHA-256, entry-count and unique-path checks; paragraph-level reconciliation remains pending."
   ],
   "detailed_district_blueprint_files": 14
 }
