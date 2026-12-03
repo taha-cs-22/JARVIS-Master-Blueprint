@@ -1,3 +1,10 @@
+## 2026-12-03 — Batch 74: Batch 02 District Directory reconciliation
+- Reconciled all 78 non-empty blocks in the original Batch 02 District Directory; 72 resolved and six count-semantics blocks remain open under OD-031.
+- Mapped historical JVC-04 and JVC-11 functions to the later canonical detailed district blueprints; aligned DISTRICT_BLUEPRINT_CATALOG to the current directory and detailed blueprints.
+- Preserved the district-count conflict (JVC-00..JVC-12 plus JVC-∞) without reclassifying IDs or claiming a 12-district count is reconciled.
+- Added Batch 74 report and updated catalog, source crosswalk, status, manifest, release manifest and integrity inventory. Batch 02 progress: 170/592 reviewed; 160 resolved, 10 unresolved.
+- Documentation-only; no City implementation, physical actuation, cloud deployment or purchases. PR remains Draft and unmerged.
+
 ## 2026-12-03 — Batch 73: Batch 02 Spatial Hierarchy and Registry reconciliation
 - Reconciled all 34 non-empty blocks in the original Batch 02 Spatial Hierarchy and Registry source member; 32 resolved and two explicitly unresolved.
 - Expanded the canonical registry contract with entity types, required fields, typed relationships, lifecycle, versioning/migration, operational binding types and validation rules.
