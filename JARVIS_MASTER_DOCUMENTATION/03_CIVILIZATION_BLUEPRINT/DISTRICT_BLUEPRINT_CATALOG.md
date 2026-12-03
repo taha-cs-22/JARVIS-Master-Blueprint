@@ -2,20 +2,22 @@
 
 **Status:** APPROVED DESIGN. **Implementation authorization:** None.
 
-This catalog defines each district's purpose and principal facilities. It complements the master map and neighborhood directory.
+| District | Mission | Canonical neighborhood set |
+|---|---|---|
+| JVC-00 Central Citadel | Identity, executive command, memory, strategy, council, innovation, continuity | Core; Memory Palace; Command; Strategy; Council; Innovation; Continuity |
+| JVC-01 Intelligence | Research, evidence, discovery, knowledge, strategic intelligence, unknowns, possibilities | Research; Evidence; Discovery; Knowledge; Strategic; Unknown; Possibility |
+| JVC-02 Creation | Software, AI, hardware, tools, components, product, architecture, media, quality, refactoring | Software; AI; Hardware/Robotics; Tooling; Components; Product; Architecture; Media; Standards/Quality; Restoration |
+| JVC-03 Simulation Worlds | Twins, scientific/business/civilization models, reality, quality, risk, personal scenarios | Digital Twin; Science; Business; Civilization; Reality; Quality; Risk; Personal |
+| JVC-04 Civilization | Learning, enterprise, marketplace, creative, collaboration, customer experience, agent academy, incubation | Education; Enterprise; Marketplace; Creative; Collaboration; Customer; Agent Academy; Incubation |
+| JVC-05 Governance | Authority, security, audit, privacy, emergency, risk, supply chain, recovery governance | Authority; Security; Audit; Privacy; Emergency; Risk; Supply Chain; Recovery |
+| JVC-06 Infrastructure | Compute, model, data, energy, network, integration, resource, device | Compute; Model; Data; Energy; Network; Integration; Resource; Device |
+| JVC-07 Exploration | Frontier, space, expedition, discovery, interdimensional exploration, cartography | Frontier; Space; Expedition; Discovery; Interdimensional; Cartography |
+| JVC-08 Resilience | Recovery, regeneration, backup, fault analysis, resilience engineering, continuity | Recovery; Regeneration; Backup; Fault; Resilience Engineering; Continuity |
+| JVC-09 Assets | Archive, memory, graph, skills, project history, assets, evolution | Infinite Archive; Memory; Knowledge Graph; Skills; Project History; Asset Repository; Evolution |
+| JVC-10 External Relations | Embassy, cloud, agents, data, devices, monitoring | Embassy; Cloud Relations; Agent Relations; Data Relations; Device Relations; Monitoring |
+| JVC-11 Living Systems | Economy, transit, environment, population, events, history, living engine, infrastructure life | Economy; Transit; Environment; Population; Events; History; Living Engine; Infrastructure Life |
+| JVC-12 World Network | Gateways, registry, communication, exchange, isolation, expansion | Gateway; Registry; Communication; Exchange; Isolation; Expansion |
+| JVC-∞ Expansion Frontier | Unknowns, future districts/worlds, experiments, emerging technology, review | Uncharted; Future Districts; New Universes; Experiments; Emerging Technologies; Review |
 
-1. **Central Citadel:** central orchestration, identity, session coordination, policy visibility, approvals, audit, system nexus. It coordinates but cannot bypass the control plane.
-2. **Intelligence District:** reasoning, research, knowledge, model routing, evidence verification, decision intelligence, professional-domain expertise.
-3. **Creation District:** software engineering, product factory, design, artifact creation, testing, build/release preparation. Publishing and deployment remain approval-gated.
-4. **Simulation Worlds:** digital twins, what-if analysis, experiments, reality branches, scenario comparisons, systemic risk modeling. Simulation never mutates production.
-5. **Civilization District:** Civilization OS registry, capability lifecycle, digital population, economy, resource exchange, history and archives.
-6. **Governance District:** identity, device trust, policy, approvals, privacy, data sovereignty, audit, compliance, architecture decisions.
-7. **Infrastructure District:** runtime, compute, storage, network, providers, worker infrastructure, device integration, deployment profiles.
-8. **Exploration District:** discovery, research expeditions, opportunity analysis, frontier hypotheses, external intelligence intake.
-9. **Resilience District:** threat intelligence, defensive operations, continuity, backup, recovery, incident response, regeneration.
-10. **Assets District:** projects, artifacts, capabilities, digital legacy, resource treasury, versioned assets.
-11. **External Relations District:** provider and connector integrations, API customs, partner trust, external system boundaries.
-12. **Living Systems District:** Personal OS, learning/mastery, attention management, accessibility, routines and user-directed growth.
-13. **World Network District:** connected specialist worlds, domain gateways, cross-world collaboration, shared research.
-
-**Expansion Frontier:** unclassified territory for possibility discovery. A frontier discovery remains a hypothesis until reviewed, approved, assigned an owner, and integrated through lifecycle governance.
+## Cross-district rules
+Civilization OS owns registry/lifecycle and city projections. Governance owns policy authority. Mission Orchestrator owns mission state. Memory and evidence remain owned by data services. City landmarks expose those services but do not duplicate their authority. Each district must declare inputs/outputs, dependencies, data classes, permissions, resource budgets, lifecycle, health source, and acceptance evidence.
