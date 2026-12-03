@@ -1,6 +1,6 @@
 # Batch 01–08 Archive-to-Blueprint Reconciliation
 
-**Status:** Preliminary mapping. Full source-to-decision content reconciliation is still pending.  
+**Status:** Batch 01 and Batch 02 source-block accounting closed; Batch 03–06 and remaining historical content reconciliation in progress. Final repository validation remains pending.  
 **Source archives:** Eight ZIP archives inventoried and SHA-256 recorded in SOURCE_ARCHIVE_REGISTER.md.  
 **Archive shape:** 223 ZIP entries across cumulative archives; 110 unique content hashes after deduplication.  
 **Raw ZIP import to GitHub:** Not performed. Ten Batch 07–08 Markdown source documents have formatting-normalized text recoveries at their canonical paths. Git blob comparison found all ten byte-different from their original ZIP members; manual full-text comparison confirmed the same substantive content, with observed differences limited to Markdown formatting/serialization. Content reconciliation for these ten documents is complete; byte identity is not claimed.
@@ -17,7 +17,7 @@ Original source groups: Civilization Master Map; spatial hierarchy and registry;
 
 Current target documents: 03_CIVILIZATION_BLUEPRINT/*; DISTRICTS/*; BUILDING_BLUEPRINTS/*; building catalog; city layers/events/transit; special city systems; district-specific blueprints.
 
-Reconciliation note: Central Citadel and Intelligence District had detailed named facilities and neighborhood decompositions. Dedicated detailed blueprints are included; all remaining original source detail requires line-by-line reconciliation.
+Reconciliation note: Batch 02 source-block accounting is CLOSED. All 592 non-empty Markdown blocks across the 13 new source documents and Documentation Index have explicit dispositions (581 resolved; 11 owner-decision items remain under OD-031/OD-032). The original Batch_02_MANIFEST.json was verified 13/13 for listed paths and whitespace word counts; the 24 cumulative Markdown count is consistent with Batch 01's 11 plus Batch 02's 13 new documents. See Batch 72–85 completion reports. Source accounting closure does not resolve OD-031/OD-032 or authorize implementation.
 
 ## Batch 03 — Voice and human experience
 Original source groups: assistant identity/persona; Egyptian Arabic voice; wake/audio pipeline; STT/TTS evaluation; dialogue context/conversation runtime; Energy Core visual interaction; desktop workspaces/navigation; universal visual presentation; accessibility/notifications/presence; human-experience acceptance.
