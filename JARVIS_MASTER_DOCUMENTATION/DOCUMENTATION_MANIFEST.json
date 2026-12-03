@@ -114,7 +114,8 @@
     "source_document_blob_comparison": "10/10 Batch 07–08 Markdown GitHub blobs differ from original ZIP-member blobs, but manual full-text comparison confirmed substantive content preservation; observed differences are Markdown formatting/serialization only. Content reconciliation complete for these ten; byte identity is not claimed.",
     "batch_07_08_content_reconciliation": "10/10 original Markdown members manually compared with current GitHub counterparts; substantive content preserved, formatting/serialization differences only. Paragraph-level reconciliation for Batch 01–06 and other historical material remains pending.",
     "schema_static_scan": "47/47 JSON Schema files fetched and parsed; all declare Draft 2020-12; all have unique non-empty $id values; no $ref keywords; basic recursive type/enum/required-properties/pattern checks reported no issues. Formal meta-schema validation, positive/negative fixtures, format assertions and runtime consumer tests remain pending.",
-    "batch_01_06_source_inventory": "Six registered ZIPs reverified against size, entry count and SHA-256; 78 byte-distinct Markdown members, six unique JSON manifests, 2,407 raw paragraph blocks and 63,661 whitespace-delimited words inventoried after cumulative-member deduplication. Paragraph-level semantic reconciliation remains pending."
+    "batch_01_06_source_inventory": "Six registered ZIPs reverified against size, entry count and SHA-256; 78 byte-distinct Markdown members, six unique JSON manifests, 2,407 raw paragraph blocks and 63,661 whitespace-delimited words inventoried after cumulative-member deduplication. Paragraph-level semantic reconciliation remains pending.",
+    "batch_01_identifier_checkpoint": "Batch 01 source inventory: 43 JARVIS-REQ IDs, 67 FR IDs, 46 NFR IDs and 21 JARVIS-ADR decisions checked against canonical requirements/crosswalks. Identifier-level coverage only; paragraph-level reconciliation remains pending."
   },
   "pending": [
     "Paragraph-level source-to-decision reconciliation against the 78 unique Batch 01–06 Markdown source files (2,407 raw paragraph blocks) and other historical material; inventory is complete but semantic dispositions remain pending",
@@ -164,7 +165,8 @@
     "Expanded ADR-0010, ADR-0012, ADR-0014 and ADR-0015 into detailed decision contracts without promoting their decision statuses.",
     "Added Batch 56 archive provenance recheck: all ten registered ZIP copies passed size, SHA-256, entry-count and unique-path checks; paragraph-level reconciliation remains pending.",
     "Completed manual content reconciliation for ten Batch 07–08 Markdown documents: all substantive content is preserved; byte-level differences are Markdown formatting/serialization only.",
-    "Batch 57: reverified six Batch 01–06 ZIPs and added a deduplicated source inventory baseline (78 Markdown files, six JSON manifests, 2,407 raw paragraph blocks); semantic reconciliation remains open."
+    "Batch 57: reverified six Batch 01–06 ZIPs and added a deduplicated source inventory baseline (78 Markdown files, six JSON manifests, 2,407 raw paragraph blocks); semantic reconciliation remains open.",
+    "Batch 57 follow-up: Batch 01 historical FR/NFR/REQ/ADR identifier families checked against canonical requirement specifications and crosswalks; semantic paragraph reconciliation remains open."
   ],
   "detailed_district_blueprint_files": 14
 }
