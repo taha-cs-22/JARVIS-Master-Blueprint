@@ -5,7 +5,7 @@
   "branch": "main",
   "updated": "2026-12-03",
   "status": "design-baseline-published-source-import-pending",
-  "tracked_file_count_verified": 108,
+  "tracked_file_count_verified": 109,
   "provenance_policy": {
     "originals": "preserve-verbatim-when-available",
     "reconstructed": "label-explicitly",
