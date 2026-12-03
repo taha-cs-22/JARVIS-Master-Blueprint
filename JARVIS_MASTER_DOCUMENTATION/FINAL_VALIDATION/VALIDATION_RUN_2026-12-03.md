@@ -41,3 +41,23 @@ This is documentation validation only. No source-code implementation, deployment
 
 ## Interpretation
 A successful structural inventory or JSON parse does not certify the whole documentation set as semantically complete, implementation-ready, or free of contradictions. Do not declare final release until every outstanding gate has evidence.
+
+## Follow-up verification — Batch 56 (2026-12-03)
+
+**Branch:** `docs/adr-expansion-2026-12-03` (PR #1 remains Draft and unmerged).
+
+### Source archive integrity recheck
+- Re-materialized all ten ZIP copies listed in `90_SOURCE_ARCHIVES/SOURCE_ARCHIVE_REGISTER.md` from the user's Library.
+- All ten matched the registered byte size, SHA-256 and ZIP entry count.
+- All ten had unique internal paths; no duplicate member paths were found.
+- The two 135,856-byte Batch 07 cumulative copies were byte-identical.
+- The 13,766-byte Batch 07 package was confirmed to be a distinct archive.
+- This verifies archive bytes and inventory, not semantic equivalence of every source paragraph to current canonical documents.
+
+### Architecture decision coverage
+- Expanded ADR-0010, ADR-0012, ADR-0014 and ADR-0015 into detailed contracts.
+- All 18 current ADRs now have expanded records; decision statuses were preserved. In particular, ADR-0010 remains Proposed, ADR-0012 and ADR-0014 remain Baseline, and ADR-0015 remains Partially Superseded.
+- No technology, renderer, process topology or implementation was selected by these expansions.
+
+### Remaining release blockers
+Paragraph-level Batch 01–08 reconciliation, full-repository link/ID/dependency/contradiction analysis, JSON Schema meta-validation and instance fixtures, API/event consumer compatibility, final per-file integrity verification, reproducible ZIP generation and human release approval remain pending. The repository remains not final/not released.
