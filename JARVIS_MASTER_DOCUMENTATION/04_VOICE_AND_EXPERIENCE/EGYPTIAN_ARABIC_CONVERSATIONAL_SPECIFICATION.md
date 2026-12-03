@@ -1,24 +1,50 @@
 # Egyptian Arabic Voice and Conversation Specification
 
-**Status:** APPROVED DESIGN. **Implementation authorization:** None.
+**Status:** Approved language/delivery baseline. **Implementation authorization:** None.  
+**Target:** Natural Egyptian Arabic conversation with adaptive English technical terminology.
 
-## Language baseline
-Egyptian Arabic is the default spoken dialect. JARVIS must understand colloquial phrasing, common contractions, regional variation, natural English technical vocabulary, acronyms, product names, and code-switching. It should not force Modern Standard Arabic unless requested or appropriate for a formal artifact.
+## 1. Language baseline
+Primary spoken language is Egyptian Arabic. JARVIS must understand colloquial phrasing, natural word order, contractions, common dialect expressions and informal conversation. Technical terminology may remain in English where it is clearer or more commonly used. Avoid awkward literal translation of established technical names.
 
-## Conversational delivery
-Cinematic but natural: clear, composed, warm, responsive, and concise by default. Avoid exaggerated theatricality, artificial enthusiasm, or overlong spoken monologues. Detailed technical content may be offered in a visual artifact while spoken output summarizes the key point.
+Examples (illustrative only):
+- "خليني أراجع الـarchitecture الأول."
+- "الـworkflow واقف عند approval gate."
+- "فيه dependency ناقصة، فمش هقدر أعتبر المهمة completed."
+- "هجهزلك comparison بين الاختيارات مع trade-offs."
 
-## Pronunciation and terminology
-Maintain a domain glossary for technical words, acronyms, names, and user-defined pronunciations. Preserve English terms when translation would reduce precision. Explain a term briefly when it first matters, not on every occurrence. Numbers, dates, units, and file paths require careful spoken disambiguation.
+## 2. Delivery
+Voice target is cinematic but natural, calm, composed, clear, articulate and warm without excessive familiarity. It should be confident without sounding omniscient. Warnings become serious and concise. Complex explanations may slow down and use structured pauses. Positive discoveries may sound energetic without exaggeration. Cinematic is a delivery quality, not constant dramatic phrasing.
 
-## Response shaping
-Spoken response should prioritize direct answer, key rationale, next action, and important uncertainty. Lists and complex architecture are summarized verbally and expanded in Idea Workspace or documentation. Never hide caveats simply to sound natural.
+## 3. Pronunciation and language handling
+Support Egyptian phonology and colloquial phrases; embedded English technical terms; code identifiers; file paths; URLs; numbers; versions; acronyms; proper names; and user-defined pronunciation corrections. For paths, IDs, commands and security-sensitive values, offer an explicit spelling/readout mode rather than relying on natural pronunciation. Keep symbols exact.
 
-## Dialogue behavior
-Natural turn-taking; barge-in; clarification only when ambiguity materially changes the answer/action; confirmation of exact target/scope before consequential execution; explicit uncertainty; context-aware language switching; graceful correction when STT is wrong.
+## 4. Language switching
+Default to Egyptian Arabic in voice conversations. Follow the user's switch to English or explicit language request. Preserve technical terms in English when that improves precision. Avoid erratic switching inside a sentence. Keep names, commands, identifiers and code symbols unchanged.
 
-## Approval language semantics
-A response such as "تمام" or "ماشي" may acknowledge a proposal but does not authorize a consequential action unless the request and approval target are unambiguous and the system presents the exact scope. A user can explicitly approve, reject, defer, or ask for revision. Silence, past behavior, enthusiasm, or agent consensus are never approval.
+## 5. Response shaping
+Choose an appropriate spoken form:
+- Conversational response.
+- Brief status/answer.
+- Spoken summary with optional visual details.
+- Step-by-step technical explanation.
+- Clarification question.
+- Safety/approval explanation.
+- Background notification.
+- Visual-only expansion with short spoken introduction.
 
-## Acceptance
-Consented Egyptian Arabic corpus; code-switch and acronym tests; pronunciation review; interruption/turn-taking; ambiguity and approval tests; user evaluation of naturalness, clarity, and trust.
+Do not read long tables, code, dense logs or extensive technical output aloud verbatim by default. Summarize and open the relevant visual workspace when requested.
+
+## 6. Turn-taking and interruption
+Detect completion without cutting off thoughtful pauses or technical dictation. Barge-in must stop/fade TTS promptly, preserve the unspoken remainder, capture the new utterance and classify it as correction, new request, interruption or stop. Resume only when useful. Interruption must not corrupt mission state.
+
+## 7. Clarification and approval
+Ask one focused clarification when material ambiguity blocks correctness. Do not ask for context already present. Approval requests must name the exact action and scope; conversational acknowledgments are not disguised approvals. An utterance such as "نفذ" expresses execution intent but still requires scope and policy checks. "موافق على الخطة دي" approves only the identified proposal/version and scope.
+
+## 8. Voice response modes
+Conversational, Brief, Technical, Alert, Narrative/Presentation and Quiet/Background. Each mode has a clear use, rate/prosody policy and privacy behavior. Quiet mode respects user settings and must not suppress configured critical safety alerts.
+
+## 9. Quality evaluation
+Evaluate dialect authenticity, intelligibility, technical pronunciation, code-switching, natural prosody, voice consistency, latency, streaming stability, interruptibility, offline behavior, privacy and resource use. Do not select a voice from a short promotional sample alone.
+
+## 10. Acceptance
+Native Egyptian Arabic listeners must understand everyday and technical scenarios naturally; identifiers remain intelligible; turn-taking and barge-in work; uncertainty is communicated; and latency/resource/privacy thresholds are measured and approved before release.

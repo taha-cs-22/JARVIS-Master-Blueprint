@@ -1,22 +1,34 @@
-# Energy Core and Visual Interaction Specification
+# Energy Core and Visual Interaction — Detailed Specification
 
-**Status:** APPROVED DESIGN DIRECTION. **Implementation authorization:** None.
+**Status:** Approved visual baseline. **Implementation authorization:** None.
 
-## Core visual identity
-A premium purple holographic Energy Core with professional 3D/game-like depth, luminous energy behavior, layered geometry, and a restrained cinematic atmosphere. Avoid reducing the visual to a generic cyan atom/orbit icon. The Core communicates presence and state without becoming a dashboard.
+## 1. Visual identity
+The Energy Core is a premium purple/violet/magenta holographic presence, not a generic cyan atom, flat dashboard or text-heavy chat window. Its form is responsive and expressive while remaining legible and resource-aware.
 
-## Visibility modes
-- Immersive: large central Core during active conversation; minimal supporting text.
-- Compact: small floating circular Core in a screen corner; remains usable during voice interaction.
-- Hidden: no visible UI; background runtime and local wake-word continue.
+## 2. Locked visibility modes
+- **Immersive:** large central purple holographic Energy Core during active conversation.
+- **Compact:** small floating circular Energy Core in a screen corner for lightweight voice interaction.
+- **Hidden:** no visible UI while the authorized background runtime and local wake-word continue; never auto-open the window.
 
-These modes are locked. Hidden must not auto-open.
+These modes are locked. A redesign requires explicit user decision and ADR update.
 
-## Presentation identities
-Energy Core, Holographic Avatar, and Hybrid are separate presentation choices. The user approved adaptive switching with smooth transitions based on context, activity, attention, operational state, accessibility, and resources. Manual override wins. Switching does not alter identity, persona, voice, memory, permissions, autonomy, or approval.
+## 3. Separate adaptive presentation forms
+Energy Core, Holographic Avatar and Hybrid are separate from visibility modes. Automatic switching may respond to context/activity/attention/operational state/accessibility/resource limits, respecting user override. It cannot change identity, persona, voice, memory, permissions, autonomy or approval.
 
-## State language
-Listening, thinking, speaking, waiting for user, awaiting approval, executing approved work, blocked, degraded, and idle must be distinguishable. Never use color alone; provide shape/motion/text/audio alternatives. A visual "executing" state appears only when runtime confirms execution.
+## 4. Runtime state mapping
+Represent Idle/Ambient, Wake Detected, Listening, Processing, Speaking, Clarifying, Planning, Proposal Ready, Approval Required, Approved Work, Paused, Waiting Dependency, Verifying, Completed, Degraded and Fault. The visualizer consumes read-only authoritative runtime events. It must not invent operational status or show success merely because a model said so.
 
-## Performance
-Progressive detail, capped frame rate, reduced effects, low-resource mode, and graceful fallback. Voice/runtime responsiveness outranks visual effects.
+## 5. Visual behavior
+Use smooth transitions and consistent state semantics. Critical states require accessible labels and non-color cues. Avoid excessive particles, flashing or constant motion. Reduced-motion mode must preserve meaning. User can override presentation and visibility.
+
+## 6. Interaction
+The Core supports listening/mute affordances, interruption indication, return-to-conversation, opening Idea Workspace or City when requested, and concise approval/status prompts. It does not host dense project-management controls or direct tool execution.
+
+## 7. Performance
+Support progressive fidelity and low-resource rendering. Core voice responsiveness, runtime safety and mission cancellation outrank avatar detail and City ambience. Adaptive quality reduces effects, resolution, animation and geometry under pressure.
+
+## 8. Failure behavior
+Renderer failure → retain runtime and recover UI. Missing state stream → show unavailable/stale, not invented state. GPU pressure → fallback to efficient composited Core. Hidden mode → no surprise UI reveal. Audio failure → visual state must not imply active capture.
+
+## 9. Acceptance
+Verify three locked modes, state-to-visual correctness, adaptive form separation, user override, Hidden no-auto-open, accessibility, low-resource fallback and no visual authority bypass.

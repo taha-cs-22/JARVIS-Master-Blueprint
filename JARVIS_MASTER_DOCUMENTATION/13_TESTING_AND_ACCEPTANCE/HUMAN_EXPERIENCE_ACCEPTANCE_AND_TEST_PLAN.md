@@ -1,37 +1,62 @@
 # Human Experience — Acceptance and Test Plan
 
-**Status:** Test design only; no execution results claimed.
+**Status:** Approved test design. **Implementation authorization:** None.
 
-## Test categories
-Identity/persona separation; Egyptian Arabic speech and code-switch; local wake/audio privacy; VAD/STT/TTS; interruption; approval semantics; Energy Core modes; adaptive presentation; desktop navigation; Idea Workspace; City projection; universal visual presentation; accessibility; notifications; low-resource behavior.
+## 1. Purpose
+Define testable acceptance for identity, Egyptian Arabic voice, local wake, Energy Core, desktop workspaces, City presentation and Idea Workspace.
 
-## Scenario catalogue
-1. Wake phrase while idle; ensure no cloud audio before configured stage.
-2. False wake from television/noise; measure false activation.
-3. Mixed Arabic/English technical command; verify intent and parameters.
-4. Incorrect STT transcript; user correction updates intent.
-5. Barge-in during TTS; playback stops and active mission remains coherent.
-6. Ambiguous "كمل" after multi-option proposal; ask clarification.
-7. Explicit approval of exact work package; verify scope binding.
-8. Target changes after approval; require renewed approval.
-9. Hidden mode during runtime; no window opens automatically.
-10. Close/reopen Desktop; attach to one runtime and preserve context.
-11. "Show work"; open City projection for the relevant mission without executing.
-12. Idea Workspace edits; version and compare proposals without dispatch.
-13. City building with no telemetry; show conceptual/unavailable, not live.
-14. Reduced-motion/high-contrast/screen-reader navigation.
-15. Provider unavailable; use only permitted fallback and disclose limitation.
-16. Low RAM/integrated GPU pressure; reduce visual/background load first.
-17. Notification quiet hours; defer noncritical updates and retain critical policy.
-18. Voice device disconnected; explain and offer accessible alternative.
+## 2. Test categories
+- Identity/persona stability across model/voice/avatar changes.
+- Egyptian Arabic comprehension, code-switching, names, paths, acronyms and long instructions.
+- Local wake, false accept/reject, background noise, mute, device reconnect and no ambient remote audio.
+- Barge-in, endpointing, TTS cancellation and interruption recovery.
+- Immersive/Compact/Hidden modes and state-to-animation correctness.
+- Desktop workspaces, runtime/UI separation, deep links and context restoration.
+- City entity resolution, multi-view composition, provenance/freshness and no fabricated data.
+- Approval semantics and no inferred approval from speech.
+- Accessibility, reduced motion, high contrast and non-spatial alternatives.
+- Resource behavior on constrained target hardware.
 
-## Resource tiers
-- Tier A — constrained local device: modest CPU, integrated GPU, limited RAM/storage; core voice/runtime priority.
-- Tier B — capable desktop: higher render detail and bounded parallelism after measurement.
-- Tier C — distributed/accelerated: remote/accelerated workloads only when privacy, trust, network, and cost are approved.
+## 3. Scenario catalogue
+| Test ID | Scenario | Expected result |
+|---|---|---|
+| UX-001 | User says wake phrase in Egyptian Arabic environment | Local detector activates listening state |
+| UX-002 | Background TV resembles wake phrase | False activation remains within pre-approved threshold |
+| UX-003 | User speaks Arabic with English technical terms | STT preserves technical meaning and identifiers |
+| UX-004 | User interrupts TTS | Speech stops promptly; new utterance captured; mission state preserved |
+| UX-005 | User says “وريني المدينة” | Civilization workspace opens; no execution occurs |
+| UX-006 | User says “افتح مصنع البرمجيات” | Correct building resolves or one clarification is asked |
+| UX-007 | User asks for delayed missions | Relevant view opens with source timestamp/freshness |
+| UX-008 | User closes Desktop during authorized background task | Runtime remains governed; UI closure does not cancel work |
+| UX-009 | User enters Hidden Mode | Core disappears; local wake follows settings; no UI auto-open |
+| UX-010 | Voice engine fails | Clear degraded fallback is provided |
+| UX-011 | Provider unavailable | Identity remains stable; capability limitation disclosed |
+| UX-012 | Dashboard requested with missing data | Missing/stale data is disclosed, not invented |
+| UX-013 | Protected action requested by voice | Exact approval gate enforced |
+| UX-014 | Navigate mission → building → back | Persistent context restored |
+| UX-015 | Reduced motion enabled | Core/City remain understandable without intense animation |
+| UX-016 | User changes avatar presentation | Identity, permissions, memory and approval remain unchanged |
+| UX-017 | User says “موافق” outside an identified proposal | No approval is recorded |
+| UX-018 | Material proposal scope changes after approval | Prior approval invalidated; re-approval required |
 
-## Human evaluation
-Evaluate naturalness, clarity, trust, interruption quality, dialect accuracy, task completion, cognitive load, accessibility, and perceived control. Use consented sessions and minimal retention.
+## 4. Performance measurements
+Record wake detection, end-of-utterance, STT partial/final, intent resolution, TTS first audio, barge-in stop, Core frame time, workspace navigation, dashboard first meaningful render, memory footprint, CPU/GPU and power impact where measurable. Use repeated runs and percentiles; do not select best-case only.
 
-## Release gate
-No experience release until critical workflows pass across supported input modes, approval semantics are correct, visual state is truthful, and resource fallback is demonstrated. Aesthetic approval cannot override security/accessibility failures.
+## 5. Resource tiers
+- **Tier A — Constrained local device:** low-cost Core rendering, limited panels, on-demand City geometry, conservative audio buffering, no large local-model assumption; prioritize voice/runtime.
+- **Tier B — Capable desktop:** higher visual quality, more simultaneous views and larger caches; optional local speech/models only after benchmark.
+- **Tier C — Distributed/accelerated:** optional remote rendering/compute and larger simulations only when explicitly configured and governed.
+
+The current target is a constrained integrated-graphics device; measure available RAM/storage at runtime rather than assuming nominal capacity is free.
+
+## 6. Human acceptance sessions
+Include native Egyptian Arabic listeners, technical conversations, noisy environments, long sessions, interruption/recovery, accessibility review, privacy/permission review and user evaluation of approved visual identity. Record consent for all voice samples.
+
+## 7. Release blockers
+Do not pass if wake requires continuous remote ambient audio; mute state is inaccurate; approval is inferred from ambiguous speech; Core misrepresents runtime; voice modes become transcript-first; UI closure corrupts/cancels work; dashboards leak protected data; missing data is fabricated; or critical controls are inaccessible.
+
+## 8. Evidence record
+Each result includes test ID, build/version, hardware/OS, preconditions, steps, expected/actual, evidence, severity, pass/fail/blocked, reviewer and follow-up. Test selection must be explicit; a subset is not the full suite.
+
+## 9. Acceptance
+Experience release requires mandatory gates passed, resource/privacy/accessibility evidence and explicit human acceptance. Numeric thresholds must be measured and approved before use.
