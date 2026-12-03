@@ -1,6 +1,6 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 400 tracked files; 399 integrity entries (self-excluded).  
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 399 tracked files; 398 integrity entries (self-excluded).  
 **Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level; Batch 61 reconciled all 79 Product Vision source blocks. Paragraph-level semantic reconciliation and final release validation remain open; not released.
 
 ## Locked and approved product decisions
