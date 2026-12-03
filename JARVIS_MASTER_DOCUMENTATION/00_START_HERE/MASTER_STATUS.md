@@ -1,6 +1,6 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 422 tracked files; 421 integrity entries (self-excluded).  
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 423 tracked files; 422 integrity entries (self-excluded).  
 **Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level; Batch 61 reconciled all 79 Product Vision source blocks. Batch 01 paragraph-level source reconciliation is closed (598/598 blocks). Batch 02 source-block accounting is closed (592/592 blocks dispositioned; 581 resolved; 11 owner decisions remain under OD-031/OD-032). Batch 03 source accounting is also closed (298/298 blocks dispositioned; Batch 03 manifest 10/10 verified). Batch 04–06 and remaining historical source reconciliation plus final release validation remain open; not released.
 
 ## Locked and approved product decisions
@@ -273,3 +273,13 @@ Batch 85 is documentation-only. It does not resolve OD-031/OD-032, authorize imp
 - Current working-branch inventory: 422 tracked files; 421 integrity entries (manifest self-excluded).
 
 Batch 86 is documentation-only. No voice engine/provider, microphone, wake-word, runtime, speaker recognition, cloud service, purchase, deployment or permission change is authorized. PR #1 remains Draft and unmerged.
+
+
+## Batch 87 — Batch 04 Technical and Data Architecture source mapping
+- Verified the original Batch 04 archive (38,975 bytes, 15 entries, SHA-256 recorded in the Batch 87 report) and its BATCH_MANIFEST.json.
+- Confirmed 14/14 listed source files map to same-path canonical technical/data documents; 9,354 manifest-compatible word tokens and 405 non-empty source blocks inventoried.
+- Inspected canonical section outlines; this is file/section-level mapping only. All 405 paragraph-level semantic dispositions remain pending.
+- Batch 01–03 source accounting remains closed. Batch 04 semantic reconciliation, Batch 05–06 and final validation remain open.
+- Current working-branch inventory: 423 tracked files; 422 integrity entries (manifest self-excluded).
+
+Batch 87 is documentation-only. No implementation, provider, host configuration, purchase, cloud deployment or permission change is authorized. PR #1 remains Draft and unmerged.
