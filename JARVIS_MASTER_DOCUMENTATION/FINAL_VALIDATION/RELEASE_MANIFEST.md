@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 401 tracked files (Batch 70; integrity inventory contains 400 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 402 tracked files (Batch 71; integrity inventory contains 401 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -27,7 +27,7 @@
 - See `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md`.
 
 ## Required before final release
-1. Paragraph-level reconciliation of all Batch 01–08 source documents and superseded decisions (still open).
+1. Paragraph-level reconciliation of Batch 02–08 source documents and superseded decisions (Batch 01 complete: 598/598 blocks; remaining batches still open).
 2. Full Markdown link/path/anchor validation across the repository.
 3. JSON Schema meta-schema validation, internal `$ref` resolution, positive/negative instance fixtures and migration tests.
 4. API/event contract consumer compatibility and migration verification.
@@ -120,3 +120,8 @@ All 16 non-empty blocks in the original Batch 01 Requirements Traceability sourc
 ## Batch 70 — Batch 01 README paragraph reconciliation
 
 All 39 non-empty blocks in the original Batch 01 README source member have explicit dispositions. Start Here now clarifies the documentation/local-workspace boundary and canonical handoff navigation. Batch 01 progress is 589/598 blocks reconciled; nine Documentation Index blocks and the source JSON manifest remain. This is not a final release gate clearance.
+
+
+## Batch 71 — Batch 01 Documentation Index and manifest reconciliation
+
+All nine non-empty blocks in the original Batch 01 Documentation Index source member have explicit dispositions. The original Batch_01_MANIFEST.json passed field-by-field verification: 11/11 paths, byte sizes, whitespace word counts and SHA-256 values match actual ZIP members. Batch 01 source reconciliation is complete at 598/598 Markdown blocks, with zero unaccounted or unresolved blocks. Batch 02–06 and other historical source reconciliation, independent repository validation and human release review remain open. This is not final release approval.
