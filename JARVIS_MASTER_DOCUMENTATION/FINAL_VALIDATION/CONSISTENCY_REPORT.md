@@ -1,7 +1,7 @@
 # Consistency Report
 
 **Date:** 2026-12-03  
-**Status:** Preliminary review; not final acceptance. Latest verified working branch contains 380 tracked files (379 integrity entries; the integrity manifest excludes itself).
+**Status:** Preliminary review; not final acceptance. Latest verified working branch contains 387 tracked files (386 integrity entries; the integrity manifest excludes itself).
 
 ## Cross-document invariants
 - Suggest autonomy remains default; explicit scoped approval is required for execution, delegation, external effects and consequential actions.
