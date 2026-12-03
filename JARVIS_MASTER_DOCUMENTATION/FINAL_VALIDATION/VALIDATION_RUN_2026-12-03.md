@@ -2,8 +2,8 @@
 
 **Result:** Structural and selected-document checks passed; final release remains blocked by outstanding semantic and schema validation gates.  
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint`, private `main`.  
-**Verification basis tree SHA:** `c8aef8b40b96b2d903b9b413ea9a1f9df41a436d`.  
-**Tracked files at verification:** 373. **Tree truncated:** no.
+**Initial verification basis tree SHA:** `c8aef8b40b96b2d903b9b413ea9a1f9df41a436d` (373-file checkpoint).  
+**Latest follow-up:** Batch 90, documentation branch `docs/adr-expansion-2026-12-03`; current inventory and integrity are recorded below.
 
 ## Structural inventory
 - 373 tracked Git blobs.
@@ -31,9 +31,9 @@
 - JSON Schema Draft 2020-12 meta-schema validation.
 - Cross-file `$ref` resolution and positive/negative instance fixtures.
 - API/event schema consumer compatibility and migration tests.
-- Paragraph-level reconciliation of every Batch 01–08 source document, including superseded text and decision conflicts.
+- Resolution or explicit deferral of owner decisions OD-031/OD-032; registered Batch 01–08 source reconciliation is now closed.
 - Full dependency-cycle, duplicate-ownership and contradiction analysis across all files.
-- Per-file release integrity manifest and final ZIP snapshot generation.
+- Reproducible final ZIP snapshot generation and independent release approval (the per-file Git blob integrity manifest is verified).
 - Human owner release review.
 
 ## Security and implementation boundary
@@ -60,7 +60,7 @@ A successful structural inventory or JSON parse does not certify the whole docum
 - No technology, renderer, process topology or implementation was selected by these expansions.
 
 ### Remaining release blockers
-Paragraph-level Batch 01–08 reconciliation, full-repository link/ID/dependency/contradiction analysis, JSON Schema meta-validation and instance fixtures, API/event consumer compatibility, final per-file integrity verification, reproducible ZIP generation and human release approval remain pending. The repository remains not final/not released.
+Historical Batch 01–08 source reconciliation is complete. Full-repository link/ID/dependency/contradiction analysis, official JSON Schema meta-validation and instance fixtures, API/event consumer compatibility, benchmark/license/consent review, reproducible ZIP generation and human release approval remain pending. The repository remains not final/not released.
 
 ### ADR cross-reference smoke check
 - Fetched and confirmed the existence of 14 direct document targets referenced by the expanded ADR-0010, ADR-0012, ADR-0014 and ADR-0015.
@@ -71,7 +71,7 @@ Paragraph-level Batch 01–08 reconciliation, full-repository link/ID/dependency
 - Compared Git blob SHA-1 values computed from original ZIP-member bytes with the current GitHub blob SHA for the five Batch 07 implementation/quality/work-package Markdown files and five Batch 08 runtime/intelligence/workforce Markdown files.
 - Result: **10/10 current GitHub blobs are byte-different** from their corresponding original ZIP members.
 - A hash mismatch proves byte inequality only. The differences may be formatting/normalization or editorial/content changes; semantic loss has not been established.
-- The source archives remain authoritative historical evidence. Document-level text diffs and paragraph-level reconciliation are still required. Do not describe these ten GitHub files as byte-identical reproductions.
+- The source archives remain authoritative historical evidence. The subsequent manual full-text comparison found substantive content preserved with formatting/serialization-only differences; byte identity is not claimed.
 
 ### Completed Batch 07–08 content reconciliation
 
@@ -127,3 +127,47 @@ This is a basic structural scan, **not** formal JSON Schema meta-schema validati
 ## Remaining release blockers
 
 Full repository link/anchor and ID scans, requirement-to-acceptance traceability, dependency-cycle and semantic contradiction analysis, formal JSON Schema Draft 2020-12 meta-schema and instance validation, API/event consumer compatibility, benchmark/reference fixtures, license/consent review, reproducible release snapshot and human owner release review remain open. The separate host security/Sandbox/P3 readiness gate also remains outside this documentation repository and is not cleared by source reconciliation.
+
+
+## Batch 90 follow-up verification — 2026-12-03
+
+**Branch:** docs/adr-expansion-2026-12-03; PR #1 remains Draft and unmerged.
+
+### Historical source reconciliation
+- Batch 01–06 source-block accounting is closed with per-batch disposition reports and archive/manifest verification.
+- Batch 03 total is 311 distinct blocks (298 new specifications + 13-block cumulative Documentation Index version).
+- Batch 01–06 deduplicated source inventory: 2,407/2,407 blocks.
+- Batch 07–08: ten Markdown source documents manually compared in full with canonical counterparts; substantive content preserved, formatting/serialization differences only; byte identity not claimed.
+- Registered Batch 01–08 source-to-canonical reconciliation is complete. OD-031/OD-032 remain explicit owner decisions.
+
+### Current repository inventory and integrity
+- Current recursive Git tree: 427 blobs; tree not truncated.
+- Current Git blob integrity manifest: 426 entries, excluding itself.
+- Latest verified comparison: 0 missing, 0 mismatched and 0 unlisted files.
+- Documentation Manifest tracked-file count matches the tree.
+
+### JSON Schema static structural recheck
+- 47/47 files parsed as JSON; 47/47 declare Draft 2020-12.
+- 47 unique non-empty top-level $id values.
+- No $ref, $dynamicRef or $recursiveRef keywords.
+- 59 required arrays inspected; all names exist in corresponding properties objects.
+- 66 enum arrays inspected; none empty.
+- 24 regex patterns compile; zero static structural findings.
+- This is not official meta-schema validation and does not include positive/negative instance fixtures.
+
+### Navigation link smoke check
+- Seven key navigation documents were checked against the current recursive tree: root README, Start Here README, Documentation Index, OpenCode Read Order, OpenCode Master Handoff, Source Archive Register and Source-to-Canonical Crosswalk.
+- No missing local relative file/directory targets were found in the checked documents.
+- This is not a full-repository link/path/anchor scan.
+
+### Remaining release blockers
+- Full Markdown link/path/anchor scan across all documents.
+- Global stable-ID and requirement-to-acceptance traceability validation.
+- Full dependency-cycle, duplicate-authority and semantic contradiction review.
+- Official Draft 2020-12 meta-schema validation and positive/negative instance fixtures.
+- API/event consumer compatibility and migration tests.
+- Specialist benchmark/reference, license and consent review.
+- Resolve or explicitly defer OD-031/OD-032.
+- Reproducible final snapshot and explicit human release approval.
+
+No source-code implementation, deployment, dependency installation, host configuration or permission change was performed. This follow-up does not declare final release.
