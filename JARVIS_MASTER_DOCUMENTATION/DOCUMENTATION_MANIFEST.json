@@ -1,5 +1,5 @@
 {
-  "manifest_version": "2.2",
+  "manifest_version": "2.3",
   "project": "JARVIS Master Blueprint",
   "repository": "taha-cs-22/JARVIS-Master-Blueprint",
   "visibility": "private",
@@ -7,8 +7,8 @@
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-pending",
   "tracked_file_count": 229,
-  "total_blob_bytes": 335220,
-  "verified_tree_sha": "ba89332e4c4318a30ee9af9062781f54830e2bfd",
+  "total_blob_bytes": 335287,
+  "verified_tree_sha": "f140d1e2e2af1ea6108321263c6e2b5faf91297c",
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 7,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 4,
