@@ -90,3 +90,6 @@ Inventory evidence is recorded in `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTO
 - [ ] Resolve/accept OD-031 and OD-032 owner decisions; preserve all existing IDs until explicit owner resolution.
 - [ ] Complete full-repository links/anchors, requirement/ID/acceptance traceability, dependency-cycle and semantic contradiction checks.
 - [ ] Complete formal JSON Schema meta-schema and positive/negative instance tests, API/event consumer compatibility, benchmark/reference fixtures, license/consent review and final human release approval.
+
+
+- [x] Distinct Batch 03 Documentation Index source version reconciled: 13/13 blocks; Batch 03 total 311/311 distinct blocks.
