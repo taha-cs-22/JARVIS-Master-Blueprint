@@ -119,3 +119,8 @@ The distinct Batch 03 cumulative-archive version of the historical Documentation
 - Batch 01–06 total: 2,407/2,407 distinct non-empty source blocks accounted for, matching the deduplicated source inventory baseline.
 - Eleven explicit Batch 02 owner decisions remain open under OD-031/OD-032; these are tracked decisions, not unaccounted source blocks.
 - Independent repository validation and human release approval remain open.
+
+
+## Batch 90 — historical source closure and final validation handoff
+
+The registered Batch 01–08 historical source set has completed source-to-canonical reconciliation. Read `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_RECONCILIATION_AND_FINAL_STATIC_CHECKS.md` for the consolidated source-block totals, bounded JSON Schema/navigation checks, Git integrity evidence and remaining release gates. Batch 03's distinct 13-block Documentation Index version is documented in `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH03_DOCUMENTATION_INDEX_VERSION_RECONCILIATION.md`. Eleven Batch 02 owner decisions remain open under OD-031/OD-032. Continue independent final validation; do not repeat completed source reconciliation or silently resolve those decisions. See `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md` and `00_START_HERE/OPENCODE_READ_ORDER.md`.
