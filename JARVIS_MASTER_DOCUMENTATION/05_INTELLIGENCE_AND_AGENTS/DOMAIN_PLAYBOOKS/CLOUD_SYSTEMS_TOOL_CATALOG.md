@@ -1,19 +1,25 @@
 # Cloud, Infrastructure and Systems Tool Catalog
 
-**Status:** Candidate only; no deployment authorization.
+**Status:** Candidate inventory only. No deployment or installation authorization.
 
-| Area | Candidates | Use / gate |
+| Area | Candidate tools | Evaluation and acceptance gate |
 |---|---|---|
-| Containers | Docker, Podman | Isolation; daemon/privilege/storage/network review |
-| IaC | OpenTofu, Terraform | Infrastructure definitions; cloud cost/state protection |
-| Configuration | Ansible | Repeatable config; allowlist and dry-run |
-| Metrics | Prometheus | Collection; retention/resource sizing |
-| Dashboards | Grafana | Views; authentication/data exposure |
-| Logs | Loki | Logs; redaction/retention |
-| Telemetry | OpenTelemetry | Traces/metrics/logs; minimal payloads |
-| Proxy | Caddy, Traefik | Routing; bind/TLS review |
-| Backup | Restic, Borg | Encrypted backups; restore/key custody |
-| Object storage | MinIO | Local storage; disk/credential/network review |
-| Lifecycle | Windows Task Scheduler, systemd | Service supervision; least privilege |
+| Containers | Docker, Podman | Daemon privilege, isolation, filesystem mounts, network policy |
+| Infrastructure as code | OpenTofu, Terraform | State encryption, plan review, cost guard, provider lock |
+| Configuration | Ansible | Dry-run, inventory allowlist, privilege boundaries |
+| Metrics | Prometheus | Scrape scope, retention, cardinality, resource use |
+| Dashboards | Grafana | Authentication, data exposure, access control |
+| Logs | Loki | Redaction, retention, disk pressure |
+| Telemetry | OpenTelemetry | Minimal payloads, trace IDs, sensitive-field filtering |
+| Proxy | Caddy, Traefik | Bind addresses, TLS, admin endpoint isolation |
+| Backup | Restic, Borg | Key custody, encryption, restore tests |
+| Object storage | MinIO | Credentials, network exposure, disk and backup |
+| Process lifecycle | Windows Task Scheduler, systemd | Least privilege, startup, restart, shutdown behavior |
+| Network diagnostics | OS-native tools, Wireshark | Capture authorization, sensitive traffic handling |
+| Local database | SQLite, PostgreSQL | Migration, backup, concurrency, resource profile |
 
-No cloud resource, public ingress, firewall/DNS change, paid service, or persistent host configuration without explicit approval. Start with local disposable environments.
+## Required review
+Record exact version, license, dependency chain, advisories, privilege model, default bind addresses, network egress, data persistence, upgrade path, recovery, target OS support, and CPU/RAM/disk use.
+
+## Hard boundaries
+Start with local disposable infrastructure. No cloud resources, paid services, public ingress, firewall/DNS changes, machine-wide installs, or persistent host configuration without explicit approval. An infrastructure plan is not permission to provision.
