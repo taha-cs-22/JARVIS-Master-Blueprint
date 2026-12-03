@@ -103,3 +103,7 @@ This reconciliation remains IN PROGRESS until paragraph/requirement-level mappin
 
 ## Batch 07–08 source text recovery
 Ten source Markdown documents have now been recovered from the extracted cumulative archive and republished at their original paths: five Batch 07 documents and five Batch 08 documents. The current runtime decision addendum and Batch 07–08 reconciliation guide are separate newly authored files. Exact per-file SHA-256 comparison remains pending; do not claim byte-for-byte preservation until that comparison is complete.
+
+## Batch 56 — Batch 07–08 byte-level follow-up
+
+The ten Markdown source documents represented by the small Batch 07 implementation package and the five Batch 08 runtime/intelligence additions were compared using Git blob SHA-1 computed from the original ZIP-member bytes. All ten current GitHub blobs have different hashes from their original ZIP members. This establishes byte inequality, not semantic loss: the differences may be formatting/normalization or editorial/content changes. Exact text diff and paragraph-level reconciliation remain mandatory. Do not describe these ten files as byte-identical source copies. Preserve the original archives as historical evidence and record unresolved differences before superseding any decision.
