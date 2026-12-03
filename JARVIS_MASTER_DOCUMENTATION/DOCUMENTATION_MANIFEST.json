@@ -6,7 +6,7 @@
   "branch": "docs/adr-expansion-2026-12-03",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 388,
+  "tracked_file_count": 389,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION": 2,
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 11,
@@ -36,10 +36,10 @@
     "JARVIS_MASTER_DOCUMENTATION/16_DIAGRAMS": 2,
     "JARVIS_MASTER_DOCUMENTATION/17_SCHEMAS_AND_CONTRACTS": 9,
     "JARVIS_MASTER_DOCUMENTATION/17_SCHEMAS_AND_CONTRACTS/jsonschema": 47,
-    "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY": 4,
+    "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY": 5,
     "JARVIS_MASTER_DOCUMENTATION/19_CAPABILITY_DOSSIERS": 28,
     "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 5,
-    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 15,
+    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 16,
     "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 7,
     "JARVIS_MASTER_DOCUMENTATION/PHASE_07": 14,
     "ROOT": 1
@@ -74,7 +74,8 @@
     "54",
     "55",
     "56",
-    "57"
+    "57",
+    "58"
   ],
   "provenance": {
     "historical_archives": "Batch 01-08 ZIPs located/materialized/hashed in user Library",
@@ -117,7 +118,8 @@
     "schema_static_scan": "47/47 JSON Schema files fetched and parsed; all declare Draft 2020-12; all have unique non-empty $id values; no $ref keywords; basic recursive type/enum/required-properties/pattern checks reported no issues. Formal meta-schema validation, positive/negative fixtures, format assertions and runtime consumer tests remain pending.",
     "batch_01_06_source_inventory": "Six registered ZIPs reverified against size, entry count and SHA-256; 78 byte-distinct Markdown members, six unique JSON manifests, 2,407 raw paragraph blocks and 63,661 whitespace-delimited words inventoried after cumulative-member deduplication. Paragraph-level semantic reconciliation remains pending.",
     "batch_01_identifier_checkpoint": "Batch 01 source inventory: 43 JARVIS-REQ IDs, 67 FR IDs, 46 NFR IDs and 21 JARVIS-ADR decisions checked against canonical requirements/crosswalks. Identifier-level coverage only; paragraph-level reconciliation remains pending.",
-    "batch_57_report": "Standalone completion report records verified archive inventory and Batch 01 identifier checkpoint; paragraph-level semantic reconciliation remains open."
+    "batch_57_report": "Standalone completion report records verified archive inventory and Batch 01 identifier checkpoint; paragraph-level semantic reconciliation remains open.",
+    "batch_01_fr_identifier_audit": "Current detailed FR specification contains 76 unique FR IDs; ten are later capability additions, leaving 66 IDs outside that group versus 67 recorded historical Batch 01 FR IDs. One-ID discrepancy is unresolved pending exact original-source extraction. Current detailed NFR specification contains 46 unique NFR IDs, matching the historical count at identifier level only."
   },
   "pending": [
     "Paragraph-level source-to-decision reconciliation against the 78 unique Batch 01–06 Markdown source files (2,407 raw paragraph blocks) and other historical material; inventory is complete but semantic dispositions remain pending",
@@ -128,7 +130,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "Tracked-file inventory updated for Batch 57 follow-up: 388 tracked files total. The current Git blob integrity manifest excludes only itself.",
+  "inventory_basis": "Tracked-file inventory updated for Batch 58: 389 tracked files total. The current Git blob integrity manifest excludes only itself.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,
@@ -169,7 +171,8 @@
     "Completed manual content reconciliation for ten Batch 07–08 Markdown documents: all substantive content is preserved; byte-level differences are Markdown formatting/serialization only.",
     "Batch 57: reverified six Batch 01–06 ZIPs and added a deduplicated source inventory baseline (78 Markdown files, six JSON manifests, 2,407 raw paragraph blocks); semantic reconciliation remains open.",
     "Batch 57 follow-up: Batch 01 historical FR/NFR/REQ/ADR identifier families checked against canonical requirement specifications and crosswalks; semantic paragraph reconciliation remains open.",
-    "Batch 57 follow-up: added a standalone historical source inventory completion report, corrected status/release metadata formatting and branch labels, and refreshed integrity inventory."
+    "Batch 57 follow-up: added a standalone historical source inventory completion report, corrected status/release metadata formatting and branch labels, and refreshed integrity inventory.",
+    "Batch 58: independently audited current FR/NFR identifier counts and documented an unresolved one-ID discrepancy between the 67-ID historical FR checkpoint and 66 current non-later-addition FR IDs."
   ],
   "detailed_district_blueprint_files": 14
 }
