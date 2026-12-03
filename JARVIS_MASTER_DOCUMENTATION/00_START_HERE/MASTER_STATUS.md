@@ -1,7 +1,7 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 421 tracked files; 420 integrity entries (self-excluded).  
-**Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level; Batch 61 reconciled all 79 Product Vision source blocks. Batch 01 paragraph-level source reconciliation is closed (598/598 blocks). Batch 02 source-block accounting is closed (592/592 blocks dispositioned; 581 resolved; 11 owner decisions remain under OD-031/OD-032). Batch 03–06 and remaining historical source reconciliation plus final release validation remain open; not released.
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 422 tracked files; 421 integrity entries (self-excluded).  
+**Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level; Batch 61 reconciled all 79 Product Vision source blocks. Batch 01 paragraph-level source reconciliation is closed (598/598 blocks). Batch 02 source-block accounting is closed (592/592 blocks dispositioned; 581 resolved; 11 owner decisions remain under OD-031/OD-032). Batch 03 source accounting is also closed (298/298 blocks dispositioned; Batch 03 manifest 10/10 verified). Batch 04–06 and remaining historical source reconciliation plus final release validation remain open; not released.
 
 ## Locked and approved product decisions
 - JARVIS is a local-first personal desktop intelligent operations platform, not a generic chatbot or web app.
@@ -262,3 +262,14 @@ Batch 84 is documentation-only. No world creation, gate activation, network chan
 - Current working-branch inventory: 421 tracked files; 420 integrity entries (manifest self-excluded).
 
 Batch 85 is documentation-only. It does not resolve OD-031/OD-032, authorize implementation, or declare final release. PR #1 remains Draft and unmerged.
+
+
+## Batch 86 — Batch 03 Voice and Human Experience
+- Reconciled all 298 non-empty blocks across the ten new Batch 03 voice/human-experience source documents; every block has an explicit canonical disposition.
+- Verified BATCH_03_MANIFEST.json 10/10 for source paths, byte sizes, whitespace-delimited word counts and SHA-256; total source words 6,860.
+- Mapped identity/persona, Egyptian Arabic, local wake/audio privacy, STT/TTS evaluation, dialogue/context/approval, Energy Core, desktop workspaces, Universal Visual Presentation, accessibility/notifications and human acceptance to current canonical specifications.
+- Preserved open STT/TTS technology selection and all locked identity, visibility and approval boundaries.
+- Batch 03 source accounting is CLOSED with zero unaccounted blocks. Batch 01 and Batch 02 source accounting remain closed.
+- Current working-branch inventory: 422 tracked files; 421 integrity entries (manifest self-excluded).
+
+Batch 86 is documentation-only. No voice engine/provider, microphone, wake-word, runtime, speaker recognition, cloud service, purchase, deployment or permission change is authorized. PR #1 remains Draft and unmerged.
