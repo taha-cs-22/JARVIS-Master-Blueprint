@@ -1,6 +1,6 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 404 tracked files; 403 integrity entries (self-excluded).  
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 405 tracked files; 404 integrity entries (self-excluded).  
 **Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level; Batch 61 reconciled all 79 Product Vision source blocks. Batch 01 paragraph-level semantic reconciliation is complete (598/598 blocks); Batch 02–06 and other historical source reconciliation plus final release validation remain open; not released.
 
 ## Locked and approved product decisions
@@ -167,3 +167,10 @@ Paragraph-level reconciliation against original Batch 01–06 archives and other
 - Reconciled all 34 source blocks; 32 resolved, two identifier-pattern blocks unresolved under OD-032.
 - Expanded canonical registry fields, relationships, lifecycle, versioning, binding types and validation rules without changing existing IDs.
 - Batch 02 progress: 92/592 blocks reviewed; 88 resolved, four unresolved under OD-031/OD-032.
+
+
+## Batch 74 — Batch 02 District Directory reconciliation
+
+- Reconciled all 78 source blocks; 72 resolved, six district-count semantics blocks remain open under OD-031.
+- Mapped historical JVC-04/JVC-11 responsibilities to later canonical detailed blueprints and aligned the District Blueprint Catalog.
+- Batch 02 progress: 170/592 blocks reviewed; 160 resolved, 10 unresolved under OD-031/OD-032. Batch 01 remains closed.
