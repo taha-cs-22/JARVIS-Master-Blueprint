@@ -1,3 +1,10 @@
+## 2026-12-03 — Batch 85: Batch 02 Documentation Index and Manifest reconciliation
+- Reconciled all 11 non-empty blocks in the original Batch 02 Documentation Index.
+- Verified the original Batch_02_MANIFEST.json field-by-field: 13/13 listed source paths exist and 13/13 whitespace-delimited word counts match.
+- Confirmed the archive has 15 entries (13 new Markdown source docs, Documentation Index and JSON manifest) and its 24 cumulative Markdown count is 11 Batch 01 + 13 Batch 02 new docs.
+- Closed Batch 02 source-block accounting at 592/592 blocks dispositioned, 581 resolved and 11 explicitly tracked owner-decision items under OD-031/OD-032; zero unaccounted source blocks.
+- Documentation-only; no implementation, host configuration, P3, Sandbox, network activation, external data transfer, purchase, cloud deployment, credential or permission change. PR #1 remains Draft and unmerged.
+
 ## 2026-12-03 — Batch 84: Batch 02 Expansion and World Gate Governance reconciliation
 - Reconciled all 28 non-empty source blocks in the original Batch 02 Expansion and World Gate Governance member.
 - Added the canonical expansion/world-gate governance contract for proposal identity/evidence, alternatives/duplication review, security/privacy/resource approvals, isolated Frontier experiments, world registry, scoped gates, default-deny trust, cross-world data/action exchange, lifecycle, compatibility, revocation and retirement.
