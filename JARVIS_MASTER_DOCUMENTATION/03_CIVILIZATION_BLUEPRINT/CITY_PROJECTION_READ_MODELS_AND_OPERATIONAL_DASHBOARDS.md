@@ -38,3 +38,8 @@ If runtime events are unavailable, show last known state as stale. Unknown schem
 ## Query, asset and lifecycle security
 
 Every query enforces user access. Do not leak sensitive mission/memory data through aggregate counts or labels. Validate asset paths and references, restrict structural commands by role and approval, audit lifecycle changes, treat external-world metadata as untrusted and prevent arbitrary code execution through scene metadata.
+
+
+## Digital Population read-model contract
+
+The workforce/population projection must conform to ../DIGITAL_POPULATION_AND_AGENT_SOCIETY.md. Distinguish registered, available, assigned, executing, waiting, reviewing, degraded, suspended, simulated and decorative entities. WORKING requires a fresh runtime heartbeat and an active execution linked to an approved work package. A visual avatar, assignment, animation or message is not execution evidence. Resident detail and drill-down are filtered and reauthorized; City interactions remain typed intents routed through the existing policy/approval/action gate.
