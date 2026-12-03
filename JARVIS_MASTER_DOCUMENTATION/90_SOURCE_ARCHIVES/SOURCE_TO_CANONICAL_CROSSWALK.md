@@ -32,6 +32,8 @@
 
 **Batch 66 Master Architecture paragraph reconciliation:** All 74 non-empty blocks in the original 02_MASTER_ARCHITECTURE/02_MASTER_ARCHITECTURE.md member have explicit dispositions in BATCH_COMPLETION_REPORTS/BATCH_66_BATCH01_MASTER_ARCHITECTURE_PARAGRAPH_RECONCILIATION.md. The canonical Master Architecture now includes the logical component/authority catalog, modular-monolith recommendation boundary, IPC, mission sequence, data ownership, event envelope, Model Gateway, resource priority, City and offline contracts. Batch 01 progress is now 405/598 blocks; 193 remain.
 
+**Batch 67 Architecture Principles paragraph reconciliation:** All 53 non-empty blocks in the original 03_ARCHITECTURE_PRINCIPLES.md member have explicit dispositions in BATCH_COMPLETION_REPORTS/BATCH_67_BATCH01_ARCHITECTURE_PRINCIPLES_PARAGRAPH_RECONCILIATION.md. The canonical principles now preserve all 25 historical principles and later approved voice-first/accessibility/human-sovereignty/evolution invariants. ADR-0010 remains Proposed. Batch 01 progress is now 458/598 blocks; 140 remain.
+
 ## Batch 02 — Civilization City foundation
 **Historical source:** `JARVIS_Documentation_Batch_02.zip` (15 entries).  
 **Canonical destinations:**
