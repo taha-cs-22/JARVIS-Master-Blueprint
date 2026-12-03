@@ -5,7 +5,7 @@
 | Start | 00_START_HERE | Status, rules, capability registry, OpenCode handoff |
 | Product | 01_PRODUCT_FOUNDATION | Vision and detailed requirements |
 | Architecture | 02_MASTER_ARCHITECTURE | Detailed planes, service ownership, authority, runtime and data flow |
-| Civilization | 03_CIVILIZATION_BLUEPRINT | City, districts, neighborhoods, 87 buildings, digital population, events, transit/network systems, economy and resource exchange |
+| Civilization | 03_CIVILIZATION_BLUEPRINT | City, districts, neighborhoods, 87 buildings, digital population, living world/events/history, transit/network systems, economy and resource exchange |
 | Technical | 03_TECHNICAL_DATA_ARCHITECTURE | Runtime, services, data, memory, APIs, events and failure semantics |
 | Voice/experience | 04_VOICE_AND_EXPERIENCE | Egyptian Arabic, voice, presence, Idea Workspace, accessibility, optional speaker recognition design |
 | Security | 04_SECURITY_GOVERNANCE_RELIABILITY | Threat model, identity, policy, zero trust, privacy, audit, recovery |
@@ -85,3 +85,8 @@ Read 03_CIVILIZATION_BLUEPRINT/CITY_ECONOMY_AND_RESOURCE_EXCHANGE.md with Civili
 ## Transit and Network Systems
 
 Read 03_CIVILIZATION_BLUEPRINT/TRANSIT_AND_NETWORK_SYSTEMS.md with City Transit and Exploration Experience and Networking and Communication Infrastructure. The City document defines route semantics and World Gate projections; the infrastructure document owns actual communication and egress controls.
+
+
+## Living World, Events and Civilization History
+
+Read 03_CIVILIZATION_BLUEPRINT/LIVING_WORLD_EVENTS_AND_CIVILIZATION_HISTORY.md with City Activity/Weather/Event Model, Civilization OS and Temporal Intelligence. It defines the canonical time-aware event/history and provenance contract; ambient visuals remain separate from operational truth.
