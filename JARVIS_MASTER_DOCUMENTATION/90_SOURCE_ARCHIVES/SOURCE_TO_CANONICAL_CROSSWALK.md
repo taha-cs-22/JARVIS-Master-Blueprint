@@ -1,6 +1,6 @@
 # Historical Source-to-Canonical Documentation Crosswalk
 
-**Status:** Batch 01 paragraph-level reconciliation completed (598/598 blocks); Batch 02 source accounting closed (592/592 blocks dispositioned; 581 resolved; 11 owner decisions remain); Batch 03 source accounting closed (298/298 blocks dispositioned; source manifest 10/10 verified); Batch 04–06 and other historical source reconciliation remain in progress.  
+**Status:** Batch 01 paragraph-level reconciliation completed (598/598 blocks); Batch 02 source accounting closed (592/592 blocks dispositioned; 581 resolved; 11 owner decisions remain); Batch 03 source accounting closed (298/298 blocks dispositioned; source manifest 10/10 verified); Batch 04 archive/manifest verified and 14/14 file-level mappings established; 405 paragraph-level semantic dispositions remain pending. Batch 05–06 and other historical source reconciliation remain in progress.  
 **Purpose:** Show where each historical Batch 01–08 source group is represented in the current canonical repository.  
 **Rule:** Current canonical documents are authoritative for new implementation planning. Historical source archives are provenance inputs; conflicts must be recorded, not silently resolved.
 
@@ -158,3 +158,6 @@ A Git-blob comparison of the five Batch 07 implementation/quality/work-package M
 
 
 **Batch 86 Batch 03 Voice and Human Experience reconciliation:** All 298 non-empty blocks across the ten new Batch 03 source documents have explicit canonical dispositions. The original BATCH_03_MANIFEST.json was verified 10/10 for member paths, byte sizes, whitespace word counts and SHA-256; total words 6,860. Canonical destinations cover identity/persona, Egyptian Arabic, local wake/audio privacy, STT/TTS benchmark gates, dialogue/context/approval, Energy Core, desktop workspaces, Universal Visual Presentation, accessibility/notifications and human acceptance. STT/TTS selection remains benchmark-gated; locked visibility modes and identity/approval boundaries remain unchanged. Batch 03 source accounting is closed with zero unaccounted blocks.
+
+
+**Batch 87 Batch 04 Technical and Data Architecture source mapping:** The original Batch 04 archive (38,975 bytes, 15 entries, SHA-256 recorded in Batch 87) and BATCH_MANIFEST.json were verified. All 14 listed source files map to same-path canonical technical/data documents; 9,354 manifest-compatible word tokens and 405 non-empty source blocks were inventoried. This is file/section-outline mapping only; paragraph-level semantic dispositions for all 405 blocks remain pending and must not be claimed complete.
