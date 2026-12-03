@@ -245,3 +245,8 @@ The 47 JSON Schema files were re-fetched and statically inspected: 47/47 parse a
 ## Consolidated Batch 01–08 source closure record
 
 See BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_RECONCILIATION_CLOSURE.md for the consolidated source totals, evidence, open owner decisions and remaining independent release gates. This report closes historical source reconciliation only; final release remains blocked pending the listed validation and human approval gates.
+
+
+## Batch 90 — Consolidated evidence and current inventory
+
+The consolidated report `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_RECONCILIATION_AND_FINAL_STATIC_CHECKS.md` records registered Batch 01–08 source reconciliation closure, the 47-schema bounded structural inspection, the seven-document navigation smoke check and current integrity evidence. The OpenCode Read Order now points to independent final validation rather than repeating closed historical reconciliation. Current inventory after the report and navigation update: 429 tracked files; 428 integrity entries (manifest self-excluded). PR #1 remains Draft and unmerged; final release approval remains absent.
