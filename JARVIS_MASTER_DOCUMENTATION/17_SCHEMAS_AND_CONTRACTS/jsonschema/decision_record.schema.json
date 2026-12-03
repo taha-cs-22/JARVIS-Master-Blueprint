@@ -1,0 +1,21 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/decision_record.schema.json",
+ "title":"JARVIS Decision Record",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["decision_id","owner_id","question","options","created_at","status"],
+ "properties":{
+  "decision_id":{"type":"string"},
+  "owner_id":{"type":"string"},
+  "question":{"type":"string"},
+  "context_snapshot_ref":{"type":"string"},
+  "options":{"type":"array","minItems":1,"items":{"type":"object","required":["option_id","description"],"properties":{"option_id":{"type":"string"},"description":{"type":"string"},"evidence_refs":{"type":"array","items":{"type":"string"}},"assumptions":{"type":"array","items":{"type":"string"}}},"additionalProperties":false}},
+  "criteria":{"type":"array","items":{"type":"object","required":["criterion_id","description"],"properties":{"criterion_id":{"type":"string"},"description":{"type":"string"},"weight":{"type":"number","minimum":0,"maximum":1},"hard_constraint":{"type":"boolean"}},"additionalProperties":false}},
+  "recommendation":{"type":["string","null"]},
+  "uncertainties":{"type":"array","items":{"type":"string"}},
+  "created_at":{"type":"string","format":"date-time"},
+  "status":{"enum":["draft","review","decided","deferred","rejected","superseded"]},
+  "human_decision_ref":{"type":["string","null"]}
+ }
+}

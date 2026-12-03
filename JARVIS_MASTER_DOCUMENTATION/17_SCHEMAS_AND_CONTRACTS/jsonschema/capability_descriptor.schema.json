@@ -1,0 +1,25 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/capability_descriptor.schema.json",
+ "title":"JARVIS Capability Descriptor",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["capability_id","name","version","owner","purpose","lifecycle_state","data_classes","permission_requirements"],
+ "properties":{
+  "capability_id":{"type":"string"},
+  "name":{"type":"string"},
+  "version":{"type":"string"},
+  "owner":{"type":"string"},
+  "purpose":{"type":"string"},
+  "interfaces":{"type":"array","items":{"type":"string"}},
+  "dependencies":{"type":"array","items":{"type":"string"}},
+  "data_classes":{"type":"array","items":{"enum":["public","internal","personal","sensitive","restricted"]}},
+  "permission_requirements":{"type":"array","items":{"type":"string"}},
+  "platforms":{"type":"array","items":{"type":"string"}},
+  "resource_profile_ref":{"type":"string"},
+  "acceptance_suite_ref":{"type":"string"},
+  "security_review_ref":{"type":["string","null"]},
+  "lifecycle_state":{"enum":["proposed","designed","reviewed","approved","available","active","degraded","deprecated","retired","quarantined","disabled"]},
+  "created_at":{"type":"string","format":"date-time"}
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/reality_branch.schema.json",
+ "title":"JARVIS Reality Branch",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["branch_id","branch_type","parent_snapshot_id","created_at","status","assumptions"],
+ "properties":{
+  "branch_id":{"type":"string"},
+  "branch_type":{"enum":["observed_baseline","proposed","simulation","approved_target","execution","archived"]},
+  "parent_snapshot_id":{"type":"string"},
+  "created_at":{"type":"string","format":"date-time"},
+  "author_id":{"type":"string"},
+  "purpose":{"type":"string"},
+  "changed_entity_refs":{"type":"array","items":{"type":"string"}},
+  "assumptions":{"type":"array","items":{"type":"string"}},
+  "evidence_refs":{"type":"array","items":{"type":"string"}},
+  "schema_versions":{"type":"object","additionalProperties":{"type":"string"}},
+  "approval_ref":{"type":["string","null"]},
+  "status":{"enum":["draft","review","approved","running","completed","rejected","archived"]},
+  "merge_policy":{"enum":["none","manual_review","approved_merge_only"]}
+ }
+}

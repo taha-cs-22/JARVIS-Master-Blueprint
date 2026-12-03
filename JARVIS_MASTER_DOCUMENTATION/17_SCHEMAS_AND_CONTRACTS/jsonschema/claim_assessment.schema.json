@@ -1,0 +1,22 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/claim_assessment.schema.json",
+ "title":"JARVIS Claim Assessment",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["assessment_id","claim_id","status","assessed_at","method_version","evidence_refs"],
+ "properties":{
+  "assessment_id":{"type":"string"},
+  "claim_id":{"type":"string"},
+  "status":{"enum":["unassessed","insufficient","supported","corroborated","contradicted","stale","out_of_scope","human_review_required"]},
+  "assessed_at":{"type":"string","format":"date-time"},
+  "method_version":{"type":"string"},
+  "evidence_refs":{"type":"array","items":{"type":"string"}},
+  "supporting_refs":{"type":"array","items":{"type":"string"}},
+  "refuting_refs":{"type":"array","items":{"type":"string"}},
+  "confidence_band":{"enum":["very_low","low","medium","high","very_high","not_assessed"]},
+  "limitations":{"type":"array","items":{"type":"string"}},
+  "reviewer_id":{"type":["string","null"]},
+  "supersedes_assessment_id":{"type":["string","null"]}
+ }
+}
