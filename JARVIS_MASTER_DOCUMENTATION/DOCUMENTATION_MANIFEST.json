@@ -1,12 +1,12 @@
 {
-  "manifest_version": "2.7",
+  "manifest_version": "2.9",
   "project": "JARVIS Master Blueprint",
   "repository": "taha-cs-22/JARVIS-Master-Blueprint",
   "visibility": "private",
   "branch": "main",
   "updated": "2026-12-03",
-  "status": "expanded-design-baseline-source-reconciliation-in-progress",
-  "tracked_file_count": 306,
+  "status": "expanded-design-baseline-final-validation-in-progress",
+  "tracked_file_count": 338,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 7,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
@@ -14,7 +14,7 @@
     "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/BUILDING_BLUEPRINTS": 16,
     "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT": 14,
     "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/DISTRICTS": 16,
-    "JARVIS_MASTER_DOCUMENTATION/03_TECHNICAL_DATA_ARCHITECTURE": 21,
+    "JARVIS_MASTER_DOCUMENTATION/03_TECHNICAL_DATA_ARCHITECTURE": 22,
     "JARVIS_MASTER_DOCUMENTATION/04_SECURITY_GOVERNANCE_RELIABILITY": 13,
     "JARVIS_MASTER_DOCUMENTATION/04_VOICE_AND_EXPERIENCE": 12,
     "JARVIS_MASTER_DOCUMENTATION/05_INFRASTRUCTURE_DEPLOYMENT_RESOURCE_ARCHITECTURE": 20,
@@ -24,7 +24,7 @@
     "JARVIS_MASTER_DOCUMENTATION/07_DATA_MEMORY_AND_KNOWLEDGE": 6,
     "JARVIS_MASTER_DOCUMENTATION/07_IMPLEMENTATION_BLUEPRINT_AND_DEPENDENCY_SEQUENCING": 4,
     "JARVIS_MASTER_DOCUMENTATION/08_RUNTIME_INTELLIGENCE_AND_AGENT_WORKFORCE": 5,
-    "JARVIS_MASTER_DOCUMENTATION/08_SECURITY_AND_GOVERNANCE": 4,
+    "JARVIS_MASTER_DOCUMENTATION/08_SECURITY_AND_GOVERNANCE": 5,
     "JARVIS_MASTER_DOCUMENTATION/09_INFRASTRUCTURE_AND_RESOURCES": 2,
     "JARVIS_MASTER_DOCUMENTATION/10_SIMULATION_AND_EVOLUTION": 5,
     "JARVIS_MASTER_DOCUMENTATION/11_VISUAL_AND_SPATIAL_ENGINE": 4,
@@ -36,8 +36,9 @@
     "JARVIS_MASTER_DOCUMENTATION/17_SCHEMAS_AND_CONTRACTS": 9,
     "JARVIS_MASTER_DOCUMENTATION/17_SCHEMAS_AND_CONTRACTS/jsonschema": 47,
     "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY": 2,
+    "JARVIS_MASTER_DOCUMENTATION/19_CAPABILITY_DOSSIERS": 28,
     "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 2,
-    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 7,
+    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 9,
     "JARVIS_MASTER_DOCUMENTATION": 2,
     "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 6,
     "JARVIS_MASTER_DOCUMENTATION/PHASE_07": 13,
@@ -50,7 +51,7 @@
   "domain_playbooks": 6,
   "domain_tool_catalogs": 6,
   "json_schema_files": 47,
-  "json_schema_json_syntax_validation": "28/28 parsed successfully",
+  "json_schema_json_syntax_validation": "47/47 staged JSON syntax checks (28 previously fetched/parsed; 19 parsed before commit)",
   "historical_archive_entries": 223,
   "unique_archive_content_hashes": 110,
   "raw_zip_import_to_github": false,
@@ -65,7 +66,9 @@
     "25",
     "26-29",
     "30-34",
-    "37-38"
+    "37-38",
+    "39-46",
+    "47-50"
   ],
   "provenance": {
     "historical_archives": "Batch 01-08 ZIPs located/materialized/hashed in user Library",
@@ -76,7 +79,7 @@
   },
   "validation": {
     "repository_tree_inventory": "verified",
-    "json_syntax": "47/47 verified by staged parsing (28 fetched prior; 19 parsed before commit)",
+    "json_syntax": "47/47 syntax verified",
     "major_invariant_review": "preliminary",
     "canonical_city_taxonomy": "aligned-to-batch-02-directory",
     "cross_reference_validation": "pending",
@@ -89,12 +92,16 @@
   "pending": [
     "Paragraph-level source-to-decision reconciliation against original Batch 01-08 archives",
     "Specialist reference libraries and held-out benchmark fixtures",
-    "Full JSON Schema meta-schema and instance validation",
-    "Concrete API/event endpoint and consumer compatibility catalog",
-    "Complete sequence diagrams for integration/error/recovery paths",
+    "Full JSON Schema Draft 2020-12 meta-schema and instance validation",
+    "Concrete transport binding and endpoint/event consumer compatibility tests",
     "Cross-reference, unique-ID, dependency-cycle, and contradiction validation",
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "GitHub recursive tree fetched immediately before this manifest update; tracked_file_count and directory_file_counts are computed from blob entries."
+  "inventory_basis": "GitHub recursive tree fetched immediately before manifest update; tracked_file_count and directory_file_counts computed from blob entries.",
+  "capability_dossier_count": 27,
+  "canonical_building_registry_entries": 87,
+  "logical_api_catalog": true,
+  "data_classification_flow_matrix": true,
+  "sequence_and_data_flow_catalog": "13 critical flows"
 }
