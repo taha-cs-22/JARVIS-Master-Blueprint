@@ -1,7 +1,7 @@
 # Documentation Completeness Report
 
 **As of:** 2026-12-03  
-**Verified GitHub inventory:** 338 tracked files.  
+**Verified GitHub inventory:** 340 tracked files.  
 **Coverage:** 27 canonical capability dossiers; 12 districts plus Expansion Frontier; 87 canonical building registry entries; 14 detailed building blueprint files; six specialist-domain playbooks and six tool catalogs; 47 JSON Schema files; 13 critical sequence/data-flow diagrams.  
 **Status:** Broad detailed design baseline published. Final semantic/source reconciliation remains pending.
 
@@ -17,17 +17,17 @@
 9. **Infrastructure:** local/hybrid topology, Windows runtime, worker isolation, storage, network, provider infrastructure, resource budgets, deployment and recovery.
 10. **Simulation/evolution:** digital twins, what-if, reality versioning/branch merge, systemic risk/cascade analysis and continuous evolution.
 11. **Visual/spatial:** renderer, City projection, performance, adaptive quality, accessibility and 13 sequence/data-flow diagrams.
-12. **Contracts and handoff:** 47 JSON Schemas, logical API/event catalog, OpenCode contract/read order/execution protocol, acceptance catalog, traceability, open decisions and validation procedures.
+12. **Contracts and handoff:** 47 JSON Schemas, logical API/event catalog, OpenCode contract/read order/first-run checklist/execution protocol, acceptance catalog, traceability, open decisions and validation procedures.
 
 ## Verified structural checks
-- Recursive GitHub tree contains 338 tracked files.
+- Recursive GitHub tree contains 340 tracked files.
 - Manifest directory counts are computed from the same tree.
 - 27 capability dossiers are present and linked from the Master Capability Registry.
 - 87 canonical building entries map to 14 detailed building blueprint files.
 - Six domain playbooks and six tool catalogs are present.
 - 47 JSON Schema files exist; 28 were previously fetched/parsed and 19 new files were parsed before commit.
-- OpenCode read order, implementation contract, capability registry, schema catalog, data classification matrix and batch reports are present.
-- Batch 37–50 reports record the latest additions.
+- OpenCode read order, implementation contract, first-run checklist, capability registry, schema catalog, data classification matrix and batch reports are present.
+- Batch 37–52 reports record the latest additions.
 
 ## Outstanding before final release
 1. Paragraph-level reconciliation against original Batch 01–08 source archives, including superseded historical assumptions.
