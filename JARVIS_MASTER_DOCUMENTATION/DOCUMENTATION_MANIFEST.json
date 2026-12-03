@@ -1,14 +1,14 @@
 {
-  "manifest_version": "2.9",
+  "manifest_version": "3.0",
   "project": "JARVIS Master Blueprint",
   "repository": "taha-cs-22/JARVIS-Master-Blueprint",
   "visibility": "private",
   "branch": "main",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 338,
+  "tracked_file_count": 340,
   "directory_file_counts": {
-    "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 7,
+    "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 8,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
     "JARVIS_MASTER_DOCUMENTATION/02_MASTER_ARCHITECTURE": 5,
     "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/BUILDING_BLUEPRINTS": 16,
@@ -38,7 +38,7 @@
     "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY": 2,
     "JARVIS_MASTER_DOCUMENTATION/19_CAPABILITY_DOSSIERS": 28,
     "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 2,
-    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 9,
+    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 10,
     "JARVIS_MASTER_DOCUMENTATION": 2,
     "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 6,
     "JARVIS_MASTER_DOCUMENTATION/PHASE_07": 13,
@@ -51,7 +51,7 @@
   "domain_playbooks": 6,
   "domain_tool_catalogs": 6,
   "json_schema_files": 47,
-  "json_schema_json_syntax_validation": "47/47 staged JSON syntax checks (28 previously fetched/parsed; 19 parsed before commit)",
+  "json_schema_json_syntax_validation": "47/47 staged JSON syntax checks",
   "historical_archive_entries": 223,
   "unique_archive_content_hashes": 110,
   "raw_zip_import_to_github": false,
@@ -68,7 +68,8 @@
     "30-34",
     "37-38",
     "39-46",
-    "47-50"
+    "47-50",
+    "51-52"
   ],
   "provenance": {
     "historical_archives": "Batch 01-08 ZIPs located/materialized/hashed in user Library",
@@ -93,7 +94,7 @@
     "Paragraph-level source-to-decision reconciliation against original Batch 01-08 archives",
     "Specialist reference libraries and held-out benchmark fixtures",
     "Full JSON Schema Draft 2020-12 meta-schema and instance validation",
-    "Concrete transport binding and endpoint/event consumer compatibility tests",
+    "Transport-specific API/event binding and consumer compatibility tests",
     "Cross-reference, unique-ID, dependency-cycle, and contradiction validation",
     "Per-file checksums and final human release approval"
   ],
@@ -103,5 +104,6 @@
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,
   "data_classification_flow_matrix": true,
-  "sequence_and_data_flow_catalog": "13 critical flows"
+  "sequence_and_data_flow_catalog": "13 critical flows",
+  "opencode_first_run_checklist": true
 }
