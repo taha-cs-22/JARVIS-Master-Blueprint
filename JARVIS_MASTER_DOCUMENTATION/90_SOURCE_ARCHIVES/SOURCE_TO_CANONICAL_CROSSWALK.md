@@ -38,6 +38,8 @@
 
 **Batch 69 Requirements Traceability paragraph reconciliation:** All 16 non-empty blocks in the original REQUIREMENTS_TRACEABILITY.md member have explicit dispositions. All 43 historical JARVIS-REQ IDs are present in the canonical crosswalk with intended verification methods; no mapping is misrepresented as implementation evidence. Batch 01 progress is now 550/598 blocks; 48 remain.
 
+**Batch 70 README paragraph reconciliation:** All 39 non-empty blocks in the original 00_START_HERE/README.md member have explicit dispositions. The current Start Here README is a concise navigation/authority entry point; detailed OpenCode, governance, local-workspace, host-safety and evidence rules remain in their canonical documents. The historical local-only Git rule is partially superseded only for the private documentation repository. Batch 01 progress is now 589/598 blocks; nine remain.
+
 ## Batch 02 — Civilization City foundation
 **Historical source:** `JARVIS_Documentation_Batch_02.zip` (15 entries).  
 **Canonical destinations:**
