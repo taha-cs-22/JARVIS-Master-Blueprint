@@ -1,0 +1,23 @@
+{
+  "batch": "TECH-DATA-ARCH",
+  "provenance": "NEWLY_AUTHORED integration specifications and expansions, separate from historical Batch 04 sources",
+  "status": "published-design-baseline",
+  "historical_source_manifest": "BATCH_MANIFEST.json",
+  "files": [
+    "00_...",
+    "01_...",
+    "02_...",
+    "03_...",
+    "04_...",
+    "05_...",
+    "06_...",
+    "07_...",
+    "08_...",
+    "09_...",
+    "10_...",
+    "11_...",
+    "12_...",
+    "13_..."
+  ],
+  "implementation_authorized": false
+}
