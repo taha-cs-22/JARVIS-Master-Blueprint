@@ -1,6 +1,6 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 390 tracked files; 389 integrity entries (self-excluded).  
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 391 tracked files; 390 integrity entries (self-excluded).  
 **Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level. Paragraph-level semantic reconciliation and final release validation remain open; not released.
 
 ## Locked and approved product decisions
@@ -60,3 +60,11 @@ Paragraph-level reconciliation against original Batch 01–06 archives and other
 - Restored the explicit FR-A11Y-001 requirement statement, bringing the current FR total to 77 (67 historical + ten later additions).
 - Batch 58's apparent one-ID discrepancy was a false finding caused by an extraction pattern that excluded digits in requirement-family names; FR-A11Y-001 was already present. Batch 59 corrected the pattern and refined its requirement wording. The Batch 59 report records the corrected finding.
 - Paragraph-level reconciliation of Batch 01's 598 source blocks remains open; no semantic completeness or release claim is made.
+
+
+## Batch 60 — Batch 01 Product Requirements
+
+- Mapped all 17 historical PRD-01 through PRD-17 sections to current canonical product and domain specifications.
+- Mapped cross-cutting source sections for requirement language, constraints, release strategy and acceptance; paragraph-level review remains open.
+- Added the Batch 60 crosswalk report and linked it from the source archive crosswalk.
+- Batch 01 remains open for paragraph-level PRD/vision/FR/NFR/architecture/ADR reconciliation before proceeding to Batch 02 semantic review.
