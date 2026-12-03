@@ -1,0 +1,33 @@
+{
+  "manifest_version": "1.0",
+  "project": "JARVIS Master Blueprint",
+  "repository": "taha-cs-22/JARVIS-Master-Blueprint",
+  "branch": "main",
+  "updated": "2026-12-03",
+  "status": "baseline-published-expansion-in-progress",
+  "provenance_policy": {
+    "originals": "preserve-verbatim-when-source-artifact-is-available",
+    "reconstructed": "must-be-labelled-reconstructed",
+    "implementation_authorization": "separate-from-approved-design"
+  },
+  "files": [
+    {"path":"README.md","status":"NEWLY_AUTHORED","batch":"00"},
+    {"path":"JARVIS_MASTER_DOCUMENTATION/00_START_HERE/README.md","status":"NEWLY_AUTHORED","batch":"00"},
+    {"path":"JARVIS_MASTER_DOCUMENTATION/00_START_HERE/DOCUMENTATION_INDEX.md","status":"NEWLY_AUTHORED","batch":"00"},
+    {"path":"JARVIS_MASTER_DOCUMENTATION/00_START_HERE/MASTER_STATUS.md","status":"NEWLY_AUTHORED","batch":"00"},
+    {"path":"JARVIS_MASTER_DOCUMENTATION/00_START_HERE/DOCUMENTATION_RULES.md","status":"NEWLY_AUTHORED","batch":"00"},
+    {"path":"JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_READ_ORDER.md","status":"NEWLY_AUTHORED","batch":"00"},
+    {"path":"JARVIS_MASTER_DOCUMENTATION/00_START_HERE/MASTER_CAPABILITY_REGISTRY.md","status":"NEWLY_AUTHORED","batch":"00"},
+    {"path":"JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION/PRODUCT_VISION_AND_NON_NEGOTIABLES.md","status":"NEWLY_AUTHORED","batch":"00"},
+    {"path":"JARVIS_MASTER_DOCUMENTATION/02_MASTER_ARCHITECTURE/MASTER_SYSTEM_ARCHITECTURE.md","status":"NEWLY_AUTHORED","batch":"00"},
+    {"path":"JARVIS_MASTER_DOCUMENTATION/08_SECURITY_AND_GOVERNANCE/APPROVAL_GOVERNANCE_AND_TRUST_MODEL.md","status":"NEWLY_AUTHORED","batch":"00"},
+    {"path":"JARVIS_MASTER_DOCUMENTATION/15_ARCHITECTURE_DECISIONS/ADR-0001-VOICE-FIRST-SUGGEST-MODE.md","status":"NEWLY_AUTHORED","batch":"00"},
+    {"path":"JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_CHANGELOG.md","status":"NEWLY_AUTHORED","batch":"00"}
+  ],
+  "pending": [
+    "Detailed domain specifications and canonical directory coverage",
+    "Exact-source import of original Batch 04-08 artifacts",
+    "Reconstruction of missing Batch 01-03 material with provenance labels",
+    "Schemas, diagrams, traceability, final validation and release manifest"
+  ]
+}
