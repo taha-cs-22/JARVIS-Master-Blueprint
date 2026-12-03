@@ -33,3 +33,7 @@ The historical `MANIFEST_SHA256.txt` shipped with Batch 07 is a source-archive a
 
 ## Source-of-truth rule
 Use the current canonical specifications in this repository for implementation planning. Use the original archives in the user's Library as historical source evidence when a provenance or wording question remains. Any unresolved conflict must be recorded in `FINAL_VALIDATION/OPEN_DECISIONS_REGISTER.md`; do not silently choose between versions.
+
+## Batch 56 follow-up — source-file identity
+
+The archive ZIP hashes, byte sizes and entry counts were reverified against this register for all ten listed ZIP copies. In addition, the ten Batch 07–08 Markdown documents currently represented in GitHub were compared to their original ZIP-member bytes using Git blob SHA-1. All ten GitHub blobs differ from their corresponding original ZIP members. This confirms that the current GitHub files are not byte-identical copies. It does not by itself establish semantic loss or the nature of each difference. The original archives remain the historical source of truth; document-level text diffs and paragraph-level reconciliation are still required before claiming faithful reproduction.
