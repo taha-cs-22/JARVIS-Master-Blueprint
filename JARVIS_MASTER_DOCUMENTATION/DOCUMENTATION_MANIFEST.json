@@ -95,11 +95,19 @@
     "75",
     "76",
     "77",
-    "78"
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86"
   ],
   "provenance": {
     "historical_archives": "Batch 01-08 ZIPs located/materialized/hashed in user Library",
-    "archive_reconciliation": "preliminary mapping published; paragraph-level reconciliation pending",
+    "archive_reconciliation": "Batch 01–03 source accounting closed (598/598, 592/592, and 298/298 blocks respectively); Batch 04–06 paragraph-level reconciliation remains open. Cumulative archives are expanded/integrated, not represented as byte-for-byte canonical copies.",
     "raw_zip_github_import": "not performed",
     "authored_specs": "newly-authored/integrated; not verbatim originals",
     "design_approval": "not implementation authorization"
@@ -128,7 +136,7 @@
     "json_schema_meta_validation": "pending",
     "json_schema_instance_validation": "pending",
     "validation_run_report": "VALIDATION_RUN_2026-12-03.md",
-    "current_git_blob_integrity_manifest": "Regenerated against the post-Batch-86 recursive Git tree; manifest self-excludes only its own blob.",
+    "current_git_blob_integrity_manifest": "Verified against the post-Batch-86 recursive Git tree: 422 blobs total, 421 manifest entries, zero missing, zero mismatched and zero unlisted files; tree not truncated; manifest self-excludes only its own blob.",
     "core_system_specifications": "Eight core specifications expanded in Batch 54; cross-document semantic validation remains pending",
     "experience_city_accessibility_depth": "Seven specifications expanded in Batch 55; cross-document semantic validation and platform-level accessibility verification remain pending",
     "archive_provenance_recheck": "10/10 Library ZIP copies matched registered size, SHA-256, entry count and unique paths; two large Batch 07 cumulative copies were byte-identical. Ten Batch 07–08 Markdown documents were manually content-reconciled; all substantive content is preserved, with formatting-only differences.",
@@ -167,7 +175,7 @@
     "batch_02_living_world_history_reconciliation": "39/39 source blocks explicitly dispositioned; canonical Living World Events and Civilization History contract added and linked from City Activity/Weather, Civilization OS, Start Here and OpenCode Read Order. Batch 02 total: 553/592 reviewed, 542 resolved, 11 owner-decision items remain under OD-031/OD-032.",
     "batch_02_expansion_world_gate_reconciliation": "28/28 source blocks explicitly dispositioned; canonical Expansion and World Gate Governance contract added and linked from JVC-12, Transit, Special City Systems, Start Here and OpenCode Read Order. Batch 02 total: 581/592 reviewed, 570 resolved, 11 owner-decision items remain under OD-031/OD-032.",
     "batch_02_source_accounting": "CLOSED: 592/592 original Batch 02 Markdown blocks have explicit dispositions; 581 resolved and 11 explicit owner-decision items remain under OD-031/OD-032; zero unaccounted blocks. Original Batch_02_MANIFEST.json verified 13/13 source paths and whitespace word counts; archive has 15 entries and 24 cumulative Markdown documents (11 Batch 01 + 13 Batch 02 new documents).",
-    "batch_03_voice_experience_reconciliation": "CLOSED: 298/298 non-empty blocks across ten new Batch 03 documents have explicit canonical dispositions. BATCH_03_MANIFEST.json verified 10/10 paths, byte sizes, whitespace word counts and SHA-256; 6,860 words. STT/TTS selection remains benchmark-gated."
+    "batch_03_voice_experience_reconciliation": "CLOSED: 298/298 non-empty blocks across ten new Batch 03 documents have explicit canonical dispositions. Original BATCH_03_MANIFEST.json verified 10/10 paths, byte sizes, whitespace word counts and SHA-256; 6,860 words; archive SHA-256 05a422af7012f57be5221f4c135d20173caa934b96f131491e67315adc503a02. STT/TTS selection remains benchmark-gated; later locked voice/visibility/identity/approval decisions preserved."
   },
   "pending": [
     "Batch 01, Batch 02 and Batch 03 source accounting are closed. Continue Batch 04–06 and remaining historical source reconciliation; independent final-release validation remains open.",
@@ -178,7 +186,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "Tracked-file inventory updated for Batch 78: 409 tracked files total. The current Git blob integrity manifest excludes only itself.",
+  "inventory_basis": "Tracked-file inventory verified against the current post-Batch-86 recursive Git tree: 422 tracked blobs total. CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json excludes only itself and contains 421 matching entries.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,
@@ -246,7 +254,8 @@
     "Batch 83: reconciled all 39 Batch 02 Living World Events and History blocks and added a time-aware event/history contract with provenance, replay and strict ambient-versus-operational separation.",
     "Batch 84: reconciled all 28 Batch 02 Expansion and World Gate Governance blocks and added a detailed proposal, world registry, scoped gate, trust, data exchange, revocation and retirement contract.",
     "Batch 85: reconciled all 11 Batch 02 Documentation Index blocks, verified the original Batch_02_MANIFEST.json 13/13 paths and word counts, and closed Batch 02 source-block accounting at 592/592 with 11 explicit owner decisions retained.",
-    "Batch 86: reconciled all 298 Batch 03 voice/human-experience source blocks and verified the original BATCH_03_MANIFEST.json 10/10 for paths, bytes, word counts and SHA-256."
+    "Batch 86: reconciled all 298 Batch 03 voice/human-experience source blocks and verified the original BATCH_03_MANIFEST.json 10/10 for paths, bytes, word counts and SHA-256.",
+    "Batch 86: reconciled all 298 Batch 03 voice and human-experience source blocks; verified the original manifest 10/10 and preserved later approved identity, visibility, voice, privacy and approval boundaries."
   ],
   "detailed_district_blueprint_files": 14
 }
