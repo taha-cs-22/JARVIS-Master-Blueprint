@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "repository": "taha-cs-22/JARVIS-Master-Blueprint",
   "branch": "docs/adr-expansion-2026-12-03",
-  "baseline_tree_sha": "18521d6f4f4df7cb193e8f935c580c19789fb8d1",
-  "baseline_tracked_files": 392,
+  "baseline_tree_sha": "9e2d5d70d1b7ccd26ad48e4458e298a0b1a6f7eb",
+  "baseline_tracked_files": 393,
   "self_excluded_path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json",
   "hash_semantics": "Git blob object SHA-1 as returned by the Git Trees API; this is not a SHA-256 digest of the raw file bytes.",
   "entries": [
@@ -29,8 +29,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/MASTER_STATUS.md",
-      "git_blob_sha": "52f8d9b16088e28f6e8bfbff6a46d07d9d2d8895",
-      "size_bytes": 9758
+      "git_blob_sha": "811a34ab064b82483bc09a387b32cfa27df7267e",
+      "size_bytes": 10373
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_CONTINUOUS_PHASE_EXECUTION_AND_P0_BASELINE.md",
@@ -89,8 +89,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION/PRODUCT_REQUIREMENTS_DETAILED.md",
-      "git_blob_sha": "407dd64028bd6ea54728243fbb912f237d2749ee",
-      "size_bytes": 6476
+      "git_blob_sha": "26de22e34e708893f72d185e89cbcbd54d3f2ab9",
+      "size_bytes": 7379
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION/PRODUCT_VISION_AND_NON_NEGOTIABLES.md",
@@ -1744,8 +1744,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/SOURCE_TO_CANONICAL_CROSSWALK.md",
-      "git_blob_sha": "ddf115cf93e093336e2254a558b92d01a1c823a4",
-      "size_bytes": 9813
+      "git_blob_sha": "7503558ab908d3b347d7e04dd2c4750daf5a1311",
+      "size_bytes": 10304
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS/BASELINE_THROUGH_BATCH_07.md",
@@ -1843,14 +1843,19 @@
       "size_bytes": 11187
     },
     {
+      "path": "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS/BATCH_62_BATCH01_PRODUCT_REQUIREMENTS_PARAGRAPH_RECONCILIATION.md",
+      "git_blob_sha": "c99799931d9516916a7751c05a58fd6b0c43d03f",
+      "size_bytes": 12216
+    },
+    {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_CHANGELOG.md",
-      "git_blob_sha": "92bfba900e168665cb16305911a80eb2156ff89e",
-      "size_bytes": 24558
+      "git_blob_sha": "88c9aedb423d4c7e143527b7df7f8b133fb105f6",
+      "size_bytes": 25678
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_MANIFEST.json",
-      "git_blob_sha": "b952472293c3edf4bbc15a27d0f587c3632c80af",
-      "size_bytes": 16372
+      "git_blob_sha": "b1ad86a91f4e207882c53ec24ff240f659b9efe5",
+      "size_bytes": 16897
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/COMPLETENESS_REPORT.md",
@@ -1879,8 +1884,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/RELEASE_MANIFEST.md",
-      "git_blob_sha": "3dbbda3d2fa3c2dab8074058566e719735a13535",
-      "size_bytes": 7015
+      "git_blob_sha": "32db763c72c38509ac0d61bfbe8dd19634393791",
+      "size_bytes": 7442
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md",
