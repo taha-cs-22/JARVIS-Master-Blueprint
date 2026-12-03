@@ -1,7 +1,7 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 426 tracked files; 425 integrity entries (self-excluded).  
-**Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level; Batch 61 reconciled all 79 Product Vision source blocks. Batch 01 paragraph-level source reconciliation is closed (598/598 blocks). Batch 02 source-block accounting is closed (592/592 blocks dispositioned; 581 resolved; 11 owner decisions remain under OD-031/OD-032). Batch 03 source accounting is also closed (298/298 blocks dispositioned; Batch 03 manifest 10/10 verified). Batch 04 source accounting is also closed (405/405 blocks dispositioned; manifest 14/14 verified). Batch 05 source accounting is also closed (281/281 blocks dispositioned; manifest 12/12 verified). Batch 06 and remaining historical source reconciliation plus final release validation remain open; not released.
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 427 tracked files; 426 integrity entries (self-excluded).  
+**Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level; Batch 61 reconciled all 79 Product Vision source blocks. Batch 01 paragraph-level source reconciliation is closed (598/598 blocks). Batch 02 source-block accounting is closed (592/592 blocks dispositioned; 581 resolved; 11 owner decisions remain under OD-031/OD-032). Batch 03 source accounting is closed at 311/311 distinct blocks (298 new voice/experience specs + 13-block index version; manifest 10/10 verified). Batch 04 source accounting is also closed (405/405 blocks dispositioned; manifest 14/14 verified). Batch 05 source accounting is also closed (281/281 blocks dispositioned; manifest 12/12 verified). Batch 06 and remaining historical source reconciliation plus final release validation remain open; not released.
 
 ## Locked and approved product decisions
 - JARVIS is a local-first personal desktop intelligent operations platform, not a generic chatbot or web app.
@@ -323,7 +323,7 @@ Batch 89 is documentation-only. No runtime, host configuration, Sandbox, P3, pro
 - Batch 07–08: all ten registered source Markdown documents were manually compared in full with canonical counterparts; substantive sections, requirements, decisions and acceptance content are preserved, with formatting/serialization differences only. Byte identity is not claimed.
 - The registered historical source set is reconciled. OD-031 and OD-032 remain owner decisions; they are preserved and must not be silently resolved or renumbered.
 - Independent repository validation remains open: full Markdown link/anchor scan, requirement/ID traceability, semantic contradiction/dependency checks, schema meta/instance validation, API/event consumer compatibility, benchmarks/licenses/consent, reproducible release snapshot and human review.
-- Current working-branch inventory: 426 tracked files; 425 integrity entries (manifest self-excluded).
+- Current working-branch inventory: 427 tracked files; 426 integrity entries (manifest self-excluded).
 
 This closure is source reconciliation only, not final release approval or implementation authorization.
 
@@ -336,3 +336,10 @@ This closure is source reconciliation only, not final release approval or implem
 - Current working-branch inventory: 427 tracked files; 426 integrity entries (manifest self-excluded).
 
 This is source reconciliation only, not final release approval or implementation authorization.
+
+
+## Batch 90 — Supplemental Batch 03 Documentation Index version
+- Reconciled all 13 blocks in the distinct Batch 03 Documentation Index source member; it is a separate historical version from the Batch 01 and Batch 02 indexes.
+- Verified Batch 03 archive identity: 118,111 bytes, 37 entries, SHA-256 05a422af7012f57be5221f4c135d20173caa934b96f131491e67315adc503a02.
+- Batch 03 total distinct source accounting is 311/311 blocks (298 new specifications + 13 index blocks). Batch 01–06 total is 2,407/2,407, matching the deduplicated source inventory.
+- No product/runtime authority changed; OD-031/OD-032 remain open owner decisions.
