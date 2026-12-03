@@ -3,7 +3,7 @@
 | ID | Topic | State | Required action |
 |---|---|---|---|
 | OD-001 | Raw Batch 01–08 ZIP import to GitHub | Not required for source use; not performed | Preserve archive hashes and source access; import only if a repository-local archive copy is explicitly desired |
-| OD-002 | Source-to-decision reconciliation | In progress — Batch 01–06 inventory baselined; semantic mapping open | Complete paragraph-level mapping for 78 unique Markdown files / 2,407 raw blocks; record canonical targets, supersession, duplicates, rejections and unresolved items |
+| OD-002 | Source-to-decision reconciliation | Batch 01 complete (598/598 blocks); Batch 02–06 and other historical material in progress | Continue paragraph-level mapping for remaining historical source members; record canonical targets, supersession, duplicates, rejections and unresolved items. Batch 01 JSON manifest verified 11/11 file records |
 | OD-003 | Realtime voice framework | Candidate only | Benchmark Pipecat vs LiveKit |
 | OD-004 | Egyptian Arabic STT/TTS selection | Candidate only | Benchmark engines on consented dialect set |
 | OD-005 | Model/provider roster | Dynamic | Review quality, privacy, terms, cost, data classes |
@@ -31,6 +31,5 @@
 | OD-027 | Installer/update mechanism | Open | Audit existing DODAIOS packaging and Windows deployment before selecting a new installer |
 | OD-028 | Quantitative performance budgets | Open | Benchmark actual hardware and workloads before fixing thresholds |
 | OD-029 | Local model runtime | Open/deferred | Evaluate model quality, hardware fit, offline value, license and privacy before adoption |
-
 
 | OD-030 | Cloud provider topology | Open/deferred; no topology selected | Preserve local-first operation; evaluate privacy, data residency, egress, reliability, latency, cost and operational burden only if a demonstrated need exists. Any cloud deployment requires separate explicit user authorization. This carries forward historical JARVIS-OPEN-010. |
