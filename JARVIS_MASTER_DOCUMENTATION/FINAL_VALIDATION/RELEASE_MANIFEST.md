@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 393 tracked files (Batch 62; integrity inventory contains 392 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 394 tracked files (Batch 63; integrity inventory contains 393 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -80,3 +80,8 @@ All 79 non-empty blocks in the original Batch 01 Product Vision source member ha
 ## Batch 62 — Batch 01 Product Requirements paragraph reconciliation
 
 All 69 non-empty blocks in the original Batch 01 Product Requirements source member have explicit dispositions in the Batch 62 report. The canonical detailed PRD was refined to preserve historical details and later approved constraints. Batch 01 progress is 148/598 inventoried blocks reconciled; 450 remain. This is not a final release gate clearance.
+
+
+## Batch 63 — Batch 01 Functional Requirements paragraph reconciliation
+
+All 85 non-empty blocks in the original Batch 01 Functional Requirements source member have explicit dispositions. The canonical FR specification is now expressed as testable contracts and retains later approved requirements separately from historical identifiers. Batch 01 progress is 233/598 blocks reconciled; 365 remain. This is not a final release gate clearance.
