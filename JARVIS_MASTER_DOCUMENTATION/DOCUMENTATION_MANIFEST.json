@@ -109,8 +109,9 @@
     "current_git_blob_integrity_manifest": "created in same release commit; self-excludes only its own blob",
     "core_system_specifications": "Eight core specifications expanded in Batch 54; cross-document semantic validation remains pending",
     "experience_city_accessibility_depth": "Seven specifications expanded in Batch 55; cross-document semantic validation and platform-level accessibility verification remain pending",
-    "archive_provenance_recheck": "10/10 Library ZIP copies matched registered byte sizes, SHA-256 values, entry counts and unique internal paths; two large Batch 07 cumulative copies were byte-identical. Paragraph-level source reconciliation remains pending.",
-    "adr_cross_reference_smoke_check": "14/14 direct document targets referenced by expanded ADR-0010, ADR-0012, ADR-0014 and ADR-0015 fetched successfully; full repository link/anchor scan remains pending."
+    "archive_provenance_recheck": "10/10 Library ZIP copies matched registered byte sizes, SHA-256 values, entry counts and unique internal paths; two large Batch 07 cumulative copies were byte-identical. Separately, 10/10 current Batch 07–08 GitHub Markdown blobs differ from original ZIP-member bytes; semantic reconciliation remains pending.",
+    "adr_cross_reference_smoke_check": "14/14 direct document targets referenced by expanded ADR-0010, ADR-0012, ADR-0014 and ADR-0015 fetched successfully; full repository link/anchor scan remains pending.",
+    "source_document_blob_comparison": "10/10 Batch 07–08 Markdown files checked have GitHub blob hashes different from original ZIP-member Git blob hashes; byte inequality confirmed, semantic difference not yet determined. Text diff and paragraph-level reconciliation remain pending."
   },
   "pending": [
     "Paragraph-level source-to-decision reconciliation against original Batch 01-08 archives",
@@ -118,7 +119,8 @@
     "Full JSON Schema Draft 2020-12 meta-schema and instance validation",
     "Transport-specific API/event binding and consumer compatibility tests",
     "Cross-reference, unique-ID, dependency-cycle, and contradiction validation",
-    "Per-file checksums and final human release approval"
+    "Per-file checksums and final human release approval",
+    "Document-level text diff and paragraph-level reconciliation for the ten Batch 07–08 files whose current GitHub blobs are not byte-identical to original ZIP members"
   ],
   "building_blueprint_support_files": 2,
   "inventory_basis": "Tracked-file inventory updated for Batch 56: 379 tracked files total. The current Git blob integrity manifest excludes only itself.",
@@ -158,7 +160,8 @@
     "Expanded Universal Interface and Device Ecosystem, Personal Operating System, JVC-02 Creation District, JVC-09 Assets District, JVC-10 External Relations District, Product Vision and Non-Negotiables, and CAP-026 Universal Accessibility.",
     "Added Batch 55 completion report; district overview files now serve as detailed charter/navigation entry points linked to canonical detailed district blueprints.",
     "Expanded ADR-0010, ADR-0012, ADR-0014 and ADR-0015 into detailed decision contracts without promoting their decision statuses.",
-    "Added Batch 56 archive provenance recheck: all ten registered ZIP copies passed size, SHA-256, entry-count and unique-path checks; paragraph-level reconciliation remains pending."
+    "Added Batch 56 archive provenance recheck: all ten registered ZIP copies passed size, SHA-256, entry-count and unique-path checks; paragraph-level reconciliation remains pending.",
+    "Recorded Batch 07–08 source identity finding: all ten compared current GitHub Markdown blobs differ byte-for-byte from their original ZIP members; semantic differences remain undetermined and require text-level reconciliation."
   ],
   "detailed_district_blueprint_files": 14
 }
