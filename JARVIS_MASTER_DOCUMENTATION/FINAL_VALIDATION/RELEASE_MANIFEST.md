@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 404 tracked files (Batch 73; integrity inventory contains 403 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 405 tracked files (Batch 74; integrity inventory contains 404 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -135,3 +135,8 @@ All 58 source blocks have explicit dispositions; 56 are resolved and two distric
 ## Batch 73 — Batch 02 Spatial Hierarchy and Registry reconciliation
 
 All 34 source blocks have explicit dispositions; 32 resolved and two ID-format blocks remain open under OD-032. Existing canonical IDs were not changed. Batch 02 progress: 92/592 reviewed; 88 resolved, four unresolved. Batch 01 remains closed; this is not final release approval.
+
+
+## Batch 74 — Batch 02 District Directory reconciliation
+
+All 78 source blocks have explicit dispositions; 72 resolved and six count-semantics blocks remain open under OD-031. Historical JVC-04/JVC-11 responsibilities were mapped to later canonical blueprints and the district catalog aligned. Batch 02 progress: 170/592 reviewed; 160 resolved, 10 unresolved under OD-031/OD-032. Batch 01 remains closed; this is not final release approval.
