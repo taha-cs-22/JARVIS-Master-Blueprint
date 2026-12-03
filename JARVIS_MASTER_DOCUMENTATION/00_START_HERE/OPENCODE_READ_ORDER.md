@@ -47,9 +47,21 @@ Phase 07 repository reuse and candidate assessments; Implementation Blueprint; c
 
 ### Historical source reconciliation — mandatory before claiming source completeness
 
-Read `90_SOURCE_ARCHIVES/SOURCE_ARCHIVE_REGISTER.md`, `SOURCE_TO_CANONICAL_CROSSWALK.md`, `ARCHIVE_TO_BLUEPRINT_RECONCILIATION.md` and `BATCH_01_06_SOURCE_INVENTORY_BASELINE.md`. Treat the inventory as source-volume evidence only. Batch 01 is complete: all 598 Markdown blocks have explicit dispositions and its JSON manifest is verified 11/11. Continue paragraph-level dispositions for Batch 02–06 and other historical material; do not infer semantic preservation from matching headings, IDs or file presence. Preserve the explicit host-security/P3 gate and do not import host incident artifacts into this repository.
+Read `90_SOURCE_ARCHIVES/SOURCE_ARCHIVE_REGISTER.md`, `SOURCE_TO_CANONICAL_CROSSWALK.md`, `ARCHIVE_TO_BLUEPRINT_RECONCILIATION.md` and `BATCH_01_06_SOURCE_INVENTORY_BASELINE.md`. Treat the inventory as source-volume evidence only. Registered Batch 01–08 historical source reconciliation is complete: Batch 01–06 source blocks have explicit dispositions (2,407/2,407 distinct blocks, including the separate 13-block Batch 03 Documentation Index version); the ten Batch 07–08 Markdown source documents were manually compared in full with canonical counterparts, with substantive content preserved and formatting/serialization differences only (byte identity is not claimed). Eleven Batch 02 owner decisions remain explicitly open under OD-031/OD-032. Do not silently resolve or renumber them. For current source status, read Batch 90 reports and `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md`. Do not repeat completed historical reconciliation; proceed to independent final validation. Preserve the explicit host-security/P3 gate and do not import host incident artifacts into this repository.
 
 
 ### Batch 01 closure evidence
 
 Before relying on Batch 01 as reconciled, read Batch Completion Reports 61–71 and Batch 71's manifest verification. All 598 historical Markdown blocks have explicit dispositions; all 11 JSON manifest file records match the original ZIP by path, byte size, whitespace word count and SHA-256. This is source reconciliation evidence, not implementation or final release evidence.
+
+
+### Batch 90 — current source closure and validation handoff
+
+Before further work, read:
+- `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH03_DOCUMENTATION_INDEX_VERSION_RECONCILIATION.md`
+- `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_RECONCILIATION_CLOSURE.md` (if present; otherwise rely on the individual Batch 59–89 reports and Master Status)
+- `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md`
+- `FINAL_VALIDATION/JSON_SCHEMA_VALIDATION_REPORT.md`
+- `FINAL_VALIDATION/CROSS_DOCUMENT_VALIDATION_CHECKLIST.md`
+
+Batch 01–08 source reconciliation is complete for the registered source set. The next work is independent final validation: full-repository links/anchors, global stable IDs and requirement-to-acceptance traceability, dependency cycles and semantic contradictions, formal JSON Schema Draft 2020-12 meta-validation plus instance fixtures, API/event consumer compatibility and migration tests, specialist references/benchmarks, license/consent review, reproducible release snapshot and human approval. Preserve OD-031/OD-032 as unresolved owner decisions. No implementation or host/P3/Sandbox authorization is implied.
