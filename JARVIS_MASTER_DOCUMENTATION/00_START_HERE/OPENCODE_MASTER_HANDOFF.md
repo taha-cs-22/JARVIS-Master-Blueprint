@@ -101,16 +101,21 @@ The private GitHub repository is the cumulative documentation source of truth. H
 ## 13. Current documentation branch and provenance status — 2026-12-03
 
 - Canonical hosted documentation repository: private `taha-cs-22/JARVIS-Master-Blueprint`.
-- Current working branch: `docs/adr-expansion-2026-12-03`; PR #1 is Draft and unmerged. The default `main` branch has not been updated by this documentation work.
-- Working-branch inventory: 379 tracked files; current Git blob integrity inventory contains 378 entries and excludes itself.
+- Current working branch: `docs/adr-expansion-2026-12-03`; PR #1 is Draft and unmerged. The default `main` content tree remains identical to the PR base; all active documentation work is on the feature branch.
+- Working-branch inventory: 402 tracked files; current Git blob integrity inventory contains 401 entries and excludes itself.
 - Batch 56 expanded ADR-0010, ADR-0012, ADR-0014 and ADR-0015. Preserve their Proposed/Baseline/Partially Superseded statuses; do not treat these expansions as implementation authorization.
 - All ten ZIP copies in the historical archive register passed size, SHA-256, entry-count and unique-path checks. The two large Batch 07 cumulative copies are byte-identical.
-- A Git-blob comparison found all ten Batch 07–08 Markdown files byte-different from their original ZIP members. Manual full-text comparison of all ten confirmed substantive content preservation; observed differences are Markdown formatting/serialization only. Content reconciliation is complete for these ten documents, but byte identity is not claimed. Paragraph-level reconciliation for Batch 01–06 and other historical material remains open.
+- A Git-blob comparison found all ten Batch 07–08 Markdown files byte-different from their original ZIP members. Manual full-text comparison of all ten confirmed substantive content preservation; observed differences are Markdown formatting/serialization only. Content reconciliation is complete for these ten documents, but byte identity is not claimed. Batch 01 paragraph-level reconciliation is complete (598/598 Markdown blocks plus manifest verification); Batch 02–06 and other historical material remain open.
 - Keep original ZIPs as historical evidence. Do not silently overwrite, discard or reinterpret original decisions.
 - Host-security remediation is a separate local-machine workflow. Do not place its reports, malware samples, forensic evidence or credentials in this repository. P3 and Windows Sandbox remain blocked until the user reviews the separate host-security result and explicitly approves resumption.
-- The documentation release is not final. Open gates include paragraph-level source reconciliation for Batch 01–06 and other historical material, full repository link/ID/dependency/contradiction checks, JSON Schema meta-validation and fixtures, API/event compatibility, specialist benchmark fixtures, final integrity verification and human release approval.
+- The documentation release is not final. Open gates include paragraph-level source reconciliation for Batch 02–06 and other historical material, full repository link/ID/dependency/contradiction checks, JSON Schema meta-validation and fixtures, API/event compatibility, specialist benchmark fixtures, final integrity verification and human release approval.
 
 
 ## Batch 57 source reconciliation update
 
-The Batch 01–06 archive inventory baseline is recorded in `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTORY_BASELINE.md`. Six registered ZIPs were reverified; the deduplicated set contains 78 unique Markdown members and six JSON manifests (2,407 raw paragraph blocks / 63,661 whitespace-delimited words). Batch 01 identifier checks cover 43 historical JARVIS-REQ IDs, 67 FR IDs, 46 NFR IDs and 21 historical ADR decisions. These are inventory/identifier checks only. Continue semantic paragraph mapping, supersession/omission analysis and conflict resolution; do not mark the source reconciliation gate complete until every paragraph has an evidenced disposition.
+The Batch 01–06 archive inventory baseline is recorded in `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTORY_BASELINE.md`. Six registered ZIPs were reverified; the deduplicated set contains 78 unique Markdown members and six JSON manifests (2,407 raw paragraph blocks / 63,661 whitespace-delimited words). Batch 01 identifier checks cover 43 historical JARVIS-REQ IDs, 67 FR IDs, 46 NFR IDs and 21 historical ADR decisions. These were inventory/identifier checks only at the time. Batch 01 has since been reconciled paragraph by paragraph in Batches 61–71 (598/598 blocks; zero unresolved dispositions) and its JSON manifest verified 11/11. Continue semantic paragraph mapping, supersession/omission analysis and conflict resolution for Batch 02–06 and remaining historical material.
+
+
+## Batch 71 — Batch 01 source reconciliation closure
+
+Batch 01's 11 Markdown source members (598 non-empty blocks) now have explicit dispositions across Batches 61–71. The original JSON manifest was verified field-by-field against all 11 ZIP members. Batch 01 is closed for source reconciliation only; the repository is not released, and Batch 02–06 plus independent validation gates remain open.
