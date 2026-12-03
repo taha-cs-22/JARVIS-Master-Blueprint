@@ -1,24 +1,25 @@
 # CAP-015 — Decision Intelligence
 
-**Status:** APPROVED DESIGN. **Implementation authorization:** None. **Primary owner:** Intelligence/Decision Services.
+**Status:** Approved design. **Implementation authorization:** None.  
+**Owner:** Decision Intelligence. **Dependencies:** Knowledge Verification, Evidence Provenance, Personal OS, Temporal Intelligence, What-if Engine and governance.
 
-## Purpose
-Help the user make complex decisions by structuring options, evidence, constraints, trade-offs, reversibility, uncertainty and consequences.
+## Mission
+Help the user make complex decisions by clarifying objectives, options, constraints, trade-offs, uncertainty, reversibility and consequences. The capability structures judgment; it does not decide on the user's behalf.
 
-## Interfaces
-Consumes a decision question, user-stated objectives, constraints, evidence assessments, scenario results and resource limits. Produces a decision brief, option matrix, sensitivity analysis, recommendation and unresolved questions.
+## Decision record
+Decision ID; owner; question; context; objectives; constraints; options; no-action option; criteria and weights if user-approved; evidence; assumptions; stakeholders; dependencies; time horizon; risks; reversibility; resource/cost impact; recommendation; dissent; approval status; outcome and review date.
 
-## Method
-Frame the decision → define success criteria → generate viable options → gather evidence → identify hard constraints → compare outcomes → test sensitivity → expose uncertainty → recommend → user decides.
+## Workflow
+Frame decision → confirm objectives and constraints → identify options → gather/verify evidence → expose assumptions → assess impacts and uncertainty → simulate scenarios → compare trade-offs → present recommendation and dissent → user decides → record decision → monitor outcomes and learn.
 
-## Governance
-Decision support does not make the decision. Never silently change a goal, commitment, policy or investment. High-impact decisions require explicit user review and may require domain professional review.
+## Methods
+Use decision tables, weighted criteria, expected value, sensitivity analysis, scenario planning, pre-mortem, regret analysis and reversible/irreversible classification where appropriate. Explain method limitations. Do not invent numeric weights or probabilities.
 
-## Data and resource model
-Store options, criteria, weights, source refs, assumptions, score rationale, uncertainty, decision owner and review date. Compute and research budgets are bounded; avoid false precision.
+## Human control
+The user can change criteria, add options, reject recommendation, defer or choose no action. Model confidence and agent consensus are advisory. Decisions with financial, legal, medical, safety or external consequences require appropriate safeguards and explicit approval before action.
 
-## Failures
-Missing criteria → ask; evidence conflict → present alternatives; unstable assumptions → scenario ranges; stale data → refresh; no defensible option → say so.
+## Temporal and reality context
+Record decision date/time zone, validity horizon, trigger conditions and review date. If assumptions or facts change, mark the decision for reconsideration rather than silently rewriting history.
 
 ## Acceptance
-Traceable evidence, explicit trade-offs, sensitivity, counterarguments, calibrated confidence and human-owned final decision.
+Traceable evidence and assumptions, visible no-action option, transparent trade-offs, sensitivity to criteria, preserved dissent, user override and outcome review.
