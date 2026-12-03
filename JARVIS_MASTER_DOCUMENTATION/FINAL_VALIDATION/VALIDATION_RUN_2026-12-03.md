@@ -107,3 +107,23 @@ This is a basic structural scan, **not** formal JSON Schema meta-schema validati
 - Parsed the original Batch 01 source members and counted 43 historical JARVIS-REQ identifiers, 67 FR identifiers, 46 NFR identifiers and 21 JARVIS-ADR decisions.
 - Confirmed the current requirement crosswalk contains 43 distinct historical requirement IDs; the detailed FR specification contains all 67 historical IDs plus ten later-added identifiers (77 total); the detailed NFR specification contains 46 identifiers; and the historical ADR crosswalk contains 21 original decision IDs.
 - This is identifier-level coverage evidence only. It does not close paragraph-level reconciliation, rationale/acceptance preservation or supersession analysis.
+
+
+## Follow-up verification — Batch 86–90 historical source closure
+
+**Working branch:** `docs/adr-expansion-2026-12-03`. **Scope:** Source accounting and repository inventory only; not final release sign-off.
+
+- Batch 01: 598/598 distinct source blocks dispositioned (Batches 61–71).
+- Batch 02: 592/592 distinct source blocks dispositioned (Batches 72–85); 11 explicit owner decisions remain under OD-031/OD-032.
+- Batch 03: 311/311 distinct source blocks dispositioned: 298 across ten new voice/experience specifications (Batch 86) plus 13 in the distinct updated Documentation Index version (Batch 90).
+- Batch 04: 405/405 blocks dispositioned (Batch 87).
+- Batch 05: 281/281 blocks dispositioned (Batch 88).
+- Batch 06: 220/220 blocks dispositioned (Batch 89).
+- Total: **2,407/2,407 distinct Batch 01–06 source blocks accounted for**, matching the verified deduplicated inventory baseline of 78 byte-distinct Markdown source members, six JSON manifests and 63,661 whitespace-delimited words.
+- Batch 07–08: ten source Markdown documents manually compared in full with canonical counterparts; substantive sections, requirements, decisions and acceptance content preserved; observed differences are Markdown formatting/serialization only. Byte identity is not claimed.
+- Batch 02 OD-031/OD-032 remain explicit owner decisions; these do not represent unaccounted source blocks.
+- Current Git blob integrity manifest is verified separately against the current recursive Git tree; see the manifest and current PR description for the exact head/inventory checkpoint.
+
+## Remaining release blockers
+
+Full repository link/anchor and ID scans, requirement-to-acceptance traceability, dependency-cycle and semantic contradiction analysis, formal JSON Schema Draft 2020-12 meta-schema and instance validation, API/event consumer compatibility, benchmark/reference fixtures, license/consent review, reproducible release snapshot and human owner release review remain open. The separate host security/Sandbox/P3 readiness gate also remains outside this documentation repository and is not cleared by source reconciliation.
