@@ -215,3 +215,8 @@ All 405 non-empty blocks across the 14 Batch 04 Technical and Data Architecture 
 ## Batch 88 — Batch 05 source-accounting closure
 
 All 281 non-empty blocks across the 12 new Batch 05 Security, Governance and Reliability source documents have explicit canonical dispositions. The cumulative archive identity is 64,850 bytes, 28 entries and the registered SHA-256. The embedded manifest's 12 source paths and 5,787 regex-style word count are verified. Suggest autonomy, scoped approval, least privilege, zero-trust execution, privacy, secret protection, audit, recovery and evidence-backed release gates remain normative. Batch 05 source accounting is closed with zero unaccounted blocks. This does not clear host security remediation or constitute final release approval.
+
+
+## Batch 89 — Batch 06 source-accounting closure
+
+All 220 non-empty blocks across the 16 new Batch 06 Infrastructure, Deployment and Resource Architecture source documents have explicit canonical dispositions. The cumulative archive identity is 105,405 bytes, 45 entries and the registered SHA-256; all 16 new paths are present. The manifest's 10,140 regex-style word count and historical inventory's 10,898 whitespace-delimited word count are both reproduced. Batch 06 source accounting is closed with zero unaccounted blocks. Batch 01–06 source-block accounting is closed; OD-031/OD-032 owner decisions, independent repository validation and human release approval remain open. This is not final release approval or implementation authorization.
