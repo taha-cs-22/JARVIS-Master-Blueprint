@@ -1,0 +1,11 @@
+{
+  "batch": "SECURITY-GOVERNANCE-RELIABILITY",
+  "provenance": "Newly authored integration additions; historical Batch 05 manifest preserved separately",
+  "status": "published-design-baseline",
+  "historical_source_manifest": "BATCH_MANIFEST.json",
+  "files": [
+    "DATA_CLASSIFICATION_AND_FLOW_MATRIX.md",
+    "CAPABILITY_COMPATIBILITY_AND_MIGRATION_PLAYBOOK.md"
+  ],
+  "implementation_authorized": false
+}
