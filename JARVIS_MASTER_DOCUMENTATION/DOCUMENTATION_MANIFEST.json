@@ -138,7 +138,7 @@
     "json_schema_meta_validation": "pending",
     "json_schema_instance_validation": "pending",
     "validation_run_report": "VALIDATION_RUN_2026-12-03.md",
-    "current_git_blob_integrity_manifest": "Verified after Batch 87: 424 blobs total, 423 manifest entries, zero missing, zero mismatched and zero unlisted files. Refresh required after Batch 88.",
+    "current_git_blob_integrity_manifest": "Regenerated against the post-Batch-88 recursive Git tree; manifest self-excludes only its own blob.",
     "core_system_specifications": "Eight core specifications expanded in Batch 54; cross-document semantic validation remains pending",
     "experience_city_accessibility_depth": "Seven specifications expanded in Batch 55; cross-document semantic validation and platform-level accessibility verification remain pending",
     "archive_provenance_recheck": "10/10 Library ZIP copies matched registered size, SHA-256, entry count and unique paths; two large Batch 07 cumulative copies were byte-identical. Ten Batch 07–08 Markdown documents were manually content-reconciled; all substantive content is preserved, with formatting-only differences.",
@@ -181,10 +181,11 @@
     "batch_04_source_mapping": "14/14 source files mapped to same-path canonical technical/data documents; source inventory 405 blocks; see Batch 87 completion reports.",
     "batch_04_technical_data_reconciliation": "CLOSED: 405/405 non-empty blocks across 14 new Batch 04 source documents have explicit canonical dispositions. Archive verified at 38,975 bytes, 15 entries, SHA-256 22d3a5fdb941f1795348bfecdf46128204fe2b01d9526e2c844dc349ad6f06f8. Manifest 9,354 regex-style word tokens and inventory 10,466 whitespace-delimited tokens are reproducible under different counting conventions. No technology decision is silently selected.",
     "batch_04_source_reconciliation": "CLOSED: 405/405 non-empty source blocks across 14 Batch 04 documents have explicit canonical dispositions; all 14 manifest paths exist. Archive identity 38,975 bytes/15 entries/registered SHA-256 verified. Manifest regex-token count 9,354 and whitespace-token inventory count 10,466 are reproducible under distinct methods. Technology choices and contract-level validation remain open.",
-    "batch_05_security_governance_reconciliation": "CLOSED: 281/281 non-empty blocks across 12 new Batch 05 source documents have explicit canonical dispositions. Archive verified at 64,850 bytes, 28 entries, SHA-256 5bd8254c0f8eeba604ef313750b6aff31204abbcb4dcb7e94617fb0fce3d7512; embedded manifest lists 12 paths and 5,787 regex-style words. Suggest autonomy, scoped approval, least privilege, privacy, zero-trust execution and release evidence gates preserved."
+    "batch_05_security_governance_reconciliation": "CLOSED: 281/281 non-empty blocks across 12 new Batch 05 source documents have explicit canonical dispositions. Archive verified at 64,850 bytes, 28 entries, SHA-256 5bd8254c0f8eeba604ef313750b6aff31204abbcb4dcb7e94617fb0fce3d7512; embedded manifest lists 12 paths and 5,787 regex-style words. Suggest autonomy, scoped approval, least privilege, privacy, zero-trust execution and release evidence gates preserved.",
+    "batch_05_source_reconciliation": "CLOSED: 281/281 non-empty blocks across 12 new Batch 05 security/governance/reliability source documents have explicit canonical dispositions; all 12 manifest paths and the 5,787 regex-style word count verified. No host security remediation is implied."
   },
   "pending": [
-    "Batch 01–05 source accounting is closed (598/598, 592/592, 298/298, 405/405 and 281/281 blocks). Continue Batch 06 and remaining historical source reconciliation; independent final-release validation remains open.",
+    "Batch 01–05 source accounting is closed. Continue Batch 06 and any remaining historical source reconciliation; independent final-release validation remains open.",
     "Specialist reference libraries and held-out benchmark fixtures",
     "Full JSON Schema Draft 2020-12 meta-schema and instance validation",
     "Transport-specific API/event binding and consumer compatibility tests",
