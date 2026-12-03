@@ -109,3 +109,8 @@ The private GitHub repository is the cumulative documentation source of truth. H
 - Keep original ZIPs as historical evidence. Do not silently overwrite, discard or reinterpret original decisions.
 - Host-security remediation is a separate local-machine workflow. Do not place its reports, malware samples, forensic evidence or credentials in this repository. P3 and Windows Sandbox remain blocked until the user reviews the separate host-security result and explicitly approves resumption.
 - The documentation release is not final. Open gates include paragraph-level source reconciliation for Batch 01–06 and other historical material, full repository link/ID/dependency/contradiction checks, JSON Schema meta-validation and fixtures, API/event compatibility, specialist benchmark fixtures, final integrity verification and human release approval.
+
+
+## Batch 57 source reconciliation update
+
+The Batch 01–06 archive inventory baseline is recorded in `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTORY_BASELINE.md`. Six registered ZIPs were reverified; the deduplicated set contains 78 unique Markdown members and six JSON manifests (2,407 raw paragraph blocks / 63,661 whitespace-delimited words). Batch 01 identifier checks cover 43 historical JARVIS-REQ IDs, 67 FR IDs, 46 NFR IDs and 21 historical ADR decisions. These are inventory/identifier checks only. Continue semantic paragraph mapping, supersession/omission analysis and conflict resolution; do not mark the source reconciliation gate complete until every paragraph has an evidenced disposition.
