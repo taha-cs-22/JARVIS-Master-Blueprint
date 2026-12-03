@@ -1,3 +1,10 @@
+## 2026-12-03 — Batch 64: Batch 01 Non-Functional Requirements paragraph reconciliation
+- Reconciled all 63 non-empty blocks in the original Batch 01 04_NON_FUNCTIONAL_REQUIREMENTS.md source member; every block has an explicit disposition.
+- Expanded the canonical NFR specification across performance, resources, reliability, security, privacy, accessibility, maintainability, interoperability, observability, testability and quantitative benchmark obligations.
+- Preserved all 46 historical NFR identifiers and retained the rule that numeric thresholds must come from measured prototypes and named workloads.
+- Added Batch 64 report and updated crosswalk, status, manifest, release manifest and integrity inventory. Batch 01 progress: 296/598 blocks reconciled; 302 remain.
+- Documentation-only; no implementation or host-system changes. PR remains Draft and unmerged.
+
 ## 2026-12-03 — Batch 63: Batch 01 Functional Requirements paragraph reconciliation
 - Reconciled all 85 non-empty blocks in the original Batch 01 03_FUNCTIONAL_REQUIREMENTS.md source member; every block has an explicit disposition.
 - Expanded the canonical Functional Requirements specification into testable contracts covering dialogue, voice, UI/runtime, missions/workflows, agents/tools, memory/knowledge, City, visual presentation, governance/audit, resources/recovery and external integrations.
