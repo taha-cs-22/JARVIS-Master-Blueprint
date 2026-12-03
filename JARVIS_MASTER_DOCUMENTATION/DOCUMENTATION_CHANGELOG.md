@@ -1,3 +1,10 @@
+## 2026-12-03 — Batch 73: Batch 02 Spatial Hierarchy and Registry reconciliation
+- Reconciled all 34 non-empty blocks in the original Batch 02 Spatial Hierarchy and Registry source member; 32 resolved and two explicitly unresolved.
+- Expanded the canonical registry contract with entity types, required fields, typed relationships, lifecycle, versioning/migration, operational binding types and validation rules.
+- Identified a second source/canonical conflict: historical nested building IDs versus current district-scoped building IDs. Added OD-032; no IDs were renamed or migrated.
+- Added Batch 73 report and updated registry convention, Open Decisions Register, source crosswalk, status, manifest, release manifest and integrity inventory. Batch 02 progress: 92/592 reviewed; 88 resolved, four unresolved.
+- Documentation-only; no implementation, physical actuation, cloud deployment or purchase. PR remains Draft and unmerged.
+
 ## 2026-12-03 — Batch 72: Batch 02 Civilization Master Map reconciliation
 - Reconciled all 58 non-empty blocks in the original Batch 02 Civilization Master Map; 56 resolved, two explicitly unresolved.
 - Preserved City identity, three spatial layers, five network overlays, interaction depth, command landmarks, lifecycle, visual truth and resource-aware rendering.
