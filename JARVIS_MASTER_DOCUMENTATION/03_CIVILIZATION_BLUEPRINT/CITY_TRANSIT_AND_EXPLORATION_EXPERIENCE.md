@@ -2,21 +2,30 @@
 
 **Status:** APPROVED DESIGN. **Implementation authorization:** None.
 
-## Transit classes
-- **Physical Transit:** spatial navigation between districts/buildings.
-- **Neural Transit:** transitions between conversational topics and task context.
-- **Knowledge Transit:** graph traversal across claims, evidence, entities, and artifacts.
+## 1. Transit classes
+- **Physical Transit:** spatial navigation between districts, neighborhoods, buildings and facilities.
+- **Neural Transit:** transitions between conversational topics, goals and task context.
+- **Knowledge Transit:** graph traversal across entities, claims, evidence, sources and artifacts.
 - **Trust Transit:** visible boundaries showing which principals/capabilities may access a resource.
-- **Mission Transit:** dependency and handoff paths across work packages and agents.
+- **Mission Transit:** dependency and handoff paths across work packages, agents and verification stages.
 
-## Route model
-A route has origin/destination IDs, route class, prerequisites, access scope, status, estimated effort where grounded, and related mission/context. A visual route is not a permission grant.
+## 2. Route contract
+A route contains route_id, origin/destination entity IDs, route class, prerequisites, user/device scope, status, source timestamp, related mission/context, accessibility alternative and optional grounded effort estimate. Visual routes never confer permission. Access is rechecked at the destination and at action time.
 
-## Exploration
-Users can freely inspect public-to-user city projections. Restricted building details require authorization. Discovery views show unknowns, related capabilities, dependencies, and provenance.
+## 3. Navigation experience
+Users can say “show work on X”, “take me to the model gateway”, or “where is this mission blocked?”. The resolver maps the phrase to registered entities and read models. Ambiguity produces a clarification. Navigation must not trigger mission execution, approval, or external access.
 
-## Wayfinding
-Search by natural language, voice, entity, task, district, or artifact. Maintain a breadcrumb and conversational reference. "Take me to the work on X" resolves to the relevant mission/project view without starting execution.
+## 4. Exploration
+Users may inspect content available to their principal. Restricted details are hidden or summarized according to policy. Discovery views expose unknowns, related capabilities, dependencies, provenance, confidence, version and lifecycle state.
 
-## Acceptance
-Routes preserve access control; navigation is reversible; cross-layer relationships are explained; no invented travel metrics; keyboard and voice wayfinding supported.
+## 5. Wayfinding
+Search by natural language, voice, entity, task, district, building, capability, artifact or event. Maintain breadcrumbs and conversational references. Support route history, favorites if user-selected, and return to previous scale. Provide list/tree alternatives for non-spatial navigation.
+
+## 6. Mission routes
+Mission transit displays dependency edges and status: queued, running, blocked, awaiting approval, verifying, completed, partial, failed or cancelled. Only actual scheduler events update operational route state. No estimated duration unless measured/calibrated.
+
+## 7. Trust routes
+Trust paths show principal → device → capability → resource boundary and relevant policy decision. They explain access denial but do not reveal secrets or sensitive resource existence.
+
+## 8. Acceptance
+Routes preserve access control; navigation is reversible; cross-layer relationships are explained; no invented travel metrics; keyboard/voice/non-spatial wayfinding supported; no navigation command starts execution.
