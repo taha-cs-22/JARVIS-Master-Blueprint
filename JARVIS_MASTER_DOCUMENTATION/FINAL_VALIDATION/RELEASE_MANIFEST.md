@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 420 tracked files (Batch 84; integrity inventory contains 419 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 421 tracked files (Batch 85; integrity inventory contains 420 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -27,7 +27,7 @@
 - See `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md`.
 
 ## Required before final release
-1. Paragraph-level reconciliation of Batch 02–08 source documents and superseded decisions (Batch 01 complete: 598/598 blocks; remaining batches still open).
+1. Paragraph-level reconciliation of remaining Batch 03–06 and any other historical source material not covered by verified comparisons. Batch 01 is closed (598/598); Batch 02 source accounting is closed (592/592 blocks dispositioned; 581 resolved, 11 owner decisions remain under OD-031/OD-032).
 2. Full Markdown link/path/anchor validation across the repository.
 3. JSON Schema meta-schema validation, internal `$ref` resolution, positive/negative instance fixtures and migration tests.
 4. API/event contract consumer compatibility and migration verification.
@@ -185,3 +185,8 @@ All 39 non-empty blocks in the original Batch 02 Living World Events and History
 ## Batch 84 — Expansion and World Gate Governance
 
 All 28 non-empty blocks in the original Batch 02 Expansion and World Gate Governance source member have explicit dispositions in the Batch 84 report. The canonical expansion/world-gate governance contract is linked from JVC-12, Transit and Network Systems, Special City Systems, Documentation Index and OpenCode Read Order. Batch 02 progress is 581/592 blocks reviewed; 570 resolved; 11 owner-decision items remain under OD-031/OD-032. This is a source-reconciliation milestone, not final release approval or implementation authorization.
+
+
+## Batch 85 — Batch 02 source-accounting closure
+
+All 11 non-empty blocks in the original Batch 02 Documentation Index have explicit dispositions. The original Batch_02_MANIFEST.json was verified 13/13 for source paths and whitespace word counts. The archive identity is 47,929 bytes, 15 entries and the registered SHA-256. Batch 02 source accounting is closed at 592/592 blocks dispositioned, 581 resolved and 11 explicitly tracked owner-decision items remaining under OD-031/OD-032; zero source blocks are unaccounted. This does not resolve those owner decisions or constitute final release approval.
