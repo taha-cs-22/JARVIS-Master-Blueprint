@@ -1,24 +1,25 @@
 # CAP-012 — Digital Legacy and Knowledge Preservation
 
-**Status:** APPROVED DESIGN SCOPE. **Implementation authorization:** None. **Primary owner:** Data/Archive Services.
+**Status:** Approved design. **Implementation authorization:** None.  
+**Owner:** Knowledge Preservation and Data Sovereignty. **Dependencies:** Evidence Provenance, storage, encryption, lifecycle, identity and user-directed export.
 
-## Purpose
-Preserve user-selected knowledge, decisions, project history and artifacts in portable, verifiable formats for long-term retrieval and recovery.
+## Mission
+Preserve user-approved knowledge, project histories, decisions, artifacts and institutional context so they remain understandable, portable and recoverable over time. Preservation is user-directed; it is not an unrestricted archive of every conversation or personal signal.
 
-## Interfaces
-Consumes explicitly selected data scopes and source references. Produces export manifests, archives, checksums, schema maps, retention records and restore instructions.
+## Preservation scope
+Selected project records, approved decisions/ADRs, source artifacts, learning notes, research dossiers, provenance graphs, schemas, mission outcomes, lessons learned and user-authored knowledge. Exclude secrets, unnecessary sensitive data and material whose license or ownership prohibits retention.
 
-## Data
-Preserve provenance, ownership, schema version, timestamps, sensitivity, license, retention and exclusion metadata. Secrets and restricted incident evidence are excluded from ordinary exports.
+## Preservation package
+Include manifest, stable IDs, formats, schema versions, timestamps/time zones, provenance, licenses, access classification, checksums, relationships, dependencies, export instructions and integrity report. Prefer open documented formats where practical. Include migration notes for proprietary formats.
 
-## Governance
-User selects content, destination and encryption. Deletion/retention must account for primary stores, derived indexes, external processors, immutable audit and backups. Do not promise erasure beyond verified control.
+## Lifecycle
+Select → classify → curate → resolve ownership/license → redact → package → checksum/sign → store redundantly → verify periodically → migrate formats → export or delete under user control. Immutable history and correction records must preserve provenance without freezing errors as current truth.
 
-## Resource model
-Storage, archive size, compression, encryption, export time and integrity verification. Avoid duplicating sensitive data unnecessarily.
+## Integrity and recoverability
+Use checksums and periodic fixity checks. Backups must be encrypted and restore-tested. A successful backup job is not proof of recoverability. Preserve schema readers and migration documentation. Distinguish source originals from derived summaries and generated interpretations.
 
-## Failures
-Corrupt archive → fail verification; missing source → mark partial; unsupported schema → preserve raw export and report; destination unavailable → retain pending package securely.
+## User rights and governance
+User chooses what to preserve, share, export or delete. Access inheritance is not automatic. A legacy export does not grant another person account access or authority. Any posthumous/third-party release model requires a separate explicit user decision and legal/privacy design; do not infer recipients or permissions.
 
 ## Acceptance
-Manifest completeness, hashes, encryption, restore test, exclusion list, access control and truthful partial/complete status.
+Portable export, checksums, restore verification, provenance preservation, license compliance, access controls, format migration and user-directed deletion accounting.

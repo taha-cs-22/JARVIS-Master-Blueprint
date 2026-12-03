@@ -1,24 +1,28 @@
 # CAP-010 — Engineering and Experimental Laboratory
 
-**Status:** APPROVED DESIGN SCOPE. **Implementation authorization:** None. **Primary owner:** Creation/Experiment Services.
+**Status:** Approved design. **Implementation authorization:** None.  
+**Owner:** Engineering Laboratory. **Dependencies:** Creation District, Simulation Worlds, assets, agents, tool registry and safety governance.
 
-## Purpose
-Provide reproducible, isolated environments for technical prototypes, tests, benchmarks, simulations and engineering experiments.
+## Mission
+Provide a disciplined environment for technical investigation, prototyping, benchmarking, testing and engineering experiments across software, AI/ML, systems, cloud/infrastructure, cybersecurity and adjacent technical domains.
 
-## Interfaces
-Consumes approved experiment charter, fixtures, source snapshots, tool manifests, resource budget and safety constraints. Produces logs, measurements, artifacts, hashes, conclusions and cleanup receipts.
+## Lab structure
+Experiment registry; hypothesis and protocol; isolated workspaces; toolchain catalog; datasets and fixtures; benchmark runners; hardware/resource profiles; results store; reproducibility manifests; safety review; peer review and artifact publication gate.
+
+## Experiment record
+Question, hypothesis, scope, method, variables, baseline, data provenance/license, environment, software/tool versions, hardware, resource budget, seed, run parameters, output artifacts, metrics, uncertainty, deviations, reviewer and conclusion.
+
+## Safety
+Default to synthetic/minimized data and isolated environments. Untrusted code is not executed without sandboxing and explicit approval. No production credentials, uncontrolled network, destructive tests or external deployment by default. Security testing must be authorized and scoped to assets owned or explicitly permitted.
+
+## Benchmark integrity
+Separate training, validation and held-out test data. Prevent leakage. Record baseline, sample size, confidence and hardware. Avoid comparing model/tool results across materially different conditions without qualification. Do not optimize only for a single leaderboard metric.
 
 ## Lifecycle
-Proposed → scope review → environment prepared → isolation verified → run → capture → reproduce → evaluate → cleanup → archive. External/live targets require separate authorization.
+Proposal → protocol review → approval → environment provisioning → run → result validation → independent review → reproducibility check → archive or approved publication. Experiments do not directly modify production.
 
-## Security
-Deny-by-default egress; disposable filesystem; least privilege; no secret access unless explicitly scoped; quarantine untrusted inputs; no host-level mutation by default. Verify sandbox controls before execution.
-
-## Resource model
-CPU/RAM/disk/network, worker concurrency, time and energy. Protect host headroom; stop on thresholds.
-
-## Failures
-Isolation unverified → do not run; cleanup failure → quarantine and report; run interrupted → partial result; unstable fixture → invalidate benchmark.
+## Dependencies
+Simulation Worlds, Assets District, Evidence Provenance, Data Sovereignty, Model Gateway, worker isolation, resource scheduler, audit and Creation District.
 
 ## Acceptance
-Reproducibility manifest, resource compliance, negative controls, cleanup verification, artifact integrity and independent result review.
+Reproducible runs, licensed data, isolated execution, bounded resource usage, honest metrics, preserved failures, independent review and explicit authorization for any external or destructive test.

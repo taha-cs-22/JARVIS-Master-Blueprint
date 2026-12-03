@@ -1,24 +1,25 @@
 # CAP-009 — Business Intelligence and Venture Studio
 
-**Status:** APPROVED DESIGN SCOPE. **Implementation authorization:** None. **Primary owner:** Venture Intelligence.
+**Status:** Approved design. **Implementation authorization:** None.  
+**Owner:** Venture Studio. **Dependencies:** Exploration, Decision Intelligence, Personal OS, evidence, simulation and Creation District.
 
-## Purpose
-Support opportunity research, customer/problem discovery, business modeling, pricing hypotheses, unit economics and venture validation.
+## Mission
+Help the user discover, evaluate, validate and develop product and business opportunities. The Studio connects research, customer/problem framing, market analysis, product design, experimentation, delivery planning and monetization analysis. It is an advisory and creation environment, not an autonomous company operator.
 
-## Interfaces
-Consumes user goals, permitted public/licensed sources, user-provided assumptions, approved project context and synthetic datasets. Produces evidence dossiers, competitor maps, market hypotheses, financial models, experiments and kill/pivot criteria.
+## Capability areas
+Opportunity intake; problem/customer hypotheses; market and competitor research; value proposition; product requirements; business model alternatives; pricing/monetization hypotheses; unit-economics scenarios; risk and regulatory review; go-to-market planning; experiment design; product roadmap; venture portfolio and post-launch learning.
 
-## Data
-Every number records currency, period, source, calculation, assumption, freshness and confidence. Customer evidence is separated from inferred demand and synthetic examples.
+## Evidence discipline
+Separate verified market facts, sourced estimates, user assumptions, model hypotheses and scenario outputs. Record geography, time horizon, source date, sample size, methodology and limitations. Do not fabricate customer interviews, market size, revenue, traction or conversion rates. Market estimates must disclose method and uncertainty.
 
-## Governance
-No fabricated customers/revenue/market data. No outreach, ad spend, subscriptions, purchases, registration, contracts, hiring or publication without explicit approval. Do not represent projections as guarantees.
+## Venture lifecycle
+Opportunity → research → hypothesis map → validation plan → experiment proposal → explicit approval → approved experiment → evidence review → product/business case → investment decision proposal → approved build/release → performance review. Spending, external contact, advertising, publication, legal commitments and financial transactions require explicit approval.
 
-## Resource model
-Research/API budget, compute, dataset storage and human review time. Track external cost and sensitivity.
+## Decision support
+Compare alternatives including no-go, defer, pivot and build. Include expected user value, cost, opportunity cost, risk, evidence strength, reversibility, dependencies and leading indicators. Do not guarantee outcomes or present forecasts as facts.
 
-## Failures
-Weak evidence → hypothesis only; stale source → refresh flag; conflicting market estimates → show range; invalid assumptions → sensitivity and kill criteria.
+## Dependencies
+Exploration District, Knowledge Graph, Evidence Provenance, Temporal Intelligence, Decision Intelligence, What-if Engine, Personal OS, Creation District, external connectors and governance.
 
 ## Acceptance
-Reproducible calculations, evidence links, scenario analysis, customer validation protocol, downside case, and explicit user decision before external action.
+Reproducible research, traceable assumptions, realistic scenario ranges, explicit approval before external actions/spending, experiment evidence and honest outcome reporting.
