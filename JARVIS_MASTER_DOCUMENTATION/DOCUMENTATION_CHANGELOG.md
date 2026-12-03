@@ -1,3 +1,9 @@
+## 2026-12-03 — Batch 90 consolidated source closure and OpenCode handoff
+- Added the consolidated Batch 01–08 source reconciliation and selected static validation report.
+- Updated OpenCode Read Order to stop repeating completed historical reconciliation and proceed to independent final validation; OD-031/OD-032 remain owner decisions.
+- Refreshed Master Status, Documentation Manifest, Release Manifest and Git blob integrity evidence.
+- PR remains Draft/unmerged; no implementation, host remediation, P3/Sandbox, provider, purchase, deployment or permission change.
+
 ## 2026-12-03 — Batch 90: consolidated Batch 01–08 source closure record
 - Added a consolidated closure report with Batch 01–08 source totals, archive evidence, Batch 07–08 manual full-text comparison caveat, OD-031/OD-032 and final release gates.
 - Updated OpenCode Read Order, Master Status and Release Manifest to point to the consolidated record.
