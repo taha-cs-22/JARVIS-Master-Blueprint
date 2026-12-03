@@ -100,3 +100,8 @@ Read 03_CIVILIZATION_BLUEPRINT/EXPANSION_AND_WORLD_GATE_GOVERNANCE.md with the J
 ## Historical Batch 02 source reconciliation closure
 
 The original Batch 02 Documentation Index and JSON manifest were reconciled in Batch 85. All 11 non-empty index blocks have explicit dispositions. The original Batch_02_MANIFEST.json was verified 13/13 for listed source paths and whitespace word counts. All 592 Batch 02 source blocks now have explicit dispositions (581 resolved; 11 owner-decision items remain under OD-031/OD-032). See BATCH_COMPLETION_REPORTS/BATCH_85_BATCH02_DOCUMENTATION_INDEX_AND_MANIFEST_RECONCILIATION.md. The current canonical index and OPENCODE_READ_ORDER.md supersede the historical navigation list for current work.
+
+
+## Historical Batch 03 source reconciliation closure
+
+Batch 03 introduced ten voice and human-experience specifications. All 298 non-empty source blocks have explicit canonical dispositions, and the original BATCH_03_MANIFEST.json was verified 10/10 for paths, bytes, word counts and SHA-256. See BATCH_COMPLETION_REPORTS/BATCH_86_BATCH03_VOICE_AND_HUMAN_EXPERIENCE_RECONCILIATION.md. STT/TTS selection remains benchmark-gated; the canonical specifications and OpenCode Read Order govern current navigation.
