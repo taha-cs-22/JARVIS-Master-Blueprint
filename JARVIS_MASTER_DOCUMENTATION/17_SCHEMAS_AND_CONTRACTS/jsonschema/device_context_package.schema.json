@@ -1,0 +1,25 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/device_context_package.schema.json",
+ "title":"JARVIS Device Context Package",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["context_id","source_device_id","destination_device_id","scope_id","sensitivity","created_at","expires_at","integrity_hash"],
+ "properties":{
+  "context_id":{"type":"string"},
+  "session_id":{"type":["string","null"]},
+  "mission_id":{"type":["string","null"]},
+  "summary":{"type":"string"},
+  "state_ref":{"type":"string"},
+  "artifact_refs":{"type":"array","items":{"type":"string"}},
+  "scope_id":{"type":"string"},
+  "sensitivity":{"enum":["public","internal","personal","sensitive","restricted"]},
+  "source_device_id":{"type":"string"},
+  "destination_device_id":{"type":"string"},
+  "created_at":{"type":"string","format":"date-time"},
+  "expires_at":{"type":"string","format":"date-time"},
+  "user_confirmation_ref":{"type":"string"},
+  "provenance_refs":{"type":"array","items":{"type":"string"}},
+  "integrity_hash":{"type":"string"}
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/agent_descriptor.schema.json",
+ "title":"JARVIS Agent Descriptor",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["agent_id","version","role","tool_allowlist","permission_ceiling","memory_scope","resource_budget","lifecycle_state"],
+ "properties":{
+  "agent_id":{"type":"string","minLength":1},
+  "version":{"type":"string"},
+  "role":{"type":"string","minLength":1},
+  "skills":{"type":"array","items":{"type":"object","required":["skill_id","evidence_status"],"properties":{"skill_id":{"type":"string"},"evidence_status":{"enum":["unverified","assessed","verified","expired"]},"evidence_refs":{"type":"array","items":{"type":"string"}}},"additionalProperties":false}},
+  "tool_allowlist":{"type":"array","items":{"type":"string"},"uniqueItems":true},
+  "permission_ceiling":{"type":"array","items":{"type":"string"},"uniqueItems":true},
+  "memory_scope":{"type":"array","items":{"type":"string"},"uniqueItems":true},
+  "model_profile":{"type":"string"},
+  "resource_budget":{"type":"object","properties":{"concurrency":{"type":"integer","minimum":1},"cpu_seconds":{"type":"number","minimum":0},"memory_mb":{"type":"integer","minimum":0},"token_limit":{"type":"integer","minimum":0}},"additionalProperties":false},
+  "output_schema_ref":{"type":"string"},
+  "audit_principal_id":{"type":"string"},
+  "lifecycle_state":{"enum":["proposed","reviewed","registered","available","assigned","running","paused","blocked","unavailable","retired"]},
+  "created_at":{"type":"string","format":"date-time"}
+ }
+}

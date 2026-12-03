@@ -1,0 +1,25 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/approval_record.schema.json",
+ "title":"JARVIS Human Approval Record",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["approval_id","approver_principal_id","requester_principal_id","action","target","allowed_actions","expires_at","status","policy_snapshot_ref"],
+ "properties":{
+  "approval_id":{"type":"string"},
+  "approver_principal_id":{"type":"string"},
+  "requester_principal_id":{"type":"string"},
+  "action":{"type":"string"},
+  "target":{"type":"string"},
+  "allowed_actions":{"type":"array","items":{"type":"string"},"minItems":1},
+  "data_sources":{"type":"array","items":{"type":"string"}},
+  "data_destinations":{"type":"array","items":{"type":"string"}},
+  "resource_ceiling":{"type":"object"},
+  "expires_at":{"type":"string","format":"date-time"},
+  "revoked_at":{"type":["string","null"],"format":"date-time"},
+  "status":{"enum":["pending","approved","denied","expired","revoked","consumed"]},
+  "policy_snapshot_ref":{"type":"string"},
+  "audit_ref":{"type":"string"},
+  "rationale":{"type":"string"}
+ }
+}

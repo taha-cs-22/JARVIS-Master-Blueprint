@@ -1,0 +1,25 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/event_envelope.schema.json",
+ "title":"JARVIS Event Envelope",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["event_id","event_type","schema_version","occurred_at","recorded_at","producer_id","aggregate_id","payload","sensitivity","correlation_id"],
+ "properties":{
+  "event_id":{"type":"string"},
+  "event_type":{"type":"string"},
+  "schema_version":{"type":"string"},
+  "occurred_at":{"type":"string","format":"date-time"},
+  "recorded_at":{"type":"string","format":"date-time"},
+  "producer_id":{"type":"string"},
+  "aggregate_id":{"type":"string"},
+  "aggregate_version":{"type":"integer","minimum":0},
+  "correlation_id":{"type":"string"},
+  "causation_id":{"type":["string","null"]},
+  "scope_id":{"type":"string"},
+  "sensitivity":{"enum":["public","internal","personal","sensitive","restricted"]},
+  "provenance_ref":{"type":["string","null"]},
+  "payload":{"type":"object"},
+  "integrity_hash":{"type":"string"}
+ }
+}

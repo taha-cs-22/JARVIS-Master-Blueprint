@@ -1,0 +1,26 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/mission.schema.json",
+ "title":"JARVIS Mission",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["mission_id","owner_principal_id","objective","scope","status","created_at","schema_version"],
+ "properties":{
+  "schema_version":{"type":"string","pattern":"^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+  "mission_id":{"type":"string","minLength":1},
+  "owner_principal_id":{"type":"string","minLength":1},
+  "objective":{"type":"string","minLength":1},
+  "context_ref":{"type":["string","null"]},
+  "scope":{"type":"object","required":["targets","allowed_actions","exclusions"],"properties":{"targets":{"type":"array","items":{"type":"string"}},"allowed_actions":{"type":"array","items":{"type":"string"}},"exclusions":{"type":"array","items":{"type":"string"}}},"additionalProperties":false},
+  "approval_ref":{"type":["string","null"]},
+  "work_package_ids":{"type":"array","items":{"type":"string"}},
+  "resource_budget_ref":{"type":["string","null"]},
+  "acceptance_criteria":{"type":"array","items":{"type":"object","required":["criterion_id","description"],"properties":{"criterion_id":{"type":"string"},"description":{"type":"string"},"verification_method":{"type":"string"}},"additionalProperties":false}},
+  "status":{"enum":["draft","ready_for_review","approved","queued","running","blocked","verifying","completed","partial","failed","cancelled","archived"]},
+  "created_at":{"type":"string","format":"date-time"},
+  "updated_at":{"type":"string","format":"date-time"},
+  "expires_at":{"type":["string","null"],"format":"date-time"},
+  "provenance_ref":{"type":["string","null"]},
+  "correlation_id":{"type":"string"}
+ }
+}

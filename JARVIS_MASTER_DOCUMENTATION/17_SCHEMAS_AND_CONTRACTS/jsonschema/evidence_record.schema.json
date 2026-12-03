@@ -1,0 +1,23 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/evidence_record.schema.json",
+ "title":"JARVIS Evidence Record",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["evidence_id","source_id","captured_at","content_hash","collection_method","scope_id","sensitivity","verification_status"],
+ "properties":{
+  "evidence_id":{"type":"string"},
+  "source_id":{"type":"string"},
+  "source_locator":{"type":"string"},
+  "captured_at":{"type":"string","format":"date-time"},
+  "content_hash":{"type":"string","pattern":"^[a-fA-F0-9]{64}$"},
+  "collection_method":{"type":"string"},
+  "parser_version":{"type":"string"},
+  "scope_id":{"type":"string"},
+  "redaction_status":{"enum":["none","redacted","metadata_only","quarantined"]},
+  "sensitivity":{"enum":["public","internal","personal","sensitive","restricted"]},
+  "verification_status":{"enum":["unverified","corroborated","contradicted","verified","stale","out_of_scope"]},
+  "retention_policy_ref":{"type":"string"},
+  "supersedes_id":{"type":["string","null"]}
+ }
+}

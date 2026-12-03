@@ -1,0 +1,30 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/work_package.schema.json",
+ "title":"JARVIS Work Package",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["work_package_id","mission_id","objective","scope","tool_allowlist","permission_ceiling","budget","acceptance","status"],
+ "properties":{
+  "work_package_id":{"type":"string","minLength":1},
+  "mission_id":{"type":"string","minLength":1},
+  "parent_work_package_id":{"type":["string","null"]},
+  "objective":{"type":"string","minLength":1},
+  "scope":{"type":"object","required":["targets","allowed_actions","exclusions"],"properties":{"targets":{"type":"array","items":{"type":"string"}},"allowed_actions":{"type":"array","items":{"type":"string"}},"exclusions":{"type":"array","items":{"type":"string"}}},"additionalProperties":false},
+  "inputs":{"type":"array","items":{"type":"string"}},
+  "expected_outputs":{"type":"array","items":{"type":"string"}},
+  "tool_allowlist":{"type":"array","items":{"type":"string"},"uniqueItems":true},
+  "memory_scope":{"type":"array","items":{"type":"string"}},
+  "permission_ceiling":{"type":"array","items":{"type":"string"},"uniqueItems":true},
+  "agent_role":{"type":"string"},
+  "model_profile":{"type":"string"},
+  "budget":{"type":"object","properties":{"cpu_seconds":{"type":"number","minimum":0},"memory_mb":{"type":"integer","minimum":0},"disk_mb":{"type":"integer","minimum":0},"network_bytes":{"type":"integer","minimum":0},"token_limit":{"type":"integer","minimum":0},"cost_limit":{"type":"number","minimum":0},"currency":{"type":"string"}},"additionalProperties":false},
+  "timeout_seconds":{"type":"integer","minimum":1},
+  "acceptance":{"type":"array","items":{"type":"string"},"minItems":1},
+  "evidence_required":{"type":"boolean"},
+  "approval_id":{"type":["string","null"]},
+  "expires_at":{"type":["string","null"],"format":"date-time"},
+  "status":{"enum":["draft","ready_for_review","approved","queued","running","blocked","awaiting_approval","verifying","completed","partial","failed","cancelled","archived"]},
+  "correlation_id":{"type":"string"}
+ }
+}
