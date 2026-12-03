@@ -216,3 +216,10 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - Restored the omitted later-addition statement FR-A11Y-001; current detailed FR inventory is 77 (67 historical + ten later additions).
 - Corrected the preliminary Batch 58 count interpretation, updated the Batch 01 crosswalk and Master Status, and recorded the evidence in Batch 59.
 - Paragraph-level semantic reconciliation remains open; this batch is identifier-level only.
+
+
+## 2026-12-03 — Batch 60: Batch 01 product requirements crosswalk
+- Mapped all 17 historical Batch 01 PRD capability sections to current canonical requirement and domain specifications.
+- Recorded cross-cutting source sections (purpose, requirement language, constraints, release strategy and acceptance) with their canonical destinations and remaining review status.
+- Added a dedicated Batch 60 report and linked it from the source-to-canonical crosswalk.
+- This is section-level navigation and disposition planning; paragraph-level semantic reconciliation remains open.
