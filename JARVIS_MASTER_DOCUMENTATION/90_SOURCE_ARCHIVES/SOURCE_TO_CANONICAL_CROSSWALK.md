@@ -28,6 +28,8 @@
 
 **Batch 64 Non-Functional Requirements paragraph reconciliation:** All 63 non-empty blocks in the original 04_NON_FUNCTIONAL_REQUIREMENTS.md member have explicit dispositions in BATCH_COMPLETION_REPORTS/BATCH_64_BATCH01_NON_FUNCTIONAL_REQUIREMENTS_PARAGRAPH_RECONCILIATION.md. The canonical NFR specification now expresses all 46 historical NFR identifiers as quality contracts and preserves benchmark-dependent targets without inventing measurements. Batch 01 progress is now 296/598 blocks; 302 remain.
 
+**Batch 65 System Context paragraph reconciliation:** All 35 non-empty blocks in the original 02_MASTER_ARCHITECTURE/01_SYSTEM_CONTEXT.md member have explicit dispositions in BATCH_COMPLETION_REPORTS/BATCH_65_BATCH01_SYSTEM_CONTEXT_PARAGRAPH_RECONCILIATION.md. The canonical context was expanded with actor responsibilities, domain ownership, external trust postures, data flow, trust rules, deployment boundaries, failure scenarios and technology non-selection. Batch 01 progress is now 331/598 blocks; 267 remain.
+
 ## Batch 02 — Civilization City foundation
 **Historical source:** `JARVIS_Documentation_Batch_02.zip` (15 entries).  
 **Canonical destinations:**
