@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 412 tracked files (Batch 80; integrity inventory contains 411 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 414 tracked files (Batch 81; integrity inventory contains 413 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -165,3 +165,8 @@ All 75 source blocks have explicit dispositions and are resolved. Canonical JVC-
 ## Batch 80 — Digital Population and Agent Society
 
 All 37 non-empty blocks in the original Batch 02 Digital Population and Agent Society source member have explicit dispositions in the Batch 80 report. The canonical spatial/social projection contract is linked from JVC-04, City Projection, Documentation Index and OpenCode Read Order. Batch 02 progress is 440/592 blocks reviewed; 429 resolved; 11 owner-decision items remain under OD-031/OD-032. This is a source-reconciliation milestone, not final release approval or implementation authorization.
+
+
+## Batch 81 — City Economy and Resource Exchange
+
+All 38 non-empty blocks in the original Batch 02 City Economy and Resource Exchange source member have explicit dispositions in the Batch 81 report. The canonical City-facing accounting/exchange contract is linked from JVC-04, Civilization OS, Resource Budget, Compute Scheduling, Documentation Index and OpenCode Read Order. Batch 02 progress is 478/592 blocks reviewed; 467 resolved; 11 owner-decision items remain under OD-031/OD-032. This is a source-reconciliation milestone, not final release approval or implementation authorization.
