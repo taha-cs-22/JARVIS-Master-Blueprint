@@ -1,13 +1,13 @@
 # Documentation Completeness Report
 
 **As of:** 2026-12-03  
-**Verified inventory:** 223 tracked files at last tree check.  
+**Verified inventory:** 229 tracked files; 14 detailed building blueprint documents; 12 JSON Schema files.  
 **Status:** Broad design baseline published; final semantic validation remains pending.
 
 ## Coverage
 - Product vision, product/functional/non-functional requirements.
 - System context, master architecture, principles, service ownership, integration matrix, ADRs.
-- Civilization City master blueprint, all 12 districts plus Expansion Frontier, neighborhood/district directory, building catalog and detailed building blueprints, layers, events, ambience, transit, dashboards, directors/workforce, Nexus, Unknown Vault, Possibility Observatory, Regeneration Complex, Product Factory.
+- Civilization City master blueprint, all 12 districts plus Expansion Frontier, neighborhood/district directory, building catalog and 14 detailed building blueprints, layers, events, ambience, transit, dashboards, directors/workforce, Nexus, Unknown Vault, Possibility Observatory, Regeneration Complex, Product Factory.
 - Voice-first experience, Egyptian Arabic, wake/audio privacy, dialogue state machine, identity/persona, STT/TTS evaluation, Energy Core, locked visibility modes, adaptive presentation, Idea Workspace, desktop navigation, device ecosystem, accessibility and notifications.
 - Runtime, model gateway, agent workforce/team topology, missions, work packages, tool registry, API/IPC/error, events, observability, resource budgets.
 - Memory, sovereignty, knowledge graph, evidence provenance, temporal intelligence, context continuity, reality versioning, digital legacy.
@@ -16,8 +16,8 @@
 - Digital twin/simulation/evolution; infrastructure; roadmap; acceptance tests; recovery; diagrams; conceptual contracts; 12 machine-readable JSON schemas; traceability; OpenCode guidance.
 
 ## Verified checks
-- GitHub tree inventory and manifest synchronization is being maintained.
-- All 12 JSON schema files were fetched from GitHub and parsed as valid JSON text.
+- GitHub tree inventory and manifest synchronization are maintained.
+- All 12 JSON Schema files were fetched from GitHub and parsed as valid JSON text.
 - Major product/governance invariants were reviewed across ADRs and OpenCode instructions.
 
 ## Outstanding
