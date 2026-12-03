@@ -191,3 +191,5 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - Deduplicated cumulative ZIP members by exact content SHA-256 and inventoried 78 unique Markdown files, six unique JSON manifests, 2,407 raw paragraph blocks and 63,661 whitespace-delimited words.
 - Added `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTORY_BASELINE.md` and updated the archive-to-blueprint reconciliation and Master Status.
 - Paragraph-level semantic reconciliation remains open; inventory metrics are not evidence of content coverage or final release.
+
+- Batch 57 follow-up: checked Batch 01 identifier families — 43 historical JARVIS-REQ IDs, 67 FR IDs, 46 NFR IDs and 21 historical ADR decisions have corresponding canonical identifiers/crosswalks; paragraph-level semantic reconciliation remains open.
