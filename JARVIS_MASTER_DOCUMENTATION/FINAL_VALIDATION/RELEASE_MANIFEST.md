@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 428 tracked files (Batch 90; integrity inventory contains 427 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 429 tracked files (Batch 90; integrity inventory contains 428 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
