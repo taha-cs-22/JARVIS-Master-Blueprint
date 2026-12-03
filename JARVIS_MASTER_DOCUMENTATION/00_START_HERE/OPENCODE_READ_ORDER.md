@@ -29,6 +29,9 @@ Read all documents under `03_TECHNICAL_DATA_ARCHITECTURE/`, `04_SECURITY_GOVERNA
 ## 8 — Contracts, diagrams, schemas and validation
 Logical API Operation/Event Catalog; API/IPC/Error Contracts; Tool Registry; Event Envelope/Catalog; Policy/Approval/Action Gate; Agent/Mission/Work Package; Memory/Knowledge/Evidence; Device Context/Handoff; Resource Budget/Cost; Capability Version/Compatibility. Read all diagrams and all 47 JSON Schemas plus schema catalog. Read requirement traceability, acceptance catalog, quality gates, cross-document validation checklist, completeness/consistency reports, open decisions and release manifest.
 
+## 8.5 — Historical source provenance
+Read `90_SOURCE_ARCHIVES/SOURCE_ARCHIVE_REGISTER.md` and `SOURCE_TO_CANONICAL_CROSSWALK.md` to understand which documents are historical, reconstructed, expanded or superseded.
+
 ## 9 — Implementation planning and OpenCode gates
 Phase 07 repository reuse and candidate assessments; Implementation Blueprint; component adoption strategy; Work Package and Approval Standard; Quality Gates and Runtime Acceptance; Runtime Architecture; Intelligence/Model Gateway; Agent Workforce/Orchestration; Memory/Knowledge Architecture; Master Dependency Sequence; Roadmap; OpenCode Phased Handoff; OpenCode Work Package Execution Protocol; first-run checklist.
 

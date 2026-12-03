@@ -105,3 +105,8 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - Added a source archive register. Original ZIP bytes remain in the user's Library; the repository contains the provenance register and canonical integrations, not the ZIP binaries.
 - Added a crosswalk for all 43 historical Batch 01 `JARVIS-REQ-*` IDs to current canonical specifications and verification groups.
 - Confirmed historical `FR-*` and `NFR-*` identifier families are retained in the detailed functional and non-functional requirements specifications.
+
+
+## 2026-12-03 — Batch 01–08 source crosswalk
+- Added a source-to-canonical crosswalk for Batches 01–08, including cumulative archive variants, canonical destinations, reconstructed/expanded status and outstanding paragraph-level reconciliation.
+- Linked the source crosswalk into OpenCode Read Order. The register explicitly distinguishes Library-held ZIP originals from canonical GitHub documents.

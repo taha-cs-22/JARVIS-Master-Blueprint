@@ -1,0 +1,90 @@
+# Historical Source-to-Canonical Documentation Crosswalk
+
+**Status:** Structural crosswalk completed; paragraph-level reconciliation remains in progress.  
+**Purpose:** Show where each historical Batch 01–08 source group is represented in the current canonical repository.  
+**Rule:** Current canonical documents are authoritative for new implementation planning. Historical source archives are provenance inputs; conflicts must be recorded, not silently resolved.
+
+## Batch 01 — Product, requirements and master architecture
+**Historical source:** `JARVIS_Documentation_Batch_01.zip` (12 entries).  
+**Canonical destinations:**
+- `01_PRODUCT_FOUNDATION/PRODUCT_VISION_AND_NON_NEGOTIABLES.md`
+- `01_PRODUCT_FOUNDATION/PRODUCT_REQUIREMENTS_DETAILED.md`
+- `01_PRODUCT_FOUNDATION/FUNCTIONAL_REQUIREMENTS_DETAILED.md`
+- `01_PRODUCT_FOUNDATION/NON_FUNCTIONAL_REQUIREMENTS_DETAILED.md`
+- `02_MASTER_ARCHITECTURE/SYSTEM_CONTEXT_AND_EXTERNAL_ACTORS.md`
+- `02_MASTER_ARCHITECTURE/MASTER_ARCHITECTURE_DETAILED.md`
+- `02_MASTER_ARCHITECTURE/ARCHITECTURE_PRINCIPLES_AND_INVARIANTS.md`
+- `15_ARCHITECTURE_DECISIONS/ADR-0001..ADR-0009`
+- `18_REQUIREMENT_TRACEABILITY/HISTORICAL_BATCH_01_REQUIREMENT_ID_CROSSWALK.md`
+**Status:** Reconstructed and expanded from historical source and approved follow-up decisions. All 43 historical `JARVIS-REQ-*` IDs have a design crosswalk. Original FR/NFR ID families are retained in detailed requirement specifications. Code/test evidence remains pending.
+
+## Batch 02 — Civilization City foundation
+**Historical source:** `JARVIS_Documentation_Batch_02.zip` (15 entries).  
+**Canonical destinations:**
+- `03_CIVILIZATION_BLUEPRINT/CIVILIZATION_CITY_MASTER_BLUEPRINT.md`
+- `03_CIVILIZATION_BLUEPRINT/CITY_LAYERS_AND_SPATIAL_COORDINATES.md`
+- `03_CIVILIZATION_BLUEPRINT/DISTRICT_AND_NEIGHBORHOOD_DIRECTORY.md`
+- `03_CIVILIZATION_BLUEPRINT/BUILDING_BLUEPRINT_AND_LIFECYCLE_STANDARD.md`
+- `03_CIVILIZATION_BLUEPRINT/BUILDING_BLUEPRINTS/`
+- `03_CIVILIZATION_BLUEPRINT/DISTRICTS/`
+- `03_CIVILIZATION_BLUEPRINT/CIVILIZATION_OS_ECONOMY_TRANSIT_AND_HISTORY.md`
+- `03_CIVILIZATION_BLUEPRINT/CITY_TRANSIT_AND_EXPLORATION_EXPERIENCE.md`
+- `03_CIVILIZATION_BLUEPRINT/CITY_ACTIVITY_WEATHER_AND_EVENT_MODEL.md`
+- `03_CIVILIZATION_BLUEPRINT/SPECIAL_CITY_SYSTEMS_NEXUS_UNKNOWN_VAULT_AND_REGENERATION.md`
+**Status:** Reconstructed and expanded. All 12 principal districts and Expansion Frontier have detailed blueprints; 14 building blueprint files and 87 building registry entries are present. The JVC-04/JVC-11 neighborhood directory mismatch was reconciled with detailed district/building specifications. Paragraph-level source reconciliation remains open.
+
+## Batch 03 — Voice and human experience
+**Historical source:** `JARVIS_Documentation_Batch_03_Cumulative.zip` (37 entries, cumulative Batches 01–03).  
+**Historical voice group:** 10 documents under `04_VOICE_AND_HUMAN_EXPERIENCE/`.  
+**Canonical destinations:**
+- `04_VOICE_AND_EXPERIENCE/VOICE_FIRST_CONVERSATIONAL_EXPERIENCE.md`
+- `04_VOICE_AND_EXPERIENCE/EGYPTIAN_ARABIC_CONVERSATIONAL_SPECIFICATION.md`
+- `04_VOICE_AND_EXPERIENCE/WAKE_WORD_AUDIO_AND_PRIVACY_PIPELINE.md`
+- `04_VOICE_AND_EXPERIENCE/EGYPTIAN_ARABIC_STT_TTS_EVALUATION.md`
+- `04_VOICE_AND_EXPERIENCE/VOICE_RUNTIME_AND_DIALOGUE_STATE_MACHINE.md`
+- `04_VOICE_AND_EXPERIENCE/ENERGY_CORE_AND_VISUAL_INTERACTION_SPEC.md`
+- `04_VOICE_AND_EXPERIENCE/DESKTOP_WORKSPACES_AND_NAVIGATION.md`
+- `04_VOICE_AND_EXPERIENCE/VISUAL_PRESENCE_AND_IDEA_WORKSPACE.md`
+- `04_VOICE_AND_EXPERIENCE/ACCESSIBILITY_NOTIFICATIONS_AND_PRESENCE.md`
+- `04_VOICE_AND_EXPERIENCE/OPTIONAL_VOICE_IDENTITY_AND_SPEAKER_RECOGNITION.md`
+**Status:** Source-derived and expanded. Locked visibility modes, Egyptian Arabic, local wake, STT/TTS benchmark gates, dialogue context, workspaces, visual presence and accessibility are represented. Optional speaker recognition remains pending user decision and disabled by default.
+
+## Batch 04 — Technical/data architecture
+**Historical source:** `JARVIS_Documentation_Batch_04_Cumulative.zip` (15 entries).  
+**Canonical source folder:** `03_TECHNICAL_DATA_ARCHITECTURE/`.  
+**Status:** Original technical/data architecture folder retained. Current master architecture, contracts and capability dossiers provide cross-links and integration. Verify any future changes against the original source archive before superseding a source file.
+
+## Batch 05 — Security, governance and reliability
+**Historical source:** `JARVIS_Documentation_Batch_05_Cumulative.zip` (28 entries; cumulative technical/data + security).  
+**Canonical source folder:** `04_SECURITY_GOVERNANCE_RELIABILITY/`.  
+**Status:** Security/governance source folder retained and expanded. Security testing/release gates and decision/traceability files were updated; original source wording remains available in the Library archive. The canonical folder is not a byte-for-byte mirror of the archive.
+
+## Batch 06 — Infrastructure, deployment and resources
+**Historical source:** `JARVIS_Documentation_Batch_06_Cumulative.zip` (45 entries; cumulative Batches 04–06).  
+**Canonical source folder:** `05_INFRASTRUCTURE_DEPLOYMENT_RESOURCE_ARCHITECTURE/`.  
+**Status:** Infrastructure specifications 00–14 were expanded in place; original archive text remains in the Library ZIP. The current folder is a detailed superseding integration, not a verbatim copy. Infrastructure decision/traceability file remains part of the canonical source folder.
+
+## Batch 07 — Implementation blueprint and adoption
+**Historical source:** `JARVIS_Documentation_Batch_07_Cumulative(2).zip` (7 entries; 13,766 bytes).  
+**Canonical destinations:**
+- `07_IMPLEMENTATION_BLUEPRINT_AND_DEPENDENCY_SEQUENCING/`
+- `PHASE_07/`
+- `12_IMPLEMENTATION_ROADMAP/`
+**Status:** Original implementation/work-package/quality documents are retained in their legacy folder. Phase 07 candidate/reuse documents are retained and supplemented by `PHASE_07/12_REPOSITORY_REUSE_AND_ADOPTION_GOVERNANCE.md`.
+
+## Batch 07 cumulative archive variant
+**Historical source:** `JARVIS_Documentation_Batch_07_Cumulative.zip` and `(1).zip` (58 entries, 135,856 bytes, identical SHA-256).  
+**Contents:** The 45 Batch 06 entries plus 13 Phase 07 entries.  
+**Status:** Duplicate cumulative archive variant; no separate canonical content is implied.
+
+## Batch 08 — Runtime intelligence and agent workforce
+**Historical source:** `JARVIS_Documentation_Batch_08_Cumulative.zip` (13 entries).  
+**Canonical destination:** `08_RUNTIME_INTELLIGENCE_AND_AGENT_WORKFORCE/`.  
+**Status:** Runtime Architecture, Intelligence/Model Gateway, Agent Workforce/Orchestration and Memory/Knowledge Architecture source documents are retained. The OpenCode master handoff and master architecture add further cross-system integration.
+
+## Provenance and reconciliation status
+- Original archive SHA-256 values and inventory are in `SOURCE_ARCHIVE_REGISTER.md`.
+- Historical source archives remain in the user's Library; ZIP binaries are not embedded in GitHub.
+- Batch 01–03 content is represented through reconstructed/expanded canonical documents; do not label those files as verbatim originals.
+- Batch 04–08 current canonical folders may contain expanded/superseding files; where modified in place, original wording remains available in the Library archive.
+- Paragraph-level mapping, contradiction resolution, and supersession evidence are still pending. Do not claim full source reconciliation until the final validation report contains a completed mapping.
