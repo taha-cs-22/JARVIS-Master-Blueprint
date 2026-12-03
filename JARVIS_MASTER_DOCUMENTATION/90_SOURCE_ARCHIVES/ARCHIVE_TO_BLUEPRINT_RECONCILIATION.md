@@ -31,7 +31,7 @@ Original source groups: technical overview; runtime/process model; service bound
 
 Current target documents: 03_TECHNICAL_DATA_ARCHITECTURE/00–17; 08_RUNTIME_INTELLIGENCE_AND_AGENT_WORKFORCE/*; 17_SCHEMAS_AND_CONTRACTS/*.
 
-Reconciliation note: Batch 04 archive/manifest verified and all 14/14 source files mapped to same-path canonical technical/data documents; 9,354 manifest-compatible word tokens and 405 non-empty source blocks inventoried. Section outlines align, but paragraph-level semantic dispositions remain pending. See Batch 87 report; do not claim semantic closure.
+Reconciliation note: Batch 04 source accounting is CLOSED. All 405 non-empty blocks across 14 source members have explicit canonical dispositions; all 14 manifest paths verified. The 9,354 regex-style manifest word count and 10,466 whitespace-token inventory count are reproducible under their respective methods. Canonical files are expanded integrations; byte identity is not claimed. See Batch 87 reconciliation report.
 
 ## Batch 05 — Security, governance, reliability
 Original source groups: security master architecture; threat model; identity/access; policy/approval; zero-trust tools/agents; secrets/supply chain; privacy/retention; audit; backup/recovery; incident response; security tests; decisions/traceability.
