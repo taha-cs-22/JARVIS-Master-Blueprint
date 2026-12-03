@@ -119,3 +119,6 @@ A Git-blob comparison of the five Batch 07 implementation/quality/work-package M
 
 
 **Batch 72 Master Map reconciliation:** All 58 non-empty blocks in the original Batch 02 Civilization Master Map source member have explicit dispositions. Fifty-six are resolved; blocks 28–29 are explicitly unresolved pending OD-031 because the source text says 12 principal districts plus Frontier but enumerates JVC-00..JVC-12 plus Frontier. No ID is deleted, renumbered or reclassified. Batch 02 progress: 58/592 blocks reviewed; 56 resolved, two unresolved.
+
+
+**Batch 73 Spatial Hierarchy and Registry reconciliation:** All 34 non-empty blocks in the original Batch 02 Spatial Hierarchy and Registry source member have explicit dispositions. Thirty-two are resolved; two identifier-pattern blocks remain open under OD-032 because the historical nested building ID format differs from the current canonical district-scoped building ID format. The registry contract was expanded without renaming existing IDs. Batch 02 progress: 92/592 blocks reviewed; 88 resolved, four unresolved under OD-031/OD-032.
