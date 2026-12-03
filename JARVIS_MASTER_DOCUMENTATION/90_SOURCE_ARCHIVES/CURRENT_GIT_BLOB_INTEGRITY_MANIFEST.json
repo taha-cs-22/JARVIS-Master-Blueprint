@@ -24,8 +24,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/MASTER_STATUS.md",
-      "git_blob_sha": "e6c3f8957b6a5fa98ee0fc584d8bdc1a4385043f",
-      "size_bytes": 4941
+      "git_blob_sha": "4d2be1243216f23bb44dc8d49ddcde66674f0515",
+      "size_bytes": 5675
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_FIRST_RUN_CHECKLIST.md",
@@ -39,8 +39,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_MASTER_HANDOFF.md",
-      "git_blob_sha": "453a3dbebe602a48d326a6c9ff509aa25275358c",
-      "size_bytes": 11594
+      "git_blob_sha": "77290fc59775321c371d67a9a9e20b04f69ab957",
+      "size_bytes": 14528
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_READ_ORDER.md",
@@ -1902,7 +1902,7 @@
   "current_entry_count": 377,
   "snapshot_note": "Entry hashes are refreshed for the Batch 55 working-branch snapshot. baseline_tree_sha and baseline_tracked_files retain the original 374-file baseline as historical lineage; they are not the current branch tree identity.",
   "last_refreshed_branch": "docs/adr-expansion-2026-12-03",
-  "last_verified_commit_before_integrity_refresh": "a197389d3daedfa40516c69be7bc26672d07eea0",
+  "last_verified_commit_before_integrity_refresh": "54484288b3cabdb9ff7f493a51cf56600ecc7acb",
   "last_refreshed_on": "2026-12-03",
-  "refresh_note": "Batch 56 integrity inventory refreshed for all changed ADR, report, provenance, changelog, manifest and validation documents. The ten Batch 07–08 source blob mismatches are explicitly recorded; untouched entries carried forward from the previously verified inventory. This file excludes only itself."
+  "refresh_note": "Batch 56 refreshed all changed ADR, provenance, validation, release, changelog, manifest, status and OpenCode handoff entries. Ten Batch 07–08 source blob mismatches are recorded. Untouched entries carried forward from the previously verified inventory. This file excludes only itself."
 }
