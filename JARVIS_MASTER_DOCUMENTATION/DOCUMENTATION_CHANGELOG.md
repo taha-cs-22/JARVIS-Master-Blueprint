@@ -1,3 +1,10 @@
+## 2026-12-03 — Batch 81: Batch 02 City Economy and Resource Exchange reconciliation
+- Reconciled all 38 non-empty source blocks in the original Batch 02 City Economy and Resource Exchange member.
+- Added the City-facing resource accounting/exchange contract covering resource classes, authority ownership, measurement semantics, hierarchical mission budgets, reservation lifecycle, model/provider routing, scheduler priority alignment, cross-district transfer provenance, cost visibility, local storage/cleanup safety, failure and acceptance.
+- Linked the specification from JVC-04, Civilization OS, Resource Budget, Compute Scheduling, Documentation Index, OpenCode Read Order and source crosswalk.
+- Updated Batch 02 progress to 478/592 blocks reviewed, 467 resolved and 11 owner-decision items remaining under OD-031/OD-032.
+- Documentation-only; no resource allocation, provider/model change, purchase, external spend, cloud deployment, data movement, cleanup or permission change. PR #1 remains Draft and unmerged.
+
 ## 2026-12-03 — Batch 80: Batch 02 Digital Population and Agent Society reconciliation
 - Reconciled all 37 non-empty source blocks in the original Batch 02 Digital Population and Agent Society member.
 - Added the canonical Digital Population and Agent Society specification, separating identity, role, execution, runtime health and visual representation; defining evidence-based presence, demand-driven scheduling, handoff lineage, disagreement handling, resource accounting, privacy, failure/recovery and acceptance contracts.
