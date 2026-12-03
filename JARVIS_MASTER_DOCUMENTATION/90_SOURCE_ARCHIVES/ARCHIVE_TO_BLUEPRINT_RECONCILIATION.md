@@ -1,0 +1,68 @@
+# Batch 01–08 Archive-to-Blueprint Reconciliation
+
+**Status:** Preliminary mapping. Full source-to-decision content reconciliation is still pending.  
+**Source archives:** Eight ZIP archives inventoried and SHA-256 recorded in SOURCE_ARCHIVE_REGISTER.md.  
+**Archive shape:** 223 ZIP entries across cumulative archives; 110 unique content hashes after deduplication.  
+**Raw ZIP import to GitHub:** Not performed.
+
+## Batch 01 — Product and master architecture
+Original source groups: product vision; product requirements; functional requirements; non-functional requirements; system context; master architecture; architecture principles; initial ADR register; requirements traceability; entry-point README/index/manifests.
+
+Current target documents: 01_PRODUCT_FOUNDATION/*; 02_MASTER_ARCHITECTURE/*; 15_ARCHITECTURE_DECISIONS/ADR-0001..0009; 18_REQUIREMENT_TRACEABILITY/TRACEABILITY_BASELINE.md; Start Here/OpenCode documents.
+
+Reconciliation note: requirements were expanded and reorganized. The original detailed requirement IDs and every source paragraph still require line-by-line mapping.
+
+## Batch 02 — Civilization City
+Original source groups: Civilization Master Map; spatial hierarchy and registry; district and neighborhood directories; building blueprint standard; Central Citadel blueprint; Intelligence District blueprint; Civilization OS; digital population/agent society; city economy/resource exchange; transit/network systems; living-world events/history; expansion/world-gate governance.
+
+Current target documents: 03_CIVILIZATION_BLUEPRINT/*; DISTRICTS/*; BUILDING_BLUEPRINTS/*; building catalog; city layers/events/transit; special city systems; district-specific blueprints.
+
+Reconciliation note: Central Citadel and Intelligence District had detailed named facilities and neighborhood decompositions. Dedicated detailed blueprints are included; all remaining original source detail requires line-by-line reconciliation.
+
+## Batch 03 — Voice and human experience
+Original source groups: assistant identity/persona; Egyptian Arabic voice; wake/audio pipeline; STT/TTS evaluation; dialogue context/conversation runtime; Energy Core visual interaction; desktop workspaces/navigation; universal visual presentation; accessibility/notifications/presence; human-experience acceptance.
+
+Current target documents: 04_VOICE_AND_EXPERIENCE/*; 11_VISUAL_AND_SPATIAL_ENGINE/*; ADR-0003/0005/0006; product and acceptance requirements.
+
+Reconciliation note: voice and visual requirements have been expanded with locked modes, adaptive presentation separation, Idea Workspace, local wake privacy, and device continuity. Detailed acceptance cases still need source reconciliation.
+
+## Batch 04 — Technical and data architecture
+Original source groups: technical overview; runtime/process model; service boundaries; domain/data model; Hindsight/memory; knowledge graph/retrieval; events; model gateway; agent/mission/workflow contracts; API/IPC; storage/retention; observability; technology decisions; technical flows.
+
+Current target documents: 03_TECHNICAL_DATA_ARCHITECTURE/00–17; 08_RUNTIME_INTELLIGENCE_AND_AGENT_WORKFORCE/*; 17_SCHEMAS_AND_CONTRACTS/*.
+
+Reconciliation note: same subject areas and many canonical filenames are represented. Exact content equivalence is not claimed until source text is compared.
+
+## Batch 05 — Security, governance, reliability
+Original source groups: security master architecture; threat model; identity/access; policy/approval; zero-trust tools/agents; secrets/supply chain; privacy/retention; audit; backup/recovery; incident response; security tests; decisions/traceability.
+
+Current target documents: 04_SECURITY_GOVERNANCE_RELIABILITY/*; 08_SECURITY_AND_GOVERNANCE/*; ADR-0008; approval/action-gate contracts; threat protection.
+
+Reconciliation note: governance invariants and approval boundaries are retained in the current blueprint. Original control IDs and exact test cases require detailed reconciliation.
+
+## Batch 06 — Infrastructure and resources
+Original source groups: infrastructure master; local and hybrid architecture; compute scheduling; model hosting; Windows runtime; worker infrastructure; storage/database; networking; 3D rendering; device/OS integration; installation/update; scaling; resource/cost; deployment/recovery; infrastructure decisions.
+
+Current target documents: 05_INFRASTRUCTURE_DEPLOYMENT_RESOURCE_ARCHITECTURE/*; 09_INFRASTRUCTURE_AND_RESOURCES/*; device/visual/resource specs; ADR-0002.
+
+Reconciliation note: hardware and Windows startup decisions are represented. Candidate technology and numeric performance assumptions must be revalidated against current measured environment.
+
+## Batch 07 — Repository reuse and adapters
+Original source groups: Phase 07 index; reuse strategy; OpenJarvis assessment; external repository register; target architecture/adapters; work packages/dependency graph; incremental roadmap; verification matrix; governance; risks/ADRs; sources/provenance; adaptive visual addendum.
+
+Current target documents: PHASE_07/*; 07_IMPLEMENTATION_BLUEPRINT_AND_DEPENDENCY_SEQUENCING/*; 03_TECHNICAL_DATA_ARCHITECTURE/17_TECHNOLOGY_SELECTION_AND_TOOL_CATALOG.md; ADR-0005/0007/0009.
+
+Reconciliation note: candidate dispositions remain conditional. No technology selection or installation is authorized by this mapping.
+
+## Batch 08 — Implementation and runtime intelligence
+Original source groups: implementation blueprint; component adoption; work-package approval standard; quality/runtime acceptance; agent workforce/orchestration; intelligence/model gateway; memory/knowledge; runtime architecture; batch change logs/manifests.
+
+Current target documents: 07_IMPLEMENTATION_BLUEPRINT_AND_DEPENDENCY_SEQUENCING/*; 08_RUNTIME_INTELLIGENCE_AND_AGENT_WORKFORCE/*; 17_SCHEMAS_AND_CONTRACTS/*; OpenCode implementation contract.
+
+Reconciliation note: these documents have been integrated into a broader cumulative blueprint. Full source comparison and original per-file hashes remain a pending task.
+
+## Provenance rules
+- Newly authored specifications are not byte-for-byte copies of source files.
+- No original source file is described as imported unless its exact bytes/content are present and hash-verified in GitHub.
+- Superseded historical assumptions remain visible until a human-approved decision resolves them.
+- OpenCode must consult this matrix before claiming that a historical batch has been fully reconciled.
