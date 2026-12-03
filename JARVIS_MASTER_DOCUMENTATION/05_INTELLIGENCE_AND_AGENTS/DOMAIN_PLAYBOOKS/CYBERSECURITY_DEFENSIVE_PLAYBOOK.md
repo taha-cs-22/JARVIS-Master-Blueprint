@@ -1,24 +1,51 @@
 # Cybersecurity and Defensive Security Playbook
 
-**Status:** APPROVED DESIGN SCOPE. **Implementation authorization:** None.
+**Status:** APPROVED DESIGN SCOPE. **Implementation authorization:** None.  
+**Purpose:** Build defensive security competence for user-owned devices, codebases, and explicitly authorized environments. This playbook is not a grant of authority to test external systems.
 
-## Mission and boundaries
-Build defensive security competence for owned devices, codebases, and explicitly authorized environments. No unauthorized intrusion, exploitation, persistence, credential theft, stealth, evasion, or third-party targeting.
+## Competency architecture
+1. **Foundations:** TCP/IP, DNS, HTTP, TLS, operating-system processes, filesystems, identity, permissions, cryptography fundamentals.
+2. **Secure configuration:** Windows/Linux baselines, patching, service exposure, firewall concepts, secrets handling, backup and recovery.
+3. **Application security:** threat modeling, secure coding, authentication/authorization, session management, input handling, API security, dependency/supply-chain risks.
+4. **Detection and response:** event logs, endpoint telemetry, network indicators, alert triage, incident timeline, evidence integrity, containment planning, recovery.
+5. **Cloud and identity:** IAM, workload identity, network segmentation, secrets, logging, shared-responsibility model.
+6. **Governance:** scope definition, rules of engagement, data classification, retention, legal/ethical boundaries, reporting.
 
-## Competency map
-Networking and DNS; Windows/Linux fundamentals; identity and access; secure configuration; web/API security; application security; cryptography fundamentals; threat modeling; vulnerability management; endpoint telemetry; incident response; backup/recovery; cloud security; secure software supply chain.
+## Progressive learning levels
+- **L0 Orientation:** explain core concepts and safe lab boundaries.
+- **L1 Foundation:** interpret local system/network state and recognize common misconfigurations.
+- **L2 Analyst:** triage synthetic logs, map assets, build threat models, assess source evidence.
+- **L3 Practitioner:** harden a local lab, review seeded vulnerable code, reproduce and remediate issues.
+- **L4 Architect:** design layered controls, incident workflows, recovery, and supply-chain defenses.
+- **L5 Reviewer:** independently validate evidence, challenge false positives, assess residual risk, and produce defensible reports.
 
-## Learning sequence
-Foundations → asset inventory → threat modeling → secure configuration → local seeded vulnerability labs → defensive monitoring → incident tabletop → recovery drill → architecture review capstone.
+Advancement requires evidence from multiple tasks, not one model-generated answer. Competency confidence decays when tools or standards change.
 
-## Labs
-Use disposable VMs/containers and synthetic fixtures. Include intentionally vulnerable local applications, seeded logs, benign persistence simulations, mock network captures, and recovery snapshots. No live target without a separate written scope and approval.
+## Safe lab curriculum
+1. Local network and DNS observation using synthetic captures.
+2. Windows event-log timeline from seeded fixtures.
+3. Secure configuration review of a disposable VM.
+4. Threat model for a local desktop application.
+5. Static review of intentionally vulnerable source code.
+6. Local web application testing with an explicit localhost allowlist.
+7. Dependency/SBOM review against a fixture.
+8. Incident tabletop with benign simulated indicators.
+9. Backup restore and integrity verification.
+10. Final defensive architecture review with residual-risk register.
 
-## Tools and evidence
-Tool catalog records exact version, license, permissions, network behavior, data handling, and resource use. Findings require reproducible evidence, affected asset/version, scope reference, confidence, false-positive analysis, and remediation.
+No live third-party target, exploit chain, persistence, stealth, credential theft, destructive action, or external scanning is part of the default curriculum.
 
-## Projects
-Home-lab hardening plan; secure Windows baseline; local web-app threat model; log triage report; backup restore rehearsal; secure CI/CD review; incident response tabletop.
+## Standard project deliverables
+Asset inventory; scope statement; threat model; attack-surface map; control mapping; evidence ledger; findings with confidence; remediation plan; test/retest evidence; residual risks; incident or recovery timeline; final report.
 
-## Evaluation
-Correct asset/scope identification; safe handling; detection precision; evidence quality; reproducibility; remediation correctness; recovery verification; uncertainty calibration. Passing a lab does not authorize real-world testing.
+## Evidence requirements
+Every finding identifies affected asset/version, scope reference, source/tool version, exact observation, reproduction conditions, timestamp, hash where applicable, confidence basis, alternative explanations, false-positive analysis, impact, and remediation. Unverified hypotheses remain candidates, not findings.
+
+## Tool governance
+Tool catalogs are candidate inventories only. Before adoption, verify license, maintainer health, version, dependencies, advisories, privileges, network behavior, telemetry, output handling, Windows support, resource use, and uninstall/rollback. No tool discovery auto-enables execution.
+
+## Evaluation rubric
+Scope correctness 20%; evidence/reproducibility 20%; technical correctness 20%; defensive safety 15%; remediation quality 10%; uncertainty/false-positive handling 10%; clarity 5%. Weights are proposed rubric defaults and must be tuned per task before scoring.
+
+## Acceptance
+Use held-out synthetic fixtures and negative controls. Passing a lab demonstrates only the measured skill in that environment. It does not authorize real-world testing or certify professional status.
