@@ -1,6 +1,6 @@
 # Historical Source-to-Canonical Documentation Crosswalk
 
-**Status:** Batch 01 paragraph-level reconciliation completed (598/598 blocks); Batch 02 source accounting closed (592/592 blocks dispositioned; 581 resolved; 11 owner decisions remain); Batch 03–06 and other historical source reconciliation remain in progress.  
+**Status:** Batch 01 paragraph-level reconciliation completed (598/598 blocks); Batch 02 source accounting closed (592/592 blocks dispositioned; 581 resolved; 11 owner decisions remain); Batch 03 source accounting closed (298/298 blocks dispositioned; source manifest 10/10 verified); Batch 04–06 and other historical source reconciliation remain in progress.  
 **Purpose:** Show where each historical Batch 01–08 source group is represented in the current canonical repository.  
 **Rule:** Current canonical documents are authoritative for new implementation planning. Historical source archives are provenance inputs; conflicts must be recorded, not silently resolved.
 
@@ -155,3 +155,6 @@ A Git-blob comparison of the five Batch 07 implementation/quality/work-package M
 
 
 **Batch 85 Documentation Index and manifest reconciliation:** All 11 non-empty blocks in the original Batch 02 Documentation Index have explicit dispositions. The original BATCH_02_MANIFEST.json was verified 13/13 for source member paths and whitespace-delimited word counts; archive identity is 47,929 bytes, 15 entries and the registered SHA-256. The manifest's 24 cumulative Markdown count is consistent with 11 Batch 01 Markdown files plus 13 new Batch 02 documents. Batch 02 source accounting is closed: 592/592 blocks dispositioned, 581 resolved and 11 explicitly unresolved owner-decision items under OD-031/OD-032; zero unaccounted blocks.
+
+
+**Batch 86 Batch 03 Voice and Human Experience reconciliation:** All 298 non-empty blocks across the ten new Batch 03 source documents have explicit canonical dispositions. The original BATCH_03_MANIFEST.json was verified 10/10 for member paths, byte sizes, whitespace word counts and SHA-256; total words 6,860. Canonical destinations cover identity/persona, Egyptian Arabic, local wake/audio privacy, STT/TTS benchmark gates, dialogue/context/approval, Energy Core, desktop workspaces, Universal Visual Presentation, accessibility/notifications and human acceptance. STT/TTS selection remains benchmark-gated; locked visibility modes and identity/approval boundaries remain unchanged. Batch 03 source accounting is closed with zero unaccounted blocks.
