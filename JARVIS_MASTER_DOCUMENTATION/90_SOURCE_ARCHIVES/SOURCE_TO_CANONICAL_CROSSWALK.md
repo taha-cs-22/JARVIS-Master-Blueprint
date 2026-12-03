@@ -70,7 +70,7 @@
 - `07_IMPLEMENTATION_BLUEPRINT_AND_DEPENDENCY_SEQUENCING/`
 - `PHASE_07/`
 - `12_IMPLEMENTATION_ROADMAP/`
-**Status:** Original implementation/work-package/quality documents are retained in their legacy folder. Phase 07 candidate/reuse documents are retained and supplemented by `PHASE_07/12_REPOSITORY_REUSE_AND_ADOPTION_GOVERNANCE.md`.
+**Status:** Five Batch 07 Markdown documents have current GitHub counterparts, but all five Git blob hashes differ from their original ZIP members. Treat them as text-recovered/expanded integrations, not byte-identical source copies. Paragraph-level comparison and decision reconciliation remain open. Phase 07 candidate/reuse documents are supplemented by `PHASE_07/12_REPOSITORY_REUSE_AND_ADOPTION_GOVERNANCE.md`.
 
 ## Batch 07 cumulative archive variant
 **Historical source:** `JARVIS_Documentation_Batch_07_Cumulative.zip` and `(1).zip` (58 entries, 135,856 bytes, identical SHA-256).  
