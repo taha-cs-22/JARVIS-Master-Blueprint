@@ -1,26 +1,30 @@
 # Infrastructure and Runtime Readiness Gates
 
-**Status:** Planning only. **Implementation authorization:** None.
+**Status:** Planning only. **Implementation authorization:** None. No gate passes from documentation alone.
 
 ## Gate A — Host readiness
-Verify OS/version, user account, disk capacity, security state, microphone/device permissions, startup mechanism, and recovery plan. Host security incident must be resolved before host-mutating work.
+Verify OS/build, user account, privilege level, disk headroom, memory/CPU, graphics capability, microphone/device permissions, startup mechanism, backup and restore. Review current security state. An unresolved host incident blocks host-mutating work and Sandbox reboot. Record exact evidence and environment.
 
 ## Gate B — Runtime foundation
-Singleton, protected IPC, identity, policy, approval, audit, storage, resource guard, health/readiness, graceful shutdown.
+Verify singleton process ownership, protected IPC, identity, policy, approval, audit, storage, resource guard, health/readiness, graceful shutdown, crash recovery and event replay. Restricted actions fail closed when control-plane dependencies are unavailable.
 
 ## Gate C — Voice readiness
-Local wake, VAD, STT/TTS adapters, Egyptian Arabic benchmark, interruption, microphone privacy, offline/error behavior.
+Verify local wake path, VAD, STT/TTS adapters, Egyptian Arabic benchmark, interruption/barge-in, microphone privacy, false wake behavior, device switching and offline/error handling. Wake detection is not authentication.
 
 ## Gate D — Data readiness
-Schema versioning, migration, backup, restore, retention, data sovereignty, provenance, memory access filtering.
+Verify schema versioning, migrations, backup, restore, retention, data sovereignty, provenance, memory access filtering, derived-index lifecycle, encryption and deletion semantics.
 
 ## Gate E — Worker readiness
-Isolated execution, tool broker, permission ceilings, resource budgets, cancellation, audit, deterministic mocks.
+Verify process isolation, tool broker, permission ceilings, resource budgets, cancellation, audit, output validation, deterministic mocks, egress controls and cleanup.
 
 ## Gate F — Desktop/visual readiness
-Runtime attach/reconnect, locked visibility modes, adaptive presentation, accessibility, low-resource rendering, truthful City projections.
+Verify runtime attach/reconnect, no auto-open UI, locked visibility modes, adaptive presentation invariants, accessibility, low-resource rendering, truthful City projections, Idea Workspace approval boundaries.
 
 ## Gate G — External/hybrid readiness
-Provider/connector threat review, data egress, cost caps, revocation, failure isolation, explicit user approval.
+Review provider/connector threat model, data egress, data residency, terms, cost caps, revocation, failure isolation, secrets and explicit user approval. No provider fallback may widen data exposure.
 
-No gate is passed by documentation alone. Each requires implementation evidence and explicit human acceptance.
+## Gate H — Release/recovery readiness
+Verify backup restore, update rollback, migration rollback, observability, incident response, support diagnostics, privacy-safe logs, accessibility, performance and full acceptance. Human release approval required.
+
+## Gate evidence
+Each gate records owner, requirements, exact environment, commands, results, test IDs, evidence hashes, failures/skips, residual risk, rollback and human acceptance. A partial result is not a pass.
