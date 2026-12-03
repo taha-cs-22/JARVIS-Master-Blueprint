@@ -125,3 +125,6 @@ A Git-blob comparison of the five Batch 07 implementation/quality/work-package M
 
 
 **Batch 74 District Directory reconciliation:** All 78 non-empty blocks in the original Batch 02 District Directory have explicit dispositions; 72 resolved, six count-semantics blocks remain open under OD-031. JVC-04 and JVC-11 historical purposes were mapped to later canonical district blueprints and their catalog rows were aligned; no capability was silently discarded. Batch 02 progress: 170/592 blocks reviewed; 160 resolved, 10 unresolved under OD-031/OD-032.
+
+
+**Batch 75 Neighborhood Directory reconciliation:** All 36 non-empty blocks in the original Batch 02 Neighborhood Directory have explicit dispositions. Historical JVC-04/JVC-11 neighborhood allocations were mapped to the later canonical detailed blueprints and their capabilities redistributed to JVC-02, JVC-04, JVC-11 and specialist services. No capability was silently discarded. Batch 02 progress: 206/592 blocks reviewed; 196 resolved, 10 owner-decision items remain under OD-031/OD-032.
