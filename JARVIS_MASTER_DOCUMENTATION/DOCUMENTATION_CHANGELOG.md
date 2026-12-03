@@ -1,3 +1,10 @@
+## 2026-12-03 — Batch 75: Batch 02 Neighborhood Directory reconciliation
+- Reconciled all 36 non-empty blocks in the original Batch 02 Neighborhood Directory.
+- Documented intentional supersession of historical JVC-04/JVC-11 neighborhood allocations by the later detailed district blueprints; mapped learning to JVC-11, creation/product incubation to JVC-02, City OS functions to JVC-04 and cross-cutting capabilities to specialist services.
+- Updated canonical District and Neighborhood Directory with historical disposition; no IDs were changed and no capability was silently discarded.
+- Added Batch 75 report and updated source crosswalk, status, manifest, release manifest and integrity inventory. Batch 02 progress: 206/592 reviewed; 196 resolved, 10 owner-decision items remain.
+- Documentation-only; no City implementation, physical actuation, cloud deployment or purchase. PR remains Draft and unmerged.
+
 ## 2026-12-03 — Batch 74: Batch 02 District Directory reconciliation
 - Reconciled all 78 non-empty blocks in the original Batch 02 District Directory; 72 resolved and six count-semantics blocks remain open under OD-031.
 - Mapped historical JVC-04 and JVC-11 functions to the later canonical detailed district blueprints; aligned DISTRICT_BLUEPRINT_CATALOG to the current directory and detailed blueprints.
