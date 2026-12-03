@@ -6,7 +6,7 @@
   "branch": "docs/adr-expansion-2026-12-03",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 407,
+  "tracked_file_count": 408,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION": 2,
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 11,
@@ -39,7 +39,7 @@
     "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY": 5,
     "JARVIS_MASTER_DOCUMENTATION/19_CAPABILITY_DOSSIERS": 28,
     "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 5,
-    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 35,
+    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 36,
     "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 7,
     "JARVIS_MASTER_DOCUMENTATION/PHASE_07": 14,
     "ROOT": 1
@@ -93,7 +93,8 @@
     "73",
     "74",
     "75",
-    "76"
+    "76",
+    "77"
   ],
   "provenance": {
     "historical_archives": "Batch 01-08 ZIPs located/materialized/hashed in user Library",
@@ -126,7 +127,7 @@
     "json_schema_meta_validation": "pending",
     "json_schema_instance_validation": "pending",
     "validation_run_report": "VALIDATION_RUN_2026-12-03.md",
-    "current_git_blob_integrity_manifest": "Will be regenerated against the post-Batch-76 recursive Git tree; self-excludes only its own blob.",
+    "current_git_blob_integrity_manifest": "Will be regenerated against the post-Batch-77 recursive Git tree; self-excludes only its own blob.",
     "core_system_specifications": "Eight core specifications expanded in Batch 54; cross-document semantic validation remains pending",
     "experience_city_accessibility_depth": "Seven specifications expanded in Batch 55; cross-document semantic validation and platform-level accessibility verification remain pending",
     "archive_provenance_recheck": "10/10 Library ZIP copies matched registered size, SHA-256, entry count and unique paths; two large Batch 07 cumulative copies were byte-identical. Ten Batch 07–08 Markdown documents were manually content-reconciled; all substantive content is preserved, with formatting-only differences.",
@@ -156,10 +157,11 @@
     "batch_02_spatial_hierarchy_registry_reconciliation": "34/34 source blocks explicitly dispositioned; 32 resolved, two ID-format blocks unresolved under OD-032. Canonical registry contract expanded; existing IDs preserved. Batch 02 total: 92/592 reviewed, 88 resolved, four unresolved under OD-031/OD-032.",
     "batch_02_district_directory_reconciliation": "78/78 source blocks explicitly dispositioned; 72 resolved, six count-semantics blocks unresolved under OD-031. Historical JVC-04/JVC-11 purposes mapped to later canonical detailed blueprints; district catalog aligned. Batch 02 total: 170/592 reviewed, 160 resolved, 10 unresolved.",
     "batch_02_neighborhood_directory_reconciliation": "36/36 source blocks explicitly dispositioned; historical JVC-04/JVC-11 neighborhood allocations mapped to later canonical detailed blueprints and specialist services; no IDs changed or capabilities dropped. Batch 02 total: 206/592 reviewed, 196 resolved; OD-031/OD-032 remain open.",
-    "batch_02_building_blueprint_standard_reconciliation": "35/35 source blocks explicitly dispositioned; 34 resolved, one nested-ID example subject to OD-032. Canonical building blueprint/lifecycle standard expanded with mandatory sections, construction/operational gates, anti-patterns and acceptance criteria. Batch 02 total: 241/592 reviewed, 230 resolved, 11 unresolved owner-decision items."
+    "batch_02_building_blueprint_standard_reconciliation": "35/35 source blocks explicitly dispositioned; 34 resolved, one nested-ID example subject to OD-032. Canonical building blueprint/lifecycle standard expanded with mandatory sections, construction/operational gates, anti-patterns and acceptance criteria. Batch 02 total: 241/592 reviewed, 230 resolved, 11 unresolved owner-decision items.",
+    "batch_02_central_citadel_reconciliation": "51/51 source blocks explicitly dispositioned and resolved against current JVC-00 detailed blueprint; seven neighborhoods/seven buildings retained; Executive Intelligence and Mission Control remain Command Tower facilities; hub interpretation does not resolve OD-031. Batch 02 total: 292/592 reviewed, 281 resolved, 11 prior owner-decision items."
   },
   "pending": [
-    "Batch 01 is complete (598/598). Batch 02 is in progress: 241/592 blocks reviewed; 230 resolved. OD-031 district-count and OD-032 spatial ID-format decisions remain open. Batch 03–06 and independent final-release validation remain open.",
+    "Batch 01 is complete (598/598). Batch 02 is in progress: 292/592 blocks reviewed; 281 resolved. OD-031 district-count and OD-032 spatial ID-format decisions remain open. Batch 03–06 and independent final-release validation remain open.",
     "Specialist reference libraries and held-out benchmark fixtures",
     "Full JSON Schema Draft 2020-12 meta-schema and instance validation",
     "Transport-specific API/event binding and consumer compatibility tests",
@@ -167,7 +169,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "Tracked-file inventory updated for Batch 76: 407 tracked files total. The current Git blob integrity manifest excludes only itself.",
+  "inventory_basis": "Tracked-file inventory updated for Batch 77: 408 tracked files total. The current Git blob integrity manifest excludes only itself.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,
@@ -226,7 +228,8 @@
     "Batch 73: reconciled the Batch 02 Spatial Hierarchy and Registry source; expanded registry contracts and added OD-032 for the historical-versus-current building ID format conflict.",
     "Batch 74: reconciled the Batch 02 District Directory, documented JVC-04/JVC-11 supersession, and aligned the district catalog to current detailed blueprints.",
     "Batch 75: reconciled all 36 Batch 02 Neighborhood Directory source blocks and documented JVC-04/JVC-11 supersession against current canonical detailed blueprints.",
-    "Batch 76: reconciled the Batch 02 Building Blueprint Standard and expanded the canonical building lifecycle, construction gates and acceptance contracts."
+    "Batch 76: reconciled the Batch 02 Building Blueprint Standard and expanded the canonical building lifecycle, construction gates and acceptance contracts.",
+    "Batch 77: reconciled all 51 Batch 02 Central Citadel source blocks against the canonical JVC-00 blueprint."
   ],
   "detailed_district_blueprint_files": 14
 }
