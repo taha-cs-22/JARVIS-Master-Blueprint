@@ -1,3 +1,11 @@
+## 2026-12-03 — Batch 63: Batch 01 Functional Requirements paragraph reconciliation
+- Reconciled all 85 non-empty blocks in the original Batch 01 03_FUNCTIONAL_REQUIREMENTS.md source member; every block has an explicit disposition.
+- Expanded the canonical Functional Requirements specification into testable contracts covering dialogue, voice, UI/runtime, missions/workflows, agents/tools, memory/knowledge, City, visual presentation, governance/audit, resources/recovery and external integrations.
+- Preserved later approved functional requirement families separately from historical Batch 01 IDs, including FR-A11Y-001.
+- Added the normative functional acceptance rule: implementation reference, reproducible verification, expected-behavior evidence, relevant permission evidence and documented limitations.
+- Added Batch 63 report and updated crosswalk, status, manifest, release manifest and integrity inventory. Batch 01 progress: 233/598 blocks reconciled; 365 remain.
+- Documentation-only; no implementation or host-system changes. PR remains Draft and unmerged.
+
 ## 2026-12-03 — Batch 62: Batch 01 Product Requirements paragraph reconciliation
 - Re-materialized and verified the original Batch 01 archive identity; compared all 69 non-empty blocks in `02_PRODUCT_REQUIREMENTS.md` against the canonical detailed PRD.
 - Recorded explicit paragraph/block dispositions for all 69 blocks; no historical PRD requirement was rejected or left unmapped.
