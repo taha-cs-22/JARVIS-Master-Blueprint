@@ -9,6 +9,8 @@
 
 JARVIS is a premium, local-first personal desktop intelligent operations platform and personal intelligent OS. It is a persistent conversational partner and orchestrator for thinking, learning, researching, designing, engineering, creating, protecting and operating complex personal digital systems.
 
+The product north star is: **One assistant. One operational reality. Multiple ways to understand and control it.** The assistant is the primary conversational identity; the operations platform manages real work; the civilization visualizes that same operational reality spatially; the desktop provides professional control and inspection; governance remains authoritative across every surface.
+
 JARVIS is **not**:
 - A generic chatbot with a prompt box as its primary interface.
 - A dashboard-first web application.
@@ -124,6 +126,36 @@ JARVIS protects human attention through configurable notifications, quiet hours,
 ## 11. Success criteria
 
 JARVIS succeeds when the user can naturally express goals, collaboratively shape complex ideas, inspect evidence and trade-offs, approve bounded work, delegate safely, follow truthful operational state across interfaces, recover from interruption, preserve personal knowledge and continuously improve without losing control.
+
+### 11.1 Initial target user and usage model
+
+The initial target is one primary user operating a personal AI desktop environment. Avoid premature multi-tenant complexity while keeping identity, access, ownership and data boundaries explicit enough for future growth.
+
+Primary usage patterns include voice conversation; research and technical investigation; software and project work; multi-agent missions; learning and knowledge management; system monitoring and controlled automation; Civilization exploration and operational inspection; and strategic planning and continuous improvement.
+
+### 11.2 Evidence-based product success measures
+
+Product success is measured by verified outcomes and user control, not visual sophistication alone. Candidate measures include:
+
+- Egyptian Arabic and mixed-terminology voice recognition accuracy.
+- End-to-end response latency and contextual entity-resolution correctness.
+- Mission quality and verified delivery rate; false-completion rate.
+- Unauthorized-action rate, with a target of zero.
+- Approval-scope enforcement rate, with a target of 100%.
+- Audit coverage of material operations; recovery success and data-integrity outcomes.
+- Resource use under representative workloads and rendering frame-time/memory by level of detail.
+- User ability to locate and understand operational state.
+- Memory retrieval relevance and provenance quality.
+
+The zero unauthorized-action and 100% approval-scope figures are target requirements, not measured results. All other numeric thresholds must be established through named-hardware benchmarks and acceptance planning; they must not be invented.
+
+### 11.3 Explicit initial-product non-goals
+
+The initial product is not intended to become an unrestricted autonomous agent; grant agents unrestricted OS or network access; replace human approval for sensitive operations; make the 3D City authoritative for execution; require a high-end gaming GPU for core operation; depend on permanent internet access for every feature; begin as a distributed microservice estate without demonstrated need; create separate memory/permission silos for each persona; automatically change its own policies, identity or permissions; or hide failures behind attractive progress animations.
+
+### 11.4 Product responsibility boundary
+
+JARVIS is one coordinated personal AI operating environment. The assistant provides conversational identity; the intelligence layer reasons and plans; the operations layer performs governed work; the civilization represents operational reality; the desktop exposes control and context; and governance protects the user. These are parts of one product, but none may bypass another's responsibilities.
 
 ## 12. Related canonical documents
 
