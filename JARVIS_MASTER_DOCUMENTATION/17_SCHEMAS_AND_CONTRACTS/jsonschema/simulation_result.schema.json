@@ -1,0 +1,20 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/simulation_result.schema.json",
+ "title":"JARVIS Simulation Result",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["simulation_id","branch_id","model_version","assumptions","created_at","status"],
+ "properties":{
+  "simulation_id":{"type":"string"},"branch_id":{"type":"string"},"model_version":{"type":"string"},
+  "baseline_snapshot_ref":{"type":"string"},
+  "assumptions":{"type":"array","items":{"type":"string"}},
+  "parameters":{"type":"object"},
+  "outputs":{"type":"object"},
+  "uncertainties":{"type":"array","items":{"type":"string"}},
+  "created_at":{"type":"string","format":"date-time"},
+  "status":{"enum":["queued","running","completed","partial","failed","cancelled"]},
+  "resource_usage_ref":{"type":"string"},
+  "production_mutation":{"const":false}
+ }
+}

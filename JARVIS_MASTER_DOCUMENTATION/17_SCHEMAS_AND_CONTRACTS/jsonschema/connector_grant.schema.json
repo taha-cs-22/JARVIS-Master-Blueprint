@@ -1,0 +1,18 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/connector_grant.schema.json",
+ "title":"JARVIS Connector Grant",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["grant_id","connector_id","principal_id","scopes","created_at","status"],
+ "properties":{
+  "grant_id":{"type":"string"},"connector_id":{"type":"string"},"principal_id":{"type":"string"},
+  "scopes":{"type":"array","items":{"type":"string"},"minItems":1},
+  "read_allowed":{"type":"boolean"},"write_allowed":{"type":"boolean"},
+  "data_classes":{"type":"array","items":{"enum":["public","internal","personal","sensitive","restricted"]}},
+  "created_at":{"type":"string","format":"date-time"},
+  "expires_at":{"type":["string","null"],"format":"date-time"},
+  "revoked_at":{"type":["string","null"],"format":"date-time"},
+  "status":{"enum":["pending","active","expired","revoked"]}
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/memory_record.schema.json",
+ "title":"JARVIS Memory Record",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["memory_id","memory_type","owner_scope","sensitivity","created_at","access_policy_ref"],
+ "properties":{
+  "memory_id":{"type":"string"},
+  "memory_type":{"enum":["working","episodic","semantic","procedural","project","preference","cumulative"]},
+  "owner_scope":{"type":"string"},
+  "content_ref":{"type":"string"},
+  "source_refs":{"type":"array","items":{"type":"string"}},
+  "created_at":{"type":"string","format":"date-time"},
+  "updated_at":{"type":"string","format":"date-time"},
+  "valid_from":{"type":["string","null"],"format":"date-time"},
+  "valid_to":{"type":["string","null"],"format":"date-time"},
+  "sensitivity":{"enum":["public","internal","personal","sensitive","restricted"]},
+  "retention_policy_ref":{"type":"string"},
+  "confidence":{"type":["number","null"],"minimum":0,"maximum":1},
+  "verification_status":{"type":"string"},
+  "access_policy_ref":{"type":"string"},
+  "version":{"type":"string"},
+  "supersedes_id":{"type":["string","null"]}
+ }
+}

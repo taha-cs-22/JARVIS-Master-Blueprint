@@ -1,0 +1,20 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/incident_record.schema.json",
+ "title":"JARVIS Incident Record",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["incident_id","category","status","opened_at","scope","evidence_refs"],
+ "properties":{
+  "incident_id":{"type":"string"},"category":{"type":"string"},
+  "status":{"enum":["suspected","triage","confirmed","unconfirmed","containment_proposed","containment_approved","contained","recovering","validating","closed"]},
+  "severity":{"enum":["informational","low","medium","high","critical"]},
+  "opened_at":{"type":"string","format":"date-time"},
+  "closed_at":{"type":["string","null"],"format":"date-time"},
+  "scope":{"type":"array","items":{"type":"string"}},
+  "evidence_refs":{"type":"array","items":{"type":"string"}},
+  "action_refs":{"type":"array","items":{"type":"string"}},
+  "owner_id":{"type":"string"},
+  "review_required":{"type":"boolean"}
+ }
+}

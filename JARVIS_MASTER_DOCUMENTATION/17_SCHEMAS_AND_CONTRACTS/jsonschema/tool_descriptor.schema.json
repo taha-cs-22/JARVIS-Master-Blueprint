@@ -1,0 +1,23 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/tool_descriptor.schema.json",
+ "title":"JARVIS Tool Descriptor",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["tool_id","version","owner","purpose","input_schema_ref","output_schema_ref","side_effect_class","permission_class","lifecycle_state"],
+ "properties":{
+  "tool_id":{"type":"string"},"version":{"type":"string"},"owner":{"type":"string"},"purpose":{"type":"string"},
+  "input_schema_ref":{"type":"string"},"output_schema_ref":{"type":"string"},
+  "allowed_principals":{"type":"array","items":{"type":"string"}},
+  "permission_class":{"type":"string"},
+  "data_classes":{"type":"array","items":{"enum":["public","internal","personal","sensitive","restricted"]}},
+  "side_effect_class":{"enum":["read_only","local_reversible_write","external_reversible_write","privileged_change","irreversible"]},
+  "network_endpoints":{"type":"array","items":{"type":"string"}},
+  "timeout_seconds":{"type":"integer","minimum":1},
+  "idempotent":{"type":"boolean"},
+  "cancellation_supported":{"type":"boolean"},
+  "audit_required":{"type":"boolean"},
+  "license":{"type":"string"},
+  "lifecycle_state":{"enum":["proposed","reviewed","approved","available","disabled","deprecated","retired"]}
+ }
+}

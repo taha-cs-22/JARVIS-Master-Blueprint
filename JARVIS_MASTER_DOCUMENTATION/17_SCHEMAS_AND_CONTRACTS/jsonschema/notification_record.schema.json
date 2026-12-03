@@ -1,0 +1,20 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/notification_record.schema.json",
+ "title":"JARVIS Notification Record",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["notification_id","class","severity","created_at","expires_at","status"],
+ "properties":{
+  "notification_id":{"type":"string"},
+  "class":{"enum":["critical","approval","blocker","deadline","completion","routine","discovery","ambient"]},
+  "severity":{"enum":["info","low","medium","high","critical"]},
+  "title":{"type":"string"},"summary":{"type":"string"},
+  "source_ref":{"type":"string"},
+  "created_at":{"type":"string","format":"date-time"},
+  "expires_at":{"type":"string","format":"date-time"},
+  "channels":{"type":"array","items":{"enum":["voice","visual","desktop","digest"]}},
+  "status":{"enum":["pending","delivered","deferred","dismissed","expired"]},
+  "quiet_hours_policy_ref":{"type":"string"}
+ }
+}

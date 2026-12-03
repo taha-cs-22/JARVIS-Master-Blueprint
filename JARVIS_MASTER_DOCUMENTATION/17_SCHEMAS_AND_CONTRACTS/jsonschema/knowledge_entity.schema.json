@@ -1,0 +1,18 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/knowledge_entity.schema.json",
+ "title":"JARVIS Knowledge Entity",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["entity_id","entity_type","canonical_label","sensitivity","provenance_refs"],
+ "properties":{
+  "entity_id":{"type":"string"},"entity_type":{"type":"string"},"canonical_label":{"type":"string"},
+  "aliases":{"type":"array","items":{"type":"string"}},
+  "description":{"type":"string"},
+  "sensitivity":{"enum":["public","internal","personal","sensitive","restricted"]},
+  "provenance_refs":{"type":"array","items":{"type":"string"}},
+  "valid_from":{"type":["string","null"],"format":"date-time"},
+  "valid_to":{"type":["string","null"],"format":"date-time"},
+  "version":{"type":"string"}
+ }
+}

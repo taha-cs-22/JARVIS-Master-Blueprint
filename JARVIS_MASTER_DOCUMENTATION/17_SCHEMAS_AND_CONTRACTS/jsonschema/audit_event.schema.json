@@ -1,0 +1,19 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/audit_event.schema.json",
+ "title":"JARVIS Audit Event",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["audit_id","actor_id","action","target","outcome","timestamp","correlation_id"],
+ "properties":{
+  "audit_id":{"type":"string"},"actor_id":{"type":"string"},"action":{"type":"string"},"target":{"type":"string"},
+  "outcome":{"enum":["success","denied","failed","partial","cancelled","unknown"]},
+  "policy_decision_ref":{"type":["string","null"]},
+  "approval_ref":{"type":["string","null"]},
+  "timestamp":{"type":"string","format":"date-time"},
+  "correlation_id":{"type":"string"},
+  "evidence_refs":{"type":"array","items":{"type":"string"}},
+  "integrity_hash":{"type":"string"},
+  "sensitivity":{"enum":["internal","personal","sensitive","restricted"]}
+ }
+}
