@@ -14,3 +14,19 @@ Mission, work package, agent, approval, approval request, policy bundle/decision
 
 ## Important limitation
 JSON parsing only proves syntactic validity. It does not prove Draft 2020-12 meta-schema validity, business-rule correctness, permission enforcement, instance conformance, compatibility, or production readiness. These checks remain required.
+
+
+## Batch 90 static structural recheck — 2026-12-03
+
+All 47 schema files were individually fetched again from the current documentation branch and parsed as JSON.
+
+- Files fetched and parsed: 47/47.
+- Declared dialect: Draft 2020-12 in 47/47.
+- Non-empty, unique top-level $id values: 47/47.
+- $ref, $dynamicRef and $recursiveRef keywords: 0 occurrences.
+- Nested required arrays inspected: 59; every required property name was present in the corresponding properties object.
+- Enum arrays inspected: 66; no empty enum arrays.
+- Regex pattern expressions inspected: 24; all compiled under the JavaScript RegExp engine.
+- Static structural findings: 0.
+
+**Limitations remain:** This custom static inspection is not official Draft 2020-12 meta-schema validation. No positive/negative instance fixture suite was executed. Runtime validator behavior, business semantics, API/event consumer compatibility, migration behavior and authorization enforcement remain unverified. The absence of $ref keywords means there are no in-repository $ref targets to resolve in this set, but it does not prove broader contract compatibility.
