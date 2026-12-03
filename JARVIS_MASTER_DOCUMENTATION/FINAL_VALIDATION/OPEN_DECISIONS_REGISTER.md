@@ -3,7 +3,7 @@
 | ID | Topic | State | Required action |
 |---|---|---|---|
 | OD-001 | Raw Batch 01–08 ZIP import to GitHub | Not required for source use; not performed | Preserve archive hashes and source access; import only if a repository-local archive copy is explicitly desired |
-| OD-002 | Source-to-decision reconciliation | CLOSED for registered Batch 01–08 source set | Batch 01–06 source blocks have explicit canonical dispositions; Batch 07–08 ten Markdown source documents were manually content-reconciled with substantive content preserved and formatting/serialization differences only (byte identity not claimed). Batch 01 JSON manifest verified 11/11; Batch 02 manifest 13/13; Batch 03 manifest 10/10; Batch 04/05/06 manifests verified. Eleven owner decisions OD-031/OD-032 remain open separately. |
+| OD-002 | Source-to-decision reconciliation | CLOSED for registered Batch 01–08 source set | Batch 01–06 source blocks have explicit canonical dispositions; Batch 07–08 ten Markdown source documents were manually content-reconciled with substantive content preserved and formatting/serialization differences only (byte identity not claimed). Batch 01 JSON manifest verified 11/11; Batch 02 manifest 13/13; Batch 03: 311/311 distinct blocks (298 new specs + 13-block index version), new-document manifest 10/10; Batch 04/05/06 manifests verified. Eleven owner decisions OD-031/OD-032 remain open separately. |
 | OD-003 | Realtime voice framework | Candidate only | Benchmark Pipecat vs LiveKit |
 | OD-004 | Egyptian Arabic STT/TTS selection | Candidate only | Benchmark engines on consented dialect set |
 | OD-005 | Model/provider roster | Dynamic | Review quality, privacy, terms, cost, data classes |
