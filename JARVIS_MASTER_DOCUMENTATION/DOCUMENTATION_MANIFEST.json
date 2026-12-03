@@ -6,7 +6,7 @@
   "branch": "docs/adr-expansion-2026-12-03",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 427,
+  "tracked_file_count": 429,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 11,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
@@ -140,7 +140,7 @@
     "json_schema_meta_validation": "pending",
     "json_schema_instance_validation": "pending",
     "validation_run_report": "VALIDATION_RUN_2026-12-03.md",
-    "current_git_blob_integrity_manifest": "Regenerated against the latest recursive Git tree; 427 blobs total, 426 manifest entries, zero missing, zero mismatched, zero unlisted; tree not truncated; manifest self-excludes only its own blob.",
+    "current_git_blob_integrity_manifest": "Regenerated against latest recursive Git tree after Batch 90 consolidated report and OpenCode Read Order updates; 429 blobs total, 428 manifest entries, zero missing, zero mismatched, zero unlisted; tree not truncated; manifest self-excludes only its own blob.",
     "core_system_specifications": "Eight core specifications expanded in Batch 54; cross-document semantic validation remains pending",
     "experience_city_accessibility_depth": "Seven specifications expanded in Batch 55; cross-document semantic validation and platform-level accessibility verification remain pending",
     "archive_provenance_recheck": "10/10 Library ZIP copies matched registered size, SHA-256, entry count and unique paths; two large Batch 07 cumulative copies were byte-identical. Ten Batch 07–08 Markdown documents were manually content-reconciled; all substantive content is preserved, with formatting-only differences.",
@@ -187,7 +187,8 @@
     "batch_05_source_reconciliation": "CLOSED: 281/281 non-empty blocks across 12 new Batch 05 security/governance/reliability source documents have explicit canonical dispositions; all 12 manifest paths and the 5,787 regex-style word count verified. No host security remediation is implied.",
     "batch_06_infrastructure_resource_reconciliation": "CLOSED: 220/220 non-empty blocks across 16 new Batch 06 source documents have explicit canonical dispositions. Archive verified at 105,405 bytes, 45 entries, SHA-256 2c828d6306ced599389b65076d8abc88bed139b16b9a9d6b2c04d62d405d1b9f; all 16 new paths present. Manifest regex word count 10,140 and inventory whitespace word count 10,898 reproduced.",
     "batch_03_index_version_reconciliation": "CLOSED: 13/13 non-empty blocks in the distinct updated Batch 03 Documentation Index source member have explicit dispositions. Batch 03 total is 311/311 distinct blocks (298 new specifications plus 13 index blocks), matching the Batch 01–06 inventory total.",
-    "batch_90_static_validation": "47/47 JSON Schema files parsed; 47/47 Draft 2020-12; 47 unique non-empty $id; no $ref/$dynamicRef/$recursiveRef; 59 required arrays, 66 enums and 24 regex patterns passed basic structural inspection with zero findings. Seven key navigation docs had zero missing local relative targets. Official meta-schema/instance validation and full-repository link scan remain open."
+    "batch_90_static_validation": "47/47 JSON Schema files parsed; 47/47 Draft 2020-12; 47 unique non-empty $id; no $ref/$dynamicRef/$recursiveRef; 59 required arrays, 66 enums and 24 regex patterns passed basic structural inspection with zero findings. Seven key navigation docs had zero missing local relative targets. Official meta-schema/instance validation and full-repository link scan remain open.",
+    "batch_90_consolidated_report": "BATCH_90_BATCH01_08_SOURCE_RECONCILIATION_AND_FINAL_STATIC_CHECKS.md records Batch 01–08 registered source reconciliation closure and bounded static checks; full-repository and formal validation gates remain open."
   },
   "pending": [
     "Registered Batch 01–08 source reconciliation is complete. OD-031/OD-032 remain owner decisions. Independent final validation remains open: full repository links/anchors, global IDs/traceability, dependency/contradiction analysis, official JSON Schema meta-validation and fixtures, API/event compatibility, benchmark/license/consent review, reproducible release snapshot and human approval.",
