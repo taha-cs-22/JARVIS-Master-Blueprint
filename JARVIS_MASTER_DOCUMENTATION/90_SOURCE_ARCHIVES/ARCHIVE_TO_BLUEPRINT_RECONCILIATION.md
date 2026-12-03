@@ -3,7 +3,7 @@
 **Status:** Preliminary mapping. Full source-to-decision content reconciliation is still pending.  
 **Source archives:** Eight ZIP archives inventoried and SHA-256 recorded in SOURCE_ARCHIVE_REGISTER.md.  
 **Archive shape:** 223 ZIP entries across cumulative archives; 110 unique content hashes after deduplication.  
-**Raw ZIP import to GitHub:** Not performed.
+**Raw ZIP import to GitHub:** Not performed. Ten Batch 07–08 Markdown source documents have been text-recovered and republished at their original paths; byte-level equivalence is not yet verified.
 
 ## Batch 01 — Product and master architecture
 Original source groups: product vision; product requirements; functional requirements; non-functional requirements; system context; master architecture; architecture principles; initial ADR register; requirements traceability; entry-point README/index/manifests.
@@ -99,3 +99,7 @@ A source item is considered reconciled only when:
 5. Remaining ambiguity is recorded in OPEN_DECISIONS_REGISTER.md.
 
 This reconciliation remains IN PROGRESS until paragraph/requirement-level mapping is completed. OpenCode must not treat the source archives as fully reconciled merely because the topic headings appear in the current repository.
+
+
+## Batch 07–08 source text recovery
+Ten source Markdown documents have now been recovered from the extracted cumulative archive and republished at their original paths: five Batch 07 documents and five Batch 08 documents. The current runtime decision addendum and Batch 07–08 reconciliation guide are separate newly authored files. Exact per-file SHA-256 comparison remains pending; do not claim byte-for-byte preservation until that comparison is complete.
