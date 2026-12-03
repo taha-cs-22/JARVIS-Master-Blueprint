@@ -95,3 +95,8 @@ Read 03_CIVILIZATION_BLUEPRINT/LIVING_WORLD_EVENTS_AND_CIVILIZATION_HISTORY.md w
 ## Expansion and World Gate Governance
 
 Read 03_CIVILIZATION_BLUEPRINT/EXPANSION_AND_WORLD_GATE_GOVERNANCE.md with the JVC-12 World Network blueprint and Transit and Network Systems. It governs proposals, world registration, gate scope, trust, data exchange, revocation and retirement; no connected world inherits unrestricted authority.
+
+
+## Historical Batch 02 source reconciliation closure
+
+The original Batch 02 Documentation Index and JSON manifest were reconciled in Batch 85. All 11 non-empty index blocks have explicit dispositions. The original Batch_02_MANIFEST.json was verified 13/13 for listed source paths and whitespace word counts. All 592 Batch 02 source blocks now have explicit dispositions (581 resolved; 11 owner-decision items remain under OD-031/OD-032). See BATCH_COMPLETION_REPORTS/BATCH_85_BATCH02_DOCUMENTATION_INDEX_AND_MANIFEST_RECONCILIATION.md. The current canonical index and OPENCODE_READ_ORDER.md supersede the historical navigation list for current work.
