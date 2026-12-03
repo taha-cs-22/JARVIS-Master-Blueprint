@@ -31,3 +31,6 @@
 | OD-027 | Installer/update mechanism | Open | Audit existing DODAIOS packaging and Windows deployment before selecting a new installer |
 | OD-028 | Quantitative performance budgets | Open | Benchmark actual hardware and workloads before fixing thresholds |
 | OD-029 | Local model runtime | Open/deferred | Evaluate model quality, hardware fit, offline value, license and privacy before adoption |
+
+
+| OD-030 | Cloud provider topology | Open/deferred; no topology selected | Preserve local-first operation; evaluate privacy, data residency, egress, reliability, latency, cost and operational burden only if a demonstrated need exists. Any cloud deployment requires separate explicit user authorization. This carries forward historical JARVIS-OPEN-010. |
