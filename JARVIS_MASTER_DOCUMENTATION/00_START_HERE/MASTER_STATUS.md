@@ -1,17 +1,18 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, main branch. **Current inventory:** 306 tracked files verified in the recursive GitHub tree.  
-**Coverage:** 27 registered capabilities; 12 city districts plus Expansion Frontier; 14 detailed building blueprint files; six specialist-domain playbooks and six candidate tool catalogs; 47 JSON Schema files.
+**Repository:** Private, `main` branch. **Verified inventory:** 338 tracked files.  
+**Coverage:** 27 canonical capability dossiers; 12 city districts plus Expansion Frontier; 87 canonical building registry entries; 14 detailed building blueprint files; six specialist-domain playbooks and six tool catalogs; 47 JSON Schema files; 13 critical sequence/data-flow diagrams.
 
 ## Product decisions
 Local-first personal desktop operations platform; voice-first natural conversation; Egyptian Arabic with adaptive technical terminology; local wake-word; background startup after logon without opening UI; Suggest autonomy; explicit approval for execution/delegation/consequential actions; Immersive/Compact/Hidden visibility modes locked; Energy Core/Avatar/Hybrid presentation adaptive but independent from identity/authority; Idea Workspace; JARVIS City as runtime projection; infinite hybrid city; continuous evidence-backed evolution proposals with human approval.
 
 ## Documentation coverage
-Detailed product/functional/non-functional requirements; master and technical architecture; service boundaries and integration matrix; all 12 districts and Expansion Frontier; detailed building blueprints; voice/experience and approval semantics; professional-domain playbooks and tool catalogs; dataset governance and benchmark protocol; agents/missions; data/knowledge/sovereignty; governance/security; infrastructure; simulation/evolution; visual/accessibility; 47 JSON schemas; API/event failure semantics; sequence diagrams; implementation/acceptance; ADRs; OpenCode handoff; traceability; source archive reconciliation.
+Detailed product/functional/non-functional requirements; master architecture, service ownership and integration; 27 capability dossiers; 12 districts plus frontier and 87 building entries; city spatial layers, events, transit, directors, economy and special systems; voice/experience, presence and Idea Workspace; six professional-domain curricula/playbooks and six tool catalogs; agent workforce and model gateway; mission/work-package lifecycle; data sovereignty, memory, knowledge graph, provenance, temporal intelligence, context continuity and digital legacy; security/governance and data classification; technical/data architecture and logical API/event catalog; infrastructure and Windows runtime; digital twin, reality branches and systemic risk; visual/accessibility; 47 JSON schemas; 13 sequence/data-flow diagrams; OpenCode handoff; traceability and validation.
 
 ## Latest documentation batches
-- Batch 37: 19 additional machine-readable schemas for workflow, policy, approval request, notification policy, device enrollment, accessibility, project/goal/commitment, city building, resources, simulation, architecture change, benchmark, domain competency, sovereignty, export and retention.
-- Batch 38: API/event/failure semantics, benchmark protocol, sovereignty operations, reality branch lifecycle, capability migration, city projection/dashboard, Personal OS object lifecycle, OpenCode execution protocol.
+- Batch 37–38: 19 additional machine-readable schemas; API/event/failure, benchmark, sovereignty, reality-branch, capability migration, city projection, Personal OS and OpenCode execution specs.
+- Batch 39–46: detailed building blueprints and 87-entry catalog; six domain playbooks/tool catalogs; 27 canonical capability dossiers.
+- Batch 47–50: detailed city spatial/activity/transit/economy/special systems; sequence/data-flow diagrams; logical API/event catalog; data classification/flow matrix; strengthened OpenCode contract and documentation rules.
 
 ## Implementation status
 Documentation only. No source changes, deployment, dependency installation, external service setup, spending, or permission changes are authorized by this repository.
@@ -20,7 +21,7 @@ Documentation only. No source changes, deployment, dependency installation, exte
 P3 acceptance remains incomplete. A host security incident was under investigation; do not assume containment or host cleanliness. Do not resume P3/Sandbox operations until verified containment and host assessment. Full-suite green has not been established.
 
 ## Provenance
-Historical Batch 01–08 archives are in the user's Library. Eight ZIPs contain 223 entries and 110 unique content hashes after deduplication. Raw ZIPs are not committed to GitHub. Archive-to-Blueprint reconciliation is preliminary; detailed requirements are reconstructed/expanded from the source inventory and approved decisions, not claimed as verbatim archive copies.
+Historical Batch 01–08 archives are in the user's Library. Eight ZIPs contain 223 entries and 110 unique content hashes after deduplication. Raw ZIPs are not committed to GitHub. Archive-to-Blueprint reconciliation remains preliminary; newly authored specifications are not represented as verbatim source copies.
 
 ## Remaining validation
-Full paragraph-level source-to-decision reconciliation; specialist reference libraries and held-out fixtures; full JSON Schema meta-schema and instance validation; concrete endpoint/event catalog; complete failure/recovery sequence diagrams; cross-reference/ID/dependency-cycle/contradiction checks; per-file checksums; final human release approval.
+Paragraph-level source reconciliation; specialist reference libraries and held-out benchmark fixtures; full JSON Schema meta-schema and instance validation; transport-specific API/event tests; cross-reference/ID/dependency-cycle/contradiction checks; per-file checksums; final human release approval.
