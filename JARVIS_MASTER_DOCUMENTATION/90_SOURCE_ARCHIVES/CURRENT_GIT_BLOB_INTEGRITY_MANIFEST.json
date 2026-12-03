@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "repository": "taha-cs-22/JARVIS-Master-Blueprint",
   "branch": "docs/adr-expansion-2026-12-03",
-  "baseline_tree_sha": "3d5b7edf1ca877f7b9ab95578811d4c7b33f3767",
-  "baseline_tracked_files": 399,
+  "baseline_tree_sha": "739ed3f1298c44c2310a57214883ece834cfbb8e",
+  "baseline_tracked_files": 400,
   "self_excluded_path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json",
   "hash_semantics": "Git blob object SHA-1 as returned by the Git Trees API; this is not a SHA-256 digest of the raw file bytes.",
   "entries": [
@@ -29,8 +29,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/MASTER_STATUS.md",
-      "git_blob_sha": "b08d8c3d06e6dc3996c989c4b399bef8dd89769a",
-      "size_bytes": 13414
+      "git_blob_sha": "45e97e528966c92817f8e13be42bcca0cf2bea0f",
+      "size_bytes": 13812
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_CONTINUOUS_PHASE_EXECUTION_AND_P0_BASELINE.md",
@@ -1574,8 +1574,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY/HISTORICAL_BATCH_01_REQUIREMENT_ID_CROSSWALK.md",
-      "git_blob_sha": "ec6fed9f4e511385b5e4d38a2475fce60c87b07f",
-      "size_bytes": 9696
+      "git_blob_sha": "af491e27422039aff2435dea211b5a76ec23298c",
+      "size_bytes": 10923
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY/PRODUCT_AND_FUNCTIONAL_ID_TRACEABILITY.md",
@@ -1744,8 +1744,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/SOURCE_TO_CANONICAL_CROSSWALK.md",
-      "git_blob_sha": "f2044812ba3d5443c8e00ce24a8dd3b768f86fbb",
-      "size_bytes": 13346
+      "git_blob_sha": "3efabb79b57457cadc310d629cf3b5e4ee7f4e62",
+      "size_bytes": 13733
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS/BASELINE_THROUGH_BATCH_07.md",
@@ -1878,14 +1878,19 @@
       "size_bytes": 10151
     },
     {
+      "path": "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS/BATCH_69_BATCH01_REQUIREMENTS_TRACEABILITY_PARAGRAPH_RECONCILIATION.md",
+      "git_blob_sha": "61480377a812aa61bda77b3ac17716e8e48e2225",
+      "size_bytes": 5660
+    },
+    {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_CHANGELOG.md",
-      "git_blob_sha": "c5e5f7d11a249d3a4330392d342b361079b8cc6d",
-      "size_bytes": 31315
+      "git_blob_sha": "2ac9705c2e50504a197938aa7307ebc34670883b",
+      "size_bytes": 32106
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_MANIFEST.json",
-      "git_blob_sha": "6984416a3ecd70218a92a0940f29c38dbad5d4b1",
-      "size_bytes": 20068
+      "git_blob_sha": "69d5eef26ec5bc155c3ebf335a325b9a57d2cc8a",
+      "size_bytes": 20615
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/COMPLETENESS_REPORT.md",
@@ -1914,8 +1919,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/RELEASE_MANIFEST.md",
-      "git_blob_sha": "76517cee05a4f3a7afe0290fa8cb614957fb7bb0",
-      "size_bytes": 9988
+      "git_blob_sha": "581073a7448d415bbbfcba69322144d2405cd28c",
+      "size_bytes": 10375
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md",
