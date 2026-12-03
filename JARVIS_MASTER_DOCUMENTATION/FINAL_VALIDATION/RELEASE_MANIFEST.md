@@ -47,3 +47,10 @@ The private repository's ZIP archive can be obtained from GitHub after signing i
 ## Batch 56 provenance caveat
 
 All ten registered ZIP copies passed archive-level size/SHA-256/entry-count verification. All ten checked Batch 07–08 Markdown files have Git blob hashes different from their original ZIP members, but manual full-text comparison confirmed substantive content preservation; observed differences are Markdown formatting/serialization only. Content reconciliation for these ten documents is complete; byte identity is not claimed. Paragraph-level reconciliation for Batch 01–06 and other historical material remains a release blocker. Original ZIP archives remain the historical evidence.
+
+## Batch 56 bounded validation evidence
+
+- All 47 registered JSON Schemas were fetched and parsed; all declare Draft 2020-12, have unique non-empty IDs, contain no reference keywords, and pass basic recursive type/enum/required-properties/pattern checks. This is not formal meta-schema validation.
+- Four expanded ADRs have 14/14 direct document targets resolving on the working branch.
+- Ten Batch 07–08 source Markdown documents were manually compared with original ZIP members; substantive content is preserved, with formatting/serialization differences only. Byte identity is not claimed.
+- Remaining release gates include formal schema meta-validation and positive/negative fixtures, full repository link/anchor/ID/dependency/contradiction analysis, Batch 01–06 source reconciliation, API/event compatibility, specialist benchmark fixtures, final integrity snapshot and human release approval.
