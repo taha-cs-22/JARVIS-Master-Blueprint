@@ -2,22 +2,33 @@
 
 **Status:** APPROVED DESIGN. **Implementation authorization:** None.
 
-## Three spatial layers
-1. **Surface City:** districts, neighborhoods, buildings, plazas, visible mission activity, transit hubs.
-2. **Subterranean Network:** runtime services, data/storage, event routing, trust boundaries, backup/recovery, infrastructure dependencies.
-3. **Sky and Orbital Layer:** high-level knowledge networks, long-range scenarios, connected specialist worlds, external provider relations, future expansion concepts.
+## 1. Spatial model
+JARVIS City is an infinite conceptual world with hybrid urban planning and hybrid personality. “Infinite” means the registry and map can expand without a fixed district count; it does not mean infinite compute, memory, rendering or workforce. The current approved base contains 12 numbered districts plus JVC-∞ Expansion Frontier.
 
-## Semantic mapping
-Every rendered location maps to a stable registry ID and capability or read model. Spatial coordinates are presentation metadata; they do not define authority, ownership, or permission.
+## 2. Three spatial layers
+- **Surface City:** districts, neighborhoods, buildings, plazas, transit hubs, visible missions and accessible operational projections.
+- **Subterranean Network:** runtime services, data/storage, event routing, trust boundaries, backup/recovery, infrastructure dependencies and service relationships.
+- **Sky and Orbital Layer:** high-level knowledge networks, long-range scenarios, connected specialist worlds, external provider relations and future expansion concepts.
 
-## Navigation scales
-City overview → district → neighborhood → building → capability detail → mission/artifact detail. The user can return to the previous scale without losing conversational context.
+A capability may have a surface building and subterranean service dependencies; a spatial link does not mean the service is hosted in that physical-looking building.
 
-## Visibility
-Immersive mode emphasizes the purple Energy Core and minimal status cues. Compact mode retains essential interaction affordances. Hidden mode renders no visible UI while background runtime and approved wake-word flow continue. "Show work" navigates to City projection, not an alternate command authority.
+## 3. Spatial identity and coordinates
+Each place has a stable registry ID independent of its coordinates. Spatial metadata includes parent ID, layer, district, neighborhood, local coordinate, orientation, scale/LOD, visibility policy, semantic tags and renderer asset reference. Coordinates are presentation metadata only; they do not define ownership, authority, security scope or resource allocation.
 
-## Spatial integrity
-No decorative building, vehicle, agent, weather effect, or resource indicator may imply a capability or metric that does not exist. Simulated/illustrative content is explicitly labeled.
+## 4. Hierarchical address
+City → layer → district → neighborhood → complex → building → facility → capability view → mission/artifact view. Each step resolves to stable entity IDs. A breadcrumb and conversational anchor allow return to the prior scale without losing session context.
 
-## Acceptance
-Stable IDs through zoom levels; accessible non-spatial navigation; truthful live/simulated distinction; bounded render cost; Hidden mode never opens a window.
+## 5. Scale and infinite expansion
+Use hierarchical tiling/streaming and level-of-detail rather than loading the whole world. New districts/worlds are registered through capability lifecycle and expansion governance. Unknown territory remains visibly unclassified until reviewed. The registry—not the renderer—defines what exists.
+
+## 6. Navigation and accessibility
+Support spatial navigation, search, natural-language/voice destination resolution, breadcrumbs, minimap, district index, mission route, and non-spatial list/tree navigation. Restricted details are filtered before rendering. Users can navigate without motion, 3D camera control or color discrimination.
+
+## 7. Visibility and presentation
+Immersive mode retains the large central purple Energy Core and minimal text. Compact mode retains the small floating core. Hidden mode renders no visible UI while background runtime and local wake-word continue. “Show work” opens City projection, not a command center or alternate execution authority.
+
+## 8. Integrity rules
+No decorative building, vehicle, agent, weather effect or resource indicator may imply a capability or metric that does not exist. Simulated/illustrative content is labeled. Stale source feeds remain stale; unknown values remain unknown.
+
+## 9. Acceptance
+Stable IDs through zoom levels; no duplicate runtime; accessible non-spatial navigation; truthful live/simulated distinction; bounded streaming/render cost; Hidden mode never opens a window; district and building links resolve to registry records.
