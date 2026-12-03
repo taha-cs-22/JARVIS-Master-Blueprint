@@ -1,6 +1,6 @@
 # Historical Source-to-Canonical Documentation Crosswalk
 
-**Status:** Structural crosswalk completed; paragraph-level reconciliation remains in progress.  
+**Status:** Batch 01 paragraph-level reconciliation completed (598/598 blocks); Batch 02–06 and other historical source reconciliation remain in progress.  
 **Purpose:** Show where each historical Batch 01–08 source group is represented in the current canonical repository.  
 **Rule:** Current canonical documents are authoritative for new implementation planning. Historical source archives are provenance inputs; conflicts must be recorded, not silently resolved.
 
@@ -38,7 +38,9 @@
 
 **Batch 69 Requirements Traceability paragraph reconciliation:** All 16 non-empty blocks in the original REQUIREMENTS_TRACEABILITY.md member have explicit dispositions. All 43 historical JARVIS-REQ IDs are present in the canonical crosswalk with intended verification methods; no mapping is misrepresented as implementation evidence. Batch 01 progress is now 550/598 blocks; 48 remain.
 
-**Batch 70 README paragraph reconciliation:** All 39 non-empty blocks in the original 00_START_HERE/README.md member have explicit dispositions. The current Start Here README is a concise navigation/authority entry point; detailed OpenCode, governance, local-workspace, host-safety and evidence rules remain in their canonical documents. The historical local-only Git rule is partially superseded only for the private documentation repository. Batch 01 progress is now 589/598 blocks; nine remain.
+**Batch 70 README paragraph reconciliation:** All 39 non-empty blocks in the original 00_START_HERE/README.md member have explicit dispositions. The current Start Here README is a concise navigation/authority entry point; detailed OpenCode, governance, local-workspace, host-safety and evidence rules remain in their canonical documents. The historical local-only Git rule is partially superseded only for the private documentation repository.
+
+**Batch 71 Documentation Index and manifest reconciliation:** All nine non-empty blocks in the original DOCUMENTATION_INDEX.md member have explicit dispositions. The original BATCH_01_MANIFEST.json was parsed and verified field-by-field: document_count 11, 11/11 paths present, and 11/11 byte sizes, whitespace word counts and SHA-256 hashes matched the actual ZIP members. The archive contains 12 entries total (11 Markdown + the JSON manifest). Batch 01 is now closed at 598/598 Markdown blocks, with zero unaccounted blocks and zero unresolved dispositions.
 
 ## Batch 02 — Civilization City foundation
 **Historical source:** `JARVIS_Documentation_Batch_02.zip` (15 entries).  
