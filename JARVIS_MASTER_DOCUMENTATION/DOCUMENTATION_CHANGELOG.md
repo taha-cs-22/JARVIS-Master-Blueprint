@@ -1,3 +1,10 @@
+## 2026-12-03 — Batch 83: Batch 02 Living World Events and History reconciliation
+- Reconciled all 39 non-empty source blocks in the original Batch 02 Living World Events and History member.
+- Added the canonical time-aware event/history contract for real-time, accelerated, historical and scenario clocks; ambient/simulated/imported versus operational state; event envelopes/lifecycle/deduplication; district activity; historical provenance/corrections; Hall of Evolution; continuous-evolution governance; replay and acceptance.
+- Linked the specification from City Activity/Weather/Event Model, Civilization OS, Documentation Index, OpenCode Read Order and source crosswalk.
+- Updated Batch 02 progress to 553/592 blocks reviewed, 542 resolved and 11 owner-decision items remaining under OD-031/OD-032.
+- Documentation-only; no event-bus deployment, external feed, runtime, cloud service, purchase, credential or permission change. PR #1 remains Draft and unmerged.
+
 ## 2026-12-03 — Batch 82: Batch 02 Transit and Network Systems reconciliation
 - Reconciled all 36 non-empty source blocks in the original Batch 02 Transit and Network Systems member.
 - Added the canonical transit/network contract for Physical, Neural, Knowledge, Trust and Mission Transit and separately governed World Gates.
