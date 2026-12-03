@@ -1,7 +1,7 @@
 # Consistency Report
 
 **Date:** 2026-12-03  
-**Status:** Preliminary review; not final acceptance. Latest verified working branch contains 379 tracked files (378 integrity entries; the integrity manifest excludes itself).
+**Status:** Preliminary review; not final acceptance. Latest verified working branch contains 380 tracked files (379 integrity entries; the integrity manifest excludes itself).
 
 ## Cross-document invariants
 - Suggest autonomy remains default; explicit scoped approval is required for execution, delegation, external effects and consequential actions.
@@ -54,3 +54,8 @@ Validate links/paths, unique IDs, ADR-to-registry mappings, requirement-to-accep
 ## Batch 07–08 source identity caveat
 
 A Git-blob comparison found all ten checked Batch 07–08 Markdown files are byte-different from their original ZIP members. A manual full-text comparison of all ten confirmed the same substantive sections, requirements, decisions and acceptance content; observed differences are Markdown formatting/serialization only. Content reconciliation for these ten documents is complete, but byte identity is not claimed. Paragraph-level source reconciliation for Batch 01–06 and other historical material remains open.
+
+
+## Batch 57 source inventory
+
+Six registered Batch 01–06 ZIPs were reverified against the archive register. The deduplicated source set contains 78 unique Markdown members and six unique JSON manifests, representing 2,407 raw paragraph blocks and 63,661 whitespace-delimited words. This is an inventory baseline only; paragraph-level semantic reconciliation and conflict resolution remain incomplete. See `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTORY_BASELINE.md`.
