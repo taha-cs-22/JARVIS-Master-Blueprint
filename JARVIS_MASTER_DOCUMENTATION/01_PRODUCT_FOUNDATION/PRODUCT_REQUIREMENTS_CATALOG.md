@@ -1,51 +1,13 @@
 # Product Requirements Catalog
 
-**Status:** APPROVED DESIGN BASELINE. **Implementation authorization:** None.
+**Status:** Approved design baseline. **Implementation authorization:** None.
 
-## Product outcome
-A personal, local-first desktop intelligent operations platform that understands the user's goals through natural conversation, helps reason and design, and coordinates approved work through bounded specialist agents.
+This file is the concise navigation summary. The detailed product requirement specification is [PRODUCT_REQUIREMENTS_DETAILED.md](PRODUCT_REQUIREMENTS_DETAILED.md), preserving PRD-01 through PRD-17 and adding PRD-18 through PRD-27 for the ten latest approved capabilities.
 
-## User-facing requirements
-PR-001 Voice-first interaction; typed input is secondary, not mandatory.  
-PR-002 Egyptian Arabic is first-class, including English technical terms and code-switching.  
-PR-003 One consistent default identity/persona; future presentation personas do not split identity or authority.  
-PR-004 Local wake-word direction and user-controlled microphone privacy.  
-PR-005 Background runtime after logon; UI does not auto-open.  
-PR-006 Immersive, Compact, Hidden visibility modes remain locked.  
-PR-007 Adaptive Energy Core/Avatar/Hybrid presentation is independent from visibility and authority.  
-PR-008 Idea Workspace supports live collaborative visual ideation.  
-PR-009 "Show work" opens City projection and relevant work context.  
-PR-010 Accessible alternatives exist for all critical flows.
+The product is a local-first, voice-first personal desktop intelligent operations platform with one governed identity, runtime, policy, approval, and audit model; specialist agents; mission orchestration; evidence-backed intelligence; a persistent virtual civilization that projects real operational state; and an accessible desktop/voice experience.
 
-## Intelligence requirements
-IR-001 Clarify ambiguous goals before consequential planning.  
-IR-002 Separate facts, hypotheses, assumptions, and recommendations.  
-IR-003 Provide evidence provenance and uncertainty.  
-IR-004 Support decision analysis and what-if simulation.  
-IR-005 Maintain context continuity within explicit privacy boundaries.  
-IR-006 Use specialist domain playbooks and evaluation evidence.  
-IR-007 Discover opportunities but present proposals only.
+The product is not a generic chatbot, one model, unrelated agents, conventional dashboard, 3D game, or autonomous system that rewrites its own authority.
 
-## Operations requirements
-OR-001 Work is decomposed into bounded work packages.  
-OR-002 Every agent has identity, role, tools, memory scope, permissions, budget, and audit.  
-OR-003 User approval is required before execution/delegation/consequential actions.  
-OR-004 Cancellation, pause, resume, failure, and partial completion are explicit.  
-OR-005 Resource budgets and human attention are managed transparently.
+Key approved requirements: Egyptian Arabic with technical English code-switching; local wake-word; background runtime after logon without auto-opening UI; Suggest autonomy; explicit approval for execution/delegation/consequential actions; locked Immersive/Compact/Hidden modes; adaptive Energy Core/Avatar/Hybrid presentation separate from identity/authority; Idea Workspace; City as runtime projection; 12 districts plus Expansion Frontier; local-first and resource-aware operation; data sovereignty; evidence provenance; temporal intelligence; reality versioning; systemic risk; personal growth; context continuity; capability lifecycle; accessibility; Meta-Architecture.
 
-## Trust and data requirements
-TR-001 Least privilege and fail-closed authorization.  
-TR-002 Data sovereignty, export, correction, retention, and deletion.  
-TR-003 Evidence and audit provenance preserved.  
-TR-004 No self-approval or policy self-modification.  
-TR-005 Third-party integrations are opt-in and scoped.  
-TR-006 Simulation is isolated from production.
-
-## Quality requirements
-QR-001 Reproducible tests and truthful status reporting.  
-QR-002 Measured performance on target hardware.  
-QR-003 Recoverable runtime and data.  
-QR-004 Compatibility and lifecycle governance.  
-QR-005 Documentation and traceability for every capability.
-
-All requirements need a linked owner, interfaces, dependencies, acceptance tests, and implementation authorization before coding.
+Technology selections remain conditional. Every capability requires owner, interfaces, data classes, dependencies, permissions, resource model, lifecycle, failure behavior, and acceptance evidence.
