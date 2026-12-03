@@ -6,7 +6,7 @@
   "branch": "docs/adr-expansion-2026-12-03",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 414,
+  "tracked_file_count": 416,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 11,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
@@ -128,7 +128,7 @@
     "json_schema_meta_validation": "pending",
     "json_schema_instance_validation": "pending",
     "validation_run_report": "VALIDATION_RUN_2026-12-03.md",
-    "current_git_blob_integrity_manifest": "Regenerated against the post-Batch-81 recursive Git tree; manifest self-excludes only its own blob.",
+    "current_git_blob_integrity_manifest": "Regenerated against the post-Batch-82 recursive Git tree; manifest self-excludes only its own blob.",
     "core_system_specifications": "Eight core specifications expanded in Batch 54; cross-document semantic validation remains pending",
     "experience_city_accessibility_depth": "Seven specifications expanded in Batch 55; cross-document semantic validation and platform-level accessibility verification remain pending",
     "archive_provenance_recheck": "10/10 Library ZIP copies matched registered size, SHA-256, entry count and unique paths; two large Batch 07 cumulative copies were byte-identical. Ten Batch 07–08 Markdown documents were manually content-reconciled; all substantive content is preserved, with formatting-only differences.",
@@ -162,10 +162,11 @@
     "batch_02_central_citadel_reconciliation": "51/51 source blocks explicitly dispositioned and resolved against current JVC-00 detailed blueprint; seven neighborhoods/seven buildings retained; Executive Intelligence and Mission Control remain Command Tower facilities; hub interpretation does not resolve OD-031. Batch 02 total: 292/592 reviewed, 281 resolved, 11 prior owner-decision items.",
     "batch_02_intelligence_district_reconciliation": "75/75 source blocks explicitly dispositioned and resolved; canonical JVC-01 expanded with Research Case, evidence item, specialist role, external research safety and visual/performance contracts. Batch 02 total: 367/592 reviewed, 356 resolved, 11 prior owner-decision items.",
     "batch_02_digital_population_reconciliation": "37/37 source blocks explicitly dispositioned; canonical Digital Population and Agent Society contract added and linked from JVC-04, City Projection, Start Here index and OpenCode Read Order. Batch 02 total: 440/592 reviewed, 429 resolved, 11 owner-decision items remain under OD-031/OD-032.",
-    "batch_02_city_economy_reconciliation": "38/38 source blocks explicitly dispositioned; City Economy and Resource Exchange specification added and linked from JVC-04, Civilization OS, Resource Budget, Compute Scheduling, Start Here and OpenCode Read Order. Batch 02 total: 478/592 reviewed, 467 resolved, 11 owner-decision items remain under OD-031/OD-032."
+    "batch_02_city_economy_reconciliation": "38/38 source blocks explicitly dispositioned; City Economy and Resource Exchange specification added and linked from JVC-04, Civilization OS, Resource Budget, Compute Scheduling, Start Here and OpenCode Read Order. Batch 02 total: 478/592 reviewed, 467 resolved, 11 owner-decision items remain under OD-031/OD-032.",
+    "batch_02_transit_network_reconciliation": "36/36 source blocks explicitly dispositioned; canonical Transit and Network Systems contract added and linked from City Transit, Networking Infrastructure, Start Here and OpenCode Read Order. Batch 02 total: 514/592 reviewed, 503 resolved, 11 owner-decision items remain under OD-031/OD-032."
   },
   "pending": [
-    "Batch 01 is complete (598/598). Batch 02 is in progress: 478/592 blocks reviewed; 467 resolved; 11 owner-decision items remain under OD-031/OD-032. Batch 03–06 and independent final-release validation remain open.",
+    "Batch 01 is complete (598/598). Batch 02 is in progress: 514/592 blocks reviewed; 503 resolved; 11 owner-decision items remain under OD-031/OD-032. Batch 03–06 and independent final-release validation remain open.",
     "Specialist reference libraries and held-out benchmark fixtures",
     "Full JSON Schema Draft 2020-12 meta-schema and instance validation",
     "Transport-specific API/event binding and consumer compatibility tests",
@@ -236,7 +237,8 @@
     "Batch 77: reconciled all 51 Batch 02 Central Citadel source blocks against the canonical JVC-00 blueprint.",
     "Batch 78: reconciled all 75 Batch 02 Intelligence District source blocks and expanded research/evidence record contracts.",
     "Batch 80: reconciled all 37 Batch 02 Digital Population and Agent Society blocks and added a detailed spatial/social projection contract with evidence-based presence and strict workforce authority boundaries.",
-    "Batch 81: reconciled all 38 Batch 02 City Economy and Resource Exchange blocks and added a detailed City-facing resource accounting, reservation, provider, transfer and cost-governance contract."
+    "Batch 81: reconciled all 38 Batch 02 City Economy and Resource Exchange blocks and added a detailed City-facing resource accounting, reservation, provider, transfer and cost-governance contract.",
+    "Batch 82: reconciled all 36 Batch 02 Transit and Network Systems blocks and added a detailed route/network contract for five semantic transit types and separately governed World Gates."
   ],
   "detailed_district_blueprint_files": 14
 }
