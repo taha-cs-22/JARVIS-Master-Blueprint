@@ -96,19 +96,19 @@ OpenCode should continue through already-authorized read-only and documentation 
 Use authority order: explicit user decisions → locked ADRs and governance invariants → product requirements/master architecture → subsystem contracts → roadmap/proposals → historical notes. Record conflicts; do not silently resolve them. Stop for security findings, host uncertainty, missing approval, unplanned cost/network, destructive action, resource breach, policy/audit failure or proposed change to a locked decision.
 
 ## 12. Source of truth
-The private GitHub repository is the cumulative documentation source of truth. Historical source archives are registered separately. Newly authored/reconstructed content must be labeled as such and never represented as verbatim historical text. Final release requires paragraph-level source reconciliation, cross-reference/schema/dependency/consistency validation, checksums and human review.
+The private GitHub repository is the cumulative documentation source of truth. Historical source archives are registered separately. Newly authored/reconstructed content must be labeled as such and never represented as verbatim historical text. Registered Batch 01–08 source reconciliation is complete: Batch 01–06 source blocks have explicit dispositions; Batch 07–08 ten Markdown source documents were manually compared in full with substantive content preserved and formatting/serialization differences only (byte identity is not claimed). Eleven Batch 02 owner decisions remain open under OD-031/OD-032. Final release still requires full repository link/anchor, requirement/ID/acceptance traceability, dependency/contradiction, formal schema/instance, API/event compatibility, benchmark/license/consent, reproducible snapshot and human review.
 
 ## 13. Current documentation branch and provenance status — 2026-12-03
 
 - Canonical hosted documentation repository: private `taha-cs-22/JARVIS-Master-Blueprint`.
 - Current working branch: `docs/adr-expansion-2026-12-03`; PR #1 is Draft and unmerged. The default `main` content tree remains identical to the PR base; all active documentation work is on the feature branch.
-- Working-branch inventory: 402 tracked files; current Git blob integrity inventory contains 401 entries and excludes itself.
+- Working-branch inventory: 427 tracked files; current Git blob integrity inventory contains 426 entries and excludes itself. The recursive tree is not truncated; latest comparison reports zero missing, mismatched or unlisted entries.
 - Batch 56 expanded ADR-0010, ADR-0012, ADR-0014 and ADR-0015. Preserve their Proposed/Baseline/Partially Superseded statuses; do not treat these expansions as implementation authorization.
 - All ten ZIP copies in the historical archive register passed size, SHA-256, entry-count and unique-path checks. The two large Batch 07 cumulative copies are byte-identical.
-- A Git-blob comparison found all ten Batch 07–08 Markdown files byte-different from their original ZIP members. Manual full-text comparison of all ten confirmed substantive content preservation; observed differences are Markdown formatting/serialization only. Content reconciliation is complete for these ten documents, but byte identity is not claimed. Batch 01 paragraph-level reconciliation is complete (598/598 Markdown blocks plus manifest verification); Batch 02–06 and other historical material remain open.
+- A Git-blob comparison found all ten Batch 07–08 Markdown files byte-different from their original ZIP members. Manual full-text comparison of all ten confirmed substantive content preservation; observed differences are Markdown formatting/serialization only. Content reconciliation is complete for these ten documents, but byte identity is not claimed. Batch 01–06 source-block accounting is complete with per-batch disposition reports; Batch 03 totals 311 distinct blocks including its separate 13-block index version. Batch 01–06 deduplicated inventory totals 2,407/2,407 blocks. Registered Batch 01–08 source reconciliation is complete; OD-031/OD-032 remain open owner decisions.
 - Keep original ZIPs as historical evidence. Do not silently overwrite, discard or reinterpret original decisions.
 - Host-security remediation is a separate local-machine workflow. Do not place its reports, malware samples, forensic evidence or credentials in this repository. P3 and Windows Sandbox remain blocked until the user reviews the separate host-security result and explicitly approves resumption.
-- The documentation release is not final. Open gates include paragraph-level source reconciliation for Batch 02–06 and other historical material, full repository link/ID/dependency/contradiction checks, JSON Schema meta-validation and fixtures, API/event compatibility, specialist benchmark fixtures, final integrity verification and human release approval.
+- The documentation release is not final. Open gates include OD-031/OD-032 owner decisions, full repository link/ID/requirement/acceptance/dependency/contradiction checks, official JSON Schema meta-validation and fixtures, API/event compatibility, specialist benchmark/reference and license/consent review, reproducible final snapshot and human release approval.
 
 
 ## Batch 57 source reconciliation update
@@ -119,3 +119,13 @@ The Batch 01–06 archive inventory baseline is recorded in `90_SOURCE_ARCHIVES/
 ## Batch 71 — Batch 01 source reconciliation closure
 
 Batch 01's 11 Markdown source members (598 non-empty blocks) now have explicit dispositions across Batches 61–71. The original JSON manifest was verified field-by-field against all 11 ZIP members. Batch 01 is closed for source reconciliation only; the repository is not released, and Batch 02–06 plus independent validation gates remain open.
+
+
+## Batch 90 — Current handoff and source-reconciliation status
+
+- Registered Batch 01–08 source reconciliation is complete. Batch 01–06 source blocks have explicit dispositions and archive/manifest evidence; Batch 07–08 ten Markdown source documents were manually compared in full, with substantive content preserved and formatting/serialization differences only.
+- Batch 03 totals 311 distinct source blocks (298 new specifications + 13-block cumulative index version). Batch 01–06 totals 2,407/2,407 distinct source blocks.
+- OD-031 (JVC-00 Central Citadel district-count interpretation) and OD-032 (building ID versus navigational path/alias semantics) remain open owner decisions. Preserve all existing IDs and do not perform bulk renaming/reclassification.
+- Latest working-branch inventory: 427 tracked files; 426 Git blob integrity entries; zero missing, mismatched or unlisted entries.
+- 47 JSON Schemas passed JSON parsing and bounded static structural checks; formal Draft 2020-12 meta-schema and positive/negative instance validation remain open. Seven key navigation documents passed a local relative-target smoke check; full-repository link/anchor scan remains open.
+- The repository remains a design/documentation baseline. No implementation is authorized. Host security/P3/Windows Sandbox are separate and remain blocked pending the user's review and explicit approval of the local readiness report.
