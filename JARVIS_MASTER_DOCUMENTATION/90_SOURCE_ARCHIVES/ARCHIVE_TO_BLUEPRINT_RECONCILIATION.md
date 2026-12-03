@@ -66,3 +66,36 @@ Reconciliation note: these documents have been integrated into a broader cumulat
 - No original source file is described as imported unless its exact bytes/content are present and hash-verified in GitHub.
 - Superseded historical assumptions remain visible until a human-approved decision resolves them.
 - OpenCode must consult this matrix before claiming that a historical batch has been fully reconciled.
+
+
+## Expanded integration after the initial baseline
+
+The current repository has since added the following canonical integration targets. This maps source groups and approved conversation decisions into the current blueprint; it does not claim byte-for-byte import of historical files.
+
+| Source group / approved scope | Canonical integration targets |
+|---|---|
+| Product and system requirements | `01_PRODUCT_FOUNDATION/*`, `02_MASTER_ARCHITECTURE/*`, `18_REQUIREMENT_TRACEABILITY/*`, ADRs |
+| City and civilization | `03_CIVILIZATION_BLUEPRINT/*`, all 14 `BUILDING_BLUEPRINTS/*_BUILDINGS.md`, 87-entry `MASTER_BUILDING_CATALOG.md` |
+| Voice, persona and presence | `04_VOICE_AND_EXPERIENCE/*`, `11_VISUAL_AND_SPATIAL_ENGINE/*`, relevant ADRs |
+| Runtime, service/data contracts | `03_TECHNICAL_DATA_ARCHITECTURE/*`, `08_RUNTIME_INTELLIGENCE_AND_AGENT_WORKFORCE/*`, `17_SCHEMAS_AND_CONTRACTS/*` |
+| Security and governance | `04_SECURITY_GOVERNANCE_RELIABILITY/*`, `08_SECURITY_AND_GOVERNANCE/*`, data-classification matrix, approval/action-gate contracts |
+| Infrastructure and resource design | `05_INFRASTRUCTURE_DEPLOYMENT_RESOURCE_ARCHITECTURE/*`, `09_INFRASTRUCTURE_AND_RESOURCES/*`, runtime/readiness/operations docs |
+| Repository reuse and implementation handoff | `PHASE_07/*`, `07_IMPLEMENTATION_BLUEPRINT_AND_DEPENDENCY_SEQUENCING/*`, OpenCode contract/checklist |
+| Runtime intelligence and workforce | `08_RUNTIME_INTELLIGENCE_AND_AGENT_WORKFORCE/*`, mission/work-package docs, tool/API/event contracts |
+| Approved 27-capability scope | `00_START_HERE/MASTER_CAPABILITY_REGISTRY.md`, `19_CAPABILITY_DOSSIERS/CAP-001..CAP-027`, capability-specific subsystem specs |
+| Approved professional-domain intelligence | Six `DOMAIN_PLAYBOOKS/*_PLAYBOOK.md`, six tool catalogs, benchmark task catalog, dataset governance and evaluation protocol |
+| Approved data/evolution capabilities | `07_DATA_MEMORY_AND_KNOWLEDGE/*`, `10_SIMULATION_AND_EVOLUTION/*`, governance and schema contracts |
+| OpenCode delivery/readiness | `12_IMPLEMENTATION_ROADMAP/*`, `13_TESTING_AND_ACCEPTANCE/*`, `14_OPERATIONS_AND_RECOVERY/*`, `FINAL_VALIDATION/*` |
+
+## Source archive inventory interpretation
+The eight ZIPs contain 223 archive entries, 136 distinct member pathnames and 110 unique content hashes after cumulative duplicates are accounted for. Exact archive-level SHA-256 values remain in SOURCE_ARCHIVE_REGISTER.md. The original ZIP bytes and extracted historical source files are not committed to GitHub. The current repository contains newly authored/expanded integration specifications based on the archive inventory and approved conversation decisions.
+
+## Reconciliation completion criteria
+A source item is considered reconciled only when:
+1. Its original path and archive provenance are identified.
+2. Its requirements/decisions are mapped to a current canonical document and section.
+3. Superseded assumptions are identified and linked to the later approved decision/ADR.
+4. No material requirement is silently dropped.
+5. Remaining ambiguity is recorded in OPEN_DECISIONS_REGISTER.md.
+
+This reconciliation remains IN PROGRESS until paragraph/requirement-level mapping is completed. OpenCode must not treat the source archives as fully reconciled merely because the topic headings appear in the current repository.
