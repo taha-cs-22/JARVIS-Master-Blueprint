@@ -1,0 +1,16 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/api_error.schema.json",
+ "title":"JARVIS API Error",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["code","category","message","retryable","correlation_id","timestamp"],
+ "properties":{
+  "code":{"type":"string"},"category":{"enum":["validation","authentication","authorization","approval_required","scope_denied","resource_exhausted","timeout","cancelled","dependency_unavailable","conflict","stale_version","integrity_failure","provider_error","data_unavailable","internal_fault"]},
+  "message":{"type":"string"},"retryable":{"type":"boolean"},
+  "retry_after_seconds":{"type":["integer","null"],"minimum":0},
+  "correlation_id":{"type":"string"},"component":{"type":"string"},
+  "timestamp":{"type":"string","format":"date-time"},
+  "recovery_hint":{"type":"string"}
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/work_result.schema.json",
+ "title":"JARVIS Work Result",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["result_id","work_package_id","status","completed_at","artifacts","evidence_refs"],
+ "properties":{
+  "result_id":{"type":"string"},"work_package_id":{"type":"string"},
+  "status":{"enum":["completed","partial","failed","cancelled","blocked"]},
+  "summary":{"type":"string"},
+  "completed_at":{"type":"string","format":"date-time"},
+  "artifacts":{"type":"array","items":{"type":"string"}},
+  "evidence_refs":{"type":"array","items":{"type":"string"}},
+  "assumptions":{"type":"array","items":{"type":"string"}},
+  "warnings":{"type":"array","items":{"type":"string"}},
+  "unresolved_questions":{"type":"array","items":{"type":"string"}},
+  "resource_usage_ref":{"type":"string"},
+  "verification_status":{"enum":["not_checked","passed","failed","human_review_required"]}
+ }
+}

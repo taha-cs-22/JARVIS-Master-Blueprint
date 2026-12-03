@@ -1,0 +1,18 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/spatial_entity.schema.json",
+ "title":"JARVIS Civilization Spatial Entity",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["entity_id","entity_type","canonical_name","lifecycle_state","spatial_layer","provenance_ref"],
+ "properties":{
+  "entity_id":{"type":"string"},"entity_type":{"enum":["world","layer","region","district","neighborhood","complex","building","wing","floor","facility","operational_node","transit_node"]},
+  "canonical_name":{"type":"string"},"display_name":{"type":"string"},
+  "parent_id":{"type":["string","null"]},
+  "spatial_layer":{"enum":["surface","subterranean","sky_orbital","logical_only"]},
+  "operational_refs":{"type":"array","items":{"type":"string"}},
+  "lifecycle_state":{"enum":["proposed","designed","reviewed","approved","under_construction","commissioning","operational","degraded","maintenance","suspended","retired"]},
+  "provenance_ref":{"type":"string"},
+  "last_updated":{"type":"string","format":"date-time"}
+ }
+}

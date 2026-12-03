@@ -1,0 +1,19 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/source_record.schema.json",
+ "title":"JARVIS Source Record",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["source_id","source_type","locator","captured_at","sensitivity","provenance_status"],
+ "properties":{
+  "source_id":{"type":"string"},"source_type":{"type":"string"},"locator":{"type":"string"},
+  "title":{"type":"string"},"publisher":{"type":"string"},
+  "published_at":{"type":["string","null"],"format":"date-time"},
+  "captured_at":{"type":"string","format":"date-time"},
+  "content_hash":{"type":["string","null"]},
+  "license_ref":{"type":["string","null"]},
+  "sensitivity":{"enum":["public","internal","personal","sensitive","restricted"]},
+  "provenance_status":{"enum":["captured","verified","unverified","stale","unavailable"]},
+  "access_policy_ref":{"type":"string"}
+ }
+}

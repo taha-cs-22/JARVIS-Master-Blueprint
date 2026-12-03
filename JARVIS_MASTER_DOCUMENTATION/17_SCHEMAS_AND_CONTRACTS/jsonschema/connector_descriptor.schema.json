@@ -1,0 +1,17 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jarvis.local/schemas/connector_descriptor.schema.json",
+ "title":"JARVIS Connector Descriptor",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["connector_id","version","provider","purpose","available_scopes","data_classes","lifecycle_state"],
+ "properties":{
+  "connector_id":{"type":"string"},"version":{"type":"string"},"provider":{"type":"string"},"purpose":{"type":"string"},
+  "available_scopes":{"type":"array","items":{"type":"string"}},
+  "data_classes":{"type":"array","items":{"enum":["public","internal","personal","sensitive","restricted"]}},
+  "read_capable":{"type":"boolean"},"write_capable":{"type":"boolean"},
+  "network_endpoints":{"type":"array","items":{"type":"string"}},
+  "retention_description":{"type":"string"},
+  "lifecycle_state":{"enum":["candidate","reviewed","available","connected","disabled","revoked","deprecated"]}
+ }
+}
