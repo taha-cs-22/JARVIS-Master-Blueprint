@@ -57,3 +57,11 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 ## 2026-12-03 — Architecture decision record hardening
 - Expanded ADR-0001 through ADR-0009 into explicit decision records with context, accepted choice, alternatives, consequences, hard constraints and revisit conditions.
 - Reaffirmed locked user decisions and separated design acceptance from implementation authorization.
+
+
+## 2026-12-03 — Domain, infrastructure and City integration deepening
+- Expanded the professional-domain intelligence framework, mandatory playbook template and dataset/reference governance requirements.
+- Expanded rendering performance, device/OS integration, installation/update/configuration, scaling, resource/cost optimization and deployment/recovery specifications.
+- Expanded Product Factory into a governed end-to-end product lifecycle and City building interaction into a read-model/dashboard/action-boundary contract.
+- Reconciled JVC-04 Civilization and JVC-11 Living Systems neighborhood directory blocks with detailed district and building blueprints; documented the resolved taxonomy alignment in the consistency report.
+- Recomputed manifest file count and direct-directory counts from the verified Git tree.
