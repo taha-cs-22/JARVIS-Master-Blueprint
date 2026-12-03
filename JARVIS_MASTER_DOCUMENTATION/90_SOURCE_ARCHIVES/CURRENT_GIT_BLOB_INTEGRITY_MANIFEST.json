@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "repository": "taha-cs-22/JARVIS-Master-Blueprint",
   "branch": "docs/adr-expansion-2026-12-03",
-  "baseline_tree_sha": "d80a6e1f6d21ac946c01dcaff15d7a46e6a4bc2d",
-  "baseline_tracked_files": 404,
+  "baseline_tree_sha": "41a5167ee970d328e8f1282c08506f6e22610c45",
+  "baseline_tracked_files": 405,
   "self_excluded_path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json",
   "hash_semantics": "Git blob object SHA-1 as returned by the Git Trees API; this is not a SHA-256 digest of the raw file bytes.",
   "entries": [
@@ -29,8 +29,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/MASTER_STATUS.md",
-      "git_blob_sha": "c4017e88d533e279edb865807b3622f231b51ded",
-      "size_bytes": 15876
+      "git_blob_sha": "de8408824d71c61d96aa5551f9581d3cb1e5ac6b",
+      "size_bytes": 16302
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_CONTINUOUS_PHASE_EXECUTION_AND_P0_BASELINE.md",
@@ -269,8 +269,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/DISTRICT_BLUEPRINT_CATALOG.md",
-      "git_blob_sha": "0f7cc0eef14a3a6ef43062ade4b21d90089acb49",
-      "size_bytes": 3306
+      "git_blob_sha": "7a0679bc9f4b792a283897f94a6f625a15cd0559",
+      "size_bytes": 4230
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/DISTRICTS/JVC-00_CENTRAL_CITADEL_DETAILED_BLUEPRINT.md",
@@ -1744,8 +1744,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/SOURCE_TO_CANONICAL_CROSSWALK.md",
-      "git_blob_sha": "7c710cf01be21ae1a6a436098304f5b812ad02a0",
-      "size_bytes": 16009
+      "git_blob_sha": "cfedd3b5660b9d766258eb14a21ab764c8574be1",
+      "size_bytes": 16478
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS/BASELINE_THROUGH_BATCH_07.md",
@@ -1903,14 +1903,19 @@
       "size_bytes": 6359
     },
     {
+      "path": "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS/BATCH_74_BATCH02_DISTRICT_DIRECTORY_RECONCILIATION.md",
+      "git_blob_sha": "4f9080960799cc3594650b46560824d24b0443e5",
+      "size_bytes": 9011
+    },
+    {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_CHANGELOG.md",
-      "git_blob_sha": "44e6741f722d488fabd0f85b6a5458f70f3ba2ed",
-      "size_bytes": 35911
+      "git_blob_sha": "43644800d754c292dcf8cf8fce6095194a50ddf4",
+      "size_bytes": 36780
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_MANIFEST.json",
-      "git_blob_sha": "8e9d420fede15f9829e029b83e5c82f9a0d97f6c",
-      "size_bytes": 23104
+      "git_blob_sha": "d2b6307141ca68ee12c425277b7c0d3d8b445f16",
+      "size_bytes": 23613
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/COMPLETENESS_REPORT.md",
@@ -1939,8 +1944,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/RELEASE_MANIFEST.md",
-      "git_blob_sha": "17b79e8ae200d6003859882a08dd20d6f25dbd7b",
-      "size_bytes": 12269
+      "git_blob_sha": "ed13012dbe35a2393f740c057bcf365b7b9e91d6",
+      "size_bytes": 12714
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md",
