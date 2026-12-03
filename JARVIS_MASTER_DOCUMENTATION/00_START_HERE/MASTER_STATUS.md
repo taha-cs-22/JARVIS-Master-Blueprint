@@ -1,6 +1,6 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 398 tracked files; 397 integrity entries (self-excluded).  
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 400 tracked files; 399 integrity entries (self-excluded).  
 **Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level; Batch 61 reconciled all 79 Product Vision source blocks. Paragraph-level semantic reconciliation and final release validation remain open; not released.
 
 ## Locked and approved product decisions
@@ -123,3 +123,11 @@ Paragraph-level reconciliation against original Batch 01–06 archives and other
 - Preserved all 25 historical principles and the later approved voice-first, accessibility, human-sovereignty and continuous-evolution invariants.
 - Preserved ADR status distinctions; ADR-0010 remains Proposed.
 - Batch 01 progress: 458/598 inventoried source blocks reconciled; 140 remain.
+
+
+## Batch 68 — Batch 01 Architecture Decision Records paragraph reconciliation
+
+- Reconciled all 76 non-empty blocks in the original Batch 01 ADR register.
+- Mapped all 21 historical ADRs and all 12 original open decisions; preserved Proposed, Benchmark Required and Baseline states.
+- Added OD-030 to retain cloud provider topology as open/deferred; no cloud deployment is authorized.
+- Batch 01 progress: 534/598 inventoried source blocks reconciled; 64 remain.
