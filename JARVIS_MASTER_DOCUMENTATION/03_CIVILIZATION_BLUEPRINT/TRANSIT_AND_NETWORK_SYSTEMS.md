@@ -191,3 +191,8 @@ Tests must prove:
 13. City renderer failure does not affect authoritative runtime, missions or policy.
 
 This is a design contract only. It does not authorize network activation, provider access, Sandbox changes, device control, physical actuation or implementation.
+
+
+## World Gate governance reference
+
+The route/overlay semantics in this document are complemented by EXPANSION_AND_WORLD_GATE_GOVERNANCE.md, which owns proposal, world registration, gate design/review/approval, connection scope, data exchange, revocation and retirement governance. A visual gate or connected route never implies blanket authorization.
