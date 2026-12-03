@@ -2,15 +2,17 @@
 
 **Status:** NOT FINAL / NOT RELEASED.  
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private, `main`).  
-**Verified tracked-file count at last inventory:** 306.  
-**Schema inventory:** 47 JSON Schema files.
+**Verified tracked-file count at last inventory:** 340.  
+**Capability dossiers:** 27. **Canonical building entries:** 87. **JSON Schema files:** 47.
 
 ## Release contents
 The complete repository tree is the canonical live documentation source. See:
 - `00_START_HERE/README.md`
 - `00_START_HERE/DOCUMENTATION_INDEX.md`
 - `00_START_HERE/OPENCODE_READ_ORDER.md`
+- `00_START_HERE/OPENCODE_FIRST_RUN_CHECKLIST.md`
 - `00_START_HERE/MASTER_STATUS.md`
+- `00_START_HERE/MASTER_CAPABILITY_REGISTRY.md`
 - `DOCUMENTATION_MANIFEST.json`
 - `FINAL_VALIDATION/COMPLETENESS_REPORT.md`
 - `FINAL_VALIDATION/CONSISTENCY_REPORT.md`
