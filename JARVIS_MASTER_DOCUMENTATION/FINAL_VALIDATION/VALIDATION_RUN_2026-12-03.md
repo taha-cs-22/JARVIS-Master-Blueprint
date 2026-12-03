@@ -141,10 +141,10 @@ Full repository link/anchor and ID scans, requirement-to-acceptance traceability
 - Registered Batch 01–08 source-to-canonical reconciliation is complete. OD-031/OD-032 remain explicit owner decisions.
 
 ### Current repository inventory and integrity
-- Current recursive Git tree: 427 blobs; tree not truncated.
-- Current Git blob integrity manifest: 426 entries, excluding itself.
+- Current recursive Git tree at the Batch 90 consolidated checkpoint: 429 blobs; tree not truncated.
+- Current Git blob integrity manifest: 428 entries, excluding itself.
 - Latest verified comparison: 0 missing, 0 mismatched and 0 unlisted files.
-- Documentation Manifest tracked-file count matches the tree.
+- Documentation Manifest tracked-file count matches the tree (429).
 
 ### JSON Schema static structural recheck
 - 47/47 files parsed as JSON; 47/47 declare Draft 2020-12.
@@ -171,3 +171,8 @@ Full repository link/anchor and ID scans, requirement-to-acceptance traceability
 - Reproducible final snapshot and explicit human release approval.
 
 No source-code implementation, deployment, dependency installation, host configuration or permission change was performed. This follow-up does not declare final release.
+
+
+### Final Batch 90 inventory refresh
+
+After adding the consolidated Batch 90 report and updating the OpenCode Read Order/changelog, the integrity manifest was regenerated against the current recursive tree: 429 blobs, 428 entries (self-excluded), 0 missing, 0 mismatched and 0 unlisted; `truncated=false`. Documentation Manifest tracked-file count is 429.
