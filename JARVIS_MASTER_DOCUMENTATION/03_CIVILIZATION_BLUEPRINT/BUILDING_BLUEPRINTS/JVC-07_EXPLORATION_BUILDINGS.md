@@ -1,18 +1,25 @@
-# JVC-07 Exploration District — Building Capability Blueprints
+# JVC-07 Exploration District — Detailed Building Capability Blueprints
 
-**Status:** APPROVED DESIGN. **Implementation authorization:** None.
+**Status:** APPROVED DESIGN. **Implementation authorization:** None.  
+**Canonical district:** JVC-07. **Canonical building IDs:** JVC-07-B01 through JVC-07-B06.
 
-## B-07-01 Discovery Frontier
-**Owner:** Opportunity Discovery. Detects capability gaps/signals from permitted sources. Inputs: approved watch topics/project context. Outputs: hypotheses with evidence/expiry. No covert monitoring or execution. Acceptance: traceability and low-noise discovery.
+## District contract
+Exploration discovers opportunities, new knowledge, emerging technologies, external signals, and unknown capabilities. It produces hypotheses and evidence-backed proposals; discovery never authorizes execution.
 
-## B-07-02 Opportunity Observatory
-**Owner:** Strategic Foresight. Compares opportunities, trends, plausible scenarios, value, effort, uncertainty. Inputs: validated signals/assumptions. Outputs: opportunity dossiers. Forecasts are not facts. Acceptance: counter-evidence and sensitivity.
+## JVC-07-B01 — Discovery Frontier
+Maintains a queue of user-approved questions, research opportunities, unexplained observations, and capability gaps. Each item has source, rationale, expected value, uncertainty, sensitivity, and review state. No continuous external monitoring without explicit source/scope policy.
 
-## B-07-03 Unknown Vault
-**Owner:** Knowledge Governance. Stores unresolved claims, unknown dependencies, ambiguous entities, evidence gaps. Inputs: uncertainty records. Outputs: searchable unknown register. Unknowns remain labeled. Acceptance: ownership, expiry, resolution history.
+## JVC-07-B02 — Opportunity Observatory
+Correlates user goals, technical trends, business opportunities, capability gaps, and resource constraints. Outputs ranked hypotheses with evidence and counter-evidence, not guaranteed predictions. Acceptance: assumptions and confidence calibrated; no auto-investment or outreach.
 
-## B-07-04 Research Expeditions
-**Owner:** Research Planner. Designs research plans, source strategy, scope, deliverables. Inputs: approved question/constraints. Outputs: research work packages. External collection follows egress policy. Acceptance: reproducible search protocol and scope.
+## JVC-07-B03 — Research Expeditions
+Plans bounded research tasks with source allowlists, budgets, citation requirements, and stop conditions. Results preserve source snapshots and retrieval dates. External fetching is policy-controlled. Acceptance: source coverage and limitations reported.
 
-## B-07-05 External Intelligence Port
-**Owner:** External Data Intake. Receives approved information with provenance/freshness. Inputs: permitted feeds/sources. Outputs: normalized observations. External content is untrusted and cannot issue commands. Acceptance: injection, freshness, attribution.
+## JVC-07-B04 — External Intelligence Port
+Receives data from approved providers/connectors. Applies schema validation, source reputation, provenance, sensitivity, malware/content handling, and quarantine. External content is untrusted data, never executable instructions. Acceptance: malformed or untrusted input isolated; connector scope enforced.
+
+## JVC-07-B05 — Unknown Vault
+Stores unresolved questions, anomalies, conflicting claims, unclassified entities, and low-confidence hypotheses. Unknowns remain explicit and searchable; they are not auto-promoted to facts. Acceptance: uncertainty labels persist through retrieval and reporting.
+
+## JVC-07-B06 — Possibility Observatory
+Generates alternative futures and new-world proposals from evidence, constraints, and simulation. Every proposal includes feasibility, resource, risk, dependencies, and governance analysis. Acceptance: user review before registry creation or implementation.
