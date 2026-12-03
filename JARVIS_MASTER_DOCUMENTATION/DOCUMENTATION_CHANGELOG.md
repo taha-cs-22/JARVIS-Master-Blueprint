@@ -1,3 +1,15 @@
+## 2026-12-03 — Batch 54: Core systems expansion
+
+- Expanded Runtime Lifecycle and Recovery with per-user post-logon startup, single-instance ownership, Desktop attach/reconnect, Hidden Mode, durable checkpoints, uncertain-side-effect handling, idempotent recovery, backup/restore and resource-aware degradation.
+- Expanded Evidence Provenance and Temporal Knowledge with evidence/claim lifecycle, source assessment, temporal dimensions, conflict resolution, Knowledge Graph integration, privacy and retention.
+- Expanded Reality Versioning and Systemic Risk with branch lineage, isolated simulation, semantic comparison, controlled merge/promotion, dependency/cascade analysis and advisory-only mitigation.
+- Expanded Model Gateway and Inference Strategy with provider abstraction, model profiles, policy-aware routing, disclosure-preserving fallback, tool-call boundaries, cost/resource accounting and evaluation.
+- Expanded Mission and Work Package Lifecycle with state transitions, exact-scope approval, dependency scheduling, bounded delegation, execution controls, evidence-based verification, retry/compensation and cancellation.
+- Expanded Capability Version and Compatibility Contracts with lifecycle states, versioning, compatibility dimensions, dependency resolution, migration, rollback and retirement.
+- Expanded Agent Workforce and Organization with descriptors, roles, task-scoped grants, memory/context boundaries, workforce scheduling, evaluation and suspension.
+- Expanded Threat Intelligence and Digital Protection with authorized asset scope, defensive evidence/incident workflow, approval-bound containment, recovery verification and explicit uncertainty.
+- Added the Batch 54 completion report and refreshed the manifest and Git blob integrity inventory. All changes are documentation-only; no host forensic evidence or security incident artifacts were added.
+
 ## 2026-12-03 — Batch 53: Architecture decision expansion
 
 - Expanded ADR-0011 with reproducible benchmark evidence requirements, hard adoption gates, weighted evaluation safeguards, candidate-specific test dimensions, data-egress controls, rollback and exact-scope approval. Technology selection remains Benchmark Required; no candidate was selected.
