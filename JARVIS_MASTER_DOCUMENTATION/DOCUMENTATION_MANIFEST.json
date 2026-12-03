@@ -6,7 +6,7 @@
   "branch": "docs/adr-expansion-2026-12-03",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 390,
+  "tracked_file_count": 391,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION": 2,
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 11,
@@ -39,7 +39,7 @@
     "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY": 5,
     "JARVIS_MASTER_DOCUMENTATION/19_CAPABILITY_DOSSIERS": 28,
     "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 5,
-    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 17,
+    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 18,
     "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 7,
     "JARVIS_MASTER_DOCUMENTATION/PHASE_07": 14,
     "ROOT": 1
@@ -76,7 +76,8 @@
     "56",
     "57",
     "58",
-    "59"
+    "59",
+    "60"
   ],
   "provenance": {
     "historical_archives": "Batch 01-08 ZIPs located/materialized/hashed in user Library",
@@ -121,7 +122,8 @@
     "batch_01_identifier_checkpoint": "Original Batch 01 ZIP re-materialized and SHA-256 verified; corrected alphanumeric identifier extraction confirms all 67 historical FR IDs and 46 historical NFR IDs represented. Current FR total 77 = 67 historical + ten approved later additions. FR-A11Y-001 was already present; Batch 59 refined its wording. Identifier-level only; paragraph-level reconciliation pending.",
     "batch_57_report": "Standalone completion report records verified archive inventory and Batch 01 identifier checkpoint; paragraph-level semantic reconciliation remains open.",
     "batch_01_fr_identifier_audit": "Batch 58's 76 count was a regex defect: [A-Z]+ excluded the digit in FR-A11Y-001. Corrected [A-Z0-9]+ extraction confirms 77 current FR IDs; all 67 historical IDs and ten later additions are present.",
-    "batch_59_report": "Source-backed Batch 01 FR/NFR identifier reconciliation completed; 67/67 historical FR IDs and 46/46 historical NFR IDs represented; extraction-pattern defect corrected; paragraph-level semantic reconciliation remains open."
+    "batch_59_report": "Source-backed Batch 01 FR/NFR identifier reconciliation completed; 67/67 historical FR IDs and 46/46 historical NFR IDs represented; extraction-pattern defect corrected; paragraph-level semantic reconciliation remains open.",
+    "batch_01_prd_crosswalk": "Batch 60 mapped all 17 historical PRD-01..PRD-17 sections and cross-cutting source sections to canonical destinations. Section-level mapping only; paragraph-level semantic reconciliation remains pending."
   },
   "pending": [
     "Paragraph-level source-to-decision reconciliation against the 78 unique Batch 01–06 Markdown source files (2,407 raw paragraph blocks) and other historical material; inventory is complete but semantic dispositions remain pending",
@@ -174,7 +176,8 @@
     "Batch 57: reverified six Batch 01–06 ZIPs and added a deduplicated source inventory baseline (78 Markdown files, six JSON manifests, 2,407 raw paragraph blocks); semantic reconciliation remains open.",
     "Batch 57 follow-up: Batch 01 historical FR/NFR/REQ/ADR identifier families checked against canonical requirement specifications and crosswalks; semantic paragraph reconciliation remains open.",
     "Batch 57 follow-up: added a standalone historical source inventory completion report, corrected status/release metadata formatting and branch labels, and refreshed integrity inventory.",
-    "Batch 59: source-backed Batch 01 FR/NFR identifier reconciliation; 67/67 historical FR IDs and 46/46 historical NFR IDs present; corrected alphanumeric extraction pattern; paragraph-level review remains open."
+    "Batch 59: source-backed Batch 01 FR/NFR identifier reconciliation; 67/67 historical FR IDs and 46/46 historical NFR IDs present; corrected alphanumeric extraction pattern; paragraph-level review remains open.",
+    "Batch 60: mapped all 17 historical Batch 01 PRD sections and cross-cutting source sections to canonical destinations; paragraph-level semantic review remains open."
   ],
   "detailed_district_blueprint_files": 14
 }
