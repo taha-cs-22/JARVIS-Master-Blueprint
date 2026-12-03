@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jarvis.local/schemas/data_sovereignty_request.schema.json",
+  "title": "JARVIS Data Sovereignty Request",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "request_id",
+    "principal_id",
+    "request_type",
+    "data_scope",
+    "status",
+    "schema_version"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "request_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "principal_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "request_type": {
+      "enum": [
+        "access",
+        "export",
+        "correct",
+        "restrict",
+        "delete",
+        "retention_review",
+        "connector_revoke"
+      ]
+    },
+    "data_scope": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_systems": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "destination_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "requested_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "deadline_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "submitted",
+        "identity_check",
+        "review",
+        "approved",
+        "denied",
+        "executing",
+        "completed",
+        "partial",
+        "failed"
+      ]
+    },
+    "approval_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "audit_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}
