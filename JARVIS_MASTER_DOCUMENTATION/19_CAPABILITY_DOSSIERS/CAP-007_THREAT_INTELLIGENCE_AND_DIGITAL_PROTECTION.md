@@ -1,24 +1,25 @@
 # CAP-007 — Threat Intelligence and Digital Protection
 
-**Status:** APPROVED DESIGN SCOPE. **Implementation authorization:** None. **Primary owner:** Security/Resilience.
+**Status:** Approved design. **Implementation authorization:** None.  
+**Owner:** Security and Resilience. **Dependencies:** Identity, policy, evidence, audit, endpoint telemetry and incident response.
 
-## Purpose
-Support defensive protection of user-owned devices, repositories and explicitly authorized environments through permitted telemetry, threat context, incident triage and recovery planning.
+## Mission
+Protect JARVIS, its user-controlled environment, data, agents, integrations and connected devices through threat awareness, prevention, detection, scoped response and verified recovery.
 
-## Interfaces
-Consumes authorized endpoint/network/security events, asset inventory, advisories and source records. Produces normalized indicators, incident hypotheses, timelines, risk assessments and containment proposals.
+## Scope
+Threat intelligence ingestion; vulnerability and dependency monitoring; attack-surface inventory; suspicious process/file/network analysis; identity and credential protection; tool/agent supply-chain review; security posture; alert triage; incident timelines; containment recommendations; recovery verification; and post-incident learning.
 
-## Data and provenance
-Record source, collection method, timestamp, host/asset scope, hash, tool version, confidence, sensitivity, retention and chain-of-custody metadata. Indicators are not findings until correlated and verified.
+## Trust and evidence
+External indicators are leads, not proof. Correlate multiple sources and local evidence. Record source, timestamp, confidence, hash, method, tool version and chain of custody. Never execute suspicious content merely to inspect it. Do not infer maliciousness from unsigned status or filename alone.
 
-## Security boundaries
-Defensive-only by default. No unauthorized scanning, exploitation, persistence, stealth, credential theft, evasion, destructive action or third-party targeting. Detection does not prove compromise. No automated kill/quarantine/delete/isolate/credential rotation without explicit approval.
+## Response lifecycle
+Prepare → detect → triage → preserve evidence → scope → assess impact → propose narrow containment → obtain approval → execute authorized response → verify → recover → monitor → review. Exact target identity must be revalidated before containment. Broad process kills, mass deletion, blanket exclusions changes and indiscriminate restore are prohibited.
 
-## Resource model
-Telemetry volume, retention, scan cost, CPU/RAM, network capture and alert budget. Minimize collection and protect normal system responsiveness.
+## Agent boundaries
+Security agents may inspect read-only telemetry and draft playbooks. Consequential host actions require explicit approval with exact targets and rollback. Agents cannot suppress Defender, alter policy, remove audit or certify their own containment.
 
-## Failures
-Feed stale → lower confidence; missing evidence → hypothesis only; integrity break → quarantine record; host safety uncertain → stop mutation and request human review.
+## Privacy
+Security telemetry is sensitive. Collect minimum necessary data, protect identifiers, restrict incident evidence and keep it out of general project documentation or public repositories.
 
 ## Acceptance
-Synthetic incident drills, false-positive controls, evidence integrity, exact-target containment proposals, recovery verification and audit completeness.
+Evidence-preserving triage, false-positive handling, exact-target containment, permission enforcement, audit integrity, recovery validation, and clear separation between “no detection,” “inactive detection,” and “clean result.”

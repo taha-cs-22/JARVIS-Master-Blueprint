@@ -1,24 +1,34 @@
 # CAP-006 — Digital Twin and Simulation
 
-**Status:** APPROVED DESIGN. **Implementation authorization:** None. **Primary owner:** Simulation Services.
+**Status:** Approved design. **Implementation authorization:** None.  
+**Owner:** Simulation Platform. **Dependencies:** Knowledge Graph, evidence, data sovereignty, isolated workers, versioning and risk analysis.
 
-## Purpose
-Model selected systems and compare hypothetical scenarios using declared snapshots, assumptions, constraints and model versions.
+## Mission
+Create validated digital representations of systems and processes so JARVIS can explore behavior, test hypotheses and compare possible futures before recommending real-world action.
 
-## Interfaces
-Consumes authorized snapshots, entity/dependency graphs, parameters and resource budgets. Produces scenario outputs, sensitivity, uncertainty, reproducibility manifest and merge proposals.
+## Twin definition
+Each twin declares target entity/system, purpose, boundary, fidelity, variables, inputs, outputs, assumptions, exclusions, model version, calibration, validation dataset, uncertainty, operating range, update cadence, owner, data class, execution isolation, resource budget and permitted side effects.
 
-## Data
-Observed state, inferred state, assumptions and simulated values are distinct. Each snapshot includes source hash, captured time, model version, valid-time, confidence and branch lineage.
+## Fidelity tiers
+- Conceptual: qualitative relationships and explicit assumptions.
+- Analytical: equations/rules and bounded calculations.
+- Data-calibrated: parameters fitted to observed data with validation.
+- Executable: controlled software model in an isolated environment.
+- Operationally synchronized: updated from permitted live telemetry; highest privacy and reliability requirements.
 
-## Security and authority
-Simulation is isolated and production-read-only. No live credentials or write routes. A scenario result is not a prediction guarantee or approval. Any production change is a separate work package.
+A visually detailed twin is not necessarily accurate. State the tier and limits.
 
-## Resource model
-Simulation CPU/RAM, run duration, scenario count, storage and compute budget. Use deterministic seeds where possible; cap search and stop on budget.
+## Experiment lifecycle
+Question → decision context → baseline → variable selection → data classification → model selection → calibration/validation → isolated run → sensitivity/uncertainty analysis → scenario comparison → independent review → recommendation. Real-world changes require separate approval and execution workflow.
 
-## Failures
-Invalid baseline → abort; model drift → flag; non-deterministic result → record seed/variance; incomplete data → disclose uncertainty; resource exhaustion → partial result clearly labeled.
+## Branching and reproducibility
+Each run captures code/model version, input snapshot references, parameters, random seed where applicable, environment, tool versions, resource usage and outputs. Reality branches preserve parent lineage and conflict details. Merge produces a proposal; it does not mutate production automatically.
+
+## Safety and privacy
+Default to synthetic/minimized data, no production credentials, no unrestricted network, resource caps, disposable workspaces and explicit tool grants. Sensitive telemetry requires purpose-specific authorization and retention.
+
+## Quality
+Measure calibration error, validation error, sensitivity, robustness, reproducibility, model discrepancy and data freshness. Do not invent confidence intervals or precision unsupported by the model.
 
 ## Acceptance
-Reproducible baseline, assumption traceability, uncertainty/sensitivity, branch isolation, no production mutation and human-reviewed merge proposal.
+Repeatable runs, validated assumptions, visible uncertainty, isolation proof, bounded resources, lineage preservation and no direct production side effects.
