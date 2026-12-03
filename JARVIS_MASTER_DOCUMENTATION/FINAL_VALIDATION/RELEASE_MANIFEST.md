@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 397 tracked files (Batch 66; integrity inventory contains 396 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 398 tracked files (Batch 67; integrity inventory contains 397 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -100,3 +100,8 @@ All 35 non-empty blocks in the original Batch 01 System Context source member ha
 ## Batch 66 — Batch 01 Master Architecture paragraph reconciliation
 
 All 74 non-empty blocks in the original Batch 01 Master Architecture source member have explicit dispositions. The canonical architecture now preserves the component/authority catalog, IPC, mission execution, data ownership, events, provider routing, resource scheduling, City and offline contracts. Batch 01 progress is 405/598 blocks reconciled; 193 remain. This is not a final release gate clearance.
+
+
+## Batch 67 — Batch 01 Architecture Principles paragraph reconciliation
+
+All 53 non-empty blocks in the original Batch 01 Architecture Principles source member have explicit dispositions. The canonical principles preserve the full historical set and later approved invariants. Batch 01 progress is 458/598 blocks reconciled; 140 remain. This is not a final release gate clearance.
