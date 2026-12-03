@@ -1,7 +1,7 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 423 tracked files; 422 integrity entries (self-excluded).  
-**Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level; Batch 61 reconciled all 79 Product Vision source blocks. Batch 01 paragraph-level source reconciliation is closed (598/598 blocks). Batch 02 source-block accounting is closed (592/592 blocks dispositioned; 581 resolved; 11 owner decisions remain under OD-031/OD-032). Batch 03 source accounting is also closed (298/298 blocks dispositioned; Batch 03 manifest 10/10 verified). Batch 04–06 and remaining historical source reconciliation plus final release validation remain open; not released.
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 424 tracked files; 423 integrity entries (self-excluded).  
+**Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level; Batch 61 reconciled all 79 Product Vision source blocks. Batch 01 paragraph-level source reconciliation is closed (598/598 blocks). Batch 02 source-block accounting is closed (592/592 blocks dispositioned; 581 resolved; 11 owner decisions remain under OD-031/OD-032). Batch 03 source accounting is also closed (298/298 blocks dispositioned; Batch 03 manifest 10/10 verified). Batch 04 source accounting is also closed (405/405 blocks dispositioned; manifest 14/14 verified). Batch 05–06 and remaining historical source reconciliation plus final release validation remain open; not released.
 
 ## Locked and approved product decisions
 - JARVIS is a local-first personal desktop intelligent operations platform, not a generic chatbot or web app.
@@ -291,6 +291,6 @@ Batch 87 is documentation-only. No implementation, provider, host configuration,
 - Clarified the manifest's 9,354 regex-token word count versus the historical inventory's 10,466 whitespace-token count; both are reproducible under their respective methods.
 - Batch 04 source accounting is CLOSED: 405/405 blocks dispositioned, zero unaccounted blocks. Technology selection remains benchmark- and owner-gated.
 - Batch 01–04 source accounting is closed; Batch 05–06 and independent final validation remain open.
-- Current working-branch inventory: 423 tracked files; integrity inventory refresh follows this batch.
+- Current working-branch inventory: 424 tracked files; 423 integrity entries (manifest self-excluded).
 
 Batch 87 is documentation-only. No runtime, source code, host setting, Sandbox, P3, provider, credential, purchase, deployment or permission change is authorized. PR #1 remains Draft and unmerged.
