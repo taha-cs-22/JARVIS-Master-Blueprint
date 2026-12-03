@@ -24,7 +24,7 @@ Original source groups: assistant identity/persona; Egyptian Arabic voice; wake/
 
 Current target documents: 04_VOICE_AND_EXPERIENCE/*; 11_VISUAL_AND_SPATIAL_ENGINE/*; ADR-0003/0005/0006; product and acceptance requirements.
 
-Reconciliation note: voice and visual requirements have been expanded with locked modes, adaptive presentation separation, Idea Workspace, local wake privacy, and device continuity. Detailed acceptance cases still need source reconciliation.
+Reconciliation note: Batch 03 source accounting is CLOSED. All 298 non-empty blocks across the ten new voice/human-experience source documents have explicit canonical dispositions; the original BATCH_03_MANIFEST.json was verified 10/10 for path, byte size, word count and SHA-256 (6,860 words). Canonical coverage includes identity/persona, Egyptian Arabic, local wake/audio privacy, STT/TTS benchmark gates, dialogue/context/approval, Energy Core, desktop, Universal Visual Presentation, accessibility/notifications and human acceptance. Engine selection remains benchmark-gated; no provider was selected. See Batch 86 report.
 
 ## Batch 04 — Technical and data architecture
 Original source groups: technical overview; runtime/process model; service boundaries; domain/data model; Hindsight/memory; knowledge graph/retrieval; events; model gateway; agent/mission/workflow contracts; API/IPC; storage/retention; observability; technology decisions; technical flows.
