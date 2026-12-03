@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jarvis.local/schemas/city_building_blueprint.schema.json",
+  "title": "JARVIS City Building Blueprint",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "building_id",
+    "district_id",
+    "name",
+    "purpose",
+    "lifecycle_state",
+    "schema_version"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "building_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "district_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "neighborhood_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "purpose": {
+      "type": "string",
+      "minLength": 1
+    },
+    "capability_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "director_agent_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "facilities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "service_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "resource_budget_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "trust_zone": {
+      "type": "string",
+      "minLength": 1
+    },
+    "lifecycle_state": {
+      "enum": [
+        "proposed",
+        "designed",
+        "reviewed",
+        "approved",
+        "constructing",
+        "active",
+        "degraded",
+        "paused",
+        "retiring",
+        "archived"
+      ]
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jarvis.local/schemas/resource_usage.schema.json",
+  "title": "JARVIS Resource Usage",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "usage_id",
+    "resource_type",
+    "measured_value",
+    "unit",
+    "observed_at",
+    "schema_version"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "usage_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "resource_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "measured_value": {
+      "type": "number",
+      "minimum": 0
+    },
+    "unit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "measurement_kind": {
+      "enum": [
+        "measured",
+        "estimated",
+        "reserved",
+        "consumed",
+        "forecast"
+      ]
+    },
+    "principal_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "mission_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "device_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "observed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}
