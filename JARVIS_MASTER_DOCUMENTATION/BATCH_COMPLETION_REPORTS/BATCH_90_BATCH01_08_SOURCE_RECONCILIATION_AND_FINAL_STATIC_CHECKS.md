@@ -52,9 +52,9 @@ This is not a full-repository Markdown link/path/anchor scan and does not establ
 
 Latest verification on this branch:
 
-- Recursive Git tree: 427 blobs; `truncated=false`.
+- Recursive Git tree: 429 blobs; `truncated=false`.
 - Documentation Manifest tracked-file count: 427.
-- Git blob integrity manifest: 426 entries, excluding itself.
+- Git blob integrity manifest: 428 entries, excluding itself.
 - Missing entries: 0.
 - Blob SHA/size mismatches: 0.
 - Unlisted blobs: 0.
