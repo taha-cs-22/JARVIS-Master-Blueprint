@@ -61,3 +61,8 @@ A successful structural inventory or JSON parse does not certify the whole docum
 
 ### Remaining release blockers
 Paragraph-level Batch 01–08 reconciliation, full-repository link/ID/dependency/contradiction analysis, JSON Schema meta-validation and instance fixtures, API/event consumer compatibility, final per-file integrity verification, reproducible ZIP generation and human release approval remain pending. The repository remains not final/not released.
+
+### ADR cross-reference smoke check
+- Fetched and confirmed the existence of 14 direct document targets referenced by the expanded ADR-0010, ADR-0012, ADR-0014 and ADR-0015.
+- Result: 14/14 target files resolved on this branch.
+- This is a bounded smoke check only; it does not replace the pending full-repository Markdown link/path/anchor scan.
