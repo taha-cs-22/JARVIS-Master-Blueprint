@@ -100,3 +100,10 @@ This is a basic structural scan, **not** formal JSON Schema meta-schema validati
 - Added `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTORY_BASELINE.md` and updated the archive reconciliation, Master Status, changelog, manifest, completeness/consistency/release reports, open-decision register and validation checklist.
 - The working branch remains `docs/adr-expansion-2026-12-03`; PR #1 remains Draft and unmerged. The recursive Git tree contains 387 tracked files at this follow-up checkpoint.
 - Paragraph-level semantic mapping, supersession/omission analysis and contradiction resolution remain pending. No final release or implementation-readiness claim is made.
+
+
+### Batch 01 identifier-level check
+
+- Parsed the original Batch 01 source members and counted 43 historical JARVIS-REQ identifiers, 67 FR identifiers, 46 NFR identifiers and 21 JARVIS-ADR decisions.
+- Confirmed the current requirement crosswalk contains 43 distinct historical requirement IDs; the detailed FR specification contains all 67 historical IDs plus ten later-added identifiers (77 total); the detailed NFR specification contains 46 identifiers; and the historical ADR crosswalk contains 21 original decision IDs.
+- This is identifier-level coverage evidence only. It does not close paragraph-level reconciliation, rationale/acceptance preservation or supersession analysis.
