@@ -43,3 +43,8 @@ Phase 07 repository reuse and candidate assessments; Implementation Blueprint; c
 - Present exact work-package scope, exclusions, dependencies, data classes, permissions, resource/cost budget, tests, evidence, rollback and stop conditions before coding.
 - Stop at security/host safety gates. Do not resume P3/Sandbox until the separate security validation and explicit approval.
 - Never silently change locked product decisions, policies, permissions, identity or approval behavior.
+
+
+### Historical source reconciliation — mandatory before claiming source completeness
+
+Read `90_SOURCE_ARCHIVES/SOURCE_ARCHIVE_REGISTER.md`, `SOURCE_TO_CANONICAL_CROSSWALK.md`, `ARCHIVE_TO_BLUEPRINT_RECONCILIATION.md` and `BATCH_01_06_SOURCE_INVENTORY_BASELINE.md`. Treat the inventory as source-volume evidence only. Continue paragraph-level dispositions for Batch 01–06; do not infer semantic preservation from matching headings, IDs or file presence. Preserve the explicit host-security/P3 gate and do not import host incident artifacts into this repository.
