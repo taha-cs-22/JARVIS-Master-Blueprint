@@ -43,7 +43,7 @@ Approved City design:
 - Unknown Vault, Possibility Observatory, Nexus and Regeneration Complex.
 - Visual activity must be grounded in authoritative runtime evidence; no fabricated agents, progress or health.
 
-Read the canonical district directory, all district blueprints and all 14 building blueprint files. The district directory was reconciled with JVC-04 Civilization and JVC-11 Living Systems detailed blueprints.
+Read the canonical district directory, all district blueprints and all 14 building blueprint files. Read ADR-0001 through ADR-0018 and the historical 21-decision ADR crosswalk. All 43 original Batch 01 requirement IDs have a separate historical requirement crosswalk; original FR/NFR ID families remain in the detailed requirements. The district directory was reconciled with JVC-04 Civilization and JVC-11 Living Systems detailed blueprints.
 
 ## 5. System architecture and capabilities
 Architecture is organized around Intelligence, Civilization, Operations, Experience, Governance and Infrastructure. Shared services include identity/access, policy, approval/action gate, event bus, workflow/mission engine, resource scheduler, model gateway, tool registry, knowledge graph, memory, audit, observability, notification, backup/recovery, evaluation and capability lifecycle.
@@ -76,7 +76,7 @@ This repository is a design/documentation baseline. It does not authorize source
 P3 acceptance is incomplete. A separate host security validation gate remains open following a reported security incident. Do not resume P3 or Windows Sandbox operations until the owner has reviewed the separate read-only validation report and explicitly approved resumption. Incident evidence and malware samples are intentionally kept outside this documentation repository.
 
 ## 9. Mandatory reading
-Read `00_START_HERE/OPENCODE_IMPLEMENTATION_CONTRACT.md` and `OPENCODE_READ_ORDER.md` in full. Read all 27 capability dossiers, all 12 district blueprints plus Frontier, all 14 building blueprint files, relevant subsystem specifications, all 47 JSON Schemas, diagrams, acceptance criteria, ADRs, open decisions and final validation reports. Do not infer requirements from filenames or summaries.
+Read `00_START_HERE/OPENCODE_IMPLEMENTATION_CONTRACT.md` and `OPENCODE_READ_ORDER.md` in full. Also read `90_SOURCE_ARCHIVES/SOURCE_ARCHIVE_REGISTER.md`, `SOURCE_TO_CANONICAL_CROSSWALK.md`, `18_REQUIREMENT_TRACEABILITY/HISTORICAL_BATCH_01_REQUIREMENT_ID_CROSSWALK.md` and `HISTORICAL_BATCH_01_ADR_CROSSWALK.md` to distinguish historical source, canonical integration and superseded material. Read all 27 capability dossiers, all 12 district blueprints plus Frontier, all 14 building blueprint files, relevant subsystem specifications, all 47 JSON Schemas, diagrams, acceptance criteria, ADRs, open decisions and final validation reports. Do not infer requirements from filenames or summaries.
 
 ## 10. Required workflow before any implementation
 1. Verify current branch, working tree, code baseline, host safety, dependencies and existing tests.
