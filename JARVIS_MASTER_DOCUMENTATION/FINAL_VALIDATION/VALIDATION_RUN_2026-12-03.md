@@ -66,3 +66,9 @@ Paragraph-level Batch 01–08 reconciliation, full-repository link/ID/dependency
 - Fetched and confirmed the existence of 14 direct document targets referenced by the expanded ADR-0010, ADR-0012, ADR-0014 and ADR-0015.
 - Result: 14/14 target files resolved on this branch.
 - This is a bounded smoke check only; it does not replace the pending full-repository Markdown link/path/anchor scan.
+
+### Batch 07–08 source document identity finding
+- Compared Git blob SHA-1 values computed from original ZIP-member bytes with the current GitHub blob SHA for the five Batch 07 implementation/quality/work-package Markdown files and five Batch 08 runtime/intelligence/workforce Markdown files.
+- Result: **10/10 current GitHub blobs are byte-different** from their corresponding original ZIP members.
+- A hash mismatch proves byte inequality only. The differences may be formatting/normalization or editorial/content changes; semantic loss has not been established.
+- The source archives remain authoritative historical evidence. Document-level text diffs and paragraph-level reconciliation are still required. Do not describe these ten GitHub files as byte-identical reproductions.
