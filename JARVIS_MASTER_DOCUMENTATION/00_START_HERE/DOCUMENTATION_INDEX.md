@@ -1,41 +1,39 @@
-# Documentation Index — JARVIS Master Blueprint
+# Documentation Index
 
-Start with Start Here, then follow the OpenCode read order. Specifications are design-level unless explicitly marked implementation-authorized.
-
-| Area | Directory | Contents |
+| Domain | Directory | Focus |
 |---|---|---|
-| Governance entry | 00_START_HERE | Status, rules, registry, OpenCode contract/read order |
-| Product foundation | 01_PRODUCT_FOUNDATION | Vision, detailed product/functional/non-functional requirements |
-| Master architecture | 02_MASTER_ARCHITECTURE | System context, service ownership, integration matrix, principles |
-| Civilization City | 03_CIVILIZATION_BLUEPRINT | Master map, 12 districts + Frontier, neighborhoods, buildings, city systems |
-| Building blueprints | 03_CIVILIZATION_BLUEPRINT/BUILDING_BLUEPRINTS | Capability-level building specs and canonical ID convention |
-| Technical/data | 03_TECHNICAL_DATA_ARCHITECTURE | Runtime, services, data, memory, graph, events, APIs, tools, observability, storage |
-| Voice/experience | 04_VOICE_AND_EXPERIENCE | Identity, Egyptian Arabic, approval semantics, wake/audio, dialogue, visual modes, Idea Workspace, devices |
-| Security | 04_SECURITY_GOVERNANCE_RELIABILITY | Threat model, identity, policy, zero trust, secrets, privacy, audit, recovery |
-| Intelligence | 05_INTELLIGENCE_AND_AGENTS | Workforce, model gateway, verification, decisions, opportunity, domain curricula |
-| Domain playbooks and tools | 05_INTELLIGENCE_AND_AGENTS/DOMAIN_PLAYBOOKS | Six specialist curricula and six candidate tool catalogs |
-| Domain benchmarks/references | 05_INTELLIGENCE_AND_AGENTS | Benchmark task catalog and reference-library governance |
-| Missions/Personal OS | 06_MISSIONS_AND_OPERATIONS | Work packages, user journeys, Personal OS, attention |
-| Data/knowledge | 07_DATA_MEMORY_AND_KNOWLEDGE | Sovereignty, memory, evidence, temporal intelligence, graph, context, legacy |
-| Implementation blueprint | 07_IMPLEMENTATION_BLUEPRINT_AND_DEPENDENCY_SEQUENCING | Adoption, work packages, quality gates |
-| Runtime intelligence | 08_RUNTIME_INTELLIGENCE_AND_AGENT_WORKFORCE | Runtime, orchestration, models, memory |
-| Governance capabilities | 08_SECURITY_AND_GOVERNANCE | Approval, capability lifecycle, Meta-Architecture |
-| Infrastructure resources | 05_INFRASTRUCTURE_DEPLOYMENT_RESOURCE_ARCHITECTURE and 09_INFRASTRUCTURE_AND_RESOURCES | Windows runtime, compute, storage, network, devices, budgets, recovery |
-| Simulation/evolution | 10_SIMULATION_AND_EVOLUTION | Digital twins, branches, systemic risk, evolution |
-| Visual engine | 11_VISUAL_AND_SPATIAL_ENGINE | Energy Core, avatar, accessibility, visual presentation, rendering performance |
-| Roadmap | 12_IMPLEMENTATION_ROADMAP | Dependency and delivery gates |
-| Testing | 13_TESTING_AND_ACCEPTANCE | Quality gates, human-experience tests, capability acceptance matrix |
-| Operations/recovery | 14_OPERATIONS_AND_RECOVERY | Runtime lifecycle and recovery |
-| Decisions | 15_ARCHITECTURE_DECISIONS | ADR-0001 through ADR-0009 |
-| Diagrams | 16_DIAGRAMS | Architecture, lifecycle, sequence, data-flow |
-| Schemas/contracts | 17_SCHEMAS_AND_CONTRACTS | Conceptual contracts and 28 JSON Schemas |
-| Traceability | 18_REQUIREMENT_TRACEABILITY | Product/functional ID-to-design/test mapping |
-| Repository reuse | PHASE_07 | Candidate evaluation, adapters, benchmarks, risks |
-| Source provenance | 90_SOURCE_ARCHIVES | Historical archive hashes and reconciliation |
-| Reports | BATCH_COMPLETION_REPORTS, FINAL_VALIDATION | Batch reports, validation and release manifest |
+| Start | 00_START_HERE | Status, rules, capability registry, OpenCode handoff |
+| Product | 01_PRODUCT_FOUNDATION | Vision and detailed requirements |
+| Architecture | 02_MASTER_ARCHITECTURE | Boundaries, services and integration |
+| Civilization | 03_CIVILIZATION_BLUEPRINT | City, 12 districts, frontier, neighborhoods and 87 buildings |
+| Technical | 03_TECHNICAL_DATA_ARCHITECTURE | Runtime, services, data, memory, events, APIs and failure semantics |
+| Voice/experience | 04_VOICE_AND_EXPERIENCE | Egyptian Arabic, voice, presence, Idea Workspace, accessibility |
+| Security | 04_SECURITY_GOVERNANCE_RELIABILITY | Threat model, identity, policy, zero trust, privacy, audit, recovery |
+| Intelligence | 05_INTELLIGENCE_AND_AGENTS | Models, workforce, professional domains, benchmarks |
+| Infrastructure | 05_INFRASTRUCTURE_DEPLOYMENT_RESOURCE_ARCHITECTURE | Local/hybrid deployment, compute, Windows runtime, storage, network |
+| Missions | 06_MISSIONS_AND_OPERATIONS | Mission lifecycle, Personal OS, attention and user journeys |
+| Data | 07_DATA_MEMORY_AND_KNOWLEDGE | Memory, graph, sovereignty, evidence, temporal and context continuity |
+| Implementation | 07_IMPLEMENTATION_BLUEPRINT_AND_DEPENDENCY_SEQUENCING | Stages, adoption, work packages and quality gates |
+| Runtime intelligence | 08_RUNTIME_INTELLIGENCE_AND_AGENT_WORKFORCE | Runtime, model gateway, agent orchestration, memory |
+| Governance | 08_SECURITY_AND_GOVERNANCE | Approval, capability lifecycle, Meta-Architecture |
+| Resources | 09_INFRASTRUCTURE_AND_RESOURCES | Resource budgets and adaptive execution |
+| Evolution | 10_SIMULATION_AND_EVOLUTION | Digital twins, what-if, reality versioning, systemic risk |
+| Visual engine | 11_VISUAL_AND_SPATIAL_ENGINE | Energy Core, avatar, city rendering and accessibility |
+| Roadmap | 12_IMPLEMENTATION_ROADMAP | Dependencies and OpenCode phase handoff |
+| Testing | 13_TESTING_AND_ACCEPTANCE | Quality, benchmark and acceptance catalogs |
+| Operations | 14_OPERATIONS_AND_RECOVERY | Startup, lifecycle and recovery |
+| Decisions | 15_ARCHITECTURE_DECISIONS | ADRs |
+| Diagrams | 16_DIAGRAMS | Architecture, sequence and data-flow diagrams |
+| Contracts | 17_SCHEMAS_AND_CONTRACTS | Conceptual contracts and 47 JSON Schemas |
+| Traceability | 18_REQUIREMENT_TRACEABILITY | Requirement and acceptance mapping |
+| Capability dossiers | 19_CAPABILITY_DOSSIERS | Canonical detailed dossier for every CAP-001..CAP-027 |
+| Repository reuse | PHASE_07 | Candidate evaluation, adapters, dependencies, verification |
+| Source provenance | 90_SOURCE_ARCHIVES | Archive register and source reconciliation |
+| Validation | FINAL_VALIDATION | Completeness, consistency, schemas, open decisions, release |
+| Reports | BATCH_COMPLETION_REPORTS | Published batch completion records |
 
-## Key documents
-Detailed Product/Functional/Non-Functional Requirements; OpenCode Implementation Contract; Master Capability Registry; Master System Architecture; canonical District/Neighborhood Directory; detailed Central Citadel and Intelligence blueprints; all district/building blueprints; Voice Runtime and Egyptian Arabic Conversational Specification; Approval Language Semantics; Idea Workspace; Universal Visual Presentation Engine; Agent Workforce; Data Sovereignty; Evidence Provenance; Temporal Intelligence; Capability Lifecycle; Meta-Architecture; Digital Twin; Systemic Risk; 28 JSON Schemas; six domain tool catalogs; Domain Benchmark Task Catalog; Reference Library Policy; Capability Acceptance Matrix.
+## OpenCode starting point
+Read root README, then `00_START_HERE/README.md`, `MASTER_STATUS.md`, `DOCUMENTATION_RULES.md`, `OPENCODE_IMPLEMENTATION_CONTRACT.md`, `OPENCODE_READ_ORDER.md`, `MASTER_CAPABILITY_REGISTRY.md`, and all ADRs before implementation. Continue through subsystem specs, all 27 capability dossiers, contracts, tests and validation.
 
-## Historical archives
-Batches 01–08 are in the user's Library and inventoried in Source Archive Register. Archive-to-Blueprint Reconciliation is preliminary; raw ZIPs are not committed to GitHub and paragraph-level reconciliation remains pending.
+## Provenance
+Original Batch 01–08 archives are recorded in `90_SOURCE_ARCHIVES`. Authored integration documents are not claimed as verbatim archive copies. Source reconciliation remains pending.
