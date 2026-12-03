@@ -87,4 +87,4 @@ Scheduling library, OS-level job controls, GPU scheduling, token accounting prec
 
 ## City Economy integration
 
-City Economy and Resource Exchange defines the City-facing resource taxonomy, reservation visibility, cost semantics and transfer provenance. This scheduler remains authoritative for admission, queueing, leases, metering, preemption and hard enforcement. See ../../03_CIVILIZATION_BLUEPRINT/CITY_ECONOMY_AND_RESOURCE_EXCHANGE.md. City requests must use typed scheduler contracts and pass policy admission.
+City Economy and Resource Exchange defines the City-facing resource taxonomy, reservation visibility, cost semantics and transfer provenance. This scheduler remains authoritative for admission, queueing, leases, metering, preemption and hard enforcement. See ../03_CIVILIZATION_BLUEPRINT/CITY_ECONOMY_AND_RESOURCE_EXCHANGE.md. City requests must use typed scheduler contracts and pass policy admission.
