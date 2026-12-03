@@ -2,17 +2,23 @@
 
 **Status:** APPROVED DESIGN. **Implementation authorization:** None.
 
-## Directors
-A district director is a coordination role responsible for reporting health, aligning registered capabilities, proposing staffing, and surfacing blockers. A director cannot grant permissions, alter policy, approve work, or create an unregistered agent.
+## 1. District director role
+A district director is a coordination/representation role responsible for reporting district health, aligning registered capabilities, proposing staffing, identifying dependency gaps, and surfacing blockers. It is not an independent sovereign or policy authority.
 
-## Agent representation
-Each represented agent maps to an Agent Registry entry with identity, role, skills, current assignment, availability, model profile, resource budget, memory scope, permissions, health, and audit principal. Presence and activity animations derive from runtime events.
+## 2. Director descriptor
+Director ID; district ID; principal/agent identity; responsibilities; capability links; read scopes; tool scope; memory scope; resource budget; escalation route; lifecycle; audit principal. A director cannot grant permissions, alter policy, approve work, create unregistered agents or spend resources.
 
-## Workforce lifecycle
-Proposed → Reviewed → Registered → Available → Assigned → Running → Paused/Blocked → Completed/Unavailable → Retired. Runtime state remains authoritative.
+## 3. Agent population model
+Each represented agent maps to an Agent Registry entry with identity, role, skills, current approved assignment, availability, model profile, resource budget, memory scope, permissions, health, performance evidence and audit principal. Presence/activity animations derive from runtime events.
 
-## Governance
-Workforce changes follow explicit user approval where consequential. Agents receive least privilege and scoped memory. Human owner remains accountable for high-impact decisions.
+## 4. Workforce lifecycle
+Proposed → Reviewed → Registered → Available → Assigned → Running → Paused/Blocked/Awaiting Approval → Verifying → Completed/Unavailable → Retired. Registry and runtime remain authoritative. City population counts are derived, never decorative estimates.
 
-## Acceptance
-No ghost agents; exact mapping to registry; director authority limited to coordination; accurate assignment and availability; full audit of staffing changes.
+## 5. Governance
+Workforce changes follow explicit user approval where consequential. Agents receive least privilege and scoped memory. Human owner remains accountable for high-impact decisions. Agent-to-agent delegation must remain inside the parent work package's scope and budget.
+
+## 6. Social/collaboration model
+Agents may share task status, artifacts and permitted knowledge through typed events. They cannot exchange credentials, approvals, unrestricted memory or hidden side-channel instructions. Conflicting outputs are preserved for independent review.
+
+## 7. Acceptance
+No ghost agents; exact mapping to registry; director authority limited to coordination; accurate assignment and availability; bounded delegation; audit of staffing changes; revoked agents disappear from active projections without erasing history.
