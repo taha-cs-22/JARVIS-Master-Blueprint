@@ -1,6 +1,6 @@
 # Historical Source-to-Canonical Documentation Crosswalk
 
-**Status:** Batch 01 paragraph-level reconciliation completed (598/598 blocks); Batch 02–06 and other historical source reconciliation remain in progress.  
+**Status:** Batch 01 paragraph-level reconciliation completed (598/598 blocks); Batch 02 source accounting closed (592/592 blocks dispositioned; 581 resolved; 11 owner decisions remain); Batch 03–06 and other historical source reconciliation remain in progress.  
 **Purpose:** Show where each historical Batch 01–08 source group is represented in the current canonical repository.  
 **Rule:** Current canonical documents are authoritative for new implementation planning. Historical source archives are provenance inputs; conflicts must be recorded, not silently resolved.
 
@@ -152,3 +152,6 @@ A Git-blob comparison of the five Batch 07 implementation/quality/work-package M
 
 
 **Batch 84 Expansion and World Gate Governance reconciliation:** All 28 non-empty blocks in the original Batch 02 Expansion and World Gate Governance source member have explicit dispositions. Added the canonical expansion/world-gate governance contract covering proposal identity and evidence, alternatives/duplication review, security/privacy/resource approval, isolated Frontier experiments, world registry, scoped gate contract, default-deny trust, cross-world data/action exchange, separate lifecycle states, compatibility, revocation and retirement. Meta-Architecture may propose but cannot approve/connect. Batch 02 progress: 581/592 blocks reviewed; 570 resolved; 11 owner-decision items remain under OD-031/OD-032.
+
+
+**Batch 85 Documentation Index and manifest reconciliation:** All 11 non-empty blocks in the original Batch 02 Documentation Index have explicit dispositions. The original BATCH_02_MANIFEST.json was verified 13/13 for source member paths and whitespace-delimited word counts; archive identity is 47,929 bytes, 15 entries and the registered SHA-256. The manifest's 24 cumulative Markdown count is consistent with 11 Batch 01 Markdown files plus 13 new Batch 02 documents. Batch 02 source accounting is closed: 592/592 blocks dispositioned, 581 resolved and 11 explicitly unresolved owner-decision items under OD-031/OD-032; zero unaccounted blocks.
