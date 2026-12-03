@@ -1,0 +1,94 @@
+# JARVIS Master Handoff for OpenCode
+
+**Document ID:** JARVIS-HANDOFF-MASTER-001  
+**Status:** Authoritative orientation and implementation guardrail.  
+**Product design:** Approved baseline, subject to explicit ADRs and open decisions.  
+**Implementation authorization:** NONE granted by this document or by documentation completion.
+
+## 1. What JARVIS is
+JARVIS is a premium, local-first, personal desktop intelligent operations platform / personal intelligent OS. It is not a generic chatbot, typed-prompt-first web app, static dashboard, or autonomous agent swarm. It is a persistent voice-first partner that helps the user think, learn, research, design, build, coordinate and operate complex projects through natural conversation and governed specialist capabilities.
+
+The product's visual civilization metaphor represents the underlying system. It must not become an independent authority or a decorative fiction disconnected from real runtime state.
+
+## 2. Primary interaction
+- Voice-first, natural conversational interaction. Typing remains a fallback and accessibility path.
+- Egyptian Arabic is first-class, with adaptive Arabic/English technical code-switching and cinematic-but-clear delivery.
+- Local wake-word is approved.
+- One coherent JARVIS identity and default persona/voice first. Future personas must not split core identity, memory authority or permissions.
+- Conversation distinguishes discussion, clarification, planning, proposal, approval, execution and verified completion.
+- JARVIS asks useful clarifying questions, co-plans, challenges unsupported assumptions and communicates uncertainty.
+
+## 3. Locked experience decisions
+### Visibility modes — do not change
+1. **Immersive:** large central purple holographic Energy Core.
+2. **Compact:** small floating circular Energy Core in a screen corner.
+3. **Hidden:** no visible UI while authorized background runtime and local wake-word continue; never auto-open the UI.
+
+### Adaptive presentation — separate dimension
+Energy Core Mode, Holographic Avatar Mode (inspired by the user's supplied Lisa reference), and Hybrid Mode may adaptively switch according to context, activity, attention, accessibility, user override and resource constraints. This changes presentation only. It must never change identity, persona, voice, memory, permissions, autonomy, approval policy or runtime authority.
+
+### Idea Workspace
+Optional split-screen collaboration: JARVIS conversation/voice on one side; a dynamic visual model of the idea/project on the other. Add/edit/compare/refine with versioning and provenance. Material changes invalidate prior approval. Work-package creation requires explicit user approval; execution then follows normal action gates.
+
+## 4. JARVIS City and civilization
+“Show work” opens JARVIS City, not a generic command center. City is a read-model/projection of registered runtime entities, capabilities, agents, missions, projects, resources, events, relationships and history. It is not a source of truth, orchestrator, policy engine or execution authority.
+
+Approved City design:
+- Infinite logical scale; hybrid urban planning; hybrid city personality.
+- 12 principal districts plus JVC-∞ Expansion Frontier.
+- Surface City, Subterranean Network, Sky/Orbital Layer.
+- Physical, Neural, Knowledge, Trust and Mission transit.
+- Buildings have purpose, owner/director, workforce, facilities, connections, governance, resources, performance, memory/history and lifecycle.
+- Day/night/weather/activity, agent population, economy/resources, archives/history, construction/expansion, connected worlds, events/missions and multi-scale views.
+- Unknown Vault, Possibility Observatory, Nexus and Regeneration Complex.
+- Visual activity must be grounded in authoritative runtime evidence; no fabricated agents, progress or health.
+
+Read the canonical district directory, all district blueprints and all 14 building blueprint files. The district directory was reconciled with JVC-04 Civilization and JVC-11 Living Systems detailed blueprints.
+
+## 5. System architecture and capabilities
+Architecture is organized around Intelligence, Civilization, Operations, Experience, Governance and Infrastructure. Shared services include identity/access, policy, approval/action gate, event bus, workflow/mission engine, resource scheduler, model gateway, tool registry, knowledge graph, memory, audit, observability, notification, backup/recovery, evaluation and capability lifecycle.
+
+The 27 canonical capability dossiers (CAP-001..CAP-027) cover conversation, voice/presence, Civilization OS/City, agents, knowledge graph, digital twins, threat protection, Personal OS, Venture Studio, Engineering Lab, strategic foresight, digital legacy, device ecosystem, knowledge verification, decision intelligence, what-if, attention, data sovereignty, evidence provenance, temporal intelligence, reality branches, systemic risk, personal mastery, context continuity, capability lifecycle, accessibility and Meta-Architecture.
+
+Professional-domain intelligence initially covers defensive cybersecurity, software engineering, AI/ML, cloud/infrastructure/systems, business/entrepreneurship/monetization and research/science. Each domain requires curricula, skills, tools, safe labs, datasets/references, projects, benchmarks and evaluation evidence.
+
+## 6. Autonomy and governance — non-negotiable
+Default autonomy is **Suggest**. JARVIS may research, analyze, discover, challenge, simulate and propose within permitted scope. Explicit, scoped human approval is required before implementation, delegation, external writes, deployment, purchases, publication, permission changes or consequential actions.
+
+Approval binds exact proposal version, action, target, scope, data classes, tools/agents, external destinations, budget and validity. Material changes invalidate approval. Silence, inferred intent, enthusiasm, model confidence, memory and agent consensus are not approval. Fail closed if identity, policy, approval, scope, budget or audit is unavailable.
+
+Continuous evolution is Observe → Discover → Challenge/Simulate → Propose → Human Approval → Execute → Evaluate/Learn. Meta-Architecture may discover and propose changes but cannot self-authorize policy, identity, permission, trust-root, audit or autonomy changes.
+
+## 7. Runtime and infrastructure decisions
+- Approved startup: per-user Scheduled Task after logon, 20-second delay accepted; no pre-logon runtime.
+- Runtime starts in background; Desktop UI does not auto-open.
+- Runtime and UI have separate lifecycles; UI attaches/reconnects to one existing runtime; no duplicate process/state owner.
+- Local-first/privacy-first. Prefer low-cost/free options initially. No paid provider, subscription, cloud deployment, model download or external account is selected by implication.
+- Hindsight client adapter and deterministic mock first; real backend deferred.
+- Candidate technologies are candidates only; benchmark license, security, privacy, Windows compatibility, resource footprint, cost and exit strategy before proposing adoption.
+
+Current target hardware was previously reported as a Windows desktop/laptop with Ryzen 5 PRO 3500U, integrated AMD Vega graphics, about 14 GB RAM and no NVIDIA GPU. Treat this as a planning baseline only; verify the actual machine before implementation and never assume CUDA/high VRAM. Keep workloads bounded and prefer D: where appropriate if confirmed.
+
+## 8. Current implementation and host gate
+This repository is a design/documentation baseline. It does not authorize source changes, dependency installation, deployment, service activation, spending, external data transfer or permission changes.
+
+P3 acceptance is incomplete. A separate host security validation gate remains open following a reported security incident. Do not resume P3 or Windows Sandbox operations until the owner has reviewed the separate read-only validation report and explicitly approved resumption. Incident evidence and malware samples are intentionally kept outside this documentation repository.
+
+## 9. Mandatory reading
+Read `00_START_HERE/OPENCODE_IMPLEMENTATION_CONTRACT.md` and `OPENCODE_READ_ORDER.md` in full. Read all 27 capability dossiers, all 12 district blueprints plus Frontier, all 14 building blueprint files, relevant subsystem specifications, all 47 JSON Schemas, diagrams, acceptance criteria, ADRs, open decisions and final validation reports. Do not infer requirements from filenames or summaries.
+
+## 10. Required workflow before any implementation
+1. Verify current branch, working tree, code baseline, host safety, dependencies and existing tests.
+2. Identify the authoritative requirement, ADR, capability, schema and acceptance evidence.
+3. Produce a scoped work package with objective, exact files/modules, exclusions, current-code evidence, reuse plan, dependencies, data classes, tools, permission ceiling, resource/cost budget, acceptance tests, rollback and stop conditions.
+4. Obtain explicit approval for that exact work package and action class.
+5. Work in isolated bounded changes; preserve user work; do not install or deploy beyond approval.
+6. Run focused and required integration/security/performance/accessibility/recovery tests.
+7. Report exact commands, selections, results, skips, failures, evidence, limitations and risks.
+8. Update ADRs, status, manifest, changelog, traceability and acceptance evidence.
+
+## 11. Conflict and stop rules
+Use authority order: explicit user decisions → locked ADRs and governance invariants → product requirements/master architecture → subsystem contracts → roadmap/proposals → historical notes. Record conflicts; do not silently resolve them. Stop for security findings, host uncertainty, missing approval, unplanned cost/network, destructive action, resource breach, policy/audit failure or proposed change to a locked decision.
+
+## 12. Source of truth
+The private GitHub repository is the cumulative documentation source of truth. Historical source archives are registered separately. Newly authored/reconstructed content must be labeled as such and never represented as verbatim historical text. Final release requires paragraph-level source reconciliation, cross-reference/schema/dependency/consistency validation, checksums and human review.

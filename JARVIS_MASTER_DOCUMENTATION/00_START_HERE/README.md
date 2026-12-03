@@ -3,6 +3,8 @@
 This repository is the cumulative design blueprint and OpenCode handoff for JARVIS.
 
 ## Read in order
+
+1. `OPENCODE_MASTER_HANDOFF.md` — complete product intent and non-negotiable boundaries.
 Documentation Index → Master Status → Documentation Rules → OpenCode Implementation Contract → OpenCode First-Run Checklist → OpenCode Read Order → Master Capability Registry → Product Requirements → Master Architecture → accepted ADRs → subsystem specifications and capability dossiers.
 
 ## Authority order

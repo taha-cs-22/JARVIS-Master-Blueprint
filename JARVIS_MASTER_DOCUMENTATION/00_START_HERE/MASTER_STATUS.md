@@ -36,7 +36,7 @@
 Documentation work only. No source changes, deployment, dependency installation, external service setup, spending, or permission changes are authorized by this repository.
 
 ## Host security / P3 gate
-The containment report states the identified process tree and Run-key persistence were contained, the VBE was quarantined, port 9222 remained closed, and Defender Full Scan completed with 22 detection records (including 15 new course/lab detections). This is not a clean scan and does not prove the host is fully clean. Post-containment read-only validation remains pending. PowerReg Scheduler.exe remains separately unreviewed; the original launcher remains unproven; quarantined course resources have not been restored. Do not resume P3 or Windows Sandbox until separate security validation and explicit resumption approval.
+A separate host security validation gate remains open following a reported security incident. Incident evidence is intentionally kept outside this documentation repository. Do not resume P3 or Windows Sandbox until the owner has reviewed the separate validation report and explicitly approved resumption.
 
 ## Remaining documentation validation
 Paragraph-level reconciliation against original Batch 01–08 archives; specialist reference/benchmark fixtures; JSON Schema Draft 2020-12 meta-schema and instance validation; API/event consumer compatibility; link/path/ID/dependency-cycle/contradiction checks; per-file checksums; final human release review.

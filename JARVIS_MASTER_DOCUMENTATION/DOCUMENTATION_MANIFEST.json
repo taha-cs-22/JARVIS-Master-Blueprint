@@ -6,7 +6,7 @@
   "branch": "main",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 357,
+  "tracked_file_count": 358,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 8,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
@@ -99,7 +99,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "GitHub recursive tree verified at 9a3fd6c17bb0ef71df2afdfc2f6eca0e47f08983; 357 blob entries. directory_file_counts counts files directly inside each directory, not descendants.",
+  "inventory_basis": "GitHub recursive tree verified at 63413e3dccb110d78ccf3b7f71210425aa5864d2; 358 blob entries after adding OPENCODE_MASTER_HANDOFF.md.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,
@@ -122,7 +122,8 @@
     "Expanded the professional-domain intelligence framework, playbook template and dataset/reference governance.",
     "Expanded six infrastructure/deployment specifications.",
     "Expanded Product Factory and City building interaction/dashboard contracts.",
-    "Reconciled JVC-04 and JVC-11 neighborhood directory definitions with their detailed district and building blueprints."
+    "Reconciled JVC-04 and JVC-11 neighborhood directory definitions with their detailed district and building blueprints.",
+    "Added OPENCODE_MASTER_HANDOFF.md as the single authoritative orientation and guardrail entry point for OpenCode."
   ],
   "detailed_district_blueprint_files": 14
 }

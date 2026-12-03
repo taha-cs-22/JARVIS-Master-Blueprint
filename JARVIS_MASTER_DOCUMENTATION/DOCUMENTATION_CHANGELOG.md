@@ -65,3 +65,9 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - Expanded Product Factory into a governed end-to-end product lifecycle and City building interaction into a read-model/dashboard/action-boundary contract.
 - Reconciled JVC-04 Civilization and JVC-11 Living Systems neighborhood directory blocks with detailed district and building blueprints; documented the resolved taxonomy alignment in the consistency report.
 - Recomputed manifest file count and direct-directory counts from the verified Git tree.
+
+
+## 2026-12-03 — OpenCode master handoff
+- Added `00_START_HERE/OPENCODE_MASTER_HANDOFF.md` consolidating product identity, interaction, locked visual decisions, City, architecture, capabilities, autonomy, runtime, candidate technologies, host gate and mandatory implementation workflow.
+- Linked the master handoff from Start Here and made it the first required read in OpenCode Read Order.
+- Kept incident evidence and malware samples outside the documentation repository; the handoff records only that a separate host-validation gate remains open.

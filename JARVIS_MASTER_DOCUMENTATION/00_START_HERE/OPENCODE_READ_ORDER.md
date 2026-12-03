@@ -2,6 +2,9 @@
 
 This is a mandatory reading sequence, not a suggestion to skim filenames. Read the full documents and follow their references. When a file is marked summary/index, follow its linked detailed specification.
 
+## 0 — Mandatory master handoff
+Read `OPENCODE_MASTER_HANDOFF.md` first, then this entire sequence. It summarizes the product invariants but does not replace subsystem specifications.
+
 ## 1 — Authority and product intent
 Root README; `00_START_HERE/README.md`; Documentation Index; Master Status; Documentation Rules; OpenCode Implementation Contract; Master Capability Registry; OpenCode First-Run Checklist; ADR-0001 through ADR-0009; Product Vision and Non-Negotiables; Product Requirements Detailed; Functional Requirements and Detailed Requirements; Non-Functional Requirements and Detailed Requirements; requirement traceability.
 
