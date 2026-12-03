@@ -1,3 +1,11 @@
+## 2026-12-03 — Batch 62: Batch 01 Product Requirements paragraph reconciliation
+- Re-materialized and verified the original Batch 01 archive identity; compared all 69 non-empty blocks in `02_PRODUCT_REQUIREMENTS.md` against the canonical detailed PRD.
+- Recorded explicit paragraph/block dispositions for all 69 blocks; no historical PRD requirement was rejected or left unmapped.
+- Refined canonical PRD details for dialogue corrections/interruption, voice device/quality behavior, desktop health/audit/approval surfaces, City persistence/expansion lifecycle, side-by-side views/deep links, emergency stop, recovery/idempotency, integration disconnect, cross-cutting non-goals and incremental release acceptance.
+- Explicitly deferred City district count/taxonomy verification to Batch 02 source reconciliation rather than infer it from the Batch 01 PRD.
+- Added Batch 62 report and updated crosswalk, status, manifest, release manifest and integrity inventory. Batch 01 progress: 148/598 blocks reconciled; 450 remain.
+- Documentation-only; no implementation or host-system changes. PR remains Draft and unmerged.
+
 ## 2026-12-03 — Batch 61: Batch 01 Product Vision paragraph reconciliation
 - Re-materialized the original Batch 01 ZIP from the Library and independently verified its 45,668-byte size, 12 entries and registered SHA-256.
 - Compared the exact historical Product Vision source member (13,184 bytes; SHA-256 recorded in Batch 61) with the current canonical Product Vision.
