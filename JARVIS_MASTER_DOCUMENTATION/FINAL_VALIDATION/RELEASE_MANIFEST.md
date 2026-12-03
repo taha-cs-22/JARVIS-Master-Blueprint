@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private, `main`).  
-**Current inventory at this manifest update:** 374 tracked files.  
+**Current inventory at this manifest update:** 375 tracked files.  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -32,8 +32,11 @@
 4. API/event contract consumer compatibility and migration verification.
 5. Full dependency-cycle, duplicate ownership, ID/reference and contradiction review.
 6. Specialist reference/benchmark fixture completion and license/consent review.
-7. Per-file integrity manifest and reproducible repository ZIP snapshot.
+7. Current Git blob integrity manifest (self-excluded) and reproducible repository ZIP snapshot.
 8. Human owner review and explicit release declaration.
+
+## Integrity manifest
+`90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json` lists the Git blob SHA and size for every file present at its creation baseline, excluding itself. Its own blob SHA is available from the Git tree. The historical Batch 07 `MANIFEST_SHA256.txt` is not a current manifest.
 
 ## Explicit non-claims
 This repository is a design/handoff specification, not evidence that all capabilities are implemented. No source-code changes, deployment, purchases, service activation, or policy/permission changes are authorized. The P3/host-security gate remains separate and must be cleared by explicit approval before resumption.

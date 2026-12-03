@@ -1,6 +1,6 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, `main` branch. **Verified inventory:** 374 tracked files (latest recursive Git tree).  
+**Repository:** Private, `main` branch. **Verified inventory:** 375 tracked files (latest recursive Git tree).  
 **Status:** Broad detailed design baseline published; semantic/source reconciliation and final release validation remain open.
 
 ## Locked and approved product decisions

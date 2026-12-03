@@ -6,7 +6,7 @@
   "branch": "main",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 374,
+  "tracked_file_count": 375,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 9,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
@@ -37,7 +37,7 @@
     "JARVIS_MASTER_DOCUMENTATION/17_SCHEMAS_AND_CONTRACTS/jsonschema": 47,
     "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY": 4,
     "JARVIS_MASTER_DOCUMENTATION/19_CAPABILITY_DOSSIERS": 28,
-    "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 3,
+    "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 4,
     "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 10,
     "JARVIS_MASTER_DOCUMENTATION": 2,
     "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 7,
@@ -101,7 +101,8 @@
     "json_schema_parse": "47/47 parsed as JSON; all declare Draft 2020-12",
     "json_schema_meta_validation": "pending",
     "json_schema_instance_validation": "pending",
-    "validation_run_report": "VALIDATION_RUN_2026-12-03.md"
+    "validation_run_report": "VALIDATION_RUN_2026-12-03.md",
+    "current_git_blob_integrity_manifest": "pending final creation"
   },
   "pending": [
     "Paragraph-level source-to-decision reconciliation against original Batch 01-08 archives",
@@ -112,7 +113,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "GitHub recursive tree verified at 225e6802da4408492c3162e05287473ca79fd9fb; 374 blob entries. Directory counts represent direct children only.",
+  "inventory_basis": "Expected final GitHub tree after adding CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json; base tree 670e57a8eaf8efef953cc8d5ce414dd986c9f675 currently has 374 files. Integrity manifest self-excludes.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,

@@ -1,7 +1,7 @@
 # Documentation Completeness Report
 
 **As of:** 2026-12-03  
-**Verified GitHub inventory:** 374 tracked files on `main` (recursive Git tree).  
+**Verified GitHub inventory:** 375 tracked files on `main` (recursive Git tree).  
 **Status:** Broad design baseline with detailed subsystem coverage; final completeness is **not yet certified**.
 
 ## Structural coverage

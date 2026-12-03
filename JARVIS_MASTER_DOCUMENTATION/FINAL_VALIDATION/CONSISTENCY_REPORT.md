@@ -1,7 +1,7 @@
 # Consistency Report
 
 **Date:** 2026-12-03  
-**Status:** Preliminary review; not final acceptance. Latest verified tree contains 374 tracked files.
+**Status:** Preliminary review; not final acceptance. Latest verified tree contains 375 tracked files.
 
 ## Cross-document invariants
 - Suggest autonomy remains default; explicit scoped approval is required for execution, delegation, external effects and consequential actions.
