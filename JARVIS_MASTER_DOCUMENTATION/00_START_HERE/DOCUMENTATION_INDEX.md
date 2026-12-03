@@ -5,11 +5,11 @@
 | Start | 00_START_HERE | Status, rules, capability registry, OpenCode handoff |
 | Product | 01_PRODUCT_FOUNDATION | Vision and detailed requirements |
 | Architecture | 02_MASTER_ARCHITECTURE | Boundaries, services and integration |
-| Civilization | 03_CIVILIZATION_BLUEPRINT | City, 12 districts, frontier, neighborhoods and 87 buildings |
-| Technical | 03_TECHNICAL_DATA_ARCHITECTURE | Runtime, services, data, memory, events, APIs and failure semantics |
+| Civilization | 03_CIVILIZATION_BLUEPRINT | City, districts, neighborhoods, 87 buildings, events, transit, economy |
+| Technical | 03_TECHNICAL_DATA_ARCHITECTURE | Runtime, services, data, memory, APIs, events and failure semantics |
 | Voice/experience | 04_VOICE_AND_EXPERIENCE | Egyptian Arabic, voice, presence, Idea Workspace, accessibility |
 | Security | 04_SECURITY_GOVERNANCE_RELIABILITY | Threat model, identity, policy, zero trust, privacy, audit, recovery |
-| Intelligence | 05_INTELLIGENCE_AND_AGENTS | Models, workforce, professional domains, benchmarks |
+| Intelligence | 05_INTELLIGENCE_AND_AGENTS | Models, workforce, six professional domains, benchmarks |
 | Infrastructure | 05_INFRASTRUCTURE_DEPLOYMENT_RESOURCE_ARCHITECTURE | Local/hybrid deployment, compute, Windows runtime, storage, network |
 | Missions | 06_MISSIONS_AND_OPERATIONS | Mission lifecycle, Personal OS, attention and user journeys |
 | Data | 07_DATA_MEMORY_AND_KNOWLEDGE | Memory, graph, sovereignty, evidence, temporal and context continuity |
@@ -26,7 +26,7 @@
 | Diagrams | 16_DIAGRAMS | Architecture, sequence and data-flow diagrams |
 | Contracts | 17_SCHEMAS_AND_CONTRACTS | Conceptual contracts and 47 JSON Schemas |
 | Traceability | 18_REQUIREMENT_TRACEABILITY | Requirement and acceptance mapping |
-| Capability dossiers | 19_CAPABILITY_DOSSIERS | Canonical detailed dossier for every CAP-001..CAP-027 |
+| Capability dossiers | 19_CAPABILITY_DOSSIERS | Canonical dossier for every CAP-001..CAP-027 |
 | Repository reuse | PHASE_07 | Candidate evaluation, adapters, dependencies, verification |
 | Source provenance | 90_SOURCE_ARCHIVES | Archive register and source reconciliation |
 | Validation | FINAL_VALIDATION | Completeness, consistency, schemas, open decisions, release |
