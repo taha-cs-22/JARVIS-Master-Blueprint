@@ -1,7 +1,7 @@
 # Consistency Report
 
 **Date:** 2026-12-03  
-**Status:** Preliminary review; not final acceptance. Current working-branch inventory is maintained in the Documentation Manifest and Git blob integrity manifest; the latest Batch 90 checkpoint contains 427 tracked files (426 integrity entries; the integrity manifest excludes itself).
+**Status:** Preliminary review; not final acceptance. Current working-branch inventory is maintained in the Documentation Manifest and Git blob integrity manifest; the latest Batch 90 checkpoint contains 429 tracked files (428 integrity entries; the integrity manifest excludes itself).
 
 ## Cross-document invariants
 - Suggest autonomy remains default; explicit scoped approval is required for execution, delegation, external effects and consequential actions.
