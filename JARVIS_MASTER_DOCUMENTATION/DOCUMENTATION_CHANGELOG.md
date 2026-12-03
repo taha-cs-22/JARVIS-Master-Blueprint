@@ -88,3 +88,8 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 ## 2026-12-03 — Optional voice identity exploration
 - Added a privacy-preserving design specification for optional speaker recognition/voice identity, explicitly marked pending user decision and disabled by default.
 - Separated wake-word, STT, speaker recognition, authentication and authorization; voice matching cannot grant permissions or approve actions.
+
+
+## 2026-12-03 — Inventory refresh and voice identity boundary
+- Refreshed master status, completeness/consistency reports and manifest to the verified 360-file Git tree.
+- Recorded optional speaker recognition as an explored but unapproved feature, disabled by default; separated it from authentication, authorization and approval.

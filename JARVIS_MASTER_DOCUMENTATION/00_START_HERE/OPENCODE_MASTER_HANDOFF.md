@@ -12,7 +12,7 @@ The product's visual civilization metaphor represents the underlying system. It 
 
 ## 2. Primary interaction
 - Voice-first, natural conversational interaction. Typing remains a fallback and accessibility path.
-- Egyptian Arabic is first-class, with adaptive Arabic/English technical code-switching and cinematic-but-clear delivery.
+- Egyptian Arabic is first-class, with adaptive Arabic/English technical code-switching and cinematic-but-clear delivery. Optional speaker recognition/voice identity is documented separately but is not approved or locked; keep it disabled unless the user explicitly decides otherwise.
 - Local wake-word is approved.
 - One coherent JARVIS identity and default persona/voice first. Future personas must not split core identity, memory authority or permissions.
 - Conversation distinguishes discussion, clarification, planning, proposal, approval, execution and verified completion.

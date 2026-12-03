@@ -22,6 +22,9 @@
 ## City taxonomy reconciliation
 JVC-04 Civilization District is the canonical registry/lifecycle/agent-society/economy/history/archives district. JVC-11 Living Systems District is the user-directed Personal OS/learning/mastery/attention/accessibility/routines district. The district/neighborhood directory was updated to align with the detailed district and building blueprints. This resolves a prior taxonomy mismatch in the directory's JVC-04/JVC-11 mission and neighborhood blocks.
 
+## Optional voice identity boundary
+Speaker recognition/voice identity is an explored optional feature only. It is not approved or locked, remains disabled by default, and cannot act as authentication, authorization or approval. Any future enrollment requires explicit user decision and privacy review.
+
 ## Recent detailed-spec alignment
 Voice-first conversation, Visual Presence/Idea Workspace, Civilization City v2.0, all district blueprints, all 27 capability dossiers, ADR-0001..0009, domain intelligence, Product Factory and infrastructure profiles have detailed ownership, authority, failure and acceptance sections.
 

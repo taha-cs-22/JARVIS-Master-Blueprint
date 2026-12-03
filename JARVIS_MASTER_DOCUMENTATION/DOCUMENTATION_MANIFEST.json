@@ -16,7 +16,7 @@
     "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/DISTRICTS": 28,
     "JARVIS_MASTER_DOCUMENTATION/03_TECHNICAL_DATA_ARCHITECTURE": 23,
     "JARVIS_MASTER_DOCUMENTATION/04_SECURITY_GOVERNANCE_RELIABILITY": 14,
-    "JARVIS_MASTER_DOCUMENTATION/04_VOICE_AND_EXPERIENCE": 12,
+    "JARVIS_MASTER_DOCUMENTATION/04_VOICE_AND_EXPERIENCE": 13,
     "JARVIS_MASTER_DOCUMENTATION/05_INFRASTRUCTURE_DEPLOYMENT_RESOURCE_ARCHITECTURE": 20,
     "JARVIS_MASTER_DOCUMENTATION/05_INTELLIGENCE_AND_AGENTS": 17,
     "JARVIS_MASTER_DOCUMENTATION/05_INTELLIGENCE_AND_AGENTS/DOMAIN_PLAYBOOKS": 13,
@@ -41,7 +41,7 @@
     "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 10,
     "JARVIS_MASTER_DOCUMENTATION": 2,
     "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 6,
-    "JARVIS_MASTER_DOCUMENTATION/PHASE_07": 13,
+    "JARVIS_MASTER_DOCUMENTATION/PHASE_07": 14,
     "ROOT": 1
   },
   "capabilities_in_registry": 27,
@@ -92,7 +92,8 @@
     "city_district_directory_alignment": "reconciled",
     "detailed_district_blueprints": "12 districts plus Expansion Frontier present",
     "capability_dossier_depth": "27 dossiers expanded; semantic review still pending",
-    "adr_depth": "ADR-0001..ADR-0009 expanded"
+    "adr_depth": "ADR-0001..ADR-0009 expanded",
+    "voice_identity_status": "optional design documented; pending user decision; disabled by default"
   },
   "pending": [
     "Paragraph-level source-to-decision reconciliation against original Batch 01-08 archives",
@@ -103,7 +104,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "GitHub recursive tree verified at 5def5acd00d216eb83ce5d96f666ff789903b276; 360 blob entries after adding optional speaker recognition specification.",
+  "inventory_basis": "GitHub recursive tree verified at e39fd29a3e803fa30cf808cb393b17a4502ba2c6; 360 blob entries. Directory counts represent direct children only.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,

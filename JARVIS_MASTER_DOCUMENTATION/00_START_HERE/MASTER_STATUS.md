@@ -30,7 +30,7 @@
 - Expanded Civilization City v2.0 and all 12 district/frontier blueprints; reconciled JVC-04 and JVC-11 neighborhood directory taxonomy with their detailed district/building blueprints.
 - Expanded all 27 capability dossiers and ADR-0001 through ADR-0009.
 - Expanded product/functional/non-functional requirements, professional domain intelligence, dataset governance, Product Factory, City building interaction, rendering, device integration, installation/update, scaling, resource and deployment profiles.
-- Manifest, changelog, OpenCode read order and final validation reports are maintained.
+- Manifest, changelog, OpenCode read order and final validation reports are maintained. Optional speaker recognition/voice identity has a separate privacy specification but remains pending user decision and disabled by default.
 
 ## Implementation status
 Documentation work only. No source changes, deployment, dependency installation, external service setup, spending, or permission changes are authorized by this repository.
