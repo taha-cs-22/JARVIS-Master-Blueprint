@@ -1,6 +1,6 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 412 tracked files; 411 integrity entries (self-excluded).  
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 414 tracked files; 413 integrity entries (self-excluded).  
 **Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level; Batch 61 reconciled all 79 Product Vision source blocks. Batch 01 paragraph-level semantic reconciliation is complete (598/598 blocks); Batch 02–06 and other historical source reconciliation plus final release validation remain open; not released.
 
 ## Locked and approved product decisions
@@ -212,3 +212,13 @@ Paragraph-level reconciliation against original Batch 01–06 archives and other
 - Current working-branch inventory: 412 tracked files; 411 integrity entries (manifest self-excluded). Recursive tree verification and per-entry comparison are recorded in the current integrity manifest.
 
 Batch 80 is documentation-only. No agent instantiation, runtime, City implementation, external access, credentials, cloud deployment, purchase or permission change is authorized. PR #1 remains Draft and unmerged.
+
+
+## Batch 81 — Batch 02 City Economy and Resource Exchange
+- Reconciled all 38 non-empty blocks in the original Batch 02 City Economy and Resource Exchange source member; every block has an explicit disposition.
+- Added a detailed City-facing resource accounting/exchange contract covering taxonomy, authority ownership, measurement semantics, mission/WP budgets, reservations, model/provider routing, scheduler priorities, cross-district transfers, cost visibility, storage/cleanup safety, failure and acceptance.
+- Linked the specification from JVC-04, Civilization OS, Resource Budget, Compute Scheduling, Documentation Index, OpenCode Read Order and the source-to-canonical crosswalk.
+- Batch 02 progress: 478/592 blocks reviewed; 467 resolved; 11 owner-decision items remain under OD-031/OD-032. Batch 01 remains closed at 598/598.
+- Current working-branch inventory: 414 tracked files; 413 integrity entries (manifest self-excluded).
+
+Batch 81 is documentation-only. No resource allocation, provider/model change, purchase, external spend, cloud deployment, data movement, cleanup or permission change is authorized. PR #1 remains Draft and unmerged.
