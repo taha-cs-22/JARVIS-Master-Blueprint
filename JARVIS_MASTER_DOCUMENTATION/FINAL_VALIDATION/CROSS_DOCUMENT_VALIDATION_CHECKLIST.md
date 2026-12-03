@@ -44,3 +44,13 @@
 - [ ] All open decisions are resolved or explicitly accepted as deferred.
 - [ ] Human owner reviews the final report and approves release declaration.
 - [ ] Documentation-only status remains distinct from implementation authorization.
+
+## Partial verification completed (Batch 56; not full sign-off)
+
+- [x] Archive register: all ten registered ZIP copies matched size, SHA-256 and entry count; unique internal paths verified.
+- [x] Batch 07–08 source content: all ten Markdown documents manually compared with original ZIP members; substantive content preserved, formatting/serialization differences only. Byte identity is not claimed.
+- [x] Expanded ADR references: 14/14 direct document targets resolved on the working branch.
+- [x] JSON Schema basic static scan: 47/47 parse; Draft 2020-12; unique non-empty IDs; no reference keywords; basic recursive type/enum/required-properties/pattern checks reported no issues. Formal meta-schema and instance validation remain open.
+- [x] Documentation-only scope and host-evidence exclusion preserved in the working branch/PR.
+
+These completed checks do not complete the broader categories above. All unchecked repository-wide, compatibility, architecture, security, traceability and release checks remain mandatory.
