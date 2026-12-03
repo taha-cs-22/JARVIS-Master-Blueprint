@@ -1,7 +1,7 @@
 # Documentation Completeness Report
 
 **As of:** 2026-12-03  
-**Verified GitHub inventory:** 375 tracked files on `main` (recursive Git tree).  
+**Verified working-branch inventory:** 426 tracked files on `docs/adr-expansion-2026-12-03` (recursive Git tree; PR #1 Draft, unmerged).  
 **Status:** Broad design baseline with detailed subsystem coverage; final completeness is **not yet certified**.
 
 ## Structural coverage
@@ -23,19 +23,19 @@
 - Rendering, device/OS integration, installation/updates, scaling, resource/cost and deployment/recovery profiles.
 
 ## Verification basis and limitations
-- The validation run report records 373 files at its verification checkpoint; the report and subsequent navigation updates are included in the current ${count}-file tree.
+- The validation run report records an earlier 373-file checkpoint; subsequent documented additions and reconciliations are included in the current 426-file working-branch tree.
 - All 47 schema files parse as JSON and declare Draft 2020-12; meta-schema, reference and instance validation remain open.
 - Seven key navigation documents passed local link checks; a full-repository scan remains open.
 - Recursive GitHub tree returned 357 blob entries; repository remains private.
 - Manifest directory counts are recomputed from direct parent paths in the same tree.
 - Structural presence does not prove semantic completeness.
-- Historical Batch 01–08 source archives still require paragraph-level reconciliation; newly authored specifications are not represented as verbatim source copies.
+- Registered Batch 01–08 source reconciliation is complete: Batch 01–06 source blocks have explicit dispositions, and the ten Batch 07–08 Markdown source documents were manually compared in full with substantive content preserved; formatting/serialization differences only. Byte identity is not claimed. Eleven Batch 02 owner decisions remain under OD-031/OD-032.
 - All 47 JSON Schema files were fetched and parsed successfully as JSON; all declare Draft 2020-12. This is syntax/dialect declaration verification only, not meta-schema validation, reference resolution or instance-fixture validation.
 - API/event transport binding and downstream consumer compatibility remain pending.
 - All district and capability specs remain design artifacts; no implementation is authorized.
 
 ## Outstanding release gates
-1. Reconcile every historical source decision and identify superseded statements.
+1. Resolve or explicitly defer OD-031/OD-032; registered Batch 01–08 source reconciliation is complete.
 2. Audit each approved requirement/capability for purpose, scope, owner, interfaces, data classes, permissions, dependencies, resources, lifecycle, failure behavior and acceptance evidence.
 3. Validate internal links, paths, stable IDs, ADR mappings and requirement-to-test traceability.
 4. Validate all 47 schemas against Draft 2020-12 and positive/negative fixtures.
@@ -53,3 +53,8 @@ Do not label the repository final, complete, or implementation-ready until every
 The six registered Batch 01–06 ZIPs were reverified against their archive-register sizes, entry counts and SHA-256 values. Deduplication by exact member-byte SHA-256 produced 78 unique Markdown source members and six unique JSON manifests. The Markdown inventory contains 2,407 non-empty blank-line-separated blocks and 63,661 whitespace-delimited words.
 
 See `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTORY_BASELINE.md` for per-batch counts, method and canonical destination groups. This closes archive integrity and source-volume inventory only. Paragraph-level mapping, supersession, omission analysis and semantic contradiction resolution remain outstanding.
+
+
+## Batch 90 source reconciliation update
+
+The registered Batch 01–08 historical source set now has documented source-to-canonical dispositions. Batch 01–06 source-block accounting is closed; Batch 07–08 ten Markdown documents were manually compared in full with canonical counterparts. This closes historical source reconciliation, not semantic contradiction review, requirement/test traceability, schema/API validation or human release approval.
