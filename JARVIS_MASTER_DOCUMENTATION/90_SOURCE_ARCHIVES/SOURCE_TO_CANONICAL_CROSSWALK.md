@@ -34,6 +34,8 @@
 
 **Batch 67 Architecture Principles paragraph reconciliation:** All 53 non-empty blocks in the original 03_ARCHITECTURE_PRINCIPLES.md member have explicit dispositions in BATCH_COMPLETION_REPORTS/BATCH_67_BATCH01_ARCHITECTURE_PRINCIPLES_PARAGRAPH_RECONCILIATION.md. The canonical principles now preserve all 25 historical principles and later approved voice-first/accessibility/human-sovereignty/evolution invariants. ADR-0010 remains Proposed. Batch 01 progress is now 458/598 blocks; 140 remain.
 
+**Batch 68 ADR paragraph reconciliation:** All 76 non-empty blocks in the original ARCHITECTURE_DECISION_RECORDS.md member have explicit dispositions. All 21 historical decisions and all 12 original open decisions are individually mapped; original ACCEPTED/PROPOSED/BENCHMARK_REQUIRED/BASELINE distinctions are preserved. The local-only repository decision is partially superseded only for the private documentation repository. Batch 01 progress is now 534/598 blocks; 64 remain.
+
 ## Batch 02 — Civilization City foundation
 **Historical source:** `JARVIS_Documentation_Batch_02.zip` (15 entries).  
 **Canonical destinations:**
