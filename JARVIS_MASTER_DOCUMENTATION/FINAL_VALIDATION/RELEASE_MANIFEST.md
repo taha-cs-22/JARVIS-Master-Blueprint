@@ -200,3 +200,8 @@ All 298 non-empty blocks across the ten new Batch 03 voice/human-experience sour
 ## Batch 87 — Batch 04 source mapping checkpoint
 
 Batch 04 archive and manifest are verified; 14/14 source files map to same-path canonical technical/data documents. The manifest-compatible word count is 9,354 and 405 non-empty source blocks were inventoried. Paragraph-level semantic dispositions remain pending, so Batch 04 is not source-reconciled and cannot be marked closed. This checkpoint is not final release approval.
+
+
+## Batch 87 — Batch 04 source-accounting closure
+
+All 405 non-empty blocks across the 14 new Batch 04 Technical and Data Architecture source documents have explicit canonical dispositions. The cumulative archive identity is 38,975 bytes, 15 entries and the registered SHA-256. The embedded manifest's 9,354 regex-style word count and the inventory's 10,466 whitespace-delimited word count are both reproducible under their distinct counting conventions. Batch 04 source accounting is closed with zero unaccounted blocks. Technology choices, contract-level tests and independent final validation remain open; this is not final release approval or implementation authorization.
