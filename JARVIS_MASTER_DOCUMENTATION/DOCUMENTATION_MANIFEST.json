@@ -6,7 +6,7 @@
   "branch": "main",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 375,
+  "tracked_file_count": 376,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 9,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
@@ -38,7 +38,7 @@
     "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY": 4,
     "JARVIS_MASTER_DOCUMENTATION/19_CAPABILITY_DOSSIERS": 28,
     "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 4,
-    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 10,
+    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 11,
     "JARVIS_MASTER_DOCUMENTATION": 2,
     "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 7,
     "JARVIS_MASTER_DOCUMENTATION/PHASE_07": 14,
@@ -55,7 +55,7 @@
   "historical_archive_entries": 223,
   "unique_archive_content_hashes": 110,
   "raw_zip_import_to_github": false,
-  "adr_range": "ADR-0001 through ADR-0009",
+  "adr_range": "ADR-0001 through ADR-0018",
   "documentation_batches": [
     "baseline",
     "09-19",
@@ -69,7 +69,8 @@
     "37-38",
     "39-46",
     "47-50",
-    "51-52"
+    "51-52",
+    "53"
   ],
   "provenance": {
     "historical_archives": "Batch 01-08 ZIPs located/materialized/hashed in user Library",
@@ -92,7 +93,7 @@
     "city_district_directory_alignment": "reconciled",
     "detailed_district_blueprints": "12 districts plus Expansion Frontier present",
     "capability_dossier_depth": "27 dossiers expanded; semantic review still pending",
-    "adr_depth": "ADR-0001..ADR-0009 expanded",
+    "adr_depth": "ADR-0001..ADR-0009, ADR-0011, ADR-0013 and ADR-0016..ADR-0018 expanded; ADR-0010, ADR-0012, ADR-0014 and ADR-0015 remain at their prior documented depth",
     "voice_identity_status": "optional design documented; pending user decision; disabled by default",
     "voice_experience_source_coverage": "Batch 03 source-derived detailed specifications and acceptance plan expanded",
     "phase_07_detail": "candidate, adapter, work-package, roadmap, verification, governance and provenance documents expanded",
@@ -113,7 +114,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "Expected final tree after adding CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json; base tree 19c636c945d246b0061b4b9cfce21043784a768c contains 374 files.",
+  "inventory_basis": "Tracked-file inventory carried forward from the verified 375-file baseline; Batch 53 adds one completion report (376 tracked files total). The current Git blob integrity manifest excludes only itself.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,
@@ -142,7 +143,9 @@
     "Added an optional voice identity/speaker recognition design specification; it is explicitly pending user decision and disabled by default.",
     "Added a detailed master system architecture blueprint covering planes, services, state ownership, request flow, runtime, data, agents, resources, failures, governance and acceptance.",
     "Added historical source archive register with SHA-256 inventory and a 43-ID Batch 01 requirement crosswalk to current canonical specifications.",
-    "Added a Batch 01–08 source-to-canonical crosswalk with provenance and supersession status; paragraph-level reconciliation remains explicitly pending."
+    "Added a Batch 01–08 source-to-canonical crosswalk with provenance and supersession status; paragraph-level reconciliation remains explicitly pending.",
+    "Expanded ADR-0011, ADR-0013 and ADR-0016 through ADR-0018 into detailed decision contracts covering context, authority, data ownership, lifecycle, failure behavior, resource/privacy constraints and acceptance criteria.",
+    "Added Batch 53 architecture decision expansion completion report; technology selection remains benchmark-gated and no implementation authorization was created."
   ],
   "detailed_district_blueprint_files": 14
 }
