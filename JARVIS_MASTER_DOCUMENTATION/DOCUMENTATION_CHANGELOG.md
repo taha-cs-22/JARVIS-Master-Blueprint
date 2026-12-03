@@ -83,3 +83,8 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 ## 2026-12-03 — Phase 07 adoption governance
 - Added a detailed master specification for external repository reuse, exact-version/license/security review, candidate-by-candidate gates, adapter contracts, comparative benchmarks, work-package sequencing, rollback and stop conditions.
 - Linked the Phase 07 master specification into the phase index and OpenCode mandatory read order. All candidates remain unselected and unapproved.
+
+
+## 2026-12-03 — Optional voice identity exploration
+- Added a privacy-preserving design specification for optional speaker recognition/voice identity, explicitly marked pending user decision and disabled by default.
+- Separated wake-word, STT, speaker recognition, authentication and authorization; voice matching cannot grant permissions or approve actions.

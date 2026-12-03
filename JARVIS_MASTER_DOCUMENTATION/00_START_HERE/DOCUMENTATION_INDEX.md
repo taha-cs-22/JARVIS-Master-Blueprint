@@ -7,7 +7,7 @@
 | Architecture | 02_MASTER_ARCHITECTURE | Boundaries, services and integration |
 | Civilization | 03_CIVILIZATION_BLUEPRINT | City, districts, neighborhoods, 87 buildings, events, transit, economy |
 | Technical | 03_TECHNICAL_DATA_ARCHITECTURE | Runtime, services, data, memory, APIs, events and failure semantics |
-| Voice/experience | 04_VOICE_AND_EXPERIENCE | Egyptian Arabic, voice, presence, Idea Workspace, accessibility |
+| Voice/experience | 04_VOICE_AND_EXPERIENCE | Egyptian Arabic, voice, presence, Idea Workspace, accessibility, optional speaker recognition design |
 | Security | 04_SECURITY_GOVERNANCE_RELIABILITY | Threat model, identity, policy, zero trust, privacy, audit, recovery |
 | Intelligence | 05_INTELLIGENCE_AND_AGENTS | Models, workforce, six professional domains, benchmarks |
 | Infrastructure | 05_INFRASTRUCTURE_DEPLOYMENT_RESOURCE_ARCHITECTURE | Local/hybrid deployment, compute, Windows runtime, storage, network |

@@ -23,3 +23,4 @@
 | OD-019 | Final release snapshot | Pending | Generate checksums, validate all links and schemas, human release review |
 | OD-020 | Target-hardware performance baseline | Planning baseline only | Re-measure CPU/RAM/disk/GPU and thermal behavior before selecting local models or rendering technology |
 | OD-021 | Product Factory operating profile | Approved design; implementation pending | Preserve Idea Workspace approval boundary and require a scoped work package before building factory automation |
+\n| OD-022 | Optional speaker recognition / voice identity | Explored; not approved or locked | Ask for explicit product decision before enrollment, biometric processing or implementation; keep disabled meanwhile |\n
