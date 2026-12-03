@@ -1,3 +1,10 @@
+## 2026-12-03 — Batch 84: Batch 02 Expansion and World Gate Governance reconciliation
+- Reconciled all 28 non-empty source blocks in the original Batch 02 Expansion and World Gate Governance member.
+- Added the canonical expansion/world-gate governance contract for proposal identity/evidence, alternatives/duplication review, security/privacy/resource approvals, isolated Frontier experiments, world registry, scoped gates, default-deny trust, cross-world data/action exchange, lifecycle, compatibility, revocation and retirement.
+- Linked the specification from JVC-12 World Network, Transit and Network Systems, Special City Systems, Documentation Index, OpenCode Read Order and source crosswalk.
+- Updated Batch 02 progress to 581/592 blocks reviewed, 570 resolved and 11 owner-decision items remaining under OD-031/OD-032.
+- Documentation-only; no world creation, gate activation, network change, external data transfer, purchase, cloud deployment, device control, credential or permission change. PR #1 remains Draft and unmerged.
+
 ## 2026-12-03 — Batch 83: Batch 02 Living World Events and History reconciliation
 - Reconciled all 39 non-empty source blocks in the original Batch 02 Living World Events and History member.
 - Added the canonical time-aware event/history contract for real-time, accelerated, historical and scenario clocks; ambient/simulated/imported versus operational state; event envelopes/lifecycle/deduplication; district activity; historical provenance/corrections; Hall of Evolution; continuous-evolution governance; replay and acceptance.
