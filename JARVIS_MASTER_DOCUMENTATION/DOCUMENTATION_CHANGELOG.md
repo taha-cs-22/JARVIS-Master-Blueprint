@@ -1,3 +1,10 @@
+## 2026-12-03 — Batch 90: historical source closure and selected final validation
+- Closed registered Batch 01–08 source reconciliation, including the distinct 13-block Batch 03 Documentation Index version; Batch 01–06 totals 2,407/2,407 distinct source blocks.
+- Rechecked 47 JSON Schemas: JSON parse, Draft 2020-12 declaration, unique IDs, no reference keywords, required/property consistency, non-empty enums and regex compilation; zero static findings.
+- Rechecked local relative targets in seven key navigation documents; zero missing targets in the checked set.
+- Preserved OD-031/OD-032 as explicit owner decisions. Full repository link/anchor, traceability, dependency/contradiction, formal schema/instance, API/event compatibility, benchmark/license/consent and human release gates remain open.
+- Documentation-only; no implementation, host configuration, provider, purchase, deployment or permission change.
+
 ## 2026-12-03 — Batch 87: Batch 04 Technical and Data Architecture source-accounting closure
 - Reconciled all 405 non-empty source blocks across the 14 Batch 04 technical/data architecture documents; all have explicit canonical dispositions.
 - Verified the archive identity (38,975 bytes, 15 entries, registered SHA-256) and all 14 manifest paths.
