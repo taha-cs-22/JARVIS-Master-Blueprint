@@ -14,7 +14,7 @@
 | OD-010 | Host security incident and P3 gate | Blocked | Verified containment and host assessment |
 | OD-011 | P3 final acceptance | Incomplete | Exact acceptance report after safety gate |
 | OD-012 | Implementation sequence | Design only | Separate implementation approval |
-| OD-013 | Full machine-readable schema set | Pending | Derive versioned JSON Schemas from conceptual contracts |
-| OD-014 | Per-building capability decomposition | Pending | Detail all building facilities and interfaces |
-| OD-015 | Specialist benchmark datasets and references | Pending | Curate licensed/consented datasets |
+| OD-013 | Remaining machine-readable schemas | Pending | Add workflow, city, policy, export and retention schemas |
+| OD-014 | Per-building capability decomposition | In progress | Complete all building facilities/interfaces and validate IDs |
+| OD-015 | Specialist references and benchmark fixtures | Pending | Curate licensed/consented reference sets and held-out datasets |
 | OD-016 | Final cross-document validation | Pending | Run link, ID, dependency, and consistency checks |
