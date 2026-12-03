@@ -1,14 +1,30 @@
-# Incremental Implementation Roadmap
+# Incremental Implementation Roadmap — Phase 07
 
-**Status:** Proposed sequence; implementation authorization required separately.
+**Status:** Proposed sequencing only. **Implementation authorization:** None.
 
-1. Read-only repository/license/security assessment.
-2. Document stable JARVIS contracts and candidate adapter seams.
-3. Create deterministic mock adapters and conformance tests.
-4. Run isolated comparative prototypes only after approval.
-5. Evaluate quality, latency, reliability, privacy, resource cost, and maintenance.
-6. Select one candidate or reject all; record ADR and rollback.
-7. Integrate incrementally behind feature flags and bounded permissions.
-8. Validate end-to-end and preserve a native fallback.
+## 1. Sequencing principles
+Stabilize trust, runtime ownership and contracts before adding visual or autonomous complexity. Build vertical slices with measurable acceptance. Reuse existing DODAIOS Desktop shell only after baseline/dependency audit. Do not rewrite the shell as a prerequisite.
 
-Do not parallelize multiple competing voice stacks or memory backends on the constrained target machine. Avoid dependency churn before P3 safety/acceptance gates are resolved.
+## 2. Dependency-ordered phases
+- **P0 — Baseline and safety:** repository inventory, working-tree preservation, host safety, dependency map, current tests, backup and architecture drift report.
+- **P1 — Governance/runtime foundation:** identity, policy, approval, action gate, audit, singleton runtime, authenticated IPC and deterministic mocks.
+- **P2 — Core conversation:** local wake path, audio state machine, STT/TTS adapter, Egyptian Arabic benchmark and accessible UI fallback.
+- **P3 — Mission/agent execution:** work-package contracts, bounded agents/tools, isolation, cancellation, resource budgets and verification.
+- **P4 — Knowledge/memory:** provenance, data sovereignty, knowledge graph and Hindsight adapter/mock conformance.
+- **P5 — Desktop/experience:** DODAIOS reuse audit, voice Core, Idea Workspace, workspaces and City projection.
+- **P6 — Civilization and domain worlds:** district/building registry, agent population, resource/economy views, specialist domains and product factory.
+- **P7 — Simulation/evolution:** digital twins, reality branches, risk analysis, foresight and Meta-Architecture proposals.
+
+This is a dependency proposal; exact phase contents and acceptance are governed by the current roadmap and explicit work packages.
+
+## 3. Gates between phases
+Each phase requires source/requirement traceability, accepted dependencies, focused tests, security/privacy/accessibility/resource review, failure/recovery evidence and user acceptance. Passing a phase does not authorize the next phase.
+
+## 4. P3 safety gate
+P3 acceptance remains incomplete and host security validation is separate. Do not resume P3 or Sandbox work until the user reviews the separate read-only validation report and explicitly approves resumption.
+
+## 5. Resource-aware sequencing
+Avoid parallel heavyweight model/voice/rendering prototypes on the constrained target. Benchmark one candidate at a time. Prefer mock services and small local fixtures before real infrastructure.
+
+## 6. Exit criteria
+A phase exit report includes exact scope, commits, tests, failures/skips, environment, resource data, artifacts, open risks, rollback, documentation updates and explicit next-stage approval request.
