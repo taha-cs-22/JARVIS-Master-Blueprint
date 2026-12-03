@@ -1,3 +1,11 @@
+## 2026-12-03 — Batch 71: Batch 01 Documentation Index and manifest reconciliation
+- Reconciled all nine non-empty blocks in the original Batch 01 Documentation Index source member.
+- Parsed the original Batch_01_MANIFEST.json and verified all 11 document entries against actual ZIP members: exact path, byte size, whitespace-token word count and SHA-256 matched 11/11; archive has 12 entries including the manifest.
+- Completed Batch 01 paragraph-level reconciliation: 598/598 Markdown blocks have explicit dispositions; zero unaccounted blocks and zero unresolved dispositions.
+- Updated Documentation Index, source crosswalk, source inventory baseline, archive register, Open Decisions Register, status, release manifest, Start Here and OpenCode reading guidance.
+- Added Batch 71 report. This closes Batch 01 source reconciliation only; Batch 02–06 and independent final-release validation remain open.
+- Documentation-only; no implementation or host-system changes. PR remains Draft and unmerged.
+
 ## 2026-12-03 — Batch 70: Batch 01 README paragraph reconciliation
 - Reconciled all 39 non-empty blocks in the original Batch 01 00_START_HERE/README.md source member.
 - Updated the current Start Here README as a concise navigation and authority entry point; detailed OpenCode, governance, host-safety, local-workspace, evidence and change-control rules remain in canonical dedicated documents.
