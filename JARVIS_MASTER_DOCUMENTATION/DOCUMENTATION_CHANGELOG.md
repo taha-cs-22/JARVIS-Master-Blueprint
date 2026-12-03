@@ -1,3 +1,8 @@
+## 2026-12-03 — Batch 90: consolidated Batch 01–08 source closure record
+- Added a consolidated closure report with Batch 01–08 source totals, archive evidence, Batch 07–08 manual full-text comparison caveat, OD-031/OD-032 and final release gates.
+- Updated OpenCode Read Order, Master Status and Release Manifest to point to the consolidated record.
+- No new source decisions were inferred; all current IDs and owner-decision boundaries remain preserved.
+
 ## 2026-12-03 — Batch 90: historical source closure and selected final validation
 - Closed registered Batch 01–08 source reconciliation, including the distinct 13-block Batch 03 Documentation Index version; Batch 01–06 totals 2,407/2,407 distinct source blocks.
 - Rechecked 47 JSON Schemas: JSON parse, Draft 2020-12 declaration, unique IDs, no reference keywords, required/property consistency, non-empty enums and regex compilation; zero static findings.
