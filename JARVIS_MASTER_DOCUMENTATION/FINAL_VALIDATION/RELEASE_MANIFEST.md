@@ -43,3 +43,7 @@ This repository is a design/handoff specification, not evidence that all capabil
 
 ## Download route when ready
 The private repository's ZIP archive can be obtained from GitHub after signing in with an account that has access. Do not treat an archive download as a substitute for the live repository history.
+
+## Batch 56 provenance caveat
+
+All ten registered ZIP copies passed archive-level size/SHA-256/entry-count verification. However, all ten checked Batch 07–08 Markdown files currently in GitHub have blob hashes different from their original ZIP members. This is byte inequality only; semantic differences remain undetermined. Paragraph-level source reconciliation and text-diff review remain release blockers. The original ZIP archives remain the historical evidence.
