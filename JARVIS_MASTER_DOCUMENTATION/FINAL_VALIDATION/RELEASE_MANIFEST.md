@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 426 tracked files (Batch 89; integrity inventory contains 425 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 427 tracked files (Batch 90; integrity inventory contains 426 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -27,7 +27,7 @@
 - See `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md`.
 
 ## Required before final release
-1. Resolve or explicitly defer the 11 owner decisions OD-031/OD-032 and preserve their no-renumber/no-migration constraints. Registered Batch 01–08 source reconciliation is complete: Batch 01–06 source blocks have explicit dispositions and the ten Batch 07–08 Markdown source documents were manually content-reconciled; byte identity is not claimed. Batch 01 is closed (598/598); Batch 02 source accounting is closed (592/592 blocks dispositioned; 581 resolved, 11 owner decisions remain under OD-031/OD-032); Batch 03 source accounting is closed (298/298 blocks dispositioned; manifest 10/10 verified); Batch 04 source accounting is closed (405/405); Batch 05 source accounting is closed (281/281 blocks dispositioned; manifest 12/12 verified); Batch 06 source accounting is closed (220/220 blocks dispositioned; manifest 16/16 verified).
+1. Resolve or explicitly defer the 11 owner decisions OD-031/OD-032 and preserve their no-renumber/no-migration constraints. Registered Batch 01–08 source reconciliation is complete: Batch 01–06 source blocks have explicit dispositions and the ten Batch 07–08 Markdown source documents were manually content-reconciled; byte identity is not claimed. Batch 01 is closed (598/598); Batch 02 source accounting is closed (592/592 blocks dispositioned; 581 resolved, 11 owner decisions remain under OD-031/OD-032); Batch 03 source accounting is closed (311/311 distinct blocks: 298 new specifications plus 13-block index version; manifest 10/10 verified); Batch 04 source accounting is closed (405/405); Batch 05 source accounting is closed (281/281 blocks dispositioned; manifest 12/12 verified); Batch 06 source accounting is closed (220/220 blocks dispositioned; manifest 16/16 verified).
 2. Full Markdown link/path/anchor validation across the repository.
 3. JSON Schema meta-schema validation, internal `$ref` resolution, positive/negative instance fixtures and migration tests.
 4. API/event contract consumer compatibility and migration verification.
@@ -230,3 +230,8 @@ All registered Batch 01–08 source material has documented source-to-canonical 
 ## Batch 90 — Batch 03 Documentation Index version closure
 
 The distinct updated Batch 03 Documentation Index source member contains 13 non-empty blocks; all 13 have explicit dispositions in the Batch 90 report. Together with the ten new Batch 03 specifications (298 blocks, Batch 86), Batch 03 totals 311/311 distinct source blocks. Batch 01–06 totals 2,407/2,407 distinct blocks, matching the deduplicated source inventory. Eleven Batch 02 owner decisions remain open under OD-031/OD-032. Independent repository validation and human release approval remain outstanding.
+
+
+## Batch 90 — Batch 03 distinct Documentation Index version
+
+The Batch 03 cumulative archive contains a distinct 13-block Documentation Index version. All 13 blocks have explicit dispositions in the Batch 90 supplemental report. Batch 03 totals 311/311 distinct source blocks (298 new specifications + 13 index blocks); Batch 01–06 totals 2,407/2,407, matching the deduplicated source inventory. OD-031/OD-032 and independent final validation remain open.
