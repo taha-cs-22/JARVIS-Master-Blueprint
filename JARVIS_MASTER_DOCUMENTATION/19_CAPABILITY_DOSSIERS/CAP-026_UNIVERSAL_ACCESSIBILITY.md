@@ -1,24 +1,22 @@
 # CAP-026 — Universal Accessibility
 
-**Status:** APPROVED DESIGN. **Implementation authorization:** None. **Primary owner:** Experience/Accessibility.
+**Status:** Approved design. **Implementation authorization:** None.  
+**Owner:** Experience and Accessibility. **Dependencies:** Voice, visual engine, device ecosystem and testing.
 
-## Purpose
-Ensure every critical JARVIS workflow has accessible alternatives across visual, voice, keyboard, assistive technology and device constraints.
+## Mission
+Ensure that core JARVIS capabilities are usable across different abilities, input/output preferences, environments and resource constraints. Accessibility is a system-wide requirement, not a separate optional mode.
 
-## Interfaces
-Consumes user accessibility profile, device capabilities, UI state and interaction events. Produces adapted presentation, captions, focus order, nonvisual semantics, reduced motion and alternative navigation.
+## Interaction requirements
+Voice and non-voice alternatives; keyboard navigation; logical focus order; screen-reader semantics; captions and transcripts; scalable text; high contrast; reduced motion; non-color status cues; adjustable audio speed/volume; clear focus/selection; error recovery; and accessible approval dialogs.
 
-## Requirements
-Keyboard navigation; screen-reader semantics; captions/transcripts; scalable text; contrast; reduced motion; non-color state cues; voice alternatives; error announcements; accessible approval details; non-spatial City navigation.
+## Multimodal parity
+Essential tasks must not require color perception, precise pointer movement, hearing, speech, animation or spatial navigation alone. City functions need structured lists/search alternatives. Voice actions need accessible visual/text confirmation. Hidden mode must preserve user-configured accessible notifications.
 
-## Governance
-Accessibility preferences are user-controlled and persist according to explicit settings. Adaptive visual presentation must respect reduced motion and contrast. No critical approval or privacy flow may be visual-only.
+## Adaptive behavior
+User-selected accessibility preferences override automatic presentation selection. Resource adaptation must preserve clarity and status semantics. The system must not infer disability or change settings without consent.
 
-## Resource model
-Low-effects mode, caption latency, text scaling, CPU/GPU cost and alternate rendering path. Accessibility must remain available under resource pressure.
-
-## Failures
-Assistive API unavailable → provide alternate; inaccessible state → block release gate; caption uncertainty → label; device mismatch → offer supported path.
+## Testing
+Include automated semantic checks and human testing with assistive technologies and representative users. Evaluate voice recognition across dialect/accent/noise without treating one speaker as the standard. Test reduced-motion and high-contrast modes across all visibility forms.
 
 ## Acceptance
-WCAG-informed review, keyboard-only test, screen-reader test, reduced-motion test, captions, high contrast, zoom/scaling, and critical-flow parity.
+Keyboard/screen-reader coverage for core flows; captions; reduced motion; high contrast; no color-only critical state; non-spatial City alternative; accessible approvals; and user-controlled preferences.

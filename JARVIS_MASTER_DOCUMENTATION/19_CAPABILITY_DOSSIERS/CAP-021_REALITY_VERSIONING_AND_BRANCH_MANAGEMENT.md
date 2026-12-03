@@ -1,21 +1,25 @@
 # CAP-021 — Reality Versioning and Branch Management
 
-**Status:** APPROVED DESIGN. **Implementation authorization:** None. **Primary owner:** Data/Simulation.
+**Status:** Approved design. **Implementation authorization:** None.  
+**Owner:** Simulation/Versioning Platform. **Dependencies:** Digital Twin, Knowledge Graph, artifact storage, audit and governance.
 
-## Purpose
-Keep observed reality, hypothetical scenarios, architecture proposals, workspaces and historical states distinct and traceable.
+## Mission
+Represent alternative states, proposed futures, experiments and historical snapshots without confusing them with current reality. Enable safe exploration and comparison while preserving lineage and explicit merge control.
 
-## Branch classes
-Observed snapshot, what-if scenario, design branch, implementation/work branch, historical branch. Every branch has immutable ID, parent, source hashes, creator, purpose, assumptions, validity interval and model/schema version.
+## Branch types
+Historical snapshot; experiment branch; what-if scenario; project design alternative; proposed architecture branch; recovery snapshot; and approved release branch. Each type has distinct access, retention, data and merge policy.
 
-## Interfaces
-Consumes source snapshots, project/reality state and proposed changes. Produces semantic diffs, conflict reports, branch lineage and merge proposals.
+## Snapshot contract
+Stable ID, parent snapshot, scope, timestamp/timezone, author, entity versions, artifact references/hashes, assumptions, environment, source data versions, dependencies, policy context and provenance. A snapshot's completeness and consistency are declared.
 
-## Governance
-A simulation is never automatically merged into reality. Production mutation requires a separate approved work package. Policy, identity, approvals and audit cannot use last-write-wins conflict resolution.
+## Branch lifecycle
+Create from verified baseline → define purpose and scope → isolate → make versioned changes → run validation → compare with parent/siblings → resolve conflicts → produce merge proposal → obtain explicit approval → execute governed merge → verify and retain lineage.
 
-## Failures
-Stale base → conflict; missing parent → reject; source invalidated → mark branch stale; schema incompatible → migration proposal; merge rejected → retain branch history.
+## Merge rules
+No blind last-write-wins for consequential state. Detect field-level conflicts, schema changes, permission drift, stale assumptions, deleted entities and dependency changes. Merge must include migration, backup, rollback and acceptance evidence. A simulation branch cannot directly write production.
+
+## Authority
+Branch creation may be allowed within approved scope; merge or production promotion requires explicit approval. Approval binds to exact branch version and target. Any subsequent material change invalidates it.
 
 ## Acceptance
-Immutable lineage, deterministic diff, conflict detection, branch isolation, explicit merge approval and rollback.
+Complete lineage, deterministic comparison, conflict detection, isolated execution, approval-bound merge, rollback and reproducible snapshot restore.

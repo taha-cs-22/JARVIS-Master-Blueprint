@@ -1,21 +1,25 @@
 # CAP-020 — Temporal Intelligence
 
-**Status:** APPROVED DESIGN. **Implementation authorization:** None. **Primary owner:** Data/Operations.
+**Status:** Approved design. **Implementation authorization:** None.  
+**Owner:** Temporal and Planning Services. **Dependencies:** Personal OS, mission engine, context continuity, knowledge graph and event bus.
 
-## Purpose
-Represent when facts were true, when they were recorded, when they were learned, and when commitments or schedules are intended to occur.
+## Mission
+Represent time correctly across conversations, commitments, projects, events, deadlines, recurring schedules, historical facts and future scenarios. Temporal reasoning must preserve uncertainty and distinguish when something happened from when JARVIS learned it.
 
 ## Time model
-Use UTC instants for machine ordering plus original timezone and local wall-clock intent. Separate event time, ingestion/record time, valid-from/to, deadline, recurrence and review time. Preserve precision and source clock uncertainty.
+Store canonical UTC instant where applicable, original timezone/offset, local wall-clock expression, calendar, recurrence rule, precision, source, observed/recorded time, valid-time interval, confidence and ambiguity. Date-only values remain date-only; do not invent a time. Distinguish event time, ingestion time, deadline, scheduled time and forecast horizon.
 
-## Interfaces
-Consumes events, commitments, source timestamps, calendar connectors and temporal graph relations. Produces as-of queries, timelines, deadline/reminder proposals, temporal conflict detection and history comparisons.
+## Natural-language resolution
+Resolve “tomorrow”, “next week”, “tonight”, recurring dates and relative deadlines using the user's current timezone and authoritative current time. If timezone or reference date is unknown, ask. For ambiguous expressions such as “next Friday”, preserve interpretation and clarify when consequential.
 
-## Governance
-Do not silently reinterpret historical facts after timezone or calendar changes. Ambiguous local time during DST requires explicit resolution. Connector data remains scoped.
+## Commitments and schedules
+Differentiate intention, proposal, confirmed commitment, external calendar event and inferred suggestion. Recurrence changes, daylight-saving transitions, holidays and time-zone changes must be explicit. External calendar writes require connector scope and approval.
 
-## Failures
-Clock skew → mark uncertain; timezone missing → do not assume; recurrence conflict → ask; late event → preserve original event time and ingestion time.
+## Temporal knowledge
+Knowledge Graph stores valid-time and transaction-time history. Corrections supersede but do not erase prior records. Forecasts are labeled as estimates. Deadlines and reminders have source and confidence.
+
+## Failure behavior
+Timezone unknown → ask. DST ambiguity → present alternatives. Stale schedule → refresh. Clock unavailable → disable relative-time action. Conflicting commitments → surface conflict.
 
 ## Acceptance
-Timezone/DST tests, temporal query correctness, late-arriving event handling, recurrence, audit timestamps and historical truth preservation.
+Correct timezone conversion, date-only preservation, recurrence handling, DST tests, temporal provenance, conflict surfacing and no unauthorized calendar mutation.

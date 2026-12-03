@@ -1,21 +1,25 @@
 # CAP-017 — Human Attention Management
 
-**Status:** APPROVED DESIGN. **Implementation authorization:** None. **Primary owner:** Experience/Operations.
+**Status:** Approved design. **Implementation authorization:** None.  
+**Owner:** Personal OS and Experience. **Dependencies:** Temporal Intelligence, notification service, context continuity and accessibility.
 
-## Purpose
-Respect the user's attention by controlling interruption, batching, notification urgency, quiet hours and focus preferences.
+## Mission
+Protect the user's attention and cognitive bandwidth by making interruptions, workload and focus boundaries visible and controllable. The system should reduce noise, not maximize engagement or dictate how the user spends time.
 
-## Interfaces
-Consumes notification events, user preferences, task criticality, quiet-hour schedule and channel availability. Produces delivery, defer, digest or suppress decisions.
+## Scope
+User-defined focus sessions, quiet windows, interruption classes, notification batching, context-switch visibility, meeting/task transition support, workload summaries, recovery reminders and attention preference controls.
 
-## Policy
-Urgency must be justified by consequence and deadline, not engagement incentives. The user controls channels, quiet hours and focus modes. Emergency override classes must be explicitly defined. No covert attention surveillance or emotional-state inference.
+## Interruption policy
+Classify notifications by user-defined urgency, source, context and time. Critical alerts must be explicitly configured; model-inferred urgency alone cannot override quiet mode. Allow defer, batch, mute, allowlist and emergency override. Explain why an interruption was delivered.
 
-## Data and resources
-Store notification category, reason, expiry, source, delivery status and preference version. Minimize behavioral history. Respect notification and device resource limits.
+## Focus model
+A focus session records start/end, selected objective, permitted interruption classes, optional timer and user status. It does not monitor keystrokes, webcam, microphone or private activity unless separately authorized. Do not infer productivity or emotional state from ambient signals.
 
-## Failures
-Policy unavailable → suppress noncritical notifications; channel unavailable → queue or digest; stale deadline → re-evaluate; duplicate event → deduplicate.
+## Human agency and privacy
+No manipulative streaks, shame, hidden productivity score, dark patterns or engagement optimization. The user can pause, delete or change settings immediately. Sensitive personal context is not used for attention scoring.
+
+## Failure behavior
+Uncertain urgency → defer/batch. Notification service unavailable → preserve settings. Conflicting quiet/focus policy → apply explicit user-defined precedence. Context missing → do not interrupt based on speculation.
 
 ## Acceptance
-Quiet-hour compliance, urgency auditability, deduplication, digest behavior, user override, accessibility and no manipulative escalation.
+User-controlled policies, explainable delivery, low-noise batching, immediate override, no covert monitoring, accessible controls and no unauthorized external action.
