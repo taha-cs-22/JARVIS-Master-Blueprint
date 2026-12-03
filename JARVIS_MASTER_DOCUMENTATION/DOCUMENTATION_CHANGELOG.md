@@ -1,3 +1,13 @@
+## 2026-12-03 — Batch 53: Architecture decision expansion
+
+- Expanded ADR-0011 with reproducible benchmark evidence requirements, hard adoption gates, weighted evaluation safeguards, candidate-specific test dimensions, data-egress controls, rollback and exact-scope approval. Technology selection remains Benchmark Required; no candidate was selected.
+- Expanded ADR-0013 with canonical domain ownership, projection/read-model contracts, command revalidation, consistency semantics, runtime/device continuity, Idea Workspace boundaries and reconciliation behavior.
+- Expanded ADR-0016 with the distinction between ambient City simulation and evidence-backed operational state, spatial navigation, domain ownership, privacy, resource degradation and acceptance criteria.
+- Expanded ADR-0017 with the complete continuous evolution lifecycle, proposal evidence contract, version-bound human approval, Suggest-mode boundaries, execution stop conditions and non-self-modifying authority invariants.
+- Expanded ADR-0018 with stable spatial identity, the approved district/layer hierarchy, Expansion Frontier lifecycle, logical-infinite/physical-bounded resource model, graph integrity and migration/rollback rules.
+- Added a Batch 53 completion report. Corrected the manifest ADR range/depth metadata and refreshed the current Git blob integrity entries.
+- All changes are documentation-only on a working branch. No source code, host configuration, runtime, P3/Sandbox state or security posture was changed. Final cross-document semantic validation and human release acceptance remain pending.
+
 # Documentation Changelog
 
 ## 2026-12-03 — Batches 51–52
