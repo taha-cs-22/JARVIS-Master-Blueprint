@@ -5,7 +5,7 @@
 | Start | 00_START_HERE | Status, rules, capability registry, OpenCode handoff |
 | Product | 01_PRODUCT_FOUNDATION | Vision and detailed requirements |
 | Architecture | 02_MASTER_ARCHITECTURE | Detailed planes, service ownership, authority, runtime and data flow |
-| Civilization | 03_CIVILIZATION_BLUEPRINT | City, districts, neighborhoods, 87 buildings, digital population, events, transit, economy and resource exchange |
+| Civilization | 03_CIVILIZATION_BLUEPRINT | City, districts, neighborhoods, 87 buildings, digital population, events, transit/network systems, economy and resource exchange |
 | Technical | 03_TECHNICAL_DATA_ARCHITECTURE | Runtime, services, data, memory, APIs, events and failure semantics |
 | Voice/experience | 04_VOICE_AND_EXPERIENCE | Egyptian Arabic, voice, presence, Idea Workspace, accessibility, optional speaker recognition design |
 | Security | 04_SECURITY_GOVERNANCE_RELIABILITY | Threat model, identity, policy, zero trust, privacy, audit, recovery |
@@ -80,3 +80,8 @@ Read `03_CIVILIZATION_BLUEPRINT/DIGITAL_POPULATION_AND_AGENT_SOCIETY.md` alongsi
 ## City Economy and Resource Exchange
 
 Read 03_CIVILIZATION_BLUEPRINT/CITY_ECONOMY_AND_RESOURCE_EXCHANGE.md with Civilization OS, Resource Budget and Adaptive Execution, Compute Resource Scheduling and Resource Monitoring/Cost Optimization. City Economy is a read-model/accounting contract; Resource Manager/Scheduler and Policy retain enforcement and spending authority.
+
+
+## Transit and Network Systems
+
+Read 03_CIVILIZATION_BLUEPRINT/TRANSIT_AND_NETWORK_SYSTEMS.md with City Transit and Exploration Experience and Networking and Communication Infrastructure. The City document defines route semantics and World Gate projections; the infrastructure document owns actual communication and egress controls.
