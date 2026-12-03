@@ -78,3 +78,14 @@ Paragraph-level Batch 01–08 reconciliation, full-repository link/ID/dependency
 The ten original Batch 07–08 Markdown members were manually compared in full with their current GitHub counterparts. All ten preserve the same substantive sections, requirements, constraints, decisions and acceptance content. The observed byte-level differences are Markdown formatting/serialization only (list indentation, table syntax and line wrapping); no substantive omission or decision change was identified in this ten-document set.
 
 Accordingly, content-level reconciliation for these ten documents is complete, while byte-for-byte identity is not claimed. The remaining paragraph-level source-to-decision reconciliation applies to Batch 01–06 and other historical material not covered by this comparison.
+
+### JSON Schema static scan — 47/47
+
+Fetched and parsed all 47 registered JSON Schema files from the working branch. The bounded static scan found:
+- 47/47 parse as valid JSON.
+- 47/47 declare JSON Schema Draft 2020-12.
+- 47/47 have non-empty, unique `$id` values.
+- No `$ref` keywords were present in the scanned schemas.
+- No issues were found by the basic recursive checks for supported `type` values, non-empty `enum` arrays, `required` keys declared in adjacent `properties`, or JavaScript-compilable `pattern` expressions.
+
+This is a basic structural scan, **not** formal JSON Schema meta-schema validation. Positive/negative instance fixtures, format-specific assertions, cross-schema compatibility and runtime consumer tests remain pending.
