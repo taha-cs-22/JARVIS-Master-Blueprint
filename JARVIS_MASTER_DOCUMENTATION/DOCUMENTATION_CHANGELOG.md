@@ -1,3 +1,11 @@
+## 2026-12-03 — Batch 68: Batch 01 Architecture Decision Records paragraph reconciliation
+- Reconciled all 76 non-empty blocks in the original Batch 01 Architecture Decision Records source member.
+- Mapped all 21 historical decisions to current ADR-0001..ADR-0018 and preserved original ACCEPTED, PROPOSED, BENCHMARK_REQUIRED and BASELINE status distinctions.
+- Mapped all 12 original open decisions; added OD-030 to explicitly preserve the historical cloud provider topology question without authorizing cloud deployment.
+- Documented that JARVIS-ADR-020 is partially superseded only for the user-authorized private documentation repository; source-code publishing, CI/CD and deployment remain unauthorized.
+- Added Batch 68 report and updated ADR crosswalk, open-decision register, source crosswalk, status, manifest, release manifest and integrity inventory. Batch 01 progress: 534/598 blocks reconciled; 64 remain.
+- Documentation-only; no implementation or host-system changes. PR remains Draft and unmerged.
+
 ## 2026-12-03 — Batch 67: Batch 01 Architecture Principles paragraph reconciliation
 - Reconciled all 53 non-empty blocks in the original Batch 01 03_ARCHITECTURE_PRINCIPLES.md source member; every block has an explicit disposition.
 - Expanded the canonical Architecture Principles to preserve all 25 historical principles and the later approved voice-first, accessibility, human-sovereignty and continuous-evolution invariants.
