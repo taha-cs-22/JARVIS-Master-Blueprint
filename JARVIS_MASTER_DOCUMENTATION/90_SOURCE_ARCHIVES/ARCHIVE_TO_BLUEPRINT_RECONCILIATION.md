@@ -1,6 +1,6 @@
 # Batch 01–08 Archive-to-Blueprint Reconciliation
 
-**Status:** Batch 01 and Batch 02 source-block accounting closed; Batch 03–05 source accounting closed; Batch 06 and remaining historical content reconciliation in progress. Final repository validation remains pending.  
+**Status:** Batch 01 and Batch 02 source-block accounting closed; Batch 03–05 source accounting closed; Batch 06 source accounting closed; Batch 07–08 formatting-normalized content review and remaining historical reconciliation are tracked separately. Final repository validation remains pending.  
 **Source archives:** Eight ZIP archives inventoried and SHA-256 recorded in SOURCE_ARCHIVE_REGISTER.md.  
 **Archive shape:** 223 ZIP entries across cumulative archives; 110 unique content hashes after deduplication.  
 **Raw ZIP import to GitHub:** Not performed. Ten Batch 07–08 Markdown source documents have formatting-normalized text recoveries at their canonical paths. Git blob comparison found all ten byte-different from their original ZIP members; manual full-text comparison confirmed the same substantive content, with observed differences limited to Markdown formatting/serialization. Content reconciliation for these ten documents is complete; byte identity is not claimed.
@@ -119,3 +119,6 @@ This closes the source-archive integrity and source-volume inventory subtask for
 
 
 **Batch 05 reconciliation note:** Batch 05 source accounting is CLOSED. All 281 non-empty blocks across the 12 new Security/Governance/Reliability source members have explicit canonical dispositions; all 12 manifest paths and the 5,787 regex-style word count were verified. Suggest autonomy, scoped approval, least privilege, privacy, secret protection, audit, recovery and evidence-backed release gates remain normative. See Batch 88 report.
+
+
+**Batch 06 reconciliation note:** Batch 06 source accounting is CLOSED. All 220 non-empty blocks across the 16 new Infrastructure/Deployment/Resource source members have explicit canonical dispositions; all 16 manifest paths and the 10,140 regex-style word count were verified. The independent inventory reports 10,898 whitespace-delimited words; both counts are reproducible under their own conventions. See Batch 89 report. This does not close independent validation or final release approval.
