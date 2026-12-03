@@ -1,6 +1,6 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 392 tracked files; 391 integrity entries (self-excluded).  
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 393 tracked files; 392 integrity entries (self-excluded).  
 **Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level; Batch 61 reconciled all 79 Product Vision source blocks. Paragraph-level semantic reconciliation and final release validation remain open; not released.
 
 ## Locked and approved product decisions
@@ -77,3 +77,11 @@ Paragraph-level reconciliation against original Batch 01–06 archives and other
 - Added the north-star statement, initial target-user/usage model, evidence-based success measures, explicit non-goals and responsibility boundary to the canonical Product Vision.
 - Added the Batch 61 completion report and linked it from the source-to-canonical crosswalk.
 - Batch 01 progress: 79/598 inventoried source blocks reconciled; 519 remain. Product Requirements, FR/NFR, system context, master architecture, principles and historical ADR paragraph reconciliation remain open.
+
+
+## Batch 62 — Batch 01 Product Requirements paragraph reconciliation
+
+- Reconciled all 69 non-empty blocks in the original Batch 01 `02_PRODUCT_REQUIREMENTS.md` source member; all have explicit dispositions and no historical PRD requirement was left unmapped.
+- Refined canonical PRD details for dialogue, voice, desktop, City, visual presentation, governance, recovery, external integrations, cross-cutting constraints and release acceptance.
+- Deferred City district count/taxonomy verification to Batch 02 source reconciliation.
+- Batch 01 progress: 148/598 inventoried source blocks reconciled; 450 remain.
