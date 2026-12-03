@@ -1,7 +1,7 @@
 # Consistency Report
 
 **Date:** 2026-12-03  
-**Status:** Preliminary review; not final acceptance. Latest verified tree contains 357 tracked files.
+**Status:** Preliminary review; not final acceptance. Latest verified tree contains 363 tracked files.
 
 ## Cross-document invariants
 - Suggest autonomy remains default; explicit scoped approval is required for execution, delegation, external effects and consequential actions.
@@ -21,6 +21,9 @@
 
 ## City taxonomy reconciliation
 JVC-04 Civilization District is the canonical registry/lifecycle/agent-society/economy/history/archives district. JVC-11 Living Systems District is the user-directed Personal OS/learning/mastery/attention/accessibility/routines district. The district/neighborhood directory was updated to align with the detailed district and building blueprints. This resolves a prior taxonomy mismatch in the directory's JVC-04/JVC-11 mission and neighborhood blocks.
+
+## Phase 07 and source provenance
+The Phase 07 master and focused documents define candidate-only technology evaluation, adapter boundaries, work packages, benchmark and approval gates. OpenJarvis, Hindsight production backend, Pipecat/LiveKit, openWakeWord, faster-whisper, OpenHands SDK, Qdrant and Composio remain candidates/conditional options—not approved adoptions. Historical Batch 01–08 source archives are registered with hashes; source-to-canonical mapping exists, while paragraph-level reconciliation remains open.
 
 ## Optional voice identity boundary
 Speaker recognition/voice identity is an explored optional feature only. It is not approved or locked, remains disabled by default, and cannot act as authentication, authorization or approval. Any future enrollment requires explicit user decision and privacy review.

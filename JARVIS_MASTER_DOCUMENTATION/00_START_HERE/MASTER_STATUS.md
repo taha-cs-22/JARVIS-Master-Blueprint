@@ -1,6 +1,6 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, `main` branch. **Verified inventory:** 357 tracked files (latest recursive Git tree).  
+**Repository:** Private, `main` branch. **Verified inventory:** 363 tracked files (latest recursive Git tree).  
 **Status:** Broad detailed design baseline published; semantic/source reconciliation and final release validation remain open.
 
 ## Locked and approved product decisions
@@ -28,7 +28,7 @@
 - Expanded voice-first conversation lifecycle, Egyptian Arabic/code-switch requirements, audio privacy pipeline, approval semantics, failure behavior and acceptance.
 - Expanded locked visibility modes, adaptive presentation forms, Energy Core state model, Idea Workspace collaboration/versioning and approval-bound handoff.
 - Expanded Civilization City v2.0 and all 12 district/frontier blueprints; reconciled JVC-04 and JVC-11 neighborhood directory taxonomy with their detailed district/building blueprints.
-- Expanded all 27 capability dossiers and ADR-0001 through ADR-0009.
+- Expanded all 27 capability dossiers and ADR-0001 through ADR-0009. Expanded the complete Batch 03 voice/experience specification set and added the Human Experience acceptance/test plan. Expanded all Phase 07 candidate/adoption/verification documents.
 - Expanded product/functional/non-functional requirements, professional domain intelligence, dataset governance, Product Factory, City building interaction, rendering, device integration, installation/update, scaling, resource and deployment profiles.
 - Manifest, changelog, OpenCode read order and final validation reports are maintained. Optional speaker recognition/voice identity has a separate privacy specification but remains pending user decision and disabled by default.
 

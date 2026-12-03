@@ -110,3 +110,10 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 ## 2026-12-03 — Batch 01–08 source crosswalk
 - Added a source-to-canonical crosswalk for Batches 01–08, including cumulative archive variants, canonical destinations, reconstructed/expanded status and outstanding paragraph-level reconciliation.
 - Linked the source crosswalk into OpenCode Read Order. The register explicitly distinguishes Library-held ZIP originals from canonical GitHub documents.
+
+
+## 2026-12-03 — Voice experience and Phase 07 source integration
+- Expanded identity/persona/voice governance, Egyptian Arabic conversation, local wake/audio privacy, STT/TTS evaluation, dialogue/context state machine, Energy Core, Desktop workspaces and accessibility/notifications.
+- Added Human Experience Acceptance and Test Plan with 18 scenarios, performance/resource measurements and release blockers.
+- Expanded all focused Phase 07 technical/adoption documents beyond the master governance specification.
+- Refreshed master status, documentation index, OpenCode read order, completeness/consistency reports, Open Decisions Register and manifest directory counts from the current Git tree.
