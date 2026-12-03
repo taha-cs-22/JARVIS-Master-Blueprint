@@ -411,3 +411,10 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - Recorded cross-cutting source sections (purpose, requirement language, constraints, release strategy and acceptance) with their canonical destinations and remaining review status.
 - Added a dedicated Batch 60 report and linked it from the source-to-canonical crosswalk.
 - This is section-level navigation and disposition planning; paragraph-level semantic reconciliation remains open.
+
+
+## 2026-12-03 — Batch 87: Batch 04 technical and data architecture source reconciliation
+- Reconciled all 405 non-empty blocks across the 14 new Batch 04 technical/data architecture source documents to the canonical specifications and linked contracts.
+- Verified the cumulative archive identity (38,975 bytes, 15 entries, SHA-256 `22d3a5fdb941f1795348bfecdf46128204fe2b01d9526e2c844dc349ad6f06f8`) and the 14 source paths.
+- Explained the reproducible word-count convention difference: 9,354 regex-style tokens in the Batch 04 manifest versus 10,466 whitespace-delimited tokens in the historical inventory.
+- Closed Batch 04 source accounting at 405/405 blocks; technology decisions and independent final validation remain open.
