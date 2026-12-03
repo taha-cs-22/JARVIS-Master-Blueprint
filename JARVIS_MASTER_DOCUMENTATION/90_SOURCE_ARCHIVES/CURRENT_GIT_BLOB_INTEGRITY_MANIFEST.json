@@ -1199,8 +1199,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/15_ARCHITECTURE_DECISIONS/ADR-0010-MODULAR_MONOLITH_FIRST.md",
-      "git_blob_sha": "1cfa1304cfad0f938989e6f7a56c38893d3ee368",
-      "size_bytes": 1342
+      "git_blob_sha": "3ca561a3048246c96e380d2091e7abcd2ad0a385",
+      "size_bytes": 7600
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/15_ARCHITECTURE_DECISIONS/ADR-0011-TECHNOLOGY_SELECTION_BY_BENCHMARK.md",
@@ -1209,8 +1209,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/15_ARCHITECTURE_DECISIONS/ADR-0012-UNIVERSAL_VISUAL_PRESENTATION_ENGINE.md",
-      "git_blob_sha": "8a340a41c6af45ab6d658f1275ab82d87cb51cae",
-      "size_bytes": 1241
+      "git_blob_sha": "f626c74038746f5ccbbe660bd5009879125a5e83",
+      "size_bytes": 8697
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/15_ARCHITECTURE_DECISIONS/ADR-0013-ONE_OPERATIONAL_REALITY_MULTIPLE_VIEWS.md",
@@ -1219,13 +1219,13 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/15_ARCHITECTURE_DECISIONS/ADR-0014-RESOURCE_AWARE_3D_STREAMING_AND_LOD.md",
-      "git_blob_sha": "715eef7755b9a04e316c1bc659d20bb0752b2f4a",
-      "size_bytes": 1066
+      "git_blob_sha": "0909a3ca7ba58e95b3ee70711176ea16f58f8ad6",
+      "size_bytes": 7902
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/15_ARCHITECTURE_DECISIONS/ADR-0015-LOCAL_DEVELOPMENT_AND_DOCUMENTATION_REPOSITORY_BOUNDARY.md",
-      "git_blob_sha": "1cb2a4eb6346e2b39ec976fa8e1a0ded97c4893a",
-      "size_bytes": 1297
+      "git_blob_sha": "8cf41a0fdbf5abbc2bd87eeb6ca361f49611c7ab",
+      "size_bytes": 5963
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/15_ARCHITECTURE_DECISIONS/ADR-0016-HYBRID_CIVILIZATION_CHARACTER.md",
@@ -1773,14 +1773,19 @@
       "size_bytes": 3968
     },
     {
+      "path": "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS/BATCH_56_ADR_AND_SOURCE_PROVENANCE_RECHECK.md",
+      "git_blob_sha": "6d7c713ac3c66fdcdd0f6d69e8437f75aa82623e",
+      "size_bytes": 4994
+    },
+    {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_CHANGELOG.md",
-      "git_blob_sha": "84be2697e3fec386919286aced20ff136269b781",
-      "size_bytes": 18541
+      "git_blob_sha": "7a6f374cfa11cc42538c278ea4068e75b35c6747",
+      "size_bytes": 19419
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_MANIFEST.json",
-      "git_blob_sha": "8b4b5ffbc0016931b25a52e81c912ec799fa017e",
-      "size_bytes": 10938
+      "git_blob_sha": "8dc24bae09888612e5dc4c207dbba4ab5861cb5c",
+      "size_bytes": 11441
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/COMPLETENESS_REPORT.md",
@@ -1814,8 +1819,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md",
-      "git_blob_sha": "45075235e656887108ddfc6fb23522313bbb1a92",
-      "size_bytes": 3406
+      "git_blob_sha": "d01e6478a6751f4629a9a83faf100fd52080e7ce",
+      "size_bytes": 4916
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/PHASE_07/00_PHASE_07_INDEX.md",
@@ -1893,7 +1898,11 @@
       "size_bytes": 1998
     }
   ],
-  "current_tracked_files": 378,
+  "current_tracked_files": 379,
   "current_entry_count": 377,
-  "snapshot_note": "Entry hashes are refreshed for the Batch 55 working-branch snapshot. baseline_tree_sha and baseline_tracked_files retain the original 374-file baseline as historical lineage; they are not the current branch tree identity."
+  "snapshot_note": "Entry hashes are refreshed for the Batch 55 working-branch snapshot. baseline_tree_sha and baseline_tracked_files retain the original 374-file baseline as historical lineage; they are not the current branch tree identity.",
+  "last_refreshed_branch": "docs/adr-expansion-2026-12-03",
+  "last_verified_commit_before_integrity_refresh": "7fd461ccf7144e76aad4167d1ab922c2853850bd",
+  "last_refreshed_on": "2026-12-03",
+  "refresh_note": "Touched ADR, changelog, documentation manifest and validation report blob hashes/sizes refreshed for Batch 56; new Batch 56 report added. Existing untouched entries carried forward from the previously verified inventory. This file excludes only itself."
 }
