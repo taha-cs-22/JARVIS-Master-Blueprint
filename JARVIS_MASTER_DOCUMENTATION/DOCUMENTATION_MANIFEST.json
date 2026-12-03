@@ -1,5 +1,5 @@
 {
-  "manifest_version": "2.5",
+  "manifest_version": "2.6",
   "project": "JARVIS Master Blueprint",
   "repository": "taha-cs-22/JARVIS-Master-Blueprint",
   "visibility": "private",
@@ -7,8 +7,6 @@
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-source-reconciliation-in-progress",
   "tracked_file_count": 267,
-  "total_blob_bytes": 417500,
-  "verified_tree_sha": "cfedb78f7c57b8b99a32d59c1e4759acba11321a",
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 7,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
@@ -45,7 +43,7 @@
   "capabilities_in_registry": 27,
   "city_districts": 12,
   "expansion_frontier": true,
-  "detailed_building_blueprint_files": 15,
+  "detailed_building_blueprint_files": 14,
   "domain_playbooks": 6,
   "domain_tool_catalogs": 6,
   "json_schema_files": 28,
@@ -91,5 +89,7 @@
     "Complete sequence diagrams for integration/error/recovery paths",
     "Cross-reference, unique-ID, dependency-cycle, and contradiction validation",
     "Per-file checksums and final release approval"
-  ]
+  ],
+  "building_blueprint_support_files": 2,
+  "inventory_basis": "GitHub recursive tree verified immediately before this manifest update; this update changes only the manifest content and does not change tracked paths or file count."
 }
