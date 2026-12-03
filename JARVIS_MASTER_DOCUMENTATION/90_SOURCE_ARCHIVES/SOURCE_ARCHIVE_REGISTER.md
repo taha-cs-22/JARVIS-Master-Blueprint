@@ -39,3 +39,13 @@ The preliminary mapping from archive groups to current specifications is in [Arc
 3. Do not overwrite newly authored integration documents with historical text.
 4. Record per-file SHA-256 after import and compare against extracted source bytes.
 5. Keep the source archives in the user's Library until their exact bytes are committed to GitHub. This register is not proof of upload.
+
+
+## Batch 07–08 document recovery status (2026-12-03)
+The following 10 Markdown source documents were recovered from the extracted Batch 08 cumulative archive and republished at their original documentation paths:
+- Batch 07: Implementation Blueprint; Component Adoption & Repository Strategy; Work Package & Approval Standard; Quality Gates & Runtime Acceptance; Batch 07 Change Log & Manifest.
+- Batch 08: Runtime Architecture; Intelligence & Model Gateway; Agent Workforce & Orchestration; Memory & Knowledge Architecture; Batch 08 Change Log.
+
+**Important:** Their textual content has been recovered and republished. Exact byte-for-byte equivalence and per-file SHA-256 verification against the ZIP members have not yet been completed. The three archive-level packaging files (`MASTER_INDEX.md`, `README.md`, `MANIFEST_SHA256.txt`) are retained in the original ZIP and are not yet copied into the current repository. The raw ZIP archives themselves are not committed to GitHub.
+
+The current expanded runtime architecture and later approved decisions are recorded separately in `08_RUNTIME_INTELLIGENCE_AND_AGENT_WORKFORCE/JARVIS_Runtime_Architecture_Expanded_Addendum.md` and `BATCH_07_08_CURRENT_DECISION_RECONCILIATION.md`.
