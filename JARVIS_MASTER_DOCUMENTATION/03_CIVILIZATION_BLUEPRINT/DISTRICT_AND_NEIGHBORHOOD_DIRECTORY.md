@@ -1,24 +1,151 @@
-# District and Neighborhood Directory
+# Canonical District and Neighborhood Directory
 
-**Status:** APPROVED DESIGN. **Provenance:** Newly authored cumulative directory; not a verbatim Batch 02 source import. **Implementation authorization:** None.
+**Status:** APPROVED DESIGN. **Provenance:** Newly authored canonical consolidation informed by the Batch 02 source directory. **Implementation authorization:** None.
 
-Each district is a bounded domain of the city. Neighborhoods are organizational subdivisions, not separate permission domains. Buildings expose capabilities and status through the City Projection API; they do not execute work by virtue of being visible.
+This directory is the canonical spatial taxonomy. District IDs are stable. Neighborhoods are functional groupings; a neighborhood is not a permission boundary. A building or facility may be added only with an owner, purpose, capabilities, contracts, data classes, resource profile, lifecycle, and acceptance criteria.
 
-| District | Neighborhoods / complexes |
-|---|---|
-| JVC-00 Central Citadel | Core Chamber; Orchestration Plaza; Identity Atrium; Policy Hall; Approval Forum; Audit Archive; Nexus Concourse |
-| JVC-01 Intelligence | Reasoning Quarter; Research Library; Knowledge Graph Conservatory; Model Gateway Exchange; Verification Observatory; Decision Studio |
-| JVC-02 Creation | Software Foundry; Product Design Atelier; Engineering Workshop; Media Studio; Artifact Vault; Quality Works |
-| JVC-03 Simulation Worlds | Digital Twin Harbor; What-if Lab; Scenario Theater; Experiment Range; Reality Branch Registry; Risk Observatory |
-| JVC-04 Civilization | Registry Hall; Lifecycle Quarter; Agent Society Commons; Economy Exchange; City History Museum; Population Services |
-| JVC-05 Governance | Trust Citadel; Policy Court; Approval Chamber; Privacy Office; Compliance Observatory; Rights and Sovereignty Center |
-| JVC-06 Infrastructure | Runtime Station; Compute Campus; Storage District; Network Exchange; Device Integration Hub; Reliability Control |
-| JVC-07 Exploration | Discovery Frontier; Opportunity Observatory; Research Expeditions; External Intelligence Port; Unknown Vault |
-| JVC-08 Resilience | Threat Intelligence Bastion; Defensive Operations Center; Backup Sanctuary; Recovery Foundry; Continuity Watch |
-| JVC-09 Assets | Project Estates; Artifact Gallery; Capability Registry; Resource Treasury; Digital Legacy Archive |
-| JVC-10 External Relations | Provider Embassy; Connector Port; Partner Exchange; API Customs; Trust Federation Gate |
-| JVC-11 Living Systems | Personal OS Quarter; Learning Academy; Mastery Garden; Attention Sanctuary; Accessibility Commons; Wellness-neutral Routine Hub |
-| JVC-12 World Network | Specialist World Gateways; Domain Network; Cross-World Transit; Shared Research Nexus |
-| JVC-∞ Expansion Frontier | Unmapped Territories; Possibility Observatory; New World Incubator; Quarantine Zone; Frontier Review Council |
+## JVC-00 — Central Citadel
+Mission: assistant identity, executive command, strategy, memory access, council review, innovation, continuity.
+- JVC-00-N-CORE — Core Quarter
+- JVC-00-N-MEMORY — Memory Palace Quarter
+- JVC-00-N-COMMAND — Command Quarter
+- JVC-00-N-STRATEGY — Strategy Quarter
+- JVC-00-N-COUNCIL — Council Quarter
+- JVC-00-N-INNOVATION — Innovation Quarter
+- JVC-00-N-CONTINUITY — Continuity Quarter
 
-Neighborhood names are design labels. New neighborhoods require capability mapping, owner, interfaces, data class, resources, lifecycle, and governance review.
+## JVC-01 — Intelligence District
+Mission: discover, investigate, verify, synthesize, and deliver intelligence.
+- JVC-01-N-RESEARCH — Research Quarter
+- JVC-01-N-EVIDENCE — Evidence Quarter
+- JVC-01-N-DISCOVERY — Discovery Quarter
+- JVC-01-N-KNOWLEDGE — Knowledge Quarter
+- JVC-01-N-STRATEGIC — Strategic Intelligence Quarter
+- JVC-01-N-UNKNOWN — Unknown Quarter
+- JVC-01-N-POSSIBILITY — Possibility Quarter
+
+## JVC-02 — Creation District
+Mission: transform approved ideas into software, AI systems, hardware concepts, tools, products, media, and reusable components.
+- JVC-02-N-SOFTWARE — Software Engineering Quarter
+- JVC-02-N-AI — AI Engineering Quarter
+- JVC-02-N-HARDWARE — Hardware & Robotics Quarter
+- JVC-02-N-TOOLING — Tooling & Automation Quarter
+- JVC-02-N-COMPONENTS — Component Foundry
+- JVC-02-N-PRODUCT — Product Design Quarter
+- JVC-02-N-ARCH — Architecture Quarter
+- JVC-02-N-MEDIA — Media & Creative Quarter
+- JVC-02-N-STANDARDS — Standards & Quality Quarter
+- JVC-02-N-RESTORE — Restoration & Refactoring Quarter
+
+## JVC-03 — Simulation Worlds
+Mission: isolated environments for hypotheses, designs, workflows, systems, risks, and alternative futures.
+- JVC-03-N-DIGITAL-TWIN — Digital Twin Quarter
+- JVC-03-N-SCIENCE — Scientific Simulation Quarter
+- JVC-03-N-BUSINESS — Business Simulation Quarter
+- JVC-03-N-CIVILIZATION — Civilization Simulation Quarter
+- JVC-03-N-REALITY — Reality Engineering Quarter
+- JVC-03-N-QUALITY — Quality Simulation Quarter
+- JVC-03-N-RISK — Risk Simulation Quarter
+- JVC-03-N-PERSONAL — Personal Simulation Quarter
+
+## JVC-04 — Civilization District
+Mission: learning, enterprise, collaboration, services, products, and agent capability development.
+- JVC-04-N-EDUCATION — Education Quarter
+- JVC-04-N-ENTERPRISE — Enterprise Quarter
+- JVC-04-N-MARKET — Marketplace Quarter
+- JVC-04-N-CREATIVE — Creative Quarter
+- JVC-04-N-COLLAB — Collaboration Quarter
+- JVC-04-N-CUSTOMER — Customer Experience Quarter
+- JVC-04-N-ACADEMY — Agent Academy
+- JVC-04-N-INCUBATION — Product Incubation Quarter
+
+## JVC-05 — Governance District
+Mission: identity, permissions, privacy, security, audit, risk, and emergency controls.
+- JVC-05-N-AUTHORITY — Authority Quarter
+- JVC-05-N-SECURITY — Security Quarter
+- JVC-05-N-AUDIT — Audit Quarter
+- JVC-05-N-PRIVACY — Privacy Quarter
+- JVC-05-N-EMERGENCY — Emergency Quarter
+- JVC-05-N-RISK — Risk Quarter
+- JVC-05-N-SUPPLY — Supply Chain Quarter
+- JVC-05-N-RECOVERY — Recovery Governance Quarter
+
+## JVC-06 — Infrastructure District
+Mission: compute, models, data, networking, integrations, devices, and shared resources.
+- JVC-06-N-COMPUTE — Compute Quarter
+- JVC-06-N-MODEL — Model Quarter
+- JVC-06-N-DATA — Data Quarter
+- JVC-06-N-ENERGY — Energy Quarter
+- JVC-06-N-NETWORK — Network Quarter
+- JVC-06-N-INTEGRATION — Integration Quarter
+- JVC-06-N-RESOURCE — Resource Quarter
+- JVC-06-N-DEVICE — Device Quarter
+
+## JVC-07 — Exploration District
+Mission: explore unknown domains, technologies, opportunities, and future directions.
+- JVC-07-N-FRONTIER — Frontier Quarter
+- JVC-07-N-SPACE — Space Quarter
+- JVC-07-N-EXPEDITION — Expedition Quarter
+- JVC-07-N-DISCOVERY — Discovery Quarter
+- JVC-07-N-INTERDIMENSIONAL — Interdimensional Quarter
+- JVC-07-N-CARTOGRAPHY — Cartography Quarter
+
+## JVC-08 — Resilience District
+Mission: preserve continuity, restore healthy operation, and improve resilience.
+- JVC-08-N-RECOVERY — Recovery Quarter
+- JVC-08-N-REGENERATION — Regeneration Quarter
+- JVC-08-N-BACKUP — Backup Quarter
+- JVC-08-N-FAULT — Fault Analysis Quarter
+- JVC-08-N-ENGINEERING — Resilience Engineering Quarter
+- JVC-08-N-CONTINUITY — Continuity Quarter
+
+## JVC-09 — Assets District
+Mission: preserve, organize, retrieve, version, and reuse knowledge, memory, skills, artifacts, and project history.
+- JVC-09-N-ARCHIVE — Infinite Archive Quarter
+- JVC-09-N-MEMORY — Memory Quarter
+- JVC-09-N-GRAPH — Knowledge Graph Quarter
+- JVC-09-N-SKILLS — Skills Quarter
+- JVC-09-N-HISTORY — Project History Quarter
+- JVC-09-N-ASSETS — Asset Repository Quarter
+- JVC-09-N-EVOLUTION — Evolution Quarter
+
+## JVC-10 — External Relations District
+Mission: govern controlled relationships with external providers, services, agents, devices, data sources, and partners.
+- JVC-10-N-EMBASSY — Embassy Quarter
+- JVC-10-N-CLOUD — Cloud Relations Quarter
+- JVC-10-N-AGENTS — Agent Relations Quarter
+- JVC-10-N-DATA — Data Relations Quarter
+- JVC-10-N-DEVICES — Device Relations Quarter
+- JVC-10-N-MONITORING — External Monitoring Quarter
+
+## JVC-11 — Living Systems District
+Mission: coordinate the living-world projection and civic systems: economy, transit, environment, population, events, and history.
+- JVC-11-N-ECONOMY — Economy Quarter
+- JVC-11-N-TRANSIT — Transit Quarter
+- JVC-11-N-ENVIRONMENT — Environment Quarter
+- JVC-11-N-POPULATION — Population Quarter
+- JVC-11-N-EVENTS — Events Quarter
+- JVC-11-N-HISTORY — History Quarter
+- JVC-11-N-LIVING — Living Engine Quarter
+- JVC-11-N-INFRA-LIFE — Infrastructure Life Quarter
+
+## JVC-12 — World Network District
+Mission: register, connect, isolate, and monitor internal, simulated, remote, or external worlds.
+- JVC-12-N-GATEWAY — Gateway Quarter
+- JVC-12-N-REGISTRY — Registry Quarter
+- JVC-12-N-COMMUNICATION — Communication Quarter
+- JVC-12-N-EXCHANGE — Exchange Quarter
+- JVC-12-N-ISOLATION — Isolation Quarter
+- JVC-12-N-EXPANSION — Expansion Quarter
+
+## JVC-∞ — Expansion Frontier
+Mission: structured space for unknown future capabilities without destabilizing the approved city.
+- JVC-XF-N-UNCHARTED — Uncharted Territories
+- JVC-XF-N-FUTURE-DISTRICTS — Future District Proposals
+- JVC-XF-N-UNIVERSES — New Universe Candidates
+- JVC-XF-N-EXPERIMENTS — Experimental Settlements
+- JVC-XF-N-EMERGING — Emerging Technologies Zone
+- JVC-XF-N-REVIEW — Expansion Review Center
+
+## Creation and retirement rules
+Create a neighborhood only when a coherent capability cluster, distinct governance/resource profile, or stable navigation destination justifies it. Do not create one for visual fullness. Merging/retirement preserves IDs, history, links, operational bindings, and a reviewed migration record.
