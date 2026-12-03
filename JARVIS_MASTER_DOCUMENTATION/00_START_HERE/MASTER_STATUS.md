@@ -1,6 +1,6 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 418 tracked files; 417 integrity entries (self-excluded).  
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 420 tracked files; 419 integrity entries (self-excluded).  
 **Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level; Batch 61 reconciled all 79 Product Vision source blocks. Batch 01 paragraph-level semantic reconciliation is complete (598/598 blocks); Batch 02–06 and other historical source reconciliation plus final release validation remain open; not released.
 
 ## Locked and approved product decisions
@@ -242,3 +242,13 @@ Batch 82 is documentation-only. No network activation, provider connection, exte
 - Current working-branch inventory: 418 tracked files; 417 integrity entries (manifest self-excluded).
 
 Batch 83 is documentation-only. No event-bus deployment, external feed, runtime, cloud service, purchase, credential or permission change is authorized. PR #1 remains Draft and unmerged.
+
+
+## Batch 84 — Batch 02 Expansion and World Gate Governance
+- Reconciled all 28 non-empty blocks in the original Batch 02 Expansion and World Gate Governance source member; every block has an explicit disposition.
+- Added the canonical expansion/world-gate governance contract for proposal identity/evidence, alternatives and duplication review, security/privacy/resource approvals, isolated Frontier experiments, world registry, scoped gates, default-deny trust, cross-world exchange, lifecycle, compatibility, revocation and retirement.
+- Linked the specification from JVC-12 World Network, Transit and Network Systems, Special City Systems, Documentation Index, OpenCode Read Order and source crosswalk.
+- Batch 02 progress: 581/592 blocks reviewed; 570 resolved; 11 owner-decision items remain under OD-031/OD-032. Batch 01 remains closed at 598/598.
+- Current working-branch inventory: 420 tracked files; 419 integrity entries (manifest self-excluded).
+
+Batch 84 is documentation-only. No world creation, gate activation, network change, external data transfer, purchase, cloud deployment, device control, credential or permission change is authorized. PR #1 remains Draft and unmerged.
