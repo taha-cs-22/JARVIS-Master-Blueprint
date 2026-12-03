@@ -1,27 +1,28 @@
-# CAP-003 — Civilization OS and JARVIS City
+# CAP-003 — Civilization OS and City
 
-**Status:** APPROVED DESIGN. **Implementation authorization:** None. **Primary owner:** Civilization Runtime.
+**Status:** Approved design. **Implementation authorization:** None.  
+**Owner:** Civilization OS. **Dependencies:** Registry, lifecycle, event bus, knowledge graph, mission engine, audit, resource scheduler and visual projection.
 
-## Purpose
-Manage the virtual city's registry, spatial hierarchy, capability/building lifecycle, events, missions, history, resources and read models.
+## Mission
+Provide the logical operating model for JARVIS's expanding digital civilization: districts, neighborhoods, buildings, facilities, agents, capabilities, worlds, events, missions, resources, history and relationships. The City is its visual projection.
 
-## Scope
-Infinite conceptual scale; hybrid urban planning/personality; 12 districts plus Expansion Frontier; Surface, Subterranean, Sky/Orbital layers; transit classes; buildings and facilities; directors and digital population; economy; events and archives; Nexus, Unknown Vault, Possibility Observatory and Regeneration Complex.
+## Core services
+Entity registry and stable identity; district/building taxonomy; lifecycle state machine; event and mission integration; resource/economy ledger; city history and archives; relationship graph; construction/expansion proposals; health and projection read models; versioning and compatibility.
 
-## Interfaces
-Consumes authoritative runtime events, capability registry, scheduler, resource and audit read models. Produces city projections, navigation, lifecycle proposals and building dashboards. Every city action becomes a typed intent through the common action gate.
+## City topology
+Infinite logical scale; hybrid urban planning and hybrid city personality. Twelve principal districts plus Expansion Frontier. Three spatial layers: Surface City, Subterranean Network, Sky/Orbital Layer. Five transit types: Physical, Neural, Knowledge, Trust and Mission. Multi-scale views cover civilization, district, neighborhood, complex, building, facility, agent, mission, data flow and system dependencies.
 
-## Data and dependencies
-Spatial entities, district/building descriptors, capability IDs, event history, resource observations, agent assignments and artifact links. The city is not a replacement database for source services.
+## Entity contract
+Every entity has stable ID/type, canonical name, owner, purpose, lifecycle, version, provenance, data classification, access policy, dependencies, relationships, health, resource envelope and history. IDs are never reused after archival. City projections link to canonical service identities.
 
-## Security and authority
-City is a projection, not an execution authority. Building/director/agent visualization does not create a real capability or permission. Simulated ambience is labeled and cannot impersonate telemetry.
+## Lifecycle
+Proposed → Designed → Reviewed → Approved → Constructing → Active → Degraded/Paused → Retiring → Archived. State transitions are evented, versioned and audited. Registry presence does not mean deployed, trusted or authorized.
 
-## Resource model
-LOD, scene complexity, asset cache, frame rate, CPU/GPU/RAM and streaming budgets. Infinite scale is virtual navigation, not infinite resources.
+## Special systems
+Unknown Vault; Possibility Observatory; Nexus; Regeneration Complex; city day/night/weather/activity; agent population; economy/resources; history/archives; construction/expansion; connected worlds; events/missions; exploration and multi-scale navigation. Decorative ambience must remain distinguishable from real telemetry.
 
-## Failures
-Stale feed → show stale; missing capability → mark unknown; renderer failure → accessible list/tree fallback; policy denial → explain denial and do not mutate.
+## Authority boundary
+Civilization OS owns logical entity identity and lifecycle metadata. City UI consumes read models. Neither City visualization nor district directors can grant permissions or execute work outside the central policy/approval/action gate.
 
 ## Acceptance
-Registry-to-city parity, no fabricated workers/resources, projection freshness, permission denial, accessibility alternative, Hidden-mode compliance and performance on target hardware.
+Stable registry identity, consistent event history, auditable lifecycle, resource accounting, read-model freshness, restricted-data protection, governed expansion, no visual authority bypass and verified recovery.

@@ -1,27 +1,34 @@
 # CAP-001 — Conversational Intelligence
 
-**Status:** APPROVED DESIGN. **Implementation authorization:** None. **Primary owner:** Intelligence Runtime.
+**Status:** Approved design. **Implementation authorization:** None.  
+**Owner:** Conversational Intelligence service. **Critical dependencies:** Voice runtime, identity/persona, context continuity, knowledge, policy and model gateway.
 
-## Purpose
-Understand natural spoken requests, maintain conversational continuity, clarify ambiguity, co-plan ideas, and explain outcomes in natural Egyptian Arabic/English mix.
+## Mission
+Provide one coherent JARVIS conversational mind that understands natural speech, maintains relevant context, reasons with evidence, collaborates on ideas and distinguishes discussion from action. It must feel like a persistent intelligent partner rather than a command parser or generic chat interface.
 
 ## Scope
-Intent and entity extraction; dialogue state; clarification; context selection; proposal generation; mission decomposition after approval; response generation; interruption and turn management. It is not the policy engine or action executor.
+Intent and dialogue-state management; natural-language understanding; Egyptian Arabic and English code-switching; entity/reference resolution; clarification; reasoning and response planning; conversation summaries; user correction; multi-turn continuity; uncertainty communication; proposal generation; conversational evaluation. Speech recognition and synthesis are separate adapters; policy enforcement is separate authority.
 
-## Interfaces
-Consumes audio/transcript events, session context, user preferences, authorized memories, task state and tool-result summaries. Produces structured intent, clarification questions, proposal objects, and user-facing responses.
+## Core dialogue states
+Idle → Listening → Understanding → Clarifying/Discussing → Planning → Proposal Draft → Approval Required → Authorized Execution Handoff → Verification → Completed/Failed/Cancelled. The system may move back to discussion at any stage. A state transition must be explicit and observable. “Completed” requires evidence from the responsible service.
 
-## Dependencies and data
-Voice runtime, model gateway, context service, memory adapter, knowledge verification, notification/attention policy. Conversation data is personal/project data and follows scope, sensitivity, retention and provider-egress policy.
+## Intent classes
+Distinguish conversational exploration, question, research, analysis, recommendation, draft creation, plan creation, approval request, execution request, cancellation, inspection and status inquiry. Ambiguous or consequential intent requires clarification. Do not infer approval from enthusiasm, silence, or conversational acknowledgment outside the proposal context.
 
-## Security and authority
-Model output is untrusted. It cannot grant permissions, approve a work package, or invoke privileged tools directly. Consequential ambiguity must be clarified. Silence is not approval.
+## Context and memory
+Resolve references using current conversation, active workspace and permitted memory with source and freshness metadata. Keep working context distinct from durable memory. User corrections update the relevant representation with provenance. Hindsight or retrieved memory is advisory and cannot grant permissions or override current explicit instructions.
 
-## Resource model
-Bounded context, token/API budget, latency ceiling, speech-turn interruption and queue limits. Preserve responsiveness for voice and desktop.
+## Reasoning and response contract
+Material recommendations state assumptions, evidence, uncertainty, alternatives and next consequence. The assistant must challenge unsupported premises respectfully. It should ask one high-value clarification at a time, avoid unnecessary recaps, and preserve the user's chosen direction. Technical language may code-switch naturally while preserving precision.
 
-## Lifecycle and failures
-Unavailable provider → ask/queue or use approved fallback without wider data egress. Low confidence → clarify. Lost context → disclose and recover from authoritative state. Cancellation → stop generation and reconcile any in-flight request.
+## Authority boundary
+Conversational Intelligence may formulate proposals and request approvals. It cannot create grants, bypass policy, execute tools, delegate work or mark actions complete. Model output is untrusted input to the action gate.
+
+## Evaluation
+Measure task intent accuracy, clarification quality, reference resolution, correction recovery, unsupported-claim rate, false execution intent, false approval interpretation, user effort, response latency and Egyptian Arabic semantic quality. Benchmark across accents, noise, code-switching, ambiguous phrasing and long-running projects.
+
+## Failure behavior
+Low confidence → ask/qualify. Context conflict → surface conflict. Model unavailable → degraded response or explicit unavailability. Memory stale → disclose. Policy unavailable → no consequential handoff. Never silently select an alternate provider for restricted data.
 
 ## Acceptance
-Egyptian Arabic/English code-switch tests; ambiguity and correction tests; context isolation; prompt-injection resistance; interruption; provider outage; no-action-without-approval; evidence-backed summaries.
+Demonstrate reliable stateful dialogue, accurate intent separation, context continuity, explicit uncertainty, natural Egyptian Arabic/code-switching, safe correction/cancellation, and zero unauthorized execution paths.

@@ -1,27 +1,35 @@
 # CAP-002 — Voice and Presence
 
-**Status:** APPROVED DESIGN. **Implementation authorization:** None. **Primary owner:** Experience Runtime.
+**Status:** Approved design. **Implementation authorization:** None.  
+**Owner:** Voice Experience and Runtime. **Dependencies:** Local wake-word, audio privacy, STT/TTS adapters, visual engine, accessibility, resource scheduler.
 
-## Purpose
-Provide the first-class spoken interaction channel, local wake-word, speech recognition/synthesis, and visual presence.
+## Mission
+Make JARVIS feel continuously available through a privacy-respecting voice interface and a clear visual presence that adapts to the user's context without changing the assistant's identity or authority.
 
-## Locked decisions
-Wake word is local. Egyptian Arabic dialect is first-class, with cinematic delivery and adaptive technical terminology. Visibility modes remain Immersive, Compact and Hidden. Presentation identities are Energy Core, Holographic Avatar and Hybrid; adaptive switching affects presentation only.
+## Voice requirements
+Egyptian Arabic is first-class, with natural English technical terminology and code-switching. Delivery target is cinematic but intelligible, composed and responsive. One default persona/voice is the initial baseline; future personas may be supported as presentation/voice profiles while sharing one governed identity, memory and permission system.
 
-## Interfaces
-Wake detector → audio capture → VAD/endpointing → STT → conversation runtime → TTS → audio output. UI presence consumes runtime read models; it does not own session authority.
+## Audio pipeline
+Local wake-word → authorized capture → VAD/endpointing → STT → dialogue/context → response planning → TTS → playback/interruption. Each stage exposes state, errors, latency and privacy classification. Wake-word is local. External audio processing requires configured disclosure and policy; no hidden audio egress.
 
-## Dependencies and data
-Audio device gateway, local wake engine, STT/TTS adapters, conversation state, accessibility profile, device trust and resource manager. Audio/transcripts are sensitive personal data; minimize retention and provider transfer.
+## Locked visibility modes
+- Immersive: large central purple holographic Energy Core.
+- Compact: small floating circular Energy Core in a screen corner.
+- Hidden: no visible UI while the authorized background runtime and local wake-word continue; never auto-open the window.
 
-## Security and authority
-Wake detection is not authentication. Sensitive actions require separate principal verification and explicit approval. Hidden mode cannot auto-open UI. No voice or avatar change may alter identity, permissions, memory or autonomy.
+These modes are locked and must not be replaced or reinterpreted without an explicit user decision.
 
-## Resource model
-Measure CPU/RAM, audio latency, STT/TTS delay, false accept/reject, model cost and UI frame time. Voice takes priority over optional visuals.
+## Adaptive presentation forms
+Energy Core, Holographic Avatar (inspired by supplied visual reference), and Hybrid may be selected smoothly based on context, task, attention, user override and resources. This selector changes only presentation. It cannot change identity, persona, voice authority, memory, permissions, autonomy or approval.
 
-## Failures
-Mic unavailable → disclose and offer approved alternative; STT uncertain → confirm; TTS fails → text fallback only if visibility preference allows; wake false positive → no consequential action.
+## Operational presence
+Visual/audio signals represent runtime events such as listening, thinking, speaking, clarification, approval required, approved work, paused, verifying, completed or degraded. The UI must consume authoritative status and never invent active work or success.
+
+## Privacy and accessibility
+Microphone indicators, capture controls, mute, device selection, captions, transcript access, keyboard alternatives, reduced motion, screen reader labels and non-color cues are required. Hidden mode must respect privacy and notification settings.
+
+## Resource behavior
+Audio interaction and runtime safety outrank avatar detail and ambient effects. Degrade animation, resolution, shadows and background simulation before reducing voice responsiveness. Support compact and low-resource modes.
 
 ## Acceptance
-Dialect benchmark, wake privacy, false-positive tests, interruption, device switch, reduced-motion/accessibility, hidden-mode behavior and voice-to-approval separation.
+Validate wake-word locality, capture/egress controls, Egyptian Arabic benchmark, barge-in, locked visibility modes, adaptive presentation separation, user override, hidden-mode behavior, accessible state cues and resource degradation.
