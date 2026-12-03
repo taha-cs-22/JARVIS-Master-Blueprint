@@ -235,3 +235,8 @@ The distinct updated Batch 03 Documentation Index source member contains 13 non-
 ## Batch 90 — Batch 03 distinct Documentation Index version
 
 The Batch 03 cumulative archive contains a distinct 13-block Documentation Index version. All 13 blocks have explicit dispositions in the Batch 90 supplemental report. Batch 03 totals 311/311 distinct source blocks (298 new specifications + 13 index blocks); Batch 01–06 totals 2,407/2,407, matching the deduplicated source inventory. OD-031/OD-032 and independent final validation remain open.
+
+
+## Batch 90 — Selected static validation evidence
+
+The 47 JSON Schema files were re-fetched and statically inspected: 47/47 parse as JSON, all declare Draft 2020-12, all top-level $id values are unique/non-empty, no $ref-family keywords are present, 59 required arrays resolve to properties, 66 enum arrays are non-empty and 24 regex patterns compile. Seven key navigation documents had zero missing local relative file/directory targets. These bounded checks do not replace official meta-schema validation, instance fixtures or a full-repository link/anchor scan.
