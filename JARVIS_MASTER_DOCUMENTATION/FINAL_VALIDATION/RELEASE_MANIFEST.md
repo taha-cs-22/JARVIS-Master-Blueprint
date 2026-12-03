@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 421 tracked files (Batch 85; integrity inventory contains 420 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 422 tracked files (Batch 86; integrity inventory contains 421 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -27,7 +27,7 @@
 - See `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md`.
 
 ## Required before final release
-1. Paragraph-level reconciliation of remaining Batch 03–06 and any other historical source material not covered by verified comparisons. Batch 01 is closed (598/598); Batch 02 source accounting is closed (592/592 blocks dispositioned; 581 resolved, 11 owner decisions remain under OD-031/OD-032).
+1. Paragraph-level reconciliation of remaining Batch 04–06 and any other historical source material not covered by verified comparisons. Batch 01 is closed (598/598); Batch 02 source accounting is closed (592/592 blocks dispositioned; 581 resolved, 11 owner decisions remain under OD-031/OD-032); Batch 03 source accounting is closed (298/298 blocks dispositioned; manifest 10/10 verified).
 2. Full Markdown link/path/anchor validation across the repository.
 3. JSON Schema meta-schema validation, internal `$ref` resolution, positive/negative instance fixtures and migration tests.
 4. API/event contract consumer compatibility and migration verification.
@@ -190,3 +190,8 @@ All 28 non-empty blocks in the original Batch 02 Expansion and World Gate Govern
 ## Batch 85 — Batch 02 source-accounting closure
 
 All 11 non-empty blocks in the original Batch 02 Documentation Index have explicit dispositions. The original Batch_02_MANIFEST.json was verified 13/13 for source paths and whitespace word counts. The archive identity is 47,929 bytes, 15 entries and the registered SHA-256. Batch 02 source accounting is closed at 592/592 blocks dispositioned, 581 resolved and 11 explicitly tracked owner-decision items remaining under OD-031/OD-032; zero source blocks are unaccounted. This does not resolve those owner decisions or constitute final release approval.
+
+
+## Batch 86 — Batch 03 source-accounting closure
+
+All 298 non-empty blocks across the ten new Batch 03 voice/human-experience source documents have explicit canonical dispositions. The original BATCH_03_MANIFEST.json was verified 10/10 for source paths, byte sizes, whitespace word counts and SHA-256; total source words 6,860. Canonical destinations cover identity/persona, Egyptian Arabic, local wake/audio privacy, benchmark-gated STT/TTS, dialogue/context/approval, Energy Core, desktop, Universal Visual Presentation, accessibility/notifications and human acceptance. This closes Batch 03 source accounting only; technology choices and final release gates remain open.
