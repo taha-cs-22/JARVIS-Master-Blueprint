@@ -102,7 +102,7 @@
     "json_schema_meta_validation": "pending",
     "json_schema_instance_validation": "pending",
     "validation_run_report": "VALIDATION_RUN_2026-12-03.md",
-    "current_git_blob_integrity_manifest": "pending final creation"
+    "current_git_blob_integrity_manifest": "created in same release commit; self-excludes only its own blob"
   },
   "pending": [
     "Paragraph-level source-to-decision reconciliation against original Batch 01-08 archives",
@@ -113,7 +113,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "Expected final GitHub tree after adding CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json; base tree 670e57a8eaf8efef953cc8d5ce414dd986c9f675 currently has 374 files. Integrity manifest self-excludes.",
+  "inventory_basis": "Expected final tree after adding CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json; base tree 19c636c945d246b0061b4b9cfce21043784a768c contains 374 files.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,

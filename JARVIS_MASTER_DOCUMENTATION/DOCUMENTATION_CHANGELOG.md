@@ -138,3 +138,7 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 ## 2026-12-03 — Final integrity inventory preparation
 - Prepared the manifest and release/status reports for the final 375-file inventory, including one current Git blob integrity manifest under `90_SOURCE_ARCHIVES`.
 - The integrity manifest will record every file at its creation baseline and self-exclude; its own blob SHA is available in the Git tree.
+
+
+## 2026-12-03 — Current Git blob integrity manifest created
+- Created `90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json` containing the Git blob SHA and size for every other tracked file at the release baseline. The manifest self-excludes only its own blob; its own SHA is available in the final Git tree.
