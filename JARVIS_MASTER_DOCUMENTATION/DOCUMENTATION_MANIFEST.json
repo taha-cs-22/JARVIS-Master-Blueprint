@@ -6,7 +6,7 @@
   "branch": "main",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 348,
+  "tracked_file_count": 357,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 8,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
@@ -99,7 +99,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "GitHub recursive tree verified at b5595eafb40e1e71bdbb784dbea402953141a5d2; 348 blob entries before this content-only metadata update.",
+  "inventory_basis": "GitHub recursive tree verified at 962927c6f920955ce9913e286dd697001898b08b; 357 blob entries before this content-only metadata update.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,
@@ -113,6 +113,8 @@
     "Expanded CAP-018, CAP-019, CAP-024, CAP-025 and CAP-027 capability dossiers.",
     "Added detailed district blueprints for JVC-02 Creation, JVC-03 Simulation Worlds and JVC-04 Civilization.",
     "Expanded canonical Functional and Non-Functional Requirements indexes.",
-    "Strengthened OpenCode Read Order with mandatory full-document reading and explicit security/P3 gate."
-  ]
+    "Strengthened OpenCode Read Order with mandatory full-document reading and explicit security/P3 gate.",
+    "Added detailed blueprints for JVC-05 Governance, JVC-06 Infrastructure, JVC-07 Exploration, JVC-08 Resilience, JVC-09 Assets, JVC-10 External Relations, JVC-11 Living Systems, JVC-12 World Network and JVC-Infinity Expansion Frontier."
+  ],
+  "detailed_district_blueprint_files": 14
 }
