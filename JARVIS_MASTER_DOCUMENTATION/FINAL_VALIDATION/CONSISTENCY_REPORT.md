@@ -29,7 +29,7 @@ The Phase 07 master and focused documents define candidate-only technology evalu
 Speaker recognition/voice identity is an explored optional feature only. It is not approved or locked, remains disabled by default, and cannot act as authentication, authorization or approval. Any future enrollment requires explicit user decision and privacy review.
 
 ## Recent detailed-spec alignment
-Voice-first conversation, Visual Presence/Idea Workspace, Civilization City v2.0, all district blueprints, all 27 capability dossiers, ADR-0001..0009, domain intelligence, Product Factory and infrastructure profiles have detailed ownership, authority, failure and acceptance sections.
+Voice-first conversation, Visual Presence/Idea Workspace, Civilization City v2.0, all district blueprints, all 27 capability dossiers, ADR-0001..0018 and historical 21-decision crosswalk, domain intelligence, Product Factory and infrastructure profiles have detailed ownership, authority, failure and acceptance sections.
 
 ## Known limitations
 - Full paragraph-level semantic review is incomplete.

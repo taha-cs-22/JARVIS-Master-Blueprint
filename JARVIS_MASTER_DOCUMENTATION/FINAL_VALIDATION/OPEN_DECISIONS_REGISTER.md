@@ -24,3 +24,10 @@
 | OD-020 | Target-hardware performance baseline | Planning baseline only | Re-measure CPU/RAM/disk/GPU and thermal behavior before selecting local models or rendering technology |
 | OD-021 | Product Factory operating profile | Approved design; implementation pending | Preserve Idea Workspace approval boundary and require a scoped work package before building factory automation |
 | OD-022 | Optional speaker recognition / voice identity | Explored; not approved or locked | Ask for explicit product decision before enrollment, biometric processing or implementation; keep disabled meanwhile |
+| OD-023 | Desktop framework and DODAIOS shell reuse | Existing shell is preferred reuse candidate; exact fit pending audit | Baseline current code and dependencies; preserve window lifecycle, Windows integration, settings, events, notifications, hotkeys and backend connectivity where proven |
+| OD-024 | Database/storage stack | Open | Inspect current repository data needs, migration and resource fit before selecting production backend |
+| OD-025 | Event transport | Open | Compare in-process/outbox/local IPC and broker only against measured delivery/recovery needs |
+| OD-026 | Windows IPC technology | Open | Prototype authenticated local IPC and lifecycle behavior on target OS |
+| OD-027 | Installer/update mechanism | Open | Audit existing DODAIOS packaging and Windows deployment before selecting a new installer |
+| OD-028 | Quantitative performance budgets | Open | Benchmark actual hardware and workloads before fixing thresholds |
+| OD-029 | Local model runtime | Open/deferred | Evaluate model quality, hardware fit, offline value, license and privacy before adoption |

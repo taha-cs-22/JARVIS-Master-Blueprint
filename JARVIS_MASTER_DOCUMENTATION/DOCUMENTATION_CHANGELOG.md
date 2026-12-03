@@ -117,3 +117,9 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - Added Human Experience Acceptance and Test Plan with 18 scenarios, performance/resource measurements and release blockers.
 - Expanded all focused Phase 07 technical/adoption documents beyond the master governance specification.
 - Refreshed master status, documentation index, OpenCode read order, completeness/consistency reports, Open Decisions Register and manifest directory counts from the current Git tree.
+
+
+## 2026-12-03 — Historical architecture decision reconciliation
+- Added ADR-0010 through ADR-0018 for modular-monolith-first (proposed), benchmark-based selection, Universal Visual Presentation Engine, one operational reality/multiple views, resource-aware 3D streaming/LOD, local development vs documentation repository boundary, hybrid City character, continuous evolution and infinite City planning.
+- Added a crosswalk for all 21 original Batch 01 JARVIS-ADR decisions, preserving original statuses and documenting the partial supersession of the local-only repository decision.
+- Expanded Open Decisions Register with pending database, event transport, IPC, installer, performance and local-model choices.

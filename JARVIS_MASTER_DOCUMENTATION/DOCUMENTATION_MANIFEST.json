@@ -6,7 +6,7 @@
   "branch": "main",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 363,
+  "tracked_file_count": 373,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 9,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
@@ -31,11 +31,11 @@
     "JARVIS_MASTER_DOCUMENTATION/12_IMPLEMENTATION_ROADMAP": 5,
     "JARVIS_MASTER_DOCUMENTATION/13_TESTING_AND_ACCEPTANCE": 4,
     "JARVIS_MASTER_DOCUMENTATION/14_OPERATIONS_AND_RECOVERY": 1,
-    "JARVIS_MASTER_DOCUMENTATION/15_ARCHITECTURE_DECISIONS": 9,
+    "JARVIS_MASTER_DOCUMENTATION/15_ARCHITECTURE_DECISIONS": 18,
     "JARVIS_MASTER_DOCUMENTATION/16_DIAGRAMS": 2,
     "JARVIS_MASTER_DOCUMENTATION/17_SCHEMAS_AND_CONTRACTS": 9,
     "JARVIS_MASTER_DOCUMENTATION/17_SCHEMAS_AND_CONTRACTS/jsonschema": 47,
-    "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY": 3,
+    "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY": 4,
     "JARVIS_MASTER_DOCUMENTATION/19_CAPABILITY_DOSSIERS": 28,
     "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 3,
     "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 10,
@@ -95,7 +95,9 @@
     "adr_depth": "ADR-0001..ADR-0009 expanded",
     "voice_identity_status": "optional design documented; pending user decision; disabled by default",
     "voice_experience_source_coverage": "Batch 03 source-derived detailed specifications and acceptance plan expanded",
-    "phase_07_detail": "candidate, adapter, work-package, roadmap, verification, governance and provenance documents expanded"
+    "phase_07_detail": "candidate, adapter, work-package, roadmap, verification, governance and provenance documents expanded",
+    "historical_adr_crosswalk": "all 21 original JARVIS-ADR decisions mapped; paragraph-level review pending",
+    "current_adr_count": 18
   },
   "pending": [
     "Paragraph-level source-to-decision reconciliation against original Batch 01-08 archives",
@@ -106,7 +108,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "GitHub recursive tree verified at bd23cde326904a3c60f3d0ea3b2e426e4108d351; 363 blob entries. Directory counts represent direct children only.",
+  "inventory_basis": "GitHub recursive tree verified at 805d07a715437854b420ed827fc03ca58195e0fe; 373 blob entries. Directory counts represent direct children only.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,
