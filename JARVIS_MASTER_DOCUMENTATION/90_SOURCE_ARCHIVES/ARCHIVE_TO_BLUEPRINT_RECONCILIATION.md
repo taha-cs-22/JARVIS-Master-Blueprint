@@ -125,3 +125,6 @@ This inventory and the Batch 01–08 completion reports close registered histori
 
 
 **Batch 01–08 reconciliation closure:** The registered historical source set has documented source-to-canonical disposition. Batch 01–06 source-block totals and manifest/archive identities are recorded in Batches 59–89; Batch 07–08 ten Markdown source documents were manually compared in full against canonical counterparts, preserving substantive sections, requirements, decisions and acceptance content with formatting/serialization differences only. Byte identity is not claimed. OD-031/OD-032 remain open owner decisions. This does not replace full repository link/schema/contract/consistency validation or final human release approval.
+
+
+**Batch 90 — Batch 03 Documentation Index version:** The distinct updated Batch 03 cumulative archive index contains 13 non-empty blocks, all dispositioned in BATCH_90_BATCH03_DOCUMENTATION_INDEX_VERSION_RECONCILIATION.md. Batch 03 total is 311/311 (298 new specifications plus 13 updated-index blocks). Batch 01–06 source-block accounting is fully accounted for at 2,407/2,407. Eleven explicit Batch 02 owner decisions remain open; independent final validation remains pending.
