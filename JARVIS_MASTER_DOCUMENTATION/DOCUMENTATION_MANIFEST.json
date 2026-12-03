@@ -6,7 +6,7 @@
   "branch": "docs/adr-expansion-2026-12-03",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 425,
+  "tracked_file_count": 426,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 11,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
@@ -38,7 +38,7 @@
     "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY": 4,
     "JARVIS_MASTER_DOCUMENTATION/19_CAPABILITY_DOSSIERS": 28,
     "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 5,
-    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 47,
+    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 48,
     "JARVIS_MASTER_DOCUMENTATION": 2,
     "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 7,
     "JARVIS_MASTER_DOCUMENTATION/PHASE_07": 14,
@@ -105,11 +105,12 @@
     "85",
     "86",
     "87",
-    "88"
+    "88",
+    "89"
   ],
   "provenance": {
     "historical_archives": "Batch 01-08 ZIPs located/materialized/hashed in user Library",
-    "archive_reconciliation": "Batch 01–05 source accounting closed (598/598, 592/592, 298/298, 405/405 and 281/281 blocks respectively); Batch 06 paragraph-level reconciliation remains open. Cumulative archives are expanded/integrated, not represented as byte-for-byte canonical copies.",
+    "archive_reconciliation": "Batch 01–06 historical source-block accounting is closed (598/598, 592/592, 298/298, 405/405, 281/281 and 220/220 blocks). Eleven explicit Batch 02 owner decisions remain under OD-031/OD-032. Independent semantic, schema, link, contract, benchmark and final human release validation remain open. Cumulative archives are expanded/integrated, not byte-for-byte canonical copies.",
     "raw_zip_github_import": "not performed",
     "authored_specs": "newly-authored/integrated; not verbatim originals",
     "design_approval": "not implementation authorization"
@@ -138,7 +139,7 @@
     "json_schema_meta_validation": "pending",
     "json_schema_instance_validation": "pending",
     "validation_run_report": "VALIDATION_RUN_2026-12-03.md",
-    "current_git_blob_integrity_manifest": "Regenerated against the post-Batch-88 recursive Git tree; manifest self-excludes only its own blob.",
+    "current_git_blob_integrity_manifest": "Verified after Batch 88: 425 blobs total, 424 manifest entries, zero missing, zero mismatched and zero unlisted files. Refresh required after Batch 89.",
     "core_system_specifications": "Eight core specifications expanded in Batch 54; cross-document semantic validation remains pending",
     "experience_city_accessibility_depth": "Seven specifications expanded in Batch 55; cross-document semantic validation and platform-level accessibility verification remain pending",
     "archive_provenance_recheck": "10/10 Library ZIP copies matched registered size, SHA-256, entry count and unique paths; two large Batch 07 cumulative copies were byte-identical. Ten Batch 07–08 Markdown documents were manually content-reconciled; all substantive content is preserved, with formatting-only differences.",
@@ -182,10 +183,11 @@
     "batch_04_technical_data_reconciliation": "CLOSED: 405/405 non-empty blocks across 14 new Batch 04 source documents have explicit canonical dispositions. Archive verified at 38,975 bytes, 15 entries, SHA-256 22d3a5fdb941f1795348bfecdf46128204fe2b01d9526e2c844dc349ad6f06f8. Manifest 9,354 regex-style word tokens and inventory 10,466 whitespace-delimited tokens are reproducible under different counting conventions. No technology decision is silently selected.",
     "batch_04_source_reconciliation": "CLOSED: 405/405 non-empty source blocks across 14 Batch 04 documents have explicit canonical dispositions; all 14 manifest paths exist. Archive identity 38,975 bytes/15 entries/registered SHA-256 verified. Manifest regex-token count 9,354 and whitespace-token inventory count 10,466 are reproducible under distinct methods. Technology choices and contract-level validation remain open.",
     "batch_05_security_governance_reconciliation": "CLOSED: 281/281 non-empty blocks across 12 new Batch 05 source documents have explicit canonical dispositions. Archive verified at 64,850 bytes, 28 entries, SHA-256 5bd8254c0f8eeba604ef313750b6aff31204abbcb4dcb7e94617fb0fce3d7512; embedded manifest lists 12 paths and 5,787 regex-style words. Suggest autonomy, scoped approval, least privilege, privacy, zero-trust execution and release evidence gates preserved.",
-    "batch_05_source_reconciliation": "CLOSED: 281/281 non-empty blocks across 12 new Batch 05 security/governance/reliability source documents have explicit canonical dispositions; all 12 manifest paths and the 5,787 regex-style word count verified. No host security remediation is implied."
+    "batch_05_source_reconciliation": "CLOSED: 281/281 non-empty blocks across 12 new Batch 05 security/governance/reliability source documents have explicit canonical dispositions; all 12 manifest paths and the 5,787 regex-style word count verified. No host security remediation is implied.",
+    "batch_06_infrastructure_resource_reconciliation": "CLOSED: 220/220 non-empty blocks across 16 new Batch 06 source documents have explicit canonical dispositions. Archive verified at 105,405 bytes, 45 entries, SHA-256 2c828d6306ced599389b65076d8abc88bed139b16b9a9d6b2c04d62d405d1b9f; all 16 new paths present. Manifest regex word count 10,140 and inventory whitespace word count 10,898 reproduced."
   },
   "pending": [
-    "Batch 01–05 source accounting is closed. Continue Batch 06 and any remaining historical source reconciliation; independent final-release validation remains open.",
+    "Batch 01–06 historical source-block accounting is closed. Eleven explicit Batch 02 owner decisions remain under OD-031/OD-032. Complete independent repository validation: link/anchor, unique-ID, traceability, contradiction/dependency, schema meta/instance, API/event consumer, benchmark/reference, license/consent and human release review.",
     "Specialist reference libraries and held-out benchmark fixtures",
     "Full JSON Schema Draft 2020-12 meta-schema and instance validation",
     "Transport-specific API/event binding and consumer compatibility tests",
@@ -193,7 +195,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "Tracked-file inventory updated for Batch 88: 425 tracked blobs total. CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json excludes only itself; post-batch tree verification is recorded in the integrity manifest.",
+  "inventory_basis": "Tracked-file inventory updated for Batch 89: 426 tracked blobs total. CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json excludes only itself; post-batch tree verification is recorded in the integrity manifest.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,
@@ -265,7 +267,8 @@
     "Batch 86: reconciled all 298 Batch 03 voice and human-experience source blocks; verified the original manifest 10/10 and preserved later approved identity, visibility, voice, privacy and approval boundaries.",
     "Batch 87: verified the Batch 04 archive/manifest and mapped all 14 source files to same-path canonical technical/data documents; 405 source blocks inventoried, paragraph-level semantic reconciliation remains pending.",
     "Batch 87: completed Batch 04 Technical and Data Architecture source-block reconciliation (405/405 blocks); verified archive identity and 14/14 manifest paths; reproduced both word-count conventions.",
-    "Batch 88: reconciled all 281 Batch 05 security/governance/reliability source blocks and preserved approval, least-privilege, privacy, audit and release-gate invariants."
+    "Batch 88: reconciled all 281 Batch 05 security/governance/reliability source blocks and preserved approval, least-privilege, privacy, audit and release-gate invariants.",
+    "Batch 89: reconciled all 220 Batch 06 infrastructure/deployment/resource source blocks; historical Batch 01–06 source-block accounting is now closed."
   ],
   "detailed_district_blueprint_files": 14
 }
