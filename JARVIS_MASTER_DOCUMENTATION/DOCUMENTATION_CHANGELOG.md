@@ -78,3 +78,8 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - Expanded runtime resource budgeting and the machine-readable resource/cost contract.
 - Added the OpenCode Master Handoff as the first required reading and linked it from repository README, Start Here and Read Order.
 - Refreshed the Open Decisions Register and recomputed manifest file/directory counts from the verified Git tree.
+
+
+## 2026-12-03 — Phase 07 adoption governance
+- Added a detailed master specification for external repository reuse, exact-version/license/security review, candidate-by-candidate gates, adapter contracts, comparative benchmarks, work-package sequencing, rollback and stop conditions.
+- Linked the Phase 07 master specification into the phase index and OpenCode mandatory read order. All candidates remain unselected and unapproved.

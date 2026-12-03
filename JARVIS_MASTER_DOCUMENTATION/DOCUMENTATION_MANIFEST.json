@@ -6,7 +6,7 @@
   "branch": "main",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 358,
+  "tracked_file_count": 359,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 9,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
@@ -103,7 +103,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "GitHub recursive tree verified at 55845adb099dc995e83182e2ad2e2baefe96b2b0; 358 blob entries. Directory counts represent direct children only.",
+  "inventory_basis": "GitHub recursive tree verified at 1e7097385944713919fe69db79248e5381a1b1a8; 359 blob entries after adding PHASE_07/12_REPOSITORY_REUSE_AND_ADOPTION_GOVERNANCE.md.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,
@@ -127,7 +127,8 @@
     "Expanded six infrastructure/deployment specifications.",
     "Expanded Product Factory and City building interaction/dashboard contracts.",
     "Reconciled JVC-04 and JVC-11 neighborhood directory definitions with their detailed district and building blueprints.",
-    "Added OPENCODE_MASTER_HANDOFF.md as the single authoritative orientation and guardrail entry point for OpenCode."
+    "Added OPENCODE_MASTER_HANDOFF.md as the single authoritative orientation and guardrail entry point for OpenCode.",
+    "Added a detailed Phase 07 master specification for external repository reuse, technology candidate evaluation, adapter contracts, benchmark method, approval gates and rollback."
   ],
   "detailed_district_blueprint_files": 14
 }
