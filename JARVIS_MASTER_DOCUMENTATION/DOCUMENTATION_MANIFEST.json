@@ -6,7 +6,7 @@
   "branch": "docs/adr-expansion-2026-12-03",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 403,
+  "tracked_file_count": 404,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION": 2,
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 11,
@@ -39,7 +39,7 @@
     "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY": 5,
     "JARVIS_MASTER_DOCUMENTATION/19_CAPABILITY_DOSSIERS": 28,
     "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 5,
-    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 30,
+    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 31,
     "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 7,
     "JARVIS_MASTER_DOCUMENTATION/PHASE_07": 14,
     "ROOT": 1
@@ -89,7 +89,8 @@
     "69",
     "70",
     "71",
-    "72"
+    "72",
+    "73"
   ],
   "provenance": {
     "historical_archives": "Batch 01-08 ZIPs located/materialized/hashed in user Library",
@@ -122,7 +123,7 @@
     "json_schema_meta_validation": "pending",
     "json_schema_instance_validation": "pending",
     "validation_run_report": "VALIDATION_RUN_2026-12-03.md",
-    "current_git_blob_integrity_manifest": "Will be regenerated against the post-Batch-72 recursive Git tree; self-excludes only its own blob.",
+    "current_git_blob_integrity_manifest": "Will be regenerated against the post-Batch-73 recursive Git tree; self-excludes only its own blob.",
     "core_system_specifications": "Eight core specifications expanded in Batch 54; cross-document semantic validation remains pending",
     "experience_city_accessibility_depth": "Seven specifications expanded in Batch 55; cross-document semantic validation and platform-level accessibility verification remain pending",
     "archive_provenance_recheck": "10/10 Library ZIP copies matched registered size, SHA-256, entry count and unique paths; two large Batch 07 cumulative copies were byte-identical. Ten Batch 07–08 Markdown documents were manually content-reconciled; all substantive content is preserved, with formatting-only differences.",
@@ -148,10 +149,11 @@
     "batch_01_readme_paragraph_reconciliation": "39/39 non-empty blocks in original Batch 01 README source member explicitly dispositioned; Start Here updated to clarify current navigation, authority and local-workspace/documentation repository boundary. Batch 01 total: 589/598 blocks reconciled, nine remain.",
     "batch_01_documentation_index_and_manifest_reconciliation": "9/9 non-empty blocks in original Batch 01 Documentation Index source member explicitly dispositioned. Original BATCH_01_MANIFEST.json verified field-by-field: document_count 11; all 11 paths, byte sizes, whitespace word counts and SHA-256 values match actual ZIP members. Batch 01 total: 598/598 Markdown blocks reconciled; zero unaccounted and zero unresolved.",
     "batch_01_source_reconciliation": "CLOSED: all 11 Markdown source members and 598/598 non-empty blocks have explicit dispositions across Batches 61–71; original JSON manifest verified 11/11 file records against ZIP member path, bytes, whitespace words and SHA-256. This is source reconciliation only, not implementation or final release clearance.",
-    "batch_02_master_map_reconciliation": "58/58 blocks explicitly dispositioned; 56 resolved, two district-count blocks unresolved under OD-031 because the source states 12 principal districts plus Frontier but enumerates JVC-00..JVC-12 plus JVC-∞. All IDs preserved pending owner clarification."
+    "batch_02_master_map_reconciliation": "58/58 blocks explicitly dispositioned; 56 resolved, two district-count blocks unresolved under OD-031 because the source states 12 principal districts plus Frontier but enumerates JVC-00..JVC-12 plus JVC-∞. All IDs preserved pending owner clarification.",
+    "batch_02_spatial_hierarchy_registry_reconciliation": "34/34 source blocks explicitly dispositioned; 32 resolved, two ID-format blocks unresolved under OD-032. Canonical registry contract expanded; existing IDs preserved. Batch 02 total: 92/592 reviewed, 88 resolved, four unresolved under OD-031/OD-032."
   },
   "pending": [
-    "Batch 01 source reconciliation is complete (598/598 blocks; manifest verified). Batch 02 is in progress: 58/592 blocks reviewed, 56 resolved and two district-count blocks open under OD-031. Batch 03–06 and other historical source reconciliation plus independent final-release validation remain open.",
+    "Batch 01 is complete (598/598). Batch 02 is in progress: 92/592 blocks reviewed; 88 resolved and four unresolved under OD-031 (district-count semantics) and OD-032 (spatial ID format). Batch 03–06 and independent final-release validation remain open.",
     "Specialist reference libraries and held-out benchmark fixtures",
     "Full JSON Schema Draft 2020-12 meta-schema and instance validation",
     "Transport-specific API/event binding and consumer compatibility tests",
@@ -159,7 +161,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "Tracked-file inventory updated for Batch 72: 403 tracked files total. The current Git blob integrity manifest excludes only itself.",
+  "inventory_basis": "Tracked-file inventory updated for Batch 73: 404 tracked files total. The current Git blob integrity manifest excludes only itself.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,
@@ -214,7 +216,8 @@
     "Batch 69: reconciled all 16 historical Batch 01 Requirements Traceability source blocks and confirmed all 43 historical requirement IDs have design mappings and intended verification methods.",
     "Batch 70: reconciled all 39 historical Batch 01 README source blocks and clarified the private documentation repository versus local implementation workspace boundary.",
     "Batch 71: reconciled the final nine Batch 01 Documentation Index blocks and verified all 11 original JSON manifest file records; Batch 01 source reconciliation closed at 598/598 blocks.",
-    "Batch 72: reconciled the Batch 02 Civilization Master Map and recorded OD-031 for the 12-versus-13 district ID count discrepancy without altering IDs."
+    "Batch 72: reconciled the Batch 02 Civilization Master Map and recorded OD-031 for the 12-versus-13 district ID count discrepancy without altering IDs.",
+    "Batch 73: reconciled the Batch 02 Spatial Hierarchy and Registry source; expanded registry contracts and added OD-032 for the historical-versus-current building ID format conflict."
   ],
   "detailed_district_blueprint_files": 14
 }
