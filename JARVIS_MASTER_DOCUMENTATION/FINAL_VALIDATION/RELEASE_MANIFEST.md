@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 402 tracked files (Batch 71; integrity inventory contains 401 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 403 tracked files (Batch 72; integrity inventory contains 402 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -125,3 +125,8 @@ All 39 non-empty blocks in the original Batch 01 README source member have expli
 ## Batch 71 — Batch 01 Documentation Index and manifest reconciliation
 
 All nine non-empty blocks in the original Batch 01 Documentation Index source member have explicit dispositions. The original Batch_01_MANIFEST.json passed field-by-field verification: 11/11 paths, byte sizes, whitespace word counts and SHA-256 values match actual ZIP members. Batch 01 source reconciliation is complete at 598/598 Markdown blocks, with zero unaccounted or unresolved blocks. Batch 02–06 and other historical source reconciliation, independent repository validation and human release review remain open. This is not final release approval.
+
+
+## Batch 72 — Batch 02 Civilization Master Map reconciliation
+
+All 58 source blocks have explicit dispositions; 56 are resolved and two district-count blocks remain open under OD-031. The source says 12 principal districts plus Frontier but enumerates JVC-00..JVC-12 plus JVC-∞. No ID has been changed. Batch 02 progress: 58/592 reviewed; 56 resolved, two unresolved. Batch 01 remains closed. This is not final release approval.
