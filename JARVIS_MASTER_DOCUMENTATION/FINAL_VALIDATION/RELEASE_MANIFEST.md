@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 406 tracked files (Batch 75; integrity inventory contains 405 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 407 tracked files (Batch 76; integrity inventory contains 406 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -145,3 +145,8 @@ All 78 source blocks have explicit dispositions; 72 resolved and six count-seman
 ## Batch 75 — Batch 02 Neighborhood Directory reconciliation
 
 All 36 source blocks have explicit dispositions. Historical JVC-04/JVC-11 neighborhood allocations are mapped to later canonical detailed blueprints and specialist services; no capability or ID was silently discarded. Batch 02 progress: 206/592 reviewed; 196 resolved, 10 owner-decision items remain under OD-031/OD-032. Batch 01 remains closed; this is not final release approval.
+
+
+## Batch 76 — Batch 02 Building Blueprint Standard reconciliation
+
+All 35 source blocks have explicit dispositions; 34 resolved and one ID-format example remains subject to OD-032. The canonical building standard now defines blueprint content, lifecycle, gates and acceptance. Batch 02 progress: 241/592 reviewed; 230 resolved, 11 owner-decision items remain. Batch 01 remains closed; this is not final release approval.
