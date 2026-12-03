@@ -208,3 +208,11 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - Paragraph-level semantic reconciliation remains open; inventory metrics are not evidence of content coverage or final release.
 
 - Batch 57 follow-up: checked Batch 01 identifier families — 43 historical JARVIS-REQ IDs, 67 FR IDs, 46 NFR IDs and 21 historical ADR decisions have corresponding canonical identifiers/crosswalks; paragraph-level semantic reconciliation remains open.
+
+
+## 2026-12-03 — Batch 59: Batch 01 source identifier reconciliation
+- Re-materialized the original Batch 01 ZIP from the Library and verified its registered size, entry count and SHA-256.
+- Compared all 67 original FR IDs and 46 original NFR IDs bidirectionally with canonical specifications; no historical identifiers are missing.
+- Restored the omitted later-addition statement FR-A11Y-001; current detailed FR inventory is 77 (67 historical + ten later additions).
+- Corrected the preliminary Batch 58 count interpretation, updated the Batch 01 crosswalk and Master Status, and recorded the evidence in Batch 59.
+- Paragraph-level semantic reconciliation remains open; this batch is identifier-level only.
