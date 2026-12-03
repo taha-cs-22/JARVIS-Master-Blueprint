@@ -6,7 +6,7 @@
   "branch": "docs/adr-expansion-2026-12-03",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 423,
+  "tracked_file_count": 424,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 11,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
@@ -38,7 +38,7 @@
     "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY": 4,
     "JARVIS_MASTER_DOCUMENTATION/19_CAPABILITY_DOSSIERS": 28,
     "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 5,
-    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 45,
+    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 46,
     "JARVIS_MASTER_DOCUMENTATION": 2,
     "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 7,
     "JARVIS_MASTER_DOCUMENTATION/PHASE_07": 14,
@@ -137,7 +137,7 @@
     "json_schema_meta_validation": "pending",
     "json_schema_instance_validation": "pending",
     "validation_run_report": "VALIDATION_RUN_2026-12-03.md",
-    "current_git_blob_integrity_manifest": "Verified after Batch 86: 422 blobs total, 421 manifest entries, zero missing, zero mismatched and zero unlisted files. Refresh required after Batch 87.",
+    "current_git_blob_integrity_manifest": "Post-Batch-87 integrity verification: recursive Git tree not truncated; 424 blobs total, 423 manifest entries, zero missing, zero mismatched and zero unlisted files. Manifest self-excludes only its own blob.",
     "core_system_specifications": "Eight core specifications expanded in Batch 54; cross-document semantic validation remains pending",
     "experience_city_accessibility_depth": "Seven specifications expanded in Batch 55; cross-document semantic validation and platform-level accessibility verification remain pending",
     "archive_provenance_recheck": "10/10 Library ZIP copies matched registered size, SHA-256, entry count and unique paths; two large Batch 07 cumulative copies were byte-identical. Ten Batch 07–08 Markdown documents were manually content-reconciled; all substantive content is preserved, with formatting-only differences.",
@@ -178,7 +178,8 @@
     "batch_02_source_accounting": "CLOSED: 592/592 original Batch 02 Markdown blocks have explicit dispositions; 581 resolved and 11 explicit owner-decision items remain under OD-031/OD-032; zero unaccounted blocks. Original Batch_02_MANIFEST.json verified 13/13 source paths and whitespace word counts; archive has 15 entries and 24 cumulative Markdown documents (11 Batch 01 + 13 Batch 02 new documents).",
     "batch_03_voice_experience_reconciliation": "CLOSED: 298/298 non-empty blocks across ten new Batch 03 documents have explicit canonical dispositions. Original BATCH_03_MANIFEST.json verified 10/10 paths, byte sizes, whitespace word counts and SHA-256; 6,860 words; archive SHA-256 05a422af7012f57be5221f4c135d20173caa934b96f131491e67315adc503a02. STT/TTS selection remains benchmark-gated; later locked voice/visibility/identity/approval decisions preserved.",
     "batch_04_source_mapping": "Archive and BATCH_MANIFEST.json verified; 14/14 listed files map to same-path canonical documents; manifest-compatible word count 9,354; 405 non-empty source blocks inventoried. File/section-outline mapping only; paragraph-level semantic dispositions remain pending.",
-    "batch_04_technical_data_reconciliation": "CLOSED: 405/405 non-empty blocks across 14 new Batch 04 source documents have explicit canonical dispositions. Archive verified at 38,975 bytes, 15 entries, SHA-256 22d3a5fdb941f1795348bfecdf46128204fe2b01d9526e2c844dc349ad6f06f8. Manifest 9,354 regex-style word tokens and inventory 10,466 whitespace-delimited tokens are reproducible under different counting conventions. No technology decision is silently selected."
+    "batch_04_technical_data_reconciliation": "CLOSED: 405/405 non-empty blocks across 14 new Batch 04 source documents have explicit canonical dispositions. Archive verified at 38,975 bytes, 15 entries, SHA-256 22d3a5fdb941f1795348bfecdf46128204fe2b01d9526e2c844dc349ad6f06f8. Manifest 9,354 regex-style word tokens and inventory 10,466 whitespace-delimited tokens are reproducible under different counting conventions. No technology decision is silently selected.",
+    "batch_04_supporting_source_mapping": "BATCH_87_BATCH04_TECHNICAL_DATA_SOURCE_MAPPING.md records the 14/14 source-file mapping and archive/manifest inventory; the companion Batch 87 reconciliation report is the authoritative 405/405 block-disposition closure."
   },
   "pending": [
     "Batch 01–04 source accounting is closed (598/598, 592/592, 298/298 and 405/405 blocks). Continue Batch 05–06 and remaining historical source reconciliation; independent final-release validation remains open.",
@@ -189,7 +190,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "Tracked-file inventory updated for Batch 87: 423 tracked blobs total. CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json excludes only itself; the post-batch tree verification is recorded in the integrity manifest.",
+  "inventory_basis": "Tracked-file inventory verified against the post-Batch-87 recursive Git tree: 424 tracked blobs total. CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json excludes only itself and contains 423 matching entries.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,
