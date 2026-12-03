@@ -47,4 +47,9 @@ Phase 07 repository reuse and candidate assessments; Implementation Blueprint; c
 
 ### Historical source reconciliation — mandatory before claiming source completeness
 
-Read `90_SOURCE_ARCHIVES/SOURCE_ARCHIVE_REGISTER.md`, `SOURCE_TO_CANONICAL_CROSSWALK.md`, `ARCHIVE_TO_BLUEPRINT_RECONCILIATION.md` and `BATCH_01_06_SOURCE_INVENTORY_BASELINE.md`. Treat the inventory as source-volume evidence only. Continue paragraph-level dispositions for Batch 01–06; do not infer semantic preservation from matching headings, IDs or file presence. Preserve the explicit host-security/P3 gate and do not import host incident artifacts into this repository.
+Read `90_SOURCE_ARCHIVES/SOURCE_ARCHIVE_REGISTER.md`, `SOURCE_TO_CANONICAL_CROSSWALK.md`, `ARCHIVE_TO_BLUEPRINT_RECONCILIATION.md` and `BATCH_01_06_SOURCE_INVENTORY_BASELINE.md`. Treat the inventory as source-volume evidence only. Batch 01 is complete: all 598 Markdown blocks have explicit dispositions and its JSON manifest is verified 11/11. Continue paragraph-level dispositions for Batch 02–06 and other historical material; do not infer semantic preservation from matching headings, IDs or file presence. Preserve the explicit host-security/P3 gate and do not import host incident artifacts into this repository.
+
+
+### Batch 01 closure evidence
+
+Before relying on Batch 01 as reconciled, read Batch Completion Reports 61–71 and Batch 71's manifest verification. All 598 historical Markdown blocks have explicit dispositions; all 11 JSON manifest file records match the original ZIP by path, byte size, whitespace word count and SHA-256. This is source reconciliation evidence, not implementation or final release evidence.
