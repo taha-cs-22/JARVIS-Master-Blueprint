@@ -1,3 +1,10 @@
+## 2026-12-03 — Batch 57 follow-up: inventory report and status corrections
+
+- Added a standalone Batch 57 completion report documenting archive inventory scope, identifier-level checkpoint, evidence limits and remaining semantic reconciliation work.
+- Corrected literal escaped newline artifacts in Master Status and Release Manifest, and clarified the documentation branch versus the `main` base branch.
+- Refreshed the tracked-file and integrity-entry counts after the Batch 57 report was added. The current integrity manifest is being regenerated against the latest recursive Git tree.
+- PR #1 remains Draft and unmerged; documentation-only scope and all host-security/P3 restrictions remain unchanged.
+
 ## 2026-12-03 — Batch 56: ADR depth and source archive provenance recheck
 
 - Expanded ADR-0010, ADR-0012, ADR-0014 and ADR-0015 into detailed decision contracts while preserving their Proposed/Baseline/Partially Superseded statuses and all implementation-authorization boundaries.
