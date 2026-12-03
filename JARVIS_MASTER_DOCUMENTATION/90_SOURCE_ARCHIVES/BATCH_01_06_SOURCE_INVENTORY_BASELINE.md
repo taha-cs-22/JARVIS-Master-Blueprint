@@ -1,6 +1,6 @@
 # Batch 01–06 Source Inventory Baseline
 
-**Status:** Archive and source inventory verified; paragraph-level semantic reconciliation is still pending.  
+**Status:** Archive and source inventory verified. Batch 01 paragraph-level reconciliation is complete (598/598 blocks); Batch 02–06 semantic reconciliation remains pending.  
 **Prepared:** 2026-12-03  
 **Working branch:** `docs/adr-expansion-2026-12-03`
 
@@ -78,3 +78,10 @@ A targeted identifier check was performed against the original Batch 01 source m
 | `JARVIS-ADR-*` | 21 | `18_REQUIREMENT_TRACEABILITY/HISTORICAL_BATCH_01_ADR_CROSSWALK.md` contains the 21 historical decision IDs | Historical decision crosswalk exists |
 
 This checkpoint verifies identifier presence/counts and the existence of the corresponding crosswalks. It does not prove that every historical paragraph, rationale, acceptance statement, or decision consequence has been semantically preserved. Batch 01 paragraph-level dispositions and conflict/supersession review remain open.
+
+
+## Batch 01 paragraph-level closure — Batch 71
+
+The 11 unique Batch 01 Markdown source members contain 598 non-empty blocks. Batches 61–71 assigned explicit dispositions to all 598 blocks; no block remains unaccounted for or unresolved. The Batch 01 JSON manifest was independently parsed and all 11 document entries matched the actual archive members by exact path, byte size, whitespace-token word count and SHA-256. The archive contains 12 entries: 11 Markdown documents plus the manifest.
+
+Batch 01 is closed for source paragraph reconciliation. This does not close Batch 02–06, the full repository validation gates, or final human release approval.
