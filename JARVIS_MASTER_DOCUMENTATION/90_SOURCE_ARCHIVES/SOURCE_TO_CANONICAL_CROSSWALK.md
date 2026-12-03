@@ -88,3 +88,7 @@
 - Batch 01–03 content is represented through reconstructed/expanded canonical documents; do not label those files as verbatim originals.
 - Batch 04–08 current canonical folders may contain expanded/superseding files; where modified in place, original wording remains available in the Library archive.
 - Paragraph-level mapping, contradiction resolution, and supersession evidence are still pending. Do not claim full source reconciliation until the final validation report contains a completed mapping.
+
+## Batch 56 provenance clarification — Batch 07–08
+
+A Git-blob comparison of the five Batch 07 implementation/quality/work-package Markdown files and five Batch 08 runtime/intelligence/workforce Markdown files found **10/10 current GitHub blobs are byte-different from the corresponding original ZIP members**. The current files remain canonical expanded integrations, not byte-for-byte copies. The original ZIP members remain historical evidence. Paragraph-level diff, decision preservation, omissions and supersession analysis are still open; a hash mismatch alone does not prove semantic drift.
