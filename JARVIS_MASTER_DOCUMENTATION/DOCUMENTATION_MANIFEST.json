@@ -140,7 +140,7 @@
     "json_schema_meta_validation": "pending",
     "json_schema_instance_validation": "pending",
     "validation_run_report": "VALIDATION_RUN_2026-12-03.md",
-    "current_git_blob_integrity_manifest": "Regenerated after Batch 90 consolidated report, OpenCode Read Order, changelog and PR-description updates; 429 blobs total, 428 entries excluding this manifest, zero missing, zero mismatched, zero unlisted; recursive tree not truncated.",
+    "current_git_blob_integrity_manifest": "Final refresh after consolidated Batch 01–08 source closure and static-check records: 429 blobs total, 428 manifest entries, zero missing, zero mismatched and zero unlisted; recursive tree not truncated; manifest self-excludes only its own blob.",
     "core_system_specifications": "Eight core specifications expanded in Batch 54; cross-document semantic validation remains pending",
     "experience_city_accessibility_depth": "Seven specifications expanded in Batch 55; cross-document semantic validation and platform-level accessibility verification remain pending",
     "archive_provenance_recheck": "10/10 Library ZIP copies matched registered size, SHA-256, entry count and unique paths; two large Batch 07 cumulative copies were byte-identical. Ten Batch 07–08 Markdown documents were manually content-reconciled; all substantive content is preserved, with formatting-only differences.",
