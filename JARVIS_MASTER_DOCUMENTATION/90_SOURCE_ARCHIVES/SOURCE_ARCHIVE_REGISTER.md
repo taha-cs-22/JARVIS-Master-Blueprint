@@ -27,6 +27,12 @@ The following source archives were materialized and inspected locally. SHA-256 v
 - Batch 07 is cumulative and includes those architecture sets plus Phase 07 repository reuse/adapter/verification documents.
 - Batch 08 contains implementation blueprint/work-package/quality docs and runtime intelligence/agent/memory architecture docs, with indexes/manifests.
 
+## Inventory findings
+
+Across the eight ZIP archives there are **223 total ZIP entries**. Because Batches 03–08 are cumulative, deduplication by SHA-256 yields **110 unique content blobs**. The archives were materialized in the working environment and their member names, byte sizes, and ZIP-level hashes were checked. This inventory does not mean every original paragraph has been reconciled into the current blueprint.
+
+The preliminary mapping from archive groups to current specifications is in [Archive-to-Blueprint Reconciliation](ARCHIVE_TO_BLUEPRINT_RECONCILIATION.md). It explicitly distinguishes mapped subject areas from complete content reconciliation.
+
 ## Import policy
 1. Preserve each batch's exact source archive or extracted original files without editing.
 2. Deduplicate cumulative copies only in the normalized integration layer; retain provenance to every source archive.
