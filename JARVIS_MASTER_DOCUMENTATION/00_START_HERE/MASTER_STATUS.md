@@ -1,6 +1,6 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 406 tracked files; 405 integrity entries (self-excluded).  
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 407 tracked files; 406 integrity entries (self-excluded).  
 **Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level; Batch 61 reconciled all 79 Product Vision source blocks. Batch 01 paragraph-level semantic reconciliation is complete (598/598 blocks); Batch 02–06 and other historical source reconciliation plus final release validation remain open; not released.
 
 ## Locked and approved product decisions
@@ -181,3 +181,10 @@ Paragraph-level reconciliation against original Batch 01–06 archives and other
 - Reconciled all 36 source blocks; historical JVC-04/JVC-11 allocations were explicitly mapped to later canonical detailed blueprints and current service ownership.
 - Updated canonical District and Neighborhood Directory with the source disposition; no IDs were changed.
 - Batch 02 progress: 206/592 blocks reviewed; 196 resolved, 10 owner-decision items remain under OD-031/OD-032. Batch 01 remains closed.
+
+
+## Batch 76 — Batch 02 Building Blueprint Standard reconciliation
+
+- Reconciled all 35 source blocks; 34 resolved and one nested-ID example remains subject to OD-032.
+- Expanded the canonical Building Blueprint and Lifecycle Standard with full blueprint sections, lifecycle, construction/operational gates, anti-patterns and acceptance criteria.
+- Batch 02 progress: 241/592 blocks reviewed; 230 resolved, 11 unresolved owner-decision items remain. Batch 01 remains closed.
