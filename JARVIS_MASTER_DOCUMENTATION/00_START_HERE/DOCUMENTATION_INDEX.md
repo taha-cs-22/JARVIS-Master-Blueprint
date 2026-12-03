@@ -39,3 +39,12 @@ Read root README, then `00_START_HERE/README.md`, `MASTER_STATUS.md`, `DOCUMENTA
 
 ## Provenance
 Original Batch 01–08 archives are recorded in `90_SOURCE_ARCHIVES`. Authored integration documents are not claimed as verbatim archive copies. Source reconciliation remains pending.
+
+
+## Historical source provenance and reconciliation
+
+- `90_SOURCE_ARCHIVES/SOURCE_ARCHIVE_REGISTER.md` — registered original ZIP sizes, entry counts, SHA-256 hashes and cumulative relationships.
+- `90_SOURCE_ARCHIVES/SOURCE_TO_CANONICAL_CROSSWALK.md` — source-batch to canonical-document navigation map.
+- `90_SOURCE_ARCHIVES/ARCHIVE_TO_BLUEPRINT_RECONCILIATION.md` — reconciliation criteria, source group mappings and current semantic reconciliation status.
+- `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTORY_BASELINE.md` — verified Batch 01–06 unique source inventory, raw paragraph volume and Batch 01 identifier checkpoint. Inventory is not paragraph-level completion evidence.
+- `90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json` — Git blob SHA-1/size inventory; self-excludes its own blob.
