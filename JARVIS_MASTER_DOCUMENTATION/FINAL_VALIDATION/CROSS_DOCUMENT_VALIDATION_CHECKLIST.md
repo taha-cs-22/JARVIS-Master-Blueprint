@@ -54,3 +54,15 @@
 - [x] Documentation-only scope and host-evidence exclusion preserved in the working branch/PR.
 
 These completed checks do not complete the broader categories above. All unchecked repository-wide, compatibility, architecture, security, traceability and release checks remain mandatory.
+
+
+## Batch 57 — source inventory evidence
+
+- [x] Six registered Batch 01–06 ZIPs reverified for byte size, entry count and SHA-256.
+- [x] Cumulative archive members deduplicated by exact content hash; 78 unique Markdown files and six unique JSON manifests inventoried.
+- [x] Raw source review volume recorded: 2,407 non-empty Markdown blocks and 63,661 whitespace-delimited words.
+- [ ] Map every source paragraph/decision to a canonical destination and heading.
+- [ ] Record preserved, superseded, rejected, duplicate and unresolved dispositions with provenance.
+- [ ] Resolve conflicts and verify no material requirement or decision was silently dropped.
+
+Inventory evidence is recorded in `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTORY_BASELINE.md`. The checked inventory items do not mark the unchecked semantic reconciliation items as complete.
