@@ -283,3 +283,14 @@ Batch 86 is documentation-only. No voice engine/provider, microphone, wake-word,
 - Current working-branch inventory: 423 tracked files; 422 integrity entries (manifest self-excluded).
 
 Batch 87 is documentation-only. No implementation, provider, host configuration, purchase, cloud deployment or permission change is authorized. PR #1 remains Draft and unmerged.
+
+
+## Batch 87 — Batch 04 Technical and Data Architecture
+- Reconciled all 405 non-empty blocks across the 14 new Batch 04 technical/data architecture source documents; every block has an explicit canonical disposition.
+- Verified the archive identity: 38,975 bytes, 15 entries, SHA-256 `22d3a5fdb941f1795348bfecdf46128204fe2b01d9526e2c844dc349ad6f06f8`; the 14 source paths match the embedded manifest.
+- Clarified the manifest's 9,354 regex-token word count versus the historical inventory's 10,466 whitespace-token count; both are reproducible under their respective methods.
+- Batch 04 source accounting is CLOSED: 405/405 blocks dispositioned, zero unaccounted blocks. Technology selection remains benchmark- and owner-gated.
+- Batch 01–04 source accounting is closed; Batch 05–06 and independent final validation remain open.
+- Current working-branch inventory: 423 tracked files; integrity inventory refresh follows this batch.
+
+Batch 87 is documentation-only. No runtime, source code, host setting, Sandbox, P3, provider, credential, purchase, deployment or permission change is authorized. PR #1 remains Draft and unmerged.
