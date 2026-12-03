@@ -316,3 +316,13 @@ Batch 88 is documentation-only. No host security configuration, Sandbox, P3, run
 - Current working-branch inventory: 426 tracked files; 425 integrity entries (manifest self-excluded).
 
 Batch 89 is documentation-only. No runtime, host configuration, Sandbox, P3, provider, credential, purchase, deployment, device control or permission change is authorized. PR #1 remains Draft and unmerged.
+
+
+## Batch 90 — Registered Batch 01–08 source reconciliation closure
+- Batch 01–06 source blocks all have explicit canonical dispositions, with per-batch completion reports and verified archive/manifest evidence.
+- Batch 07–08: all ten registered source Markdown documents were manually compared in full with canonical counterparts; substantive sections, requirements, decisions and acceptance content are preserved, with formatting/serialization differences only. Byte identity is not claimed.
+- The registered historical source set is reconciled. OD-031 and OD-032 remain owner decisions; they are preserved and must not be silently resolved or renumbered.
+- Independent repository validation remains open: full Markdown link/anchor scan, requirement/ID traceability, semantic contradiction/dependency checks, schema meta/instance validation, API/event consumer compatibility, benchmarks/licenses/consent, reproducible release snapshot and human review.
+- Current working-branch inventory: 426 tracked files; 425 integrity entries (manifest self-excluded).
+
+This closure is source reconciliation only, not final release approval or implementation authorization.
