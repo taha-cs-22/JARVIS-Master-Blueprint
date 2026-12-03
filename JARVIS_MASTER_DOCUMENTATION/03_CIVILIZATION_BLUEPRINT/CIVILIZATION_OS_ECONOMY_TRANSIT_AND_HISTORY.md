@@ -90,3 +90,8 @@ Every query enforces user access. Sensitive mission/memory content must not leak
 ## 16. Renderer-independent acceptance
 
 Registry integrity, versioning, operational projection, idempotency, access control, stale-state handling, lifecycle commands and read-model correctness must be testable independently of the 3D renderer.
+
+
+## 17. City Economy contract
+
+The City-facing economy model is specified in CITY_ECONOMY_AND_RESOURCE_EXCHANGE.md. Civilization OS renders typed capacity and cost projections but does not enforce resource admission, mint capacity, approve spending or move data. Resource Manager/Scheduler own reservation, allocation, metering and hard caps; Policy owns provider, spending and egress approvals. Projections distinguish measured, provider-reported, estimated, reserved, forecast and unknown values and preserve source freshness and provenance.
