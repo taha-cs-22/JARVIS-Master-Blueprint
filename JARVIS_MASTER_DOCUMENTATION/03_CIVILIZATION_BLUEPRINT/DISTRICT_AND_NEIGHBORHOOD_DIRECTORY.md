@@ -149,3 +149,14 @@ Mission: structured space for unknown future capabilities without destabilizing 
 
 ## Creation and retirement rules
 Create a neighborhood only when a coherent capability cluster, distinct governance/resource profile, or stable navigation destination justifies it. Do not create one for visual fullness. Merging/retirement preserves IDs, history, links, operational bindings, and a reviewed migration record.
+
+
+## Historical Batch 02 neighborhood disposition
+
+The original Batch 02 Neighborhood Directory is preserved as provenance. Its JVC-04 and JVC-11 neighborhood tables were superseded by the later canonical detailed district blueprints:
+- JVC-04 now owns Civilization OS functions: registry, lifecycle, history/archives, economy, events, construction/expansion and City observability.
+- JVC-11 now owns the user's Personal OS: goals, projects, commitments, learning/mastery, attention, accessibility, routines and continuity.
+- Creation/product incubation/creative work maps to JVC-02; enterprise/marketplace to Venture Studio and controlled asset-exchange capabilities; agent academy to Agent Workforce and Professional Domain Intelligence.
+- Historical city economy/transit/environment/population/events/history functions map to JVC-04 and the dedicated City OS, Transit, Activity/Weather and Population specifications.
+
+All historical neighborhood capabilities have explicit current destinations. This is an intentional canonical reallocation, not a claim that the old tables are byte-identical to the current directory. District-count semantics remain open under OD-031; preserve all IDs.
