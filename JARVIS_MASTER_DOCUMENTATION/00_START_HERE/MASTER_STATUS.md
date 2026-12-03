@@ -1,6 +1,6 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 388 tracked files; 387 integrity entries (self-excluded).  
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 389 tracked files; 388 integrity entries (self-excluded).  
 **Status:** Broad detailed design baseline published; Batch 56 added ADR depth and provenance findings. Semantic/source reconciliation and final release validation remain open; not released.
 
 ## Locked and approved product decisions
