@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "repository": "taha-cs-22/JARVIS-Master-Blueprint",
   "branch": "docs/adr-expansion-2026-12-03",
-  "baseline_tree_sha": "635071519d6e5570e5add47ba7869cf31d2e38c8",
+  "baseline_tree_sha": "aa25d64ea6e14d320fdc2a61d72d95797f553f18",
   "baseline_tracked_files": 429,
   "self_excluded_path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json",
   "hash_semantics": "Git blob object SHA-1 as returned by the Git Trees API; this is not a SHA-256 digest of the raw file bytes.",
@@ -29,8 +29,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/MASTER_STATUS.md",
-      "git_blob_sha": "cdbf0b2ec73848611bd140200d84fd293e872d7e",
-      "size_bytes": 34192
+      "git_blob_sha": "56fa75756224da1109458964d3e3228adcadfc97",
+      "size_bytes": 35201
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_CONTINUOUS_PHASE_EXECUTION_AND_P0_BASELINE.md",
@@ -2029,13 +2029,13 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_CHANGELOG.md",
-      "git_blob_sha": "63f544aef36b94b097e0778d540e869313a5dfd6",
-      "size_bytes": 52533
+      "git_blob_sha": "62ebf6e25856441802147d4adad3788befec778c",
+      "size_bytes": 53574
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_MANIFEST.json",
-      "git_blob_sha": "185ec58e6e569ee10ec3704f1b9357d7ca8e4aae",
-      "size_bytes": 34645
+      "git_blob_sha": "729b688e6ff575bb4180ff180df87001cac11916",
+      "size_bytes": 35462
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/COMPLETENESS_REPORT.md",
@@ -2064,8 +2064,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/RELEASE_MANIFEST.md",
-      "git_blob_sha": "4517a38e1154f7e466913c033ae6aaa86cc341d5",
-      "size_bytes": 24602
+      "git_blob_sha": "f51ab6156725c02406a0d803fc57afce6f251e0b",
+      "size_bytes": 25678
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md",
