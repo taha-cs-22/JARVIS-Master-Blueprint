@@ -72,3 +72,9 @@ Paragraph-level Batch 01–08 reconciliation, full-repository link/ID/dependency
 - Result: **10/10 current GitHub blobs are byte-different** from their corresponding original ZIP members.
 - A hash mismatch proves byte inequality only. The differences may be formatting/normalization or editorial/content changes; semantic loss has not been established.
 - The source archives remain authoritative historical evidence. Document-level text diffs and paragraph-level reconciliation are still required. Do not describe these ten GitHub files as byte-identical reproductions.
+
+### Completed Batch 07–08 content reconciliation
+
+The ten original Batch 07–08 Markdown members were manually compared in full with their current GitHub counterparts. All ten preserve the same substantive sections, requirements, constraints, decisions and acceptance content. The observed byte-level differences are Markdown formatting/serialization only (list indentation, table syntax and line wrapping); no substantive omission or decision change was identified in this ten-document set.
+
+Accordingly, content-level reconciliation for these ten documents is complete, while byte-for-byte identity is not claimed. The remaining paragraph-level source-to-decision reconciliation applies to Batch 01–06 and other historical material not covered by this comparison.
