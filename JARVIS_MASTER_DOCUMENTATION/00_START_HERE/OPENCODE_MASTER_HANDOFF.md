@@ -126,6 +126,6 @@ Batch 01's 11 Markdown source members (598 non-empty blocks) now have explicit d
 - Registered Batch 01–08 source reconciliation is complete. Batch 01–06 source blocks have explicit dispositions and archive/manifest evidence; Batch 07–08 ten Markdown source documents were manually compared in full, with substantive content preserved and formatting/serialization differences only.
 - Batch 03 totals 311 distinct source blocks (298 new specifications + 13-block cumulative index version). Batch 01–06 totals 2,407/2,407 distinct source blocks.
 - OD-031 (JVC-00 Central Citadel district-count interpretation) and OD-032 (building ID versus navigational path/alias semantics) remain open owner decisions. Preserve all existing IDs and do not perform bulk renaming/reclassification.
-- Latest working-branch inventory: 427 tracked files; 426 Git blob integrity entries; zero missing, mismatched or unlisted entries.
+- Latest working-branch inventory: 429 tracked files; 428 Git blob integrity entries; zero missing, mismatched or unlisted entries.
 - 47 JSON Schemas passed JSON parsing and bounded static structural checks; formal Draft 2020-12 meta-schema and positive/negative instance validation remain open. Seven key navigation documents passed a local relative-target smoke check; full-repository link/anchor scan remains open.
 - The repository remains a design/documentation baseline. No implementation is authorized. Host security/P3/Windows Sandbox are separate and remain blocked pending the user's review and explicit approval of the local readiness report.
