@@ -17,6 +17,7 @@ Private cumulative design and OpenCode handoff repository for JARVIS: a local-fi
 - Civilization City v2.0, all 12 district blueprints plus Expansion Frontier, and 14 building blueprint files.
 - 27 detailed capability dossiers and six professional-domain playbooks/tool catalogs.
 - Security/governance, data/memory/knowledge, infrastructure/runtime, simulation/evolution, schemas/contracts, testing, traceability and release validation.
+- Historical Batch 01–08 source archive register, 43 requirement IDs and 21 ADR decision crosswalks.
 
 ## Important
 Approved design is not implementation authorization. Suggest autonomy and explicit approval are core invariants. Preserve provenance, avoid secrets and sensitive incident evidence, and verify all implementation claims against code and tests. The P3/Windows Sandbox host-safety gate remains separate and must be cleared with explicit approval before resumption.
