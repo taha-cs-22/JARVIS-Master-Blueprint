@@ -225,3 +225,8 @@ All 220 non-empty blocks across the 16 new Batch 06 Infrastructure, Deployment a
 ## Batch 90 — Registered Batch 01–08 source reconciliation closure
 
 All registered Batch 01–08 source material has documented source-to-canonical disposition. Batch 01–06 block totals and archive/manifest verification are recorded in their completion reports; the ten Batch 07–08 Markdown source documents were manually compared in full, with substantive content preserved and formatting/serialization differences only. Byte identity is not claimed. OD-031/OD-032 remain open owner decisions. Full repository link/schema/contract/consistency validation and human release approval remain outstanding.
+
+
+## Batch 90 — Batch 03 Documentation Index version closure
+
+The distinct updated Batch 03 Documentation Index source member contains 13 non-empty blocks; all 13 have explicit dispositions in the Batch 90 report. Together with the ten new Batch 03 specifications (298 blocks, Batch 86), Batch 03 totals 311/311 distinct source blocks. Batch 01–06 totals 2,407/2,407 distinct blocks, matching the deduplicated source inventory. Eleven Batch 02 owner decisions remain open under OD-031/OD-032. Independent repository validation and human release approval remain outstanding.
