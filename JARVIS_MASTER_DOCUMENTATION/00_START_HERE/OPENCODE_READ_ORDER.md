@@ -1,13 +1,13 @@
 # OpenCode Read Order
 
 ## 1 — Authority and product intent
-Root README; Start Here README; Documentation Index; Master Status; Documentation Rules; OpenCode Implementation Contract; Master Capability Registry; ADR-0001 through ADR-0009; Product Vision; Product Requirements; Functional Requirements; Non-Functional Requirements.
+Root README; Start Here README; Documentation Index; Master Status; Documentation Rules; OpenCode Implementation Contract; Master Capability Registry; ADR-0001 through ADR-0009; Product Vision; Product Requirements Detailed; Functional Requirements Detailed; Non-Functional Requirements Detailed; Product/Functional ID Traceability.
 
 ## 2 — Architecture and experience
-System Context; Master System Architecture; Architecture Principles; Service Ownership; Cross-Capability Integration Matrix; Voice-first experience; Identity/Persona; Egyptian Arabic STT/TTS; Wake/Audio Privacy; Dialogue State Machine; Energy Core; Visual Presence and Idea Workspace; Desktop Workspaces; Accessibility; Universal Device Ecosystem.
+System Context; Master System Architecture; Architecture Principles; Service Ownership; Cross-Capability Integration Matrix; Voice-first experience; Identity/Persona; Egyptian Arabic Conversational Specification; Approval Language Semantics; STT/TTS Evaluation; Wake/Audio Privacy; Dialogue State Machine; Energy Core; Visual Presence and Idea Workspace; Desktop Workspaces; Accessibility; Universal Device Ecosystem; Universal Visual Presentation Engine; Human Experience Acceptance Plan.
 
 ## 3 — Civilization City
-Civilization City Master Blueprint; District/Neighborhood Directory; all district blueprints; Master Building Catalog; all files in BUILDING_BLUEPRINTS; City Layers/Events/Transit; Special City Systems; Product Factory.
+Civilization City Master Blueprint; canonical District/Neighborhood Directory; all district blueprints; Master Building Catalog; all files in BUILDING_BLUEPRINTS; City Layers/Events/Transit; Special City Systems; Product Factory.
 
 ## 4 — Runtime and intelligence
 All Technical/Data Architecture documents; Tool Registry; API/IPC/Error; Observability; Runtime Architecture; Model Gateway; Agent Workforce and Team Topology; Mission Lifecycle; Work Package contracts; Professional Domain Framework and all Domain Playbooks; Knowledge Verification; Decision Intelligence; Opportunity Discovery; Venture Studio; Engineering Lab; Threat Protection; Personal Growth.
