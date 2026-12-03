@@ -6,7 +6,7 @@
   "branch": "docs/adr-expansion-2026-12-03",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 421,
+  "tracked_file_count": 422,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 11,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
@@ -128,7 +128,7 @@
     "json_schema_meta_validation": "pending",
     "json_schema_instance_validation": "pending",
     "validation_run_report": "VALIDATION_RUN_2026-12-03.md",
-    "current_git_blob_integrity_manifest": "Regenerated against the post-Batch-85 recursive Git tree; manifest self-excludes only its own blob.",
+    "current_git_blob_integrity_manifest": "Regenerated against the post-Batch-86 recursive Git tree; manifest self-excludes only its own blob.",
     "core_system_specifications": "Eight core specifications expanded in Batch 54; cross-document semantic validation remains pending",
     "experience_city_accessibility_depth": "Seven specifications expanded in Batch 55; cross-document semantic validation and platform-level accessibility verification remain pending",
     "archive_provenance_recheck": "10/10 Library ZIP copies matched registered size, SHA-256, entry count and unique paths; two large Batch 07 cumulative copies were byte-identical. Ten Batch 07–08 Markdown documents were manually content-reconciled; all substantive content is preserved, with formatting-only differences.",
@@ -166,10 +166,11 @@
     "batch_02_transit_network_reconciliation": "36/36 source blocks explicitly dispositioned; canonical Transit and Network Systems contract added and linked from City Transit, Networking Infrastructure, Start Here and OpenCode Read Order. Batch 02 total: 514/592 reviewed, 503 resolved, 11 owner-decision items remain under OD-031/OD-032.",
     "batch_02_living_world_history_reconciliation": "39/39 source blocks explicitly dispositioned; canonical Living World Events and Civilization History contract added and linked from City Activity/Weather, Civilization OS, Start Here and OpenCode Read Order. Batch 02 total: 553/592 reviewed, 542 resolved, 11 owner-decision items remain under OD-031/OD-032.",
     "batch_02_expansion_world_gate_reconciliation": "28/28 source blocks explicitly dispositioned; canonical Expansion and World Gate Governance contract added and linked from JVC-12, Transit, Special City Systems, Start Here and OpenCode Read Order. Batch 02 total: 581/592 reviewed, 570 resolved, 11 owner-decision items remain under OD-031/OD-032.",
-    "batch_02_source_accounting": "CLOSED: 592/592 original Batch 02 Markdown blocks have explicit dispositions; 581 resolved and 11 explicit owner-decision items remain under OD-031/OD-032; zero unaccounted blocks. Original Batch_02_MANIFEST.json verified 13/13 source paths and whitespace word counts; archive has 15 entries and 24 cumulative Markdown documents (11 Batch 01 + 13 Batch 02 new documents)."
+    "batch_02_source_accounting": "CLOSED: 592/592 original Batch 02 Markdown blocks have explicit dispositions; 581 resolved and 11 explicit owner-decision items remain under OD-031/OD-032; zero unaccounted blocks. Original Batch_02_MANIFEST.json verified 13/13 source paths and whitespace word counts; archive has 15 entries and 24 cumulative Markdown documents (11 Batch 01 + 13 Batch 02 new documents).",
+    "batch_03_voice_experience_reconciliation": "CLOSED: 298/298 non-empty blocks across ten new Batch 03 documents have explicit canonical dispositions. BATCH_03_MANIFEST.json verified 10/10 paths, byte sizes, whitespace word counts and SHA-256; 6,860 words. STT/TTS selection remains benchmark-gated."
   },
   "pending": [
-    "Batch 01 source reconciliation is closed (598/598). Batch 02 source accounting is closed (592/592 blocks dispositioned; 581 resolved; 11 owner decisions remain under OD-031/OD-032). Continue Batch 03–06 and remaining historical source reconciliation; independent final-release validation remains open.",
+    "Batch 01, Batch 02 and Batch 03 source accounting are closed. Continue Batch 04–06 and remaining historical source reconciliation; independent final-release validation remains open.",
     "Specialist reference libraries and held-out benchmark fixtures",
     "Full JSON Schema Draft 2020-12 meta-schema and instance validation",
     "Transport-specific API/event binding and consumer compatibility tests",
@@ -244,7 +245,8 @@
     "Batch 82: reconciled all 36 Batch 02 Transit and Network Systems blocks and added a detailed route/network contract for five semantic transit types and separately governed World Gates.",
     "Batch 83: reconciled all 39 Batch 02 Living World Events and History blocks and added a time-aware event/history contract with provenance, replay and strict ambient-versus-operational separation.",
     "Batch 84: reconciled all 28 Batch 02 Expansion and World Gate Governance blocks and added a detailed proposal, world registry, scoped gate, trust, data exchange, revocation and retirement contract.",
-    "Batch 85: reconciled all 11 Batch 02 Documentation Index blocks, verified the original Batch_02_MANIFEST.json 13/13 paths and word counts, and closed Batch 02 source-block accounting at 592/592 with 11 explicit owner decisions retained."
+    "Batch 85: reconciled all 11 Batch 02 Documentation Index blocks, verified the original Batch_02_MANIFEST.json 13/13 paths and word counts, and closed Batch 02 source-block accounting at 592/592 with 11 explicit owner decisions retained.",
+    "Batch 86: reconciled all 298 Batch 03 voice/human-experience source blocks and verified the original BATCH_03_MANIFEST.json 10/10 for paths, bytes, word counts and SHA-256."
   ],
   "detailed_district_blueprint_files": 14
 }
