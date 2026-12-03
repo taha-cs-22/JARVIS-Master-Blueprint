@@ -130,3 +130,10 @@ Access to a building, district, agent, or data route is checked against the user
 ## 13. Dependencies
 
 Civilization OS registry/lifecycle, event bus, read-model projection, agent workforce, mission engine, knowledge graph, identity/policy, audit, resource scheduler, visual engine, accessibility, and recovery services. The City is a client of these services, never a replacement for them.
+
+
+## Historical Batch 02 Master Map reconciliation — district-count clarification
+
+The approved product direction is **12 principal districts plus JVC-∞ Expansion Frontier**. The historical Batch 02 Master Map says "twelve principal districts plus the Expansion Frontier" but enumerates JVC-00 through JVC-12, which is 13 named district IDs if JVC-00 is counted as a district. The current directory and detailed blueprints retain these IDs while other canonical summaries say 12 principal districts.
+
+A plausible interpretation is that JVC-00 Central Citadel is a central hub/citadel outside the count of 12 principal districts (JVC-01..JVC-12). However, source documents call JVC-00 a district. This interpretation is **not adopted without owner confirmation**. See OD-031. Until resolved, preserve every existing ID and do not delete, renumber, merge or reclassify a district. Do not state that the district-count taxonomy is fully reconciled.
