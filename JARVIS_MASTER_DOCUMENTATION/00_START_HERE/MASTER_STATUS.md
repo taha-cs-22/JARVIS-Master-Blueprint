@@ -305,3 +305,14 @@ Batch 87 is documentation-only. No runtime, source code, host setting, Sandbox, 
 - Current working-branch inventory: 425 tracked files; 424 integrity entries (manifest self-excluded).
 
 Batch 88 is documentation-only. No host security configuration, Sandbox, P3, runtime, tool, credential, provider, purchase, deployment or permission change is authorized. PR #1 remains Draft and unmerged.
+
+
+## Batch 89 — Batch 06 Infrastructure, Deployment and Resource Architecture
+- Reconciled all 220 non-empty blocks across the 16 new Batch 06 infrastructure/resource source documents; every block has an explicit canonical disposition.
+- Verified archive identity: 105,405 bytes, 45 entries, SHA-256 `2c828d6306ced599389b65076d8abc88bed139b16b9a9d6b2c04d62d405d1b9f`; all 16 new source paths are present.
+- Reproduced the manifest-compatible regex word count (10,140) and historical inventory whitespace word count (10,898); the difference is counting convention only.
+- Batch 06 source accounting is CLOSED: 220/220 blocks dispositioned, zero unaccounted blocks.
+- Batch 01–06 historical source-block accounting is now closed. OD-031/OD-032 owner decisions and independent final validation remain open.
+- Current working-branch inventory: 426 tracked files; integrity inventory refresh follows this batch.
+
+Batch 89 is documentation-only. No runtime, host configuration, Sandbox, P3, provider, credential, purchase, deployment, device control or permission change is authorized. PR #1 remains Draft and unmerged.
