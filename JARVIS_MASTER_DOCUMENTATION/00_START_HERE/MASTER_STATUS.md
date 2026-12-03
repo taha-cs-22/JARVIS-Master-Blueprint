@@ -50,7 +50,7 @@ Paragraph-level reconciliation against original Batch 01–06 archives and other
 - Added `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTORY_BASELINE.md` and linked its scope/status in the archive reconciliation document.
 - This is an inventory milestone only. Paragraph-level mapping, supersession decisions and semantic reconciliation for Batch 01–06 remain open; no final completeness or release claim is made.
 
-- Batch 59 re-materialized the original Batch 01 ZIP and compared exact FR/NFR identifier sets bidirectionally. All 67 historical FR IDs and all 46 historical NFR IDs are present. The current FR specification now has 77 IDs: 67 historical plus ten later additions. The preliminary Batch 58 discrepancy was an omitted statement for later addition FR-A11Y-001, now restored. This is identifier-level evidence only; paragraph-level semantic reconciliation remains open.
+- Batch 59 re-materialized the original Batch 01 ZIP and compared exact FR/NFR identifier sets bidirectionally. All 67 historical FR IDs and all 46 historical NFR IDs are present. The current FR specification now has 77 IDs: 67 historical plus ten later additions. The preliminary Batch 58 discrepancy was an extraction-pattern defect: `[A-Z]+` omitted the digit in FR-A11Y-001. The corrected alphanumeric pattern confirms all 77 IDs; Batch 59 refined the existing accessibility requirement wording. This is identifier-level evidence only; paragraph-level semantic reconciliation remains open.
 
 
 ## Batch 59 — Batch 01 source identifier reconciliation
@@ -58,5 +58,5 @@ Paragraph-level reconciliation against original Batch 01–06 archives and other
 - Re-materialized and SHA-256 verified the original Batch 01 ZIP from the Library (45,668 bytes; 12 entries; SHA-256 matches the registered baseline).
 - Compared all 67 original FR IDs and 46 original NFR IDs against the current canonical specifications. Historical ID set differences: zero.
 - Restored the explicit FR-A11Y-001 requirement statement, bringing the current FR total to 77 (67 historical + ten later additions).
-- Batch 58's apparent missing historical FR was a false discrepancy caused by subtracting ten additions when one addition's statement was absent. The Batch 59 report records the corrected finding.
+- Batch 58's apparent one-ID discrepancy was a false finding caused by an extraction pattern that excluded digits in requirement-family names; FR-A11Y-001 was already present. Batch 59 corrected the pattern and refined its requirement wording. The Batch 59 report records the corrected finding.
 - Paragraph-level reconciliation of Batch 01's 598 source blocks remains open; no semantic completeness or release claim is made.
