@@ -6,7 +6,7 @@
   "branch": "docs/adr-expansion-2026-12-03",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 393,
+  "tracked_file_count": 394,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION": 2,
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 11,
@@ -39,7 +39,7 @@
     "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY": 5,
     "JARVIS_MASTER_DOCUMENTATION/19_CAPABILITY_DOSSIERS": 28,
     "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 5,
-    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 20,
+    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 21,
     "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 7,
     "JARVIS_MASTER_DOCUMENTATION/PHASE_07": 14,
     "ROOT": 1
@@ -79,7 +79,8 @@
     "59",
     "60",
     "61",
-    "62"
+    "62",
+    "63"
   ],
   "provenance": {
     "historical_archives": "Batch 01-08 ZIPs located/materialized/hashed in user Library",
@@ -112,7 +113,7 @@
     "json_schema_meta_validation": "pending",
     "json_schema_instance_validation": "pending",
     "validation_run_report": "VALIDATION_RUN_2026-12-03.md",
-    "current_git_blob_integrity_manifest": "Will be regenerated against the post-Batch-62 recursive Git tree; self-excludes only its own blob.",
+    "current_git_blob_integrity_manifest": "Will be regenerated against the post-Batch-63 recursive Git tree; self-excludes only its own blob.",
     "core_system_specifications": "Eight core specifications expanded in Batch 54; cross-document semantic validation remains pending",
     "experience_city_accessibility_depth": "Seven specifications expanded in Batch 55; cross-document semantic validation and platform-level accessibility verification remain pending",
     "archive_provenance_recheck": "10/10 Library ZIP copies matched registered size, SHA-256, entry count and unique paths; two large Batch 07 cumulative copies were byte-identical. Ten Batch 07–08 Markdown documents were manually content-reconciled; all substantive content is preserved, with formatting-only differences.",
@@ -127,10 +128,11 @@
     "batch_59_report": "Source-backed Batch 01 FR/NFR identifier reconciliation completed; 67/67 historical FR IDs and 46/46 historical NFR IDs represented; extraction-pattern defect corrected; paragraph-level semantic reconciliation remains open.",
     "batch_01_prd_crosswalk": "Batch 60 mapped all 17 historical PRD sections; Batch 62 completed 69/69 paragraph/block dispositions and refined canonical PRD. Product Vision separately reconciled in Batch 61. FR/NFR and architecture/ADR source paragraph reconciliation remain pending.",
     "batch_01_product_vision_paragraph_reconciliation": "79/79 non-empty blocks in original Batch 01 Product Vision source member explicitly dispositioned; no material contradiction found; canonical vision supplemented. Batch 01 total: 79/598 blocks reconciled, 519 remain.",
-    "batch_01_product_requirements_paragraph_reconciliation": "69/69 non-empty blocks in original Batch 01 Product Requirements source member explicitly dispositioned; all 17 historical PRD requirements retained/mapped; City taxonomy count verification deferred to Batch 02. Batch 01 total: 148/598 blocks reconciled, 450 remain."
+    "batch_01_product_requirements_paragraph_reconciliation": "69/69 non-empty blocks in original Batch 01 Product Requirements source member explicitly dispositioned; all 17 historical PRD requirements retained/mapped; City taxonomy count verification deferred to Batch 02. Batch 01 total: 148/598 blocks reconciled, 450 remain.",
+    "batch_01_functional_requirements_paragraph_reconciliation": "85/85 non-empty blocks in original Batch 01 Functional Requirements source member explicitly dispositioned; canonical FR specification expanded into testable contracts; later approved requirement families retained separately. Batch 01 total: 233/598 blocks reconciled, 365 remain."
   },
   "pending": [
-    "Paragraph-level source-to-decision reconciliation remains open: Batch 01 has 148/598 inventoried source blocks reconciled (Batches 61–62); 450 Batch 01 blocks remain, in addition to Batch 02–06 and other historical material.",
+    "Paragraph-level source-to-decision reconciliation remains open: Batch 01 has 233/598 inventoried source blocks reconciled (Batches 61–63); 365 Batch 01 blocks remain, in addition to Batch 02–06 and other historical material.",
     "Specialist reference libraries and held-out benchmark fixtures",
     "Full JSON Schema Draft 2020-12 meta-schema and instance validation",
     "Transport-specific API/event binding and consumer compatibility tests",
@@ -138,7 +140,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "Tracked-file inventory updated for Batch 62: 393 tracked files total. The current Git blob integrity manifest excludes only itself.",
+  "inventory_basis": "Tracked-file inventory updated for Batch 63: 394 tracked files total. The current Git blob integrity manifest excludes only itself.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,
@@ -183,7 +185,8 @@
     "Batch 59: source-backed Batch 01 FR/NFR identifier reconciliation; 67/67 historical FR IDs and 46/46 historical NFR IDs present; corrected alphanumeric extraction pattern; paragraph-level review remains open.",
     "Batch 60: mapped all 17 historical Batch 01 PRD sections and cross-cutting source sections to canonical destinations; paragraph-level semantic review remains open.",
     "Batch 61: reconciled all 79 historical Batch 01 Product Vision source blocks; supplemented canonical north star, target-user/usage model, evidence-based success measures, explicit non-goals and product responsibility boundary.",
-    "Batch 62: reconciled all 69 historical Batch 01 Product Requirements source blocks; strengthened canonical requirements and recorded City taxonomy cross-check as a Batch 02 task."
+    "Batch 62: reconciled all 69 historical Batch 01 Product Requirements source blocks; strengthened canonical requirements and recorded City taxonomy cross-check as a Batch 02 task.",
+    "Batch 63: reconciled all 85 historical Batch 01 Functional Requirements source blocks and expanded the canonical FR specification into explicit testable contracts."
   ],
   "detailed_district_blueprint_files": 14
 }
