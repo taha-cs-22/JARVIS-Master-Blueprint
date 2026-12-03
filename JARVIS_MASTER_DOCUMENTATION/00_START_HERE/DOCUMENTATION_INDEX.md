@@ -38,7 +38,7 @@ The first required file is [OPENCODE_MASTER_HANDOFF.md](OPENCODE_MASTER_HANDOFF.
 Read root README, then `00_START_HERE/README.md`, `MASTER_STATUS.md`, `DOCUMENTATION_RULES.md`, `OPENCODE_IMPLEMENTATION_CONTRACT.md`, `OPENCODE_READ_ORDER.md`, `MASTER_CAPABILITY_REGISTRY.md`, and all ADRs before implementation. Continue through subsystem specs, all 27 capability dossiers, contracts, tests and validation.
 
 ## Provenance
-Original Batch 01–08 archives are recorded in `90_SOURCE_ARCHIVES`. Authored integration documents are not claimed as verbatim archive copies. Source reconciliation remains pending.
+Original Batch 01–08 archives are recorded in `90_SOURCE_ARCHIVES`. Authored integration documents are not claimed as verbatim archive copies. Batch 01–06 historical source-block accounting is closed at 2,407/2,407 blocks; 11 explicit Batch 02 owner decisions remain under OD-031/OD-032. Independent repository validation and human release approval remain open.
 
 
 ## Historical source provenance and reconciliation
@@ -69,7 +69,7 @@ The original Batch 01 index is retained as provenance in the Library archive. It
 
 ## Batch 01 source reconciliation
 
-Batch 01's 11 historical Markdown members contain 598 non-empty blocks. All 598 have explicit dispositions in Batch 61–71 reports. The original Batch 01 JSON manifest's 11 per-document path, byte-size, whitespace-word-count and SHA-256 entries were recomputed from the ZIP and matched 11/11. Batch 01 source reconciliation is complete; Batch 02–06 and independent final-release validation remain open.
+Batch 01's 11 historical Markdown members contain 598 non-empty blocks. All 598 have explicit dispositions in Batch 61–71 reports. The original Batch 01 JSON manifest's 11 per-document path, byte-size, whitespace-word-count and SHA-256 entries were recomputed from the ZIP and matched 11/11. Batch 01–06 source-block accounting is complete at 2,407/2,407; 11 explicit Batch 02 owner decisions remain under OD-031/OD-032, and independent final-release validation remains open.
 
 
 ## Digital Population
@@ -104,4 +104,18 @@ The original Batch 02 Documentation Index and JSON manifest were reconciled in B
 
 ## Historical Batch 03 source reconciliation closure
 
-Batch 03 introduced ten voice and human-experience specifications. All 298 non-empty source blocks have explicit canonical dispositions, and the original BATCH_03_MANIFEST.json was verified 10/10 for paths, bytes, word counts and SHA-256. See BATCH_COMPLETION_REPORTS/BATCH_86_BATCH03_VOICE_AND_HUMAN_EXPERIENCE_RECONCILIATION.md. STT/TTS selection remains benchmark-gated; the canonical specifications and OpenCode Read Order govern current navigation.
+Batch 03 introduced ten voice and human-experience specifications. All 298 non-empty blocks across the ten new voice/experience specifications have explicit canonical dispositions, and the original BATCH_03_MANIFEST.json was verified 10/10 for paths, bytes, word counts and SHA-256. The distinct 13-block Batch 03 Documentation Index version was reconciled separately in Batch 90, bringing Batch 03 source accounting to 311/311. See BATCH_COMPLETION_REPORTS/BATCH_86_BATCH03_VOICE_AND_HUMAN_EXPERIENCE_RECONCILIATION.md. STT/TTS selection remains benchmark-gated; the canonical specifications and OpenCode Read Order govern current navigation.
+
+
+## Batch 03 Documentation Index version reconciliation
+
+The distinct Batch 03 cumulative-archive version of the historical Documentation Index contains 13 non-empty blocks. All 13 have explicit dispositions in BATCH_COMPLETION_REPORTS/BATCH_90_BATCH03_DOCUMENTATION_INDEX_VERSION_RECONCILIATION.md. The Batch 03 total is therefore 311/311 distinct source blocks: 298 across the ten new voice/experience specifications (Batch 86) plus 13 in this updated index version. The current canonical Documentation Index supersedes the historical navigation list.
+
+## Batch 04–06 historical source reconciliation closure
+
+- Batch 04 Technical and Data Architecture: 405/405 source blocks dispositioned (Batch 87).
+- Batch 05 Security, Governance and Reliability: 281/281 source blocks dispositioned (Batch 88).
+- Batch 06 Infrastructure, Deployment and Resource Architecture: 220/220 source blocks dispositioned (Batch 89).
+- Batch 01–06 total: 2,407/2,407 distinct non-empty source blocks accounted for, matching the deduplicated source inventory baseline.
+- Eleven explicit Batch 02 owner decisions remain open under OD-031/OD-032; these are tracked decisions, not unaccounted source blocks.
+- Independent repository validation and human release approval remain open.
