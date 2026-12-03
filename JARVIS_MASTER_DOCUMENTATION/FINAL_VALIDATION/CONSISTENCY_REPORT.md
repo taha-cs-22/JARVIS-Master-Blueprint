@@ -44,3 +44,9 @@ All 47 JSON Schema files parse as JSON and declare Draft 2020-12. Seven key navi
 
 ## Required final checks
 Validate links/paths, unique IDs, ADR-to-registry mappings, requirement-to-acceptance mappings, capability ownership/interfaces/data classes/permissions/resources, dependency cycles, duplicate responsibilities and contradictions. Validate all schemas against the meta-schema and representative fixtures. Produce per-file hashes and a reproducible release snapshot. Human review is required before release.
+
+## Batch 56 follow-up
+
+- ADR-0010, ADR-0012, ADR-0014 and ADR-0015 were expanded into full decision contracts. All 18 current ADRs now have expanded records; statuses and approval boundaries remain unchanged.
+- Ten registered historical ZIP copies were rechecked from the user's Library. All matched registered sizes, SHA-256 values and entry counts, with unique internal paths. The two large Batch 07 cumulative copies were byte-identical.
+- These checks establish archive integrity and improved ADR depth only. They do not complete paragraph-level source reconciliation, full semantic consistency analysis or implementation acceptance.
