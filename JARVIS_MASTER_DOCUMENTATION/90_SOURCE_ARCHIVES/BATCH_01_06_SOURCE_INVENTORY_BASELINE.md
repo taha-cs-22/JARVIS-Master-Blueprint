@@ -64,3 +64,17 @@ The existing `SOURCE_TO_CANONICAL_CROSSWALK.md` remains the navigation map. This
 ## Reproducibility
 
 The source ZIPs remain in the user's Library and were not copied into this repository. SHA-256 values above match the existing archive register. The paragraph and word counts can be reproduced by extracting the registered ZIPs, deduplicating Markdown members by SHA-256, splitting non-empty blocks on blank lines, and counting whitespace-delimited tokens.
+
+
+## Batch 01 — identifier-level reconciliation checkpoint
+
+A targeted identifier check was performed against the original Batch 01 source members and the current canonical files:
+
+| Historical identifier family | Original Batch 01 count | Current canonical evidence | Result |
+|---|---:|---|---|
+| `JARVIS-REQ-*` | 43 | `18_REQUIREMENT_TRACEABILITY/HISTORICAL_BATCH_01_REQUIREMENT_ID_CROSSWALK.md` contains 43 distinct historical IDs | Count parity; crosswalk mapping exists |
+| `FR-*` | 67 | `01_PRODUCT_FOUNDATION/FUNCTIONAL_REQUIREMENTS_DETAILED.md` contains the 67 historical identifiers plus 10 later-added identifiers (77 total) | All historical identifiers represented; later additions remain separately identifiable |
+| `NFR-*` | 46 | `01_PRODUCT_FOUNDATION/NON_FUNCTIONAL_REQUIREMENTS_DETAILED.md` contains 46 identifiers | Count parity and identifier preservation |
+| `JARVIS-ADR-*` | 21 | `18_REQUIREMENT_TRACEABILITY/HISTORICAL_BATCH_01_ADR_CROSSWALK.md` contains the 21 historical decision IDs | Historical decision crosswalk exists |
+
+This checkpoint verifies identifier presence/counts and the existence of the corresponding crosswalks. It does not prove that every historical paragraph, rationale, acceptance statement, or decision consequence has been semantically preserved. Batch 01 paragraph-level dispositions and conflict/supersession review remain open.
