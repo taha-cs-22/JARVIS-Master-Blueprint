@@ -2,8 +2,8 @@
 
 | ID | Topic | State | Required action |
 |---|---|---|---|
-| OD-001 | Raw Batch 01–08 ZIP import to GitHub | Pending | Decide whether raw archives are needed in repo; preserve checksums |
-| OD-002 | Source-to-decision reconciliation | Pending | Compare original archives and approved conversation decisions |
+| OD-001 | Raw Batch 01–08 ZIP import to GitHub | Not required for source use; not performed | Preserve archive hashes and source access; import only if a repository-local archive copy is explicitly desired |
+| OD-002 | Source-to-decision reconciliation | In progress | Complete paragraph-level mapping and superseded-decision resolution |
 | OD-003 | Realtime voice framework | Candidate only | Benchmark Pipecat vs LiveKit |
 | OD-004 | Egyptian Arabic STT/TTS selection | Candidate only | Benchmark engines on consented dialect set |
 | OD-005 | Model/provider roster | Dynamic | Review quality, privacy, terms, cost, data classes |
@@ -14,7 +14,10 @@
 | OD-010 | Host security incident and P3 gate | Blocked | Verified containment and host assessment |
 | OD-011 | P3 final acceptance | Incomplete | Exact acceptance report after safety gate |
 | OD-012 | Implementation sequence | Design only | Separate implementation approval |
-| OD-013 | Remaining machine-readable schemas | Pending | Add workflow, city, policy, export and retention schemas |
-| OD-014 | Per-building capability decomposition | In progress | Complete all building facilities/interfaces and validate IDs |
-| OD-015 | Specialist references and benchmark fixtures | Pending | Curate licensed/consented reference sets and held-out datasets |
+| OD-013 | Machine-readable schemas | 47 initial schemas published | Meta-schema validation, instance fixtures, cross-field invariants, and migration tests |
+| OD-014 | Per-building capability decomposition | In progress | Validate all building facilities, service interfaces, and IDs |
+| OD-015 | Specialist references and benchmark fixtures | Pending | Curate licensed/consented references and held-out datasets |
 | OD-016 | Final cross-document validation | Pending | Run link, ID, dependency, and consistency checks |
+| OD-017 | Complete API/event contracts | Baseline published | Define concrete endpoint/event catalog and consumer compatibility tests |
+| OD-018 | Device enrollment and trust root | Design baseline | Select key storage and revocation mechanism after threat review |
+| OD-019 | Final release snapshot | Pending | Generate checksums, validate all links and schemas, human release review |
