@@ -69,3 +69,8 @@ The registered Batch 01–08 historical source set now has documented source-to-
 - Batch 07–08: ten source Markdown documents manually compared in full; substantive content preserved, with formatting/serialization differences only. Byte identity is not claimed.
 - OD-031/OD-032 remain owner decisions; 11 historical source statements are explicitly tracked as unresolved decisions, not missing source coverage.
 - Final completeness is not certified until all remaining validation gates and human release review are complete.
+
+
+## Batch 90 — Batch 03 distinct index source accounting
+
+The Batch 03 cumulative archive contains a separate 13-block Documentation Index version in addition to the ten new subsystem specifications. All 13 blocks are dispositioned; Batch 03 total distinct source accounting is 311/311. Batch 01–06 total is 2,407/2,407. This is historical source closure, not final validation.
