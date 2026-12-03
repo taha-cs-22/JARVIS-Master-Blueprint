@@ -7,10 +7,10 @@ Root README; Start Here README; Documentation Index; Master Status; Documentatio
 System Context; Master System Architecture; Architecture Principles; Service Ownership; Cross-Capability Integration Matrix; Voice-first experience; Identity/Persona; Egyptian Arabic Conversational Specification; Approval Language Semantics; STT/TTS Evaluation; Wake/Audio Privacy; Dialogue State Machine; Energy Core; Visual Presence and Idea Workspace; Desktop Workspaces; Accessibility; Universal Device Ecosystem; Universal Visual Presentation Engine; Human Experience Acceptance Plan.
 
 ## 3 — Civilization City
-Civilization City Master Blueprint; canonical District/Neighborhood Directory; all district blueprints; Master Building Catalog; all files in BUILDING_BLUEPRINTS; City Layers/Events/Transit; Special City Systems; Product Factory.
+Civilization City Master Blueprint; canonical District/Neighborhood Directory; all district blueprints; Master Building Catalog; Building ID and Registry Convention; all BUILDING_BLUEPRINTS files; City Layers/Events/Transit; Special City Systems; Product Factory.
 
-## 4 — Runtime and intelligence
-All Technical/Data Architecture documents; Tool Registry; API/IPC/Error; Observability; Runtime Architecture; Model Gateway; Agent Workforce and Team Topology; Mission Lifecycle; Work Package contracts; Professional Domain Framework and all Domain Playbooks; Knowledge Verification; Decision Intelligence; Opportunity Discovery; Venture Studio; Engineering Lab; Threat Protection; Personal Growth.
+## 4 — Runtime, intelligence and tools
+All Technical/Data Architecture documents; Tool Registry; API/IPC/Error; Observability; Runtime Architecture; Model Gateway; Agent Workforce and Team Topology; Mission Lifecycle; Work Package contracts; Professional Domain Framework; all Domain Playbooks and tool catalogs; Dataset/Reference Governance; Knowledge Verification; Decision Intelligence; Opportunity Discovery; Venture Studio; Engineering Lab; Threat Protection; Personal Growth.
 
 ## 5 — Data, governance and resilience
 Data Sovereignty; Memory; Evidence Provenance; Temporal Intelligence; Knowledge Graph; Context Continuity; Digital Legacy; Security/Governance documents; Capability Lifecycle; Meta-Architecture; Approval/Action-Gate contracts; Digital Twin; Reality Versioning; Systemic Risk; Infrastructure; Windows Runtime; Device Integration; Resource Budgets; Recovery.
