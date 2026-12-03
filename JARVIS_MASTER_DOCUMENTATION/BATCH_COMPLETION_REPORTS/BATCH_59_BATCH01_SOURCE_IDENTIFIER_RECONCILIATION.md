@@ -17,28 +17,26 @@ The original archive was re-materialized from the user's Library and inspected d
 
 The archive size, entry count and SHA-256 match the Batch 01–06 source inventory baseline.
 
-## Bidirectional identifier comparison
+## Identifier extraction and set comparison
 
-| Family | Original Batch 01 | Current canonical | Finding |
-|---|---:|---:|---|
-| `FR-*` | 67 | 77 | All 67 historical IDs present; ten later additions also present after correction |
-| `NFR-*` | 46 | 46 | All historical IDs represented; identifier-level only |
+The original Batch 01 functional source member contains 67 unique historical `FR-*` identifiers. The current canonical detailed FR specification contains 77 unique identifiers: 67 historical IDs plus ten approved later additions. The original NFR source member and current canonical detailed NFR specification each contain 46 unique `NFR-*` identifiers.
 
-The original FR set was extracted from the exact Batch 01 functional source member and compared bidirectionally against `FUNCTIONAL_REQUIREMENTS_DETAILED.md`. The comparison found:
-- Historical IDs missing from current: **0**
-- Unexpected current IDs outside historical + approved later additions: **0**
-- Historical IDs represented under renamed identifiers: **0**
+The preliminary Batch 58 count of 76 current FR identifiers was a **regular-expression defect**, not a missing requirement. Its extraction pattern allowed letters only in the identifier family (`[A-Z]+`) and therefore failed to match `FR-A11Y-001`, whose family contains a digit. Re-running the extraction with the correct alphanumeric family pattern (`[A-Z0-9]+`) yields 77 unique current FR identifiers.
 
-The earlier Batch 58 result (76 total, apparently 66 historical after subtracting ten additions) was caused by `FR-A11Y-001` being named in the additions inventory but missing from the actual detailed requirement statements. The original historical set itself was complete. Batch 59 restored the requirement statement from the approved Universal Accessibility design.
+The exact bidirectional comparison found:
+- Historical FR identifiers missing from current: **0**
+- Unexpected current FR identifiers outside the historical set plus the ten approved additions: **0**
+- Historical NFR identifiers missing from current: **0**
+- Unexpected current NFR identifiers: **0**
 
-## Restored requirement
-
-`FR-A11Y-001` now requires equivalent access to essential tasks through accessible voice, keyboard, text, assistive-input, and structured non-spatial alternatives, including accessible approval and safety-control flows. The detailed capability contract is `19_CAPABILITY_DOSSIERS/CAP-026_UNIVERSAL_ACCESSIBILITY.md`.
+The `FR-A11Y-001` requirement was already present in the detailed specification and is grounded by `19_CAPABILITY_DOSSIERS/CAP-026_UNIVERSAL_ACCESSIBILITY.md`. Batch 59 refined its wording to make its essential-task alternatives and accessible approval/safety-control scope explicit; it did not restore a missing identifier.
 
 ## Disposition and limits
 
-- Historical Batch 01 FR and NFR identifier preservation: **verified**.
+- Historical Batch 01 FR identifier preservation: **67/67 verified**.
+- Historical Batch 01 NFR identifier preservation: **46/46 verified**.
 - Later approved FR additions: **10/10 represented**.
+- Total current detailed FR inventory: **77**.
 - Paragraph-level semantic mapping of all 598 Batch 01 source blocks: **not completed by this batch**.
 - Product/architecture paragraphs, rationale, acceptance details, and supersession decisions: **still require source-to-canonical review**.
 - Identifier presence does not prove implementation, testing, or acceptance.
