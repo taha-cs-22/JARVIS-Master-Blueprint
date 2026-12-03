@@ -161,3 +161,6 @@ A Git-blob comparison of the five Batch 07 implementation/quality/work-package M
 
 
 **Batch 87 Batch 04 Technical and Data Architecture source mapping:** The original Batch 04 archive (38,975 bytes, 15 entries, SHA-256 recorded in Batch 87) and BATCH_MANIFEST.json were verified. All 14 listed source files map to same-path canonical technical/data documents; 9,354 manifest-compatible word tokens and 405 non-empty source blocks were inventoried. This is file/section-outline mapping only; paragraph-level semantic dispositions for all 405 blocks remain pending and must not be claimed complete.
+
+
+**Batch 87 Batch 04 Technical and Data Architecture reconciliation:** All 405 non-empty blocks across the 14 new Batch 04 source documents have explicit canonical dispositions in the same-name `03_TECHNICAL_DATA_ARCHITECTURE/` specifications and linked cross-cutting contracts. The Batch 04 cumulative archive identity is 38,975 bytes, 15 entries, SHA-256 `22d3a5fdb941f1795348bfecdf46128204fe2b01d9526e2c844dc349ad6f06f8`. The embedded manifest's 9,354 word count is reproduced using regex-style word tokens; the historical inventory's 10,466 count uses whitespace-delimited tokens. This is a counting-method distinction, not an integrity mismatch. Batch 04 source accounting is closed with zero unaccounted blocks; technology choices and final validation remain open.
