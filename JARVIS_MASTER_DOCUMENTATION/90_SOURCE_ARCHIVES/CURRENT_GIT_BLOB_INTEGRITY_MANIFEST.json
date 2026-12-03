@@ -1694,18 +1694,18 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/ARCHIVE_TO_BLUEPRINT_RECONCILIATION.md",
-      "git_blob_sha": "91dd158378a97f46432c4a35a3a9fd1ef65d91d5",
-      "size_bytes": 10381
+      "git_blob_sha": "bb8146d7592cb0e1ebe4ffd45f6540cd6c4ed025",
+      "size_bytes": 11227
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/SOURCE_ARCHIVE_REGISTER.md",
-      "git_blob_sha": "dd0a0a1b70af4d516ee52de321acb7cf3012758b",
-      "size_bytes": 4385
+      "git_blob_sha": "ebf06e08bf72712ddbafe719ecbcfff6216afda2",
+      "size_bytes": 5122
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/SOURCE_TO_CANONICAL_CROSSWALK.md",
-      "git_blob_sha": "afdc6d0ebefc6b53336895757bc9574e22dec1e5",
-      "size_bytes": 7515
+      "git_blob_sha": "fcd0e2e7c3ae375095e1b646c8967e8e2ecec38f",
+      "size_bytes": 8448
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS/BASELINE_THROUGH_BATCH_07.md",
@@ -1774,18 +1774,18 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS/BATCH_56_ADR_AND_SOURCE_PROVENANCE_RECHECK.md",
-      "git_blob_sha": "6d7c713ac3c66fdcdd0f6d69e8437f75aa82623e",
-      "size_bytes": 4994
+      "git_blob_sha": "d830be8e0002a4cf8675c60ade455ff620423805",
+      "size_bytes": 7177
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_CHANGELOG.md",
-      "git_blob_sha": "7a6f374cfa11cc42538c278ea4068e75b35c6747",
-      "size_bytes": 19419
+      "git_blob_sha": "b8b0b357cf34befc5ce30fb7b32db6d19d3c86fb",
+      "size_bytes": 19671
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_MANIFEST.json",
-      "git_blob_sha": "395ff544517740660ad5ced8ab4305726fb763c8",
-      "size_bytes": 11650
+      "git_blob_sha": "6729f5106b9e8a550d44512648ea3f53d84c46da",
+      "size_bytes": 12435
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/COMPLETENESS_REPORT.md",
@@ -1794,8 +1794,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/CONSISTENCY_REPORT.md",
-      "git_blob_sha": "3b504ebc4a43b91f0f50c9bcee088f142e5a90de",
-      "size_bytes": 5231
+      "git_blob_sha": "3b688d544fdbb6df171ddaa0e6e4f70ff01d3706",
+      "size_bytes": 5846
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/CROSS_DOCUMENT_VALIDATION_CHECKLIST.md",
@@ -1814,13 +1814,13 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/RELEASE_MANIFEST.md",
-      "git_blob_sha": "2ea1332f9a49f5702c51ce139c186577617871a1",
-      "size_bytes": 3372
+      "git_blob_sha": "b7108df67c2b42249bac98ffc3bfa8920e1fe27c",
+      "size_bytes": 3842
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md",
-      "git_blob_sha": "80a358569f6d2f6a2acefbc3cd4ea5de86ad3a08",
-      "size_bytes": 5263
+      "git_blob_sha": "483996dd3dde038507a1f0a41bfe085f9ce1dccc",
+      "size_bytes": 6048
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/PHASE_07/00_PHASE_07_INDEX.md",
@@ -1902,7 +1902,7 @@
   "current_entry_count": 377,
   "snapshot_note": "Entry hashes are refreshed for the Batch 55 working-branch snapshot. baseline_tree_sha and baseline_tracked_files retain the original 374-file baseline as historical lineage; they are not the current branch tree identity.",
   "last_refreshed_branch": "docs/adr-expansion-2026-12-03",
-  "last_verified_commit_before_integrity_refresh": "9d60569b6ced8c7e5968867ceaec920c9a1549c5",
+  "last_verified_commit_before_integrity_refresh": "a197389d3daedfa40516c69be7bc26672d07eea0",
   "last_refreshed_on": "2026-12-03",
-  "refresh_note": "Batch 56 touched ADR, changelog, documentation manifest, validation run, consistency report and release manifest hashes/sizes refreshed; Batch 56 report added. ADR cross-reference smoke check is recorded. Untouched entries carried forward from the previously verified inventory. This file excludes only itself."
+  "refresh_note": "Batch 56 integrity inventory refreshed for all changed ADR, report, provenance, changelog, manifest and validation documents. The ten Batch 07–08 source blob mismatches are explicitly recorded; untouched entries carried forward from the previously verified inventory. This file excludes only itself."
 }
