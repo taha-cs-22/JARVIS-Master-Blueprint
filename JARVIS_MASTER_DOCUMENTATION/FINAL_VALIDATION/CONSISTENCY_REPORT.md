@@ -35,7 +35,7 @@ Voice-first conversation, Visual Presence/Idea Workspace, Civilization City v2.0
 - Full paragraph-level semantic review is incomplete.
 - Historical ZIP contents require paragraph-by-paragraph reconciliation.
 - Structural inventory and file size do not prove quality.
-- JSON syntax checks do not establish schema meta-validation or correct runtime instances.
+- All 47 schema files parse as JSON and declare Draft 2020-12; meta-schema validation, reference resolution and representative instance fixtures remain pending.
 - API transport binding, consumer compatibility and some failure/recovery fixtures remain pending.
 - Host security validation is a separate active gate; containment report is not a clean bill of health.
 

@@ -14,7 +14,7 @@
 | OD-010 | Host security validation and P3 gate | Blocked pending separate read-only validation review | Review the separate host validation report; keep incident evidence outside this repository; require explicit approval before P3/Sandbox resumption |
 | OD-011 | P3 final acceptance | Incomplete | Exact acceptance report after safety gate |
 | OD-012 | Implementation sequence | Design only | Separate implementation approval |
-| OD-013 | Machine-readable schemas | 47 initial schemas published | Meta-schema validation, instance fixtures, cross-field invariants, and migration tests |
+| OD-013 | Machine-readable schemas | 47 schemas published; 47/47 JSON parse and declare Draft 2020-12 | Meta-schema validation, internal reference resolution, instance fixtures, cross-field invariants and migration tests |
 | OD-014 | Per-building capability decomposition | In progress | Validate all building facilities, service interfaces, and IDs |
 | OD-015 | Specialist references and benchmark fixtures | Pending | Curate licensed/consented references and held-out datasets |
 | OD-016 | Final cross-document validation | Pending | Run link, ID, dependency, and consistency checks |

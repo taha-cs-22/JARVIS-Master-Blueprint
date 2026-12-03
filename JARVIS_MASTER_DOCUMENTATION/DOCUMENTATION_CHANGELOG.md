@@ -123,3 +123,8 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - Added ADR-0010 through ADR-0018 for modular-monolith-first (proposed), benchmark-based selection, Universal Visual Presentation Engine, one operational reality/multiple views, resource-aware 3D streaming/LOD, local development vs documentation repository boundary, hybrid City character, continuous evolution and infinite City planning.
 - Added a crosswalk for all 21 original Batch 01 JARVIS-ADR decisions, preserving original statuses and documenting the partial supersession of the local-only repository decision.
 - Expanded Open Decisions Register with pending database, event transport, IPC, installer, performance and local-model choices.
+
+
+## 2026-12-03 — Schema syntax verification
+- Retrieved and parsed all 47 JSON Schema files successfully; every file declares JSON Schema Draft 2020-12.
+- Meta-schema validation, internal reference resolution, representative instance fixtures, cross-field invariants and migration tests remain open.

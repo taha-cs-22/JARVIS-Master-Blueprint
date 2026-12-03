@@ -27,7 +27,7 @@
 - Manifest directory counts are recomputed from direct parent paths in the same tree.
 - Structural presence does not prove semantic completeness.
 - Historical Batch 01–08 source archives still require paragraph-level reconciliation; newly authored specifications are not represented as verbatim source copies.
-- JSON syntax validation is not equivalent to Draft 2020-12 meta-schema or instance validation.
+- All 47 JSON Schema files were fetched and parsed successfully as JSON; all declare Draft 2020-12. This is syntax/dialect declaration verification only, not meta-schema validation, reference resolution or instance-fixture validation.
 - API/event transport binding and downstream consumer compatibility remain pending.
 - All district and capability specs remain design artifacts; no implementation is authorized.
 

@@ -97,7 +97,10 @@
     "voice_experience_source_coverage": "Batch 03 source-derived detailed specifications and acceptance plan expanded",
     "phase_07_detail": "candidate, adapter, work-package, roadmap, verification, governance and provenance documents expanded",
     "historical_adr_crosswalk": "all 21 original JARVIS-ADR decisions mapped; paragraph-level review pending",
-    "current_adr_count": 18
+    "current_adr_count": 18,
+    "json_schema_parse": "47/47 parsed as JSON; all declare Draft 2020-12",
+    "json_schema_meta_validation": "pending",
+    "json_schema_instance_validation": "pending"
   },
   "pending": [
     "Paragraph-level source-to-decision reconciliation against original Batch 01-08 archives",
