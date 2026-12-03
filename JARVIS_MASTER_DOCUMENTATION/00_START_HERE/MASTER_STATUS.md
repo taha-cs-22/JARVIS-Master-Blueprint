@@ -1,7 +1,7 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 401 tracked files; 400 integrity entries (self-excluded).  
-**Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level; Batch 61 reconciled all 79 Product Vision source blocks. Paragraph-level semantic reconciliation and final release validation remain open; not released.
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 402 tracked files; 401 integrity entries (self-excluded).  
+**Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level; Batch 61 reconciled all 79 Product Vision source blocks. Batch 01 paragraph-level semantic reconciliation is complete (598/598 blocks); Batch 02–06 and other historical source reconciliation plus final release validation remain open; not released.
 
 ## Locked and approved product decisions
 - JARVIS is a local-first personal desktop intelligent operations platform, not a generic chatbot or web app.
@@ -145,3 +145,11 @@ Paragraph-level reconciliation against original Batch 01–06 archives and other
 - Reconciled all 39 non-empty blocks in the original Batch 01 README source member.
 - Updated Start Here navigation/authority guidance and clarified the private documentation repository versus local implementation workspace boundary.
 - Batch 01 progress: 589/598 inventoried source blocks reconciled; nine Documentation Index blocks remain, plus the Batch 01 JSON manifest review.
+
+
+## Batch 71 — Batch 01 Documentation Index and manifest reconciliation
+
+- Reconciled all nine non-empty blocks in the original Batch 01 Documentation Index source member.
+- Verified the original Batch_01_MANIFEST.json field-by-field: 11/11 member paths, byte sizes, whitespace word counts and SHA-256 hashes match the ZIP contents.
+- Batch 01 closure: 598/598 Markdown source blocks dispositioned; zero unaccounted blocks and zero unresolved dispositions.
+- Batch 02–06 and other historical source reconciliation remain open. Independent final-release validation and human review remain required.
