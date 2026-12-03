@@ -1,33 +1,42 @@
 # Release Manifest — Not Yet Released
 
-**Status:** NOT FINAL / NOT RELEASED.  
+<badge>NOT FINAL / NOT RELEASED</badge>
+
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private, `main`).  
-**Verified tracked-file count at last inventory:** 340.  
-**Capability dossiers:** 27. **Canonical building entries:** 87. **JSON Schema files:** 47.
+**Current inventory at this manifest update:** 374 tracked files.  
+**Product status:** Detailed design and OpenCode handoff baseline.  
+**Implementation authorization:** None.
 
-## Release contents
-The complete repository tree is the canonical live documentation source. See:
-- `00_START_HERE/README.md`
-- `00_START_HERE/DOCUMENTATION_INDEX.md`
-- `00_START_HERE/OPENCODE_READ_ORDER.md`
-- `00_START_HERE/OPENCODE_FIRST_RUN_CHECKLIST.md`
-- `00_START_HERE/MASTER_STATUS.md`
-- `00_START_HERE/MASTER_CAPABILITY_REGISTRY.md`
-- `DOCUMENTATION_MANIFEST.json`
-- `FINAL_VALIDATION/COMPLETENESS_REPORT.md`
-- `FINAL_VALIDATION/CONSISTENCY_REPORT.md`
-- `FINAL_VALIDATION/OPEN_DECISIONS_REGISTER.md`
+## Verified structural coverage
+- 27 capability dossiers.
+- 18 current ADRs; all 21 historical Batch 01 ADR decisions have a crosswalk.
+- 43 historical Batch 01 `JARVIS-REQ-*` IDs mapped.
+- 12 district blueprints plus Expansion Frontier (14 detailed files).
+- 87 building registry entries and 14 detailed building blueprint files.
+- Six professional-domain playbooks and six tool catalogs.
+- 47 JSON Schemas and 13 sequence/data-flow diagrams.
+- Historical Batch 01–08 archive register with SHA-256 inventory; original ZIP bytes remain in the user's Library.
 
-## Required release evidence
-- Exact Git commit and immutable tag.
-- Per-file SHA-256 manifest.
-- All Markdown links and paths validated.
-- All IDs and references unique/resolvable.
-- All JSON Schemas meta-validated and positive/negative instance-tested.
-- Requirement → capability → owner → interface → security → resource → acceptance traceability complete.
-- Source archive paragraph-level reconciliation complete.
-- Dependency cycles and contradictions reviewed.
-- Human owner approves the release declaration.
+## Validation evidence
+- Recursive Git tree inventory was not truncated.
+- Manifest file count and direct-directory counts are maintained from the Git tree.
+- All 47 JSON Schema files were fetched and parsed as JSON; all declare Draft 2020-12.
+- Seven key navigation documents passed local relative-link checks with no missing targets.
+- JVC-04/JVC-11 district taxonomy mismatch was reconciled.
+- See `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md`.
+
+## Required before final release
+1. Paragraph-level reconciliation of all Batch 01–08 source documents and superseded decisions.
+2. Full Markdown link/path/anchor validation across the repository.
+3. JSON Schema meta-schema validation, internal `$ref` resolution, positive/negative instance fixtures and migration tests.
+4. API/event contract consumer compatibility and migration verification.
+5. Full dependency-cycle, duplicate ownership, ID/reference and contradiction review.
+6. Specialist reference/benchmark fixture completion and license/consent review.
+7. Per-file integrity manifest and reproducible repository ZIP snapshot.
+8. Human owner review and explicit release declaration.
 
 ## Explicit non-claims
-This repository is a design and handoff specification, not evidence that all capabilities are implemented. No source-code changes, deployment, purchases, service activation, or policy/permission changes are authorized by the documentation. P3 and the host-security incident gate remain separate and unresolved until verified evidence is supplied.
+This repository is a design/handoff specification, not evidence that all capabilities are implemented. No source-code changes, deployment, purchases, service activation, or policy/permission changes are authorized. The P3/host-security gate remains separate and must be cleared by explicit approval before resumption.
+
+## Download route when ready
+The private repository's ZIP archive can be obtained from GitHub after signing in with an account that has access. Do not treat an archive download as a substitute for the live repository history.

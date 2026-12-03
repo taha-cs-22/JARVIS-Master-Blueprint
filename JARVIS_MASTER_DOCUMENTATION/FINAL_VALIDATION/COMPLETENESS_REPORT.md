@@ -1,7 +1,7 @@
 # Documentation Completeness Report
 
 **As of:** 2026-12-03  
-**Verified GitHub inventory:** 373 tracked files on `main` (recursive Git tree).  
+**Verified GitHub inventory:** 374 tracked files on `main` (recursive Git tree).  
 **Status:** Broad design baseline with detailed subsystem coverage; final completeness is **not yet certified**.
 
 ## Structural coverage
@@ -23,6 +23,9 @@
 - Rendering, device/OS integration, installation/updates, scaling, resource/cost and deployment/recovery profiles.
 
 ## Verification basis and limitations
+- The validation run report records 373 files at its verification checkpoint; the report and subsequent navigation updates are included in the current ${count}-file tree.
+- All 47 schema files parse as JSON and declare Draft 2020-12; meta-schema, reference and instance validation remain open.
+- Seven key navigation documents passed local link checks; a full-repository scan remains open.
 - Recursive GitHub tree returned 357 blob entries; repository remains private.
 - Manifest directory counts are recomputed from direct parent paths in the same tree.
 - Structural presence does not prove semantic completeness.

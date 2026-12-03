@@ -128,3 +128,8 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 ## 2026-12-03 — Schema syntax verification
 - Retrieved and parsed all 47 JSON Schema files successfully; every file declares JSON Schema Draft 2020-12.
 - Meta-schema validation, internal reference resolution, representative instance fixtures, cross-field invariants and migration tests remain open.
+
+
+## 2026-12-03 — Validation run and release manifest refresh
+- Added a validation run report recording structural inventory, 47/47 schema JSON parsing and Draft 2020-12 declarations, seven key-document link checks, and remaining release gates.
+- Refreshed README, Start Here index/read order, Master Status, completeness/consistency reports, Release Manifest and direct-directory manifest counts to the current 374-file tree.

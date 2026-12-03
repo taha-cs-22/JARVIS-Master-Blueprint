@@ -6,7 +6,7 @@
   "branch": "main",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 373,
+  "tracked_file_count": 374,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 9,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
@@ -40,7 +40,7 @@
     "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 3,
     "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 10,
     "JARVIS_MASTER_DOCUMENTATION": 2,
-    "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 6,
+    "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 7,
     "JARVIS_MASTER_DOCUMENTATION/PHASE_07": 14,
     "ROOT": 1
   },
@@ -100,7 +100,8 @@
     "current_adr_count": 18,
     "json_schema_parse": "47/47 parsed as JSON; all declare Draft 2020-12",
     "json_schema_meta_validation": "pending",
-    "json_schema_instance_validation": "pending"
+    "json_schema_instance_validation": "pending",
+    "validation_run_report": "VALIDATION_RUN_2026-12-03.md"
   },
   "pending": [
     "Paragraph-level source-to-decision reconciliation against original Batch 01-08 archives",
@@ -111,7 +112,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "GitHub recursive tree verified at 805d07a715437854b420ed827fc03ca58195e0fe; 373 blob entries. Directory counts represent direct children only.",
+  "inventory_basis": "GitHub recursive tree verified at 225e6802da4408492c3162e05287473ca79fd9fb; 374 blob entries. Directory counts represent direct children only.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,

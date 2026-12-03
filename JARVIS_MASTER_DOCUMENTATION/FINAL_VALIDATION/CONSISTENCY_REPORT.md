@@ -1,7 +1,7 @@
 # Consistency Report
 
 **Date:** 2026-12-03  
-**Status:** Preliminary review; not final acceptance. Latest verified tree contains 373 tracked files.
+**Status:** Preliminary review; not final acceptance. Latest verified tree contains 374 tracked files.
 
 ## Cross-document invariants
 - Suggest autonomy remains default; explicit scoped approval is required for execution, delegation, external effects and consequential actions.
@@ -30,6 +30,9 @@ Speaker recognition/voice identity is an explored optional feature only. It is n
 
 ## Recent detailed-spec alignment
 Voice-first conversation, Visual Presence/Idea Workspace, Civilization City v2.0, all district blueprints, all 27 capability dossiers, ADR-0001..0018 and historical 21-decision crosswalk, domain intelligence, Product Factory and infrastructure profiles have detailed ownership, authority, failure and acceptance sections.
+
+## Selected verification evidence
+All 47 JSON Schema files parse as JSON and declare Draft 2020-12. Seven key navigation documents have no missing local links. Full-repository link scan, schema meta-validation, internal references and instance fixtures remain open.
 
 ## Known limitations
 - Full paragraph-level semantic review is incomplete.
