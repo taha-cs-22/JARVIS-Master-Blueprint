@@ -1,7 +1,7 @@
 # Documentation Completeness Report
 
 **As of:** 2026-12-03  
-**Verified inventory:** 265 tracked files; 14 detailed building blueprint documents; 28 JSON Schema files; 27 registered capabilities.  
+**Verified inventory:** 266 tracked files; 14 detailed building blueprint documents; 28 JSON Schema files; 27 registered capabilities; six specialist playbooks and six candidate tool catalogs.  
 **Status:** Broad design baseline published; final semantic validation remains pending.
 
 ## Coverage
@@ -9,7 +9,7 @@ Detailed product/functional/non-functional requirements; system context, master 
 
 ## Verified checks
 - GitHub tree inventory and manifest synchronization are maintained.
-- All 28 JSON Schema files were fetched from GitHub and parsed as valid JSON text.
+- All 28 JSON Schema files were fetched and parsed as valid JSON text.
 - Major product/governance invariants were reviewed across ADRs and OpenCode instructions.
 - Canonical district/neighborhood taxonomy aligned with Batch 02 directory.
 - Central Citadel and Intelligence detailed blueprints include named neighborhoods/buildings/facilities.
@@ -17,7 +17,7 @@ Detailed product/functional/non-functional requirements; system context, master 
 
 ## Outstanding
 1. Full source-to-decision and paragraph-level reconciliation against original Batch 01–08 archives.
-2. Complete specialist reference libraries, benchmark datasets/tasks, and evaluation fixtures.
+2. Specialist reference libraries, benchmark datasets/tasks, and evaluation fixtures.
 3. Remaining machine-readable schemas and fully specified API/event contracts.
 4. Full sequence diagrams for all integrations, errors, recovery, and lifecycle paths.
 5. Cross-reference, unique-ID, dependency-cycle, and contradiction validation across all documents.
