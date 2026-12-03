@@ -183,3 +183,11 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 
 ## 2026-12-03 — Current Git blob integrity manifest created
 - Created `90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json` containing the Git blob SHA and size for every other tracked file at the release baseline. The manifest self-excludes only its own blob; its own SHA is available in the final Git tree.
+
+
+## 2026-12-03 — Batch 57: Batch 01–06 source inventory baseline
+
+- Re-materialized the six registered Batch 01–06 source ZIPs from the user's Library and reverified registered byte size, entry count and SHA-256.
+- Deduplicated cumulative ZIP members by exact content SHA-256 and inventoried 78 unique Markdown files, six unique JSON manifests, 2,407 raw paragraph blocks and 63,661 whitespace-delimited words.
+- Added `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTORY_BASELINE.md` and updated the archive-to-blueprint reconciliation and Master Status.
+- Paragraph-level semantic reconciliation remains open; inventory metrics are not evidence of content coverage or final release.
