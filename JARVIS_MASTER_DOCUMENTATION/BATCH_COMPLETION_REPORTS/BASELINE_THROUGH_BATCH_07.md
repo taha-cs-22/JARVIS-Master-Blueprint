@@ -6,8 +6,8 @@
 **Status:** Published baseline; cumulative design expansion; historical source import pending.
 
 ## Verified GitHub state
-- 108 tracked files.
-- 130,681 bytes across tracked blobs at verification.
+- 109 tracked files.
+- 131,500+ bytes across tracked blobs at verification.
 - 24 directory entries in the recursive Git tree.
 - Private repository access and push permissions verified.
 - Key entry points, capability registry, city specification, data sovereignty specification, and manifest fetched back from GitHub successfully.
