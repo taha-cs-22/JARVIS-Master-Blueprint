@@ -27,3 +27,10 @@
 
 ## Provenance
 Historical Batch 01–08 archives were located and hashed in the user's Library. Newly authored specifications are integrated from approved decisions and source inventories; they are not represented as verbatim copies of archive contents. Documentation approval is not implementation authorization.
+
+## 2026-12-03 — Detailed capability and experience expansion
+- Replaced summary-level voice-first experience file with a normative conversational lifecycle, Egyptian Arabic/code-switch requirements, audio privacy pipeline, approval semantics, failure behavior and acceptance criteria.
+- Expanded Visual Presence and Idea Workspace into a detailed contract separating locked visibility modes, adaptive presentation forms, workspace state, versioned collaboration and approval-bound handoff.
+- Expanded Civilization City Master Blueprint v2.0 with the complete district directory, layers, transit, buildings, special systems, read-model authority boundary, privacy, resource governance and acceptance criteria.
+- Expanded CAP-018 Personal Data Sovereignty, CAP-019 Evidence and Truth Provenance, CAP-024 Universal Context Continuity, CAP-025 Capability Lifecycle and Compatibility, and CAP-027 JARVIS Meta-Architecture.
+- Corrected manifest inventory count to the verified pre-update GitHub tree; no raw incident evidence or host-security artifacts were added.
