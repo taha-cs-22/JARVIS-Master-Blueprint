@@ -3,7 +3,7 @@
 | ID | Topic | State | Required action |
 |---|---|---|---|
 | OD-001 | Raw Batch 01–08 ZIP import to GitHub | Not required for source use; not performed | Preserve archive hashes and source access; import only if a repository-local archive copy is explicitly desired |
-| OD-002 | Source-to-decision reconciliation | In progress | Complete paragraph-level mapping and superseded-decision resolution |
+| OD-002 | Source-to-decision reconciliation | In progress — Batch 01–06 inventory baselined; semantic mapping open | Complete paragraph-level mapping for 78 unique Markdown files / 2,407 raw blocks; record canonical targets, supersession, duplicates, rejections and unresolved items |
 | OD-003 | Realtime voice framework | Candidate only | Benchmark Pipecat vs LiveKit |
 | OD-004 | Egyptian Arabic STT/TTS selection | Candidate only | Benchmark engines on consented dialect set |
 | OD-005 | Model/provider roster | Dynamic | Review quality, privacy, terms, cost, data classes |
