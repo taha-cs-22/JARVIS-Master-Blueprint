@@ -1,3 +1,11 @@
+## 2026-12-03 — Batch 82: Batch 02 Transit and Network Systems reconciliation
+- Reconciled all 36 non-empty source blocks in the original Batch 02 Transit and Network Systems member.
+- Added the canonical transit/network contract for Physical, Neural, Knowledge, Trust and Mission Transit and separately governed World Gates.
+- Defined route identity/provenance/freshness, authoritative delivery and authorization semantics, overlay accessibility, failure/revocation behavior and acceptance.
+- Linked the specification from City Transit and Exploration Experience, Networking and Communication Infrastructure, Documentation Index, OpenCode Read Order and source crosswalk.
+- Updated Batch 02 progress to 514/592 blocks reviewed, 503 resolved and 11 owner-decision items remaining under OD-031/OD-032.
+- Documentation-only; no network activation, provider connection, external data transfer, Sandbox change, device control, physical actuation, deployment, credential or permission change. PR #1 remains Draft and unmerged.
+
 ## 2026-12-03 — Batch 81: Batch 02 City Economy and Resource Exchange reconciliation
 - Reconciled all 38 non-empty source blocks in the original Batch 02 City Economy and Resource Exchange member.
 - Added the City-facing resource accounting/exchange contract covering resource classes, authority ownership, measurement semantics, hierarchical mission budgets, reservation lifecycle, model/provider routing, scheduler priority alignment, cross-district transfer provenance, cost visibility, local storage/cleanup safety, failure and acceptance.
