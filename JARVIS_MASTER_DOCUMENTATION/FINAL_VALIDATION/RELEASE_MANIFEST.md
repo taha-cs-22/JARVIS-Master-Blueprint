@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private, `main`).  
-**Current inventory at this manifest update:** 379 tracked files (Batch 56; integrity inventory contains 378 entries and self-excludes this file).  
+**Current inventory at this manifest update:** 380 tracked files (Batch 57; integrity inventory contains 379 entries and self-excludes this file).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -54,3 +54,8 @@ All ten registered ZIP copies passed archive-level size/SHA-256/entry-count veri
 - Four expanded ADRs have 14/14 direct document targets resolving on the working branch.
 - Ten Batch 07–08 source Markdown documents were manually compared with original ZIP members; substantive content is preserved, with formatting/serialization differences only. Byte identity is not claimed.
 - Remaining release gates include formal schema meta-validation and positive/negative fixtures, full repository link/anchor/ID/dependency/contradiction analysis, Batch 01–06 source reconciliation, API/event compatibility, specialist benchmark fixtures, final integrity snapshot and human release approval.
+
+
+## Batch 57 source inventory update
+
+The six Batch 01–06 archives were reverified and deduplicated into 78 unique Markdown source members plus six JSON manifests. Their raw review volume is 2,407 paragraph blocks and 63,661 whitespace-delimited words. The inventory is recorded in `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTORY_BASELINE.md`. This does not complete paragraph-level reconciliation; that remains a release blocker.
