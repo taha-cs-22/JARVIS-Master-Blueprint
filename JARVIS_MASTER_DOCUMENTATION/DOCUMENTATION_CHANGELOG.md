@@ -46,3 +46,9 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - Added detailed district blueprints for JVC-05 Governance, JVC-06 Infrastructure, JVC-07 Exploration, JVC-08 Resilience, JVC-09 Assets, JVC-10 External Relations, JVC-11 Living Systems, JVC-12 World Network and JVC-Infinity Expansion Frontier.
 - District blueprints define purpose, neighborhoods, building portfolios, lifecycle/workflows, authority boundaries, workforce, interfaces, dependencies, resource models, failure behavior and acceptance criteria.
 - All 12 principal districts and the Expansion Frontier now have a detailed blueprint file; this does not imply implementation readiness or authorization.
+
+
+## 2026-12-03 — Canonical capability dossier deepening
+- Expanded CAP-001 through CAP-017 and CAP-020 through CAP-023 and CAP-026 from short summaries into detailed capability contracts.
+- Together with the previously expanded CAP-018, CAP-019, CAP-024, CAP-025 and CAP-027, all 27 canonical dossiers now include purpose, ownership, scope, dependencies/interfaces, governance boundaries, failure behavior and acceptance criteria.
+- Dossiers remain design contracts and do not authorize implementation.
