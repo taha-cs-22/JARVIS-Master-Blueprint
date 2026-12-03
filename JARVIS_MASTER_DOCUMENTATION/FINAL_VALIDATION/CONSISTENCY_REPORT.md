@@ -1,7 +1,7 @@
 # Consistency Report
 
 **Date:** 2026-12-03  
-**Status:** Preliminary review; not final acceptance. Latest verified tree contains 375 tracked files.
+**Status:** Preliminary review; not final acceptance. Latest verified working branch contains 379 tracked files (378 integrity entries; the integrity manifest excludes itself).
 
 ## Cross-document invariants
 - Suggest autonomy remains default; explicit scoped approval is required for execution, delegation, external effects and consequential actions.
@@ -32,13 +32,13 @@ Speaker recognition/voice identity is an explored optional feature only. It is n
 Voice-first conversation, Visual Presence/Idea Workspace, Civilization City v2.0, all district blueprints, all 27 capability dossiers, ADR-0001..0018 and historical 21-decision crosswalk, domain intelligence, Product Factory and infrastructure profiles have detailed ownership, authority, failure and acceptance sections.
 
 ## Selected verification evidence
-All 47 JSON Schema files parse as JSON and declare Draft 2020-12. Seven key navigation documents have no missing local links. Full-repository link scan, schema meta-validation, internal references and instance fixtures remain open.
+All 47 JSON Schema files parse as JSON and declare Draft 2020-12, have unique non-empty IDs, contain no reference keywords, and pass basic recursive type/enum/required-properties/pattern checks. Four expanded ADRs have 14/14 direct document targets resolving. Seven key navigation documents have no missing local links. Full-repository link scan, formal schema meta-validation and instance fixtures remain open.
 
 ## Known limitations
 - Full paragraph-level semantic review is incomplete.
 - Historical ZIP contents require paragraph-by-paragraph reconciliation.
 - Structural inventory and file size do not prove quality.
-- All 47 schema files parse as JSON and declare Draft 2020-12; meta-schema validation, reference resolution and representative instance fixtures remain pending.
+- All 47 schema files parse as JSON and declare Draft 2020-12, have unique IDs and pass basic structural checks; formal meta-schema validation and representative instance fixtures remain pending. No reference keywords were present in the current 47-file set.
 - API transport binding, consumer compatibility and some failure/recovery fixtures remain pending.
 - Host security validation is a separate active gate; containment report is not a clean bill of health.
 
@@ -48,7 +48,7 @@ Validate links/paths, unique IDs, ADR-to-registry mappings, requirement-to-accep
 ## Batch 56 follow-up
 
 - ADR-0010, ADR-0012, ADR-0014 and ADR-0015 were expanded into full decision contracts. All 18 current ADRs now have expanded records; statuses and approval boundaries remain unchanged.
-- Ten registered historical ZIP copies were rechecked from the user's Library. All matched registered sizes, SHA-256 values and entry counts, with unique internal paths. The two large Batch 07 cumulative copies were byte-identical.
+- Ten registered historical ZIP copies were rechecked from the user's Library. All matched registered sizes, SHA-256 values and entry counts, with unique internal paths. The two large Batch 07 cumulative copies were byte-identical. The ten Batch 07–08 Markdown source files were manually content-reconciled against their original ZIP members; substantive content is preserved, with formatting/serialization differences only.
 - These checks establish archive integrity and improved ADR depth only. They do not complete paragraph-level source reconciliation, full semantic consistency analysis or implementation acceptance.
 
 ## Batch 07–08 source identity caveat
