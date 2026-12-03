@@ -1,6 +1,6 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 402 tracked files; 401 integrity entries (self-excluded).  
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 403 tracked files; 402 integrity entries (self-excluded).  
 **Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level; Batch 61 reconciled all 79 Product Vision source blocks. Batch 01 paragraph-level semantic reconciliation is complete (598/598 blocks); Batch 02–06 and other historical source reconciliation plus final release validation remain open; not released.
 
 ## Locked and approved product decisions
@@ -153,3 +153,10 @@ Paragraph-level reconciliation against original Batch 01–06 archives and other
 - Verified the original Batch_01_MANIFEST.json field-by-field: 11/11 member paths, byte sizes, whitespace word counts and SHA-256 hashes match the ZIP contents.
 - Batch 01 closure: 598/598 Markdown source blocks dispositioned; zero unaccounted blocks and zero unresolved dispositions.
 - Batch 02–06 and other historical source reconciliation remain open. Independent final-release validation and human review remain required.
+
+
+## Batch 72 — Batch 02 Civilization Master Map reconciliation
+
+- Reconciled all 58 non-empty blocks in the original Batch 02 Civilization Master Map; 56 resolved and two district-count blocks explicitly unresolved.
+- Added OD-031 for the discrepancy between the approved 12-principal-district direction and JVC-00..JVC-12 registry enumeration. All IDs are preserved pending owner clarification.
+- Batch 02 progress: 58/592 blocks reviewed; 56 resolved, two unresolved. Batch 01 remains closed at 598/598.
