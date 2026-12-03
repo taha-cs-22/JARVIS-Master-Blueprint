@@ -1,9 +1,23 @@
-# ADR-0007 — Local-First and Model Strategy
+# ADR-0007 — Local-First and Cost-Conscious Model Strategy
 
-**Status:** ACCEPTED STRATEGIC DIRECTION; provider choices remain conditional. **Implementation authorization:** None.
+**Status:** Accepted strategic direction; specific providers remain unselected. **Implementation authorization:** Not granted.
+
+## Context
+The user prioritizes privacy and local control while currently preferring a free/low-cost route. Target hardware is constrained and has no NVIDIA GPU; a large always-on local model cannot be assumed feasible.
 
 ## Decision
-Prioritize privacy and local control. Initially use low-cost/free hosted model APIs where approved, with a provider gateway and deterministic mock provider. Local model runtime is deferred until hardware feasibility is demonstrated. Paid subscriptions/services are not assumed.
+- Prefer local processing/storage when practical and safe.
+- Initially evaluate approved low-cost/free hosted model APIs through a provider-neutral Model Gateway.
+- Use deterministic mock providers for tests.
+- Defer local model runtime until feasibility is benchmarked on actual hardware.
+- Do not assume paid subscriptions, paid cloud infrastructure or external accounts.
+- No provider/model is permanently selected by this ADR.
 
 ## Consequences
-Data-class routing and provider disclosure are mandatory. Provider fallback cannot widen data sharing or cost. Candidate models are evaluated by quality, speed, reliability, language performance, privacy, and cost. No provider/model is permanently selected by this ADR.
+Data-class routing, minimization, disclosure, quotas and cost ceilings are mandatory. Provider selection must compare quality, latency, reliability, Egyptian Arabic, privacy/data retention, egress, licensing, Windows compatibility, resource footprint, cost and exit strategy. Silent fallback may not widen data sharing or cost.
+
+## Rejected alternatives
+Assuming a large local model is always best; hard-coding one hosted provider; silently routing restricted data to another provider; and adopting paid services without user approval.
+
+## Revisit
+Provider choices may be proposed based on benchmark evidence. Adoption, subscription, external account creation, model download or cloud deployment requires separate explicit approval.
