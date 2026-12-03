@@ -78,12 +78,12 @@ All 67 original Batch 01 `FR-*` identifiers were re-extracted from `JARVIS_MASTE
 All historical Batch 01 requirement IDs are mapped to current design documents and intended verification groups. Code references, commits, actual test IDs/results, evidence artifacts and human acceptance remain pending until an implementation work package is separately authorized and executed.
 
 
-## Batch 59 follow-up — FR identifier reconciliation (resolved at identifier level)
+## Batch 59 follow-up — FR/NFR identifier reconciliation (verified at identifier level)
 
-The original Batch 01 ZIP was re-materialized from the Library and its functional and non-functional source members were inspected directly. The original functional source member `03_FUNCTIONAL_REQUIREMENTS.md` contains 67 unique historical `FR-*` identifiers. A bidirectional set comparison against `01_PRODUCT_FOUNDATION/FUNCTIONAL_REQUIREMENTS_DETAILED.md` found zero missing historical IDs and zero unexpected IDs outside the historical set plus the ten approved later additions.
+The original Batch 01 ZIP was re-materialized from the Library and its functional and non-functional source members were inspected directly. The original functional source member `03_FUNCTIONAL_REQUIREMENTS.md` contains 67 unique historical `FR-*` identifiers. The current detailed FR specification contains 77 unique identifiers: all 67 historical IDs plus the ten approved later additions. A bidirectional set comparison found zero missing historical IDs and zero unexpected IDs outside the historical set plus the approved additions.
 
-The earlier Batch 58 count-only interpretation was incorrect: the detailed FR file had 76 IDs because the later addition `FR-A11Y-001` was named in the additions list but its requirement statement was absent. Batch 59 restored the explicit statement. The detailed FR specification now contains 77 IDs (67 historical + 10 later additions), with no historical FR identifier missing.
+The Batch 58 count of 76 was caused by an extraction-pattern defect: `FR-[A-Z]+-NNN` did not match the alphanumeric family in `FR-A11Y-001`. The corrected pattern is `FR-[A-Z0-9]+-NNN`. The `FR-A11Y-001` requirement was already present and is grounded by `19_CAPABILITY_DOSSIERS/CAP-026_UNIVERSAL_ACCESSIBILITY.md`; Batch 59 refined its wording, not its identifier presence.
 
-The original Batch 01 `04_NON_FUNCTIONAL_REQUIREMENTS.md` source member contains 46 unique `NFR-*` identifiers; all 46 are represented in the current detailed NFR specification. This remains identifier-level evidence, not paragraph-level semantic proof.
+The original Batch 01 `04_NON_FUNCTIONAL_REQUIREMENTS.md` source member contains 46 unique `NFR-*` identifiers; all 46 are represented in the current detailed NFR specification.
 
 **Disposition:** historical Batch 01 FR/NFR identifier preservation is verified. Paragraph-level meaning, rationale, acceptance details, and supersession reconciliation remain open. No implementation or release claim follows from this check.
