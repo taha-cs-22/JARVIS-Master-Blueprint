@@ -1,36 +1,34 @@
 # Consistency Report
 
 **Date:** 2026-12-03  
-**Status:** Preliminary cross-document review; not final acceptance.
+**Status:** Preliminary review; not final acceptance. Latest verified tree contains 345 tracked files.
 
-## Verified structural baseline
-- Recursive GitHub tree: 340 tracked files; manifest count and directory counts match.
-- Master Capability Registry: 27 capability rows, each linked to one canonical dossier.
-- Capability dossiers: 27.
-- Civilization City: 12 districts plus Expansion Frontier; 87 canonical building IDs mapped to 14 detailed blueprint files.
-- Specialist domains: six playbooks and six tool catalogs.
-- JSON Schema: 47 files; JSON syntax checks recorded, meta-schema and instance validation pending.
-- Logical API/event catalog, data classification/flow matrix and 13 critical sequence/data-flow diagrams published.
-- OpenCode read order, first-run checklist, implementation contract and batch reports published.
+## Cross-document invariants
+- Suggest autonomy remains the default. Explicit, scoped approval is required for execution, delegation, external effects and consequential actions.
+- Immersive, Compact and Hidden are locked visibility modes.
+- Energy Core, Holographic Avatar and Hybrid are adaptive presentation forms. Presentation changes cannot alter identity, persona, voice, memory, permissions, autonomy or approval.
+- Idea Workspace is collaborative design; material edits create new versions and invalidate prior approval.
+- JARVIS City is a runtime projection/read model and cannot directly execute or authorize work.
+- Runtime and Desktop UI have separate lifecycles; reconnect must not create a duplicate runtime authority.
+- Agent consensus, model confidence, memory and simulation are advisory; none is an approval source.
+- Reality branches and simulations remain isolated; merge is a proposal and must pass normal authorization.
+- Personal Data Sovereignty governs collection, access, transfer, retention, export and deletion accounting.
+- Evidence hashes prove byte integrity, not factual truth; provenance and verification remain separate.
+- Context handoff does not transfer permissions, credentials or approvals.
+- Capability Lifecycle and Meta-Architecture cannot self-authorize activation or permission changes.
+- Local-first and low-cost are design preferences; no paid provider or infrastructure is selected by implication.
+- Documentation approval is not implementation authorization.
 
-## Invariants reviewed
-- Suggest autonomy and explicit approval are repeated across ADRs, governance, work packages, and OpenCode contract.
-- Immersive, Compact, and Hidden remain locked visibility modes.
-- Energy Core, Holographic Avatar, and Hybrid are presentation identities; adaptive presentation cannot change JARVIS identity or authority.
-- JARVIS City is a runtime projection and not an execution authority.
-- Runtime and Desktop have separate lifecycles; UI reconnect does not create a second runtime.
-- Agent permissions are bounded by approved work-package scope; agent consensus is not approval.
-- Simulation and reality branches are isolated from production; branch merge is a proposal, not automatic mutation.
-- Personal data sovereignty governs memory, devices, connectors, export, retention, and deletion.
-- Capability lifecycle and Meta-Architecture cannot self-authorize activation or permission changes.
-- Local-first and cost-conscious model strategy remains a preference; no provider or infrastructure is selected by implication.
+## Recent detailed-spec alignment
+Voice-first conversation, Visual Presence/Idea Workspace, Civilization City v2.0, CAP-018, CAP-019, CAP-024, CAP-025 and CAP-027 have been expanded with explicit ownership, authority boundaries, failure behavior and acceptance criteria. The OpenCode contract remains the authority for implementation gating.
 
 ## Known limitations
-- This is not a full semantic review of every paragraph or link.
-- Historical ZIPs are not imported as raw files; archive-to-blueprint mapping remains preliminary.
-- Some historical documents may contain older or superseded assumptions; these must not silently override later locked decisions.
-- JSON syntax checks do not establish Draft 2020-12 meta-schema validity or instance correctness.
-- API transport binding, consumer compatibility, and some failure/recovery fixtures remain pending.
+- Full paragraph-level semantic review is incomplete.
+- Historical ZIP contents have not yet been reconciled paragraph by paragraph; old source text may contain superseded decisions.
+- Structural inventory and short-file heuristics do not prove quality.
+- JSON syntax checks do not establish schema meta-validation or correct runtime instances.
+- API transport binding, consumer compatibility and some failure/recovery fixtures remain pending.
+- Security validation of the host is a separate active gate; the containment report is not a clean bill of health.
 
 ## Required final checks
-Run Markdown link/path validation, unique ID validation, ADR-to-registry mapping, requirement-to-acceptance mapping, capability ownership/interface/resource checks, dependency-cycle analysis, and contradiction review. Validate all schemas against the meta-schema and test fixtures. Produce per-file checksums and a final release snapshot. Human review is required before declaring release.
+Validate links/paths, unique IDs, ADR-to-registry mappings, requirement-to-acceptance mappings, capability ownership/interfaces/data classes/permissions/resources, dependency cycles, duplicate responsibilities and contradictions. Validate all schemas against the meta-schema and representative fixtures. Produce per-file hashes and a reproducible release snapshot. Human review is required before release.

@@ -1,41 +1,46 @@
 # Documentation Completeness Report
 
 **As of:** 2026-12-03  
-**Verified GitHub inventory:** 340 tracked files.  
-**Coverage:** 27 canonical capability dossiers; 12 districts plus Expansion Frontier; 87 canonical building registry entries; 14 detailed building blueprint files; six specialist-domain playbooks and six tool catalogs; 47 JSON Schema files; 13 critical sequence/data-flow diagrams.  
-**Status:** Broad detailed design baseline published. Final semantic/source reconciliation remains pending.
+**Verified GitHub inventory:** 345 tracked files on `main` (recursive Git tree).  
+**Status:** Broad design baseline with detailed subsystem coverage; final completeness is **not yet certified**.
 
-## Coverage
-1. **Product:** vision, non-negotiables, product/functional/non-functional requirements.
-2. **Architecture:** system context, master architecture, principles, service ownership, integration matrix and ADRs.
-3. **Civilization City:** master blueprint, 12 districts and frontier, neighborhood directory, 87 building IDs, 14 building blueprint files, City OS, population, economy, history, spatial layers, activity/ambience/events, transit, directors, special systems, dashboards and Product Factory.
-4. **Experience:** voice-first, Egyptian Arabic, persona, local wake/audio privacy, STT/TTS evaluation, dialogue state, Energy Core, locked visibility modes, adaptive Energy Core/Avatar/Hybrid, Idea Workspace, device ecosystem, accessibility and notifications.
-5. **Intelligence and workforce:** model gateway, agents, six professional-domain curricula/playbooks, six tool catalogs, benchmark tasks, dataset governance, decision intelligence, verification, strategic foresight, Venture Studio, Engineering Lab, threat protection and Personal Growth.
-6. **Missions and operations:** mission/work-package lifecycle, Personal OS, goals/projects/commitments, attention management and user journeys.
-7. **Data and knowledge:** memory/Hindsight adapter, data sovereignty, graph, evidence provenance, temporal intelligence, context continuity, digital legacy, export and retention.
-8. **Governance/security:** identity, permissions, approval, zero trust, secrets, privacy, audit, incident response, capability lifecycle/compatibility, Meta-Architecture and data classification/flow.
-9. **Infrastructure:** local/hybrid topology, Windows runtime, worker isolation, storage, network, provider infrastructure, resource budgets, deployment and recovery.
-10. **Simulation/evolution:** digital twins, what-if, reality versioning/branch merge, systemic risk/cascade analysis and continuous evolution.
-11. **Visual/spatial:** renderer, City projection, performance, adaptive quality, accessibility and 13 sequence/data-flow diagrams.
-12. **Contracts and handoff:** 47 JSON Schemas, logical API/event catalog, OpenCode contract/read order/first-run checklist/execution protocol, acceptance catalog, traceability, open decisions and validation procedures.
+## Structural coverage
+- 27 canonical capability dossiers.
+- 12 principal City districts plus Expansion Frontier.
+- 87 canonical building registry entries and 14 detailed building blueprint files.
+- Six specialist-domain playbooks and six tool catalogs.
+- 47 JSON Schema files.
+- 13 critical sequence/data-flow diagrams.
+- Product vision and requirements; master architecture and service ownership; voice and experience; Idea Workspace; City/civilization; agent workforce; missions and Personal OS; data/memory/knowledge; governance/security; infrastructure/runtime; simulation/evolution; visual/spatial engine; implementation roadmap; acceptance/testing; operations/recovery; ADRs; schemas/contracts; traceability; OpenCode handoff.
 
-## Verified structural checks
-- Recursive GitHub tree contains 340 tracked files.
-- Manifest directory counts are computed from the same tree.
-- 27 capability dossiers are present and linked from the Master Capability Registry.
-- 87 canonical building entries map to 14 detailed building blueprint files.
-- Six domain playbooks and six tool catalogs are present.
-- 47 JSON Schema files exist; 28 were previously fetched/parsed and 19 new files were parsed before commit.
-- OpenCode read order, implementation contract, first-run checklist, capability registry, schema catalog, data classification matrix and batch reports are present.
-- Batch 37–52 reports record the latest additions.
+## Detailed specifications expanded in this validation cycle
+- Voice-first conversational experience: lifecycle, Egyptian Arabic and code-switching, local wake/audio privacy, dialogue behavior, approval semantics, degraded modes and acceptance.
+- Visual Presence and Idea Workspace: three locked visibility modes, three adaptive presentation forms, separation of identity/authority, state model, collaborative versioned design, approval-bound work-package handoff, accessibility and resource constraints.
+- Civilization City v2.0: all districts, spatial layers, transit, building contracts, city systems, read-model boundaries, resource/security controls and acceptance.
+- CAP-018 Personal Data Sovereignty: inventory, data classes, user operations, deletion semantics, provider transfer controls and receipts.
+- CAP-019 Evidence & Truth Provenance: evidence envelopes, claims, provenance graph, verification states, ingestion and chain of custody.
+- CAP-024 Universal Context Continuity: context layers, handoff packages, device trust, authority non-transfer, runtime ownership and conflict handling.
+- CAP-025 Capability Lifecycle & Compatibility: descriptors, lifecycle, compatibility, dependency governance, migration and deprecation.
+- CAP-027 JARVIS Meta-Architecture: architecture health/drift, evidence, proposals and explicit self-authorization prohibitions.
 
-## Outstanding before final release
-1. Paragraph-level reconciliation against original Batch 01–08 source archives, including superseded historical assumptions.
-2. Curated licensed/consented specialist reference libraries and held-out benchmark fixtures.
-3. JSON Schema Draft 2020-12 meta-schema validation and positive/negative instance tests for all 47 files.
-4. Transport-specific API/event binding and consumer compatibility tests.
-5. Automated link/path, unique-ID, ADR/requirement/capability mapping, dependency-cycle and contradiction checks.
-6. Per-file checksums and final human release review.
+## Verification basis and limitations
+- Recursive GitHub tree returned 345 blob entries; repository remains private.
+- Manifest and changelog were updated to record the latest specification expansions.
+- Structural counts establish file presence, not semantic completeness.
+- Existing compact files still require a content-depth audit; 345 files must not be interpreted as 345 complete specifications.
+- Historical Batch 01–08 source archives require paragraph-level reconciliation. Newly authored/integrated specifications are not represented as verbatim source copies.
+- JSON syntax validation is not equivalent to Draft 2020-12 meta-schema or instance validation.
+- API/event transport binding and downstream consumer compatibility remain pending.
+
+## Outstanding release gates
+1. Reconcile every historical source decision and identify superseded statements.
+2. Audit every approved requirement/capability for purpose, scope, owner, interfaces, data classes, permissions, dependencies, resource budget, lifecycle, failure behavior and acceptance evidence.
+3. Validate all internal links, paths, stable IDs, ADR mappings and requirement-to-test traceability.
+4. Validate all 47 schemas against Draft 2020-12 and positive/negative fixtures.
+5. Review dependency cycles, contradictions, duplicate ownership and authority-boundary violations.
+6. Complete specialist reference libraries and held-out benchmark fixtures.
+7. Generate per-file checksums and a reproducible release snapshot.
+8. Obtain final human review.
 
 ## Completion rule
-Do not label the repository “final complete” until every approved capability maps to requirements, owner, interfaces, dependencies, data classes, permissions, resource model, lifecycle, failure modes, acceptance tests and implementation-authorization boundary. Do not claim historical archive files are verbatim imports; they remain source references pending paragraph-level reconciliation.
+Do not label the repository final, complete, or implementation-ready until every approved design decision is traceable to detailed requirements, architecture, contracts, dependencies, data/permission/resource rules, failure modes, acceptance criteria and OpenCode instructions—and all release gates above have evidence.

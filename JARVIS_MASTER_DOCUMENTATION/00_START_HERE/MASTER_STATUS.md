@@ -1,28 +1,43 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, `main` branch. **Verified inventory:** 340 tracked files.  
-**Coverage:** 27 canonical capability dossiers; 12 city districts plus Expansion Frontier; 87 canonical building registry entries; 14 detailed building blueprint files; six specialist-domain playbooks and six tool catalogs; 47 JSON Schema files; 13 critical sequence/data-flow diagrams.
+**Repository:** Private, `main` branch. **Verified inventory:** 345 tracked files (latest recursive Git tree).  
+**Coverage claims are structural inventories, not proof that every paragraph has passed semantic review.**
 
-## Product decisions
-Local-first personal desktop operations platform; voice-first natural conversation; Egyptian Arabic with adaptive technical terminology; local wake-word; background startup after logon without opening UI; Suggest autonomy; explicit approval for execution/delegation/consequential actions; Immersive/Compact/Hidden visibility modes locked; Energy Core/Avatar/Hybrid presentation adaptive but independent from identity/authority; Idea Workspace; JARVIS City as runtime projection; infinite hybrid city; continuous evidence-backed evolution proposals with human approval.
+## Product decisions — locked/approved design
+- JARVIS is a local-first personal desktop intelligent operations platform, not a generic chatbot or web app.
+- Voice-first natural conversation; Egyptian Arabic first-class with adaptive Arabic/English technical terminology and cinematic-but-clear delivery.
+- Local wake-word. Runtime starts automatically in the background after user logon; UI does not auto-open.
+- Autonomy mode is Suggest. Research, analysis, discovery, challenge, simulation and proposals are allowed within permitted scope; execution, delegation and consequential actions require explicit scoped approval.
+- Immersive, Compact and Hidden visibility modes are locked.
+- Energy Core, Holographic Avatar and Hybrid are adaptive presentation forms only; they cannot change identity, persona, voice, memory, permissions or approval policy.
+- Idea Workspace is a collaborative split-screen design surface; approval is required before creating execution work packages.
+- “Show work” opens JARVIS City. City is a runtime projection/read model, never an independent authority.
+- City scale is logically infinite; urban planning and personality are hybrid; 12 districts plus Expansion Frontier and three spatial layers are approved.
+- Continuous evolution is Observe → Discover → Challenge/Simulate → Propose → Human Approval → Execute → Evaluate/Learn. Meta-Architecture cannot self-authorize.
+- Design approval is not implementation authorization.
 
-## Documentation coverage
-Detailed product/functional/non-functional requirements; master architecture, service ownership and integration; 27 capability dossiers; 12 districts plus frontier and 87 building entries; city spatial layers, events, transit, directors, economy and special systems; voice/experience, presence and Idea Workspace; six professional-domain curricula/playbooks and six tool catalogs; agent workforce and model gateway; mission/work-package lifecycle; data sovereignty, memory, knowledge graph, provenance, temporal intelligence, context continuity and digital legacy; security/governance and data classification; technical/data architecture and logical API/event catalog; infrastructure and Windows runtime; digital twin, reality branches and systemic risk; visual/accessibility; 47 JSON schemas; 13 sequence/data-flow diagrams; OpenCode handoff and first-run checklist; traceability and validation.
+## Documentation inventory
+- 27 canonical capability dossiers.
+- 12 principal districts plus JVC-∞ Expansion Frontier.
+- 87 canonical building registry entries and 14 detailed building blueprint files.
+- Six specialist-domain playbooks and six tool catalogs.
+- 47 JSON Schema files.
+- 13 critical sequence/data-flow diagrams.
+- Product, architecture, experience, city, intelligence, agent, mission, memory/knowledge, governance/security, infrastructure, simulation, visual, operations, roadmap, contracts, traceability and OpenCode handoff materials.
+- Historical source archives are registered and reconciled at a preliminary level; raw ZIPs are not committed to GitHub.
 
-## Latest documentation batches
-- Batch 37–38: 19 additional machine-readable schemas; API/event/failure, benchmark, sovereignty, reality-branch, capability migration, city projection, Personal OS and OpenCode execution specs.
-- Batch 39–46: detailed building blueprints and 87-entry catalog; six domain playbooks/tool catalogs; 27 canonical capability dossiers.
-- Batch 47–50: detailed city spatial/activity/transit/economy/special systems; sequence/data-flow diagrams; logical API/event catalog; data classification/flow matrix; strengthened OpenCode contract and documentation rules.
-- Batch 51–52: detailed runtime architecture, dependency/delivery sequence, infrastructure readiness gates and OpenCode first-run checklist.
+## Latest documentation work
+- Expanded normative voice-first conversation lifecycle, Egyptian Arabic/code-switch requirements, audio privacy pipeline, approval semantics, failure behavior and acceptance criteria.
+- Expanded locked visibility modes, adaptive presentation forms, Energy Core state model, Idea Workspace collaboration/versioning and approval-bound handoff.
+- Expanded Civilization City v2.0 master blueprint: districts, layers, transit, building model, special systems, authority boundaries, privacy, resource governance and acceptance criteria.
+- Expanded CAP-018 Personal Data Sovereignty, CAP-019 Evidence & Truth Provenance, CAP-024 Universal Context Continuity, CAP-025 Capability Lifecycle & Compatibility, CAP-027 JARVIS Meta-Architecture.
+- Updated documentation manifest and changelog. Latest content commits are recorded in Git history.
 
 ## Implementation status
-Documentation only. No source changes, deployment, dependency installation, external service setup, spending, or permission changes are authorized by this repository.
+Documentation work only. No source changes, deployment, dependency installation, external service setup, spending, or permission changes are authorized by this repository.
 
-## Active cautions
-P3 acceptance remains incomplete. A host security incident was under investigation; do not assume containment or host cleanliness. Do not resume P3/Sandbox operations until verified containment and host assessment. Full-suite green has not been established.
+## Host security / P3 gate
+A containment report states that the identified process tree and Run-key persistence were contained, the VBE was quarantined, port 9222 remained closed, and Defender Full Scan completed with 22 detection records (including 15 new course/lab detections). This is not a clean scan and does not prove the host is fully clean. Post-containment read-only validation remains pending. PowerReg Scheduler.exe remains separately unreviewed; the original launcher remains unproven; quarantined course resources have not been restored. Do not resume P3 or Windows Sandbox until the separate security validation and explicit resumption approval.
 
-## Provenance
-Historical Batch 01–08 archives are in the user's Library. Eight ZIPs contain 223 entries and 110 unique content hashes after deduplication. Raw ZIPs are not committed to GitHub. Archive-to-Blueprint reconciliation remains preliminary; newly authored specifications are not represented as verbatim source copies.
-
-## Remaining validation
-Paragraph-level source reconciliation; specialist reference libraries and held-out benchmark fixtures; full JSON Schema meta-schema and instance validation; transport-specific API/event tests; cross-reference/ID/dependency-cycle/contradiction checks; per-file checksums; final human release approval.
+## Remaining documentation validation
+Paragraph-level reconciliation against original Batch 01–08 archives; specialist reference/benchmark fixtures; JSON Schema Draft 2020-12 meta-schema and instance validation; API/event consumer compatibility; link/path/ID/dependency-cycle/contradiction checks; per-file checksums; final human release review.
