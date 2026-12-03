@@ -1,7 +1,7 @@
 # Consistency Report
 
 **Date:** 2026-12-03  
-**Status:** Preliminary review; not final acceptance. Latest verified working branch contains 387 tracked files (386 integrity entries; the integrity manifest excludes itself).
+**Status:** Preliminary review; not final acceptance. Current working-branch inventory is maintained in the Documentation Manifest and Git blob integrity manifest; the latest Batch 90 checkpoint contains 427 tracked files (426 integrity entries; the integrity manifest excludes itself).
 
 ## Cross-document invariants
 - Suggest autonomy remains default; explicit scoped approval is required for execution, delegation, external effects and consequential actions.
@@ -35,8 +35,8 @@ Voice-first conversation, Visual Presence/Idea Workspace, Civilization City v2.0
 All 47 JSON Schema files parse as JSON and declare Draft 2020-12, have unique non-empty IDs, contain no reference keywords, and pass basic recursive type/enum/required-properties/pattern checks. Four expanded ADRs have 14/14 direct document targets resolving. Seven key navigation documents have no missing local links. Full-repository link scan, formal schema meta-validation and instance fixtures remain open.
 
 ## Known limitations
-- Full paragraph-level semantic review is incomplete.
-- Historical ZIP contents require paragraph-by-paragraph reconciliation.
+- Batch 01–06 source-block accounting is closed at 2,407/2,407; Batch 07–08 ten source Markdown documents were manually compared in full. Full cross-document contradiction/dependency/authority analysis remains incomplete.
+- Historical Batch 01–06 source blocks have explicit dispositions; Batch 07–08 content comparisons preserve substantive content with formatting/serialization differences only. Byte identity is not claimed.
 - Structural inventory and file size do not prove quality.
 - All 47 schema files parse as JSON and declare Draft 2020-12, have unique IDs and pass basic structural checks; formal meta-schema validation and representative instance fixtures remain pending. No reference keywords were present in the current 47-file set.
 - API transport binding, consumer compatibility and some failure/recovery fixtures remain pending.
@@ -64,3 +64,8 @@ Six registered Batch 01–06 ZIPs were reverified against the archive register. 
 ## Batch 90 source reconciliation status
 
 Batch 01–08 source reconciliation is complete for the registered archive set. Batch 01–06 have source-block disposition reports; ten Batch 07–08 Markdown documents have full manual content comparison with formatting/serialization-only differences. No byte-identity claim is made. The 11 Batch 02 owner decisions OD-031/OD-032 remain open. Final consistency validation is still pending.
+
+
+## Batch 90 source accounting update
+
+The distinct updated Batch 03 Documentation Index version contains 13 non-empty blocks and is reconciled in Batch 90. Batch 03 therefore totals 311/311 (298 new specifications plus 13 index blocks). Across Batch 01–06, all 2,407 distinct source blocks are accounted for. Batch 07–08 ten Markdown documents were manually compared in full and preserve substantive content; formatting/serialization differences only, byte identity not claimed. OD-031/OD-032 remain owner decisions. Full semantic contradiction/dependency analysis, formal schema/instance validation, API/event compatibility, benchmarks, license/consent review and final human release approval remain open.
