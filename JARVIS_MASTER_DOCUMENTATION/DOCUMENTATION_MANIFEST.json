@@ -6,7 +6,7 @@
   "branch": "docs/adr-expansion-2026-12-03",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 389,
+  "tracked_file_count": 390,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION": 2,
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 11,
@@ -39,7 +39,7 @@
     "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY": 5,
     "JARVIS_MASTER_DOCUMENTATION/19_CAPABILITY_DOSSIERS": 28,
     "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 5,
-    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 16,
+    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 17,
     "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 7,
     "JARVIS_MASTER_DOCUMENTATION/PHASE_07": 14,
     "ROOT": 1
@@ -174,7 +174,7 @@
     "Batch 57: reverified six Batch 01–06 ZIPs and added a deduplicated source inventory baseline (78 Markdown files, six JSON manifests, 2,407 raw paragraph blocks); semantic reconciliation remains open.",
     "Batch 57 follow-up: Batch 01 historical FR/NFR/REQ/ADR identifier families checked against canonical requirement specifications and crosswalks; semantic paragraph reconciliation remains open.",
     "Batch 57 follow-up: added a standalone historical source inventory completion report, corrected status/release metadata formatting and branch labels, and refreshed integrity inventory.",
-    "Batch 58: independently audited current FR/NFR identifier counts and documented an unresolved one-ID discrepancy between the 67-ID historical FR checkpoint and 66 current non-later-addition FR IDs."
+    "Batch 59: source-backed Batch 01 FR/NFR identifier reconciliation; 67/67 historical FR IDs and 46/46 historical NFR IDs present; FR-A11Y-001 restored; paragraph-level review remains open."
   ],
   "detailed_district_blueprint_files": 14
 }
