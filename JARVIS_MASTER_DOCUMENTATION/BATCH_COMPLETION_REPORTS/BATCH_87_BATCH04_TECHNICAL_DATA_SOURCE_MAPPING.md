@@ -1,6 +1,6 @@
 # Batch 87 — Batch 04 Technical and Data Architecture Source Mapping
 
-**Status:** Archive and source manifest verified; 14/14 source files mapped to same-path canonical documents; paragraph-level semantic dispositions remain pending.  
+**Status:** Supporting archive/source inventory checkpoint. The companion BATCH_87_BATCH04_TECHNICAL_DATA_ARCHITECTURE_RECONCILIATION.md contains the full 405/405 source-block disposition register and closes Batch 04 source accounting.  
 **Date:** 2026-12-03  
 **Scope:** Source inventory/mapping only; not a semantic reconciliation closure or implementation authorization.
 
@@ -57,7 +57,7 @@ The current same-path canonical files retain the corresponding source document i
 - open technology decisions, benchmark principles, resource envelope and ADR workflow;
 - end-to-end voice, research, agent, memory, desktop, external connector and recovery flows.
 
-This is a file/section-outline mapping checkpoint only. It does not prove that every source paragraph's meaning, constraint, example, identifier or acceptance case is preserved.
+This inventory checkpoint is superseded for source-accounting status by the companion Batch 87 reconciliation report, which provides the 405-block disposition register, cross-cutting authority analysis and explicit closure. Retain this file as archive/manifest and source-volume evidence; use the companion report as the canonical Batch 04 completion record.
 
 ## 4. Required semantic reconciliation
 
@@ -91,3 +91,6 @@ Special attention is required for:
 - Batch 05–06 and independent final validation remain open.
 
 Documentation-only. No source code, runtime, provider, host setting, purchase, cloud deployment or permission change was performed. PR #1 remains Draft and unmerged.
+
+
+**Companion completion record:** BATCH_87_BATCH04_TECHNICAL_DATA_ARCHITECTURE_RECONCILIATION.md. It supersedes the interim pending-semantic-review status in this inventory checkpoint.
