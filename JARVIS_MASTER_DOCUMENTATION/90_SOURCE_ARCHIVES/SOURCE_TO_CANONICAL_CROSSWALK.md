@@ -128,3 +128,6 @@ A Git-blob comparison of the five Batch 07 implementation/quality/work-package M
 
 
 **Batch 75 Neighborhood Directory reconciliation:** All 36 non-empty blocks in the original Batch 02 Neighborhood Directory have explicit dispositions. Historical JVC-04/JVC-11 neighborhood allocations were mapped to the later canonical detailed blueprints and their capabilities redistributed to JVC-02, JVC-04, JVC-11 and specialist services. No capability was silently discarded. Batch 02 progress: 206/592 blocks reviewed; 196 resolved, 10 owner-decision items remain under OD-031/OD-032.
+
+
+**Batch 76 Building Blueprint Standard reconciliation:** All 35 non-empty blocks in the original Batch 02 Building Blueprint Standard have explicit dispositions. The canonical standard now includes all mandatory blueprint sections, workforce/service/resource/governance contracts, lifecycle semantics, construction/operational gates, anti-patterns and acceptance criteria. One nested-ID example remains subject to OD-032; no existing IDs were changed. Batch 02 progress: 241/592 reviewed; 230 resolved, 11 unresolved owner-decision items remain.
