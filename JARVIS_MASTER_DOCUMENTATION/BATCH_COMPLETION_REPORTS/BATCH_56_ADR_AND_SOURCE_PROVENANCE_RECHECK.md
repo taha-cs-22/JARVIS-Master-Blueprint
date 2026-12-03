@@ -77,3 +77,13 @@ A follow-up comparison computed each original ZIP member's Git blob SHA-1 (`SHA1
 | Batch 08 Runtime Architecture | `001a2ef02e8998a3bfdfa0ea902b142a8de71222` | `ea2cb03d0e43c3694504894584fff103915bfc4f` |
 
 A SHA mismatch proves byte inequality only. It does **not** establish whether the difference is formatting, normalization, editorial change, omission or semantic drift. No claim of semantic equivalence is made. The original ZIP members remain the authoritative historical evidence; a document-by-document content diff and paragraph-level reconciliation are still required before calling these files faithful reproductions.
+
+## 7. Manual content reconciliation result for Batch 07–08
+
+After the byte-level comparison, the full text of all ten original Markdown members was manually compared with the corresponding current GitHub documents. **All ten retain the same substantive sections, requirements, constraints, decisions and acceptance content. No substantive omission or decision change was identified in this ten-document set.**
+
+The observed differences are Markdown serialization/formatting normalization, including list indentation, table syntax, and line wrapping. Therefore:
+- Byte identity: **not preserved** (10/10 Git blob hashes differ).
+- Substantive content in the ten checked documents: **manually reconciled**.
+- Current GitHub documents should be described as formatting-normalized text recoveries, not byte-identical copies.
+- Paragraph-level reconciliation for the remaining Batch 01–06 source material and any other historical files remains open.
