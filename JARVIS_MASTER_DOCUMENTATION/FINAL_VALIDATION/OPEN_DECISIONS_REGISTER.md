@@ -33,3 +33,5 @@
 | OD-029 | Local model runtime | Open/deferred | Evaluate model quality, hardware fit, offline value, license and privacy before adoption |
 
 | OD-030 | Cloud provider topology | Open/deferred; no topology selected | Preserve local-first operation; evaluate privacy, data residency, egress, reliability, latency, cost and operational burden only if a demonstrated need exists. Any cloud deployment requires separate explicit user authorization. This carries forward historical JARVIS-OPEN-010. |
+
+| OD-031 | Batch 02 City district-count semantics | Open — owner clarification required | Product-approved direction is 12 principal districts plus Expansion Frontier, but Batch 02/current registry enumerate JVC-00 through JVC-12 plus JVC-∞. Confirm whether JVC-00 Central Citadel is a hub outside the 12-principal count or whether the registry taxonomy must change. Preserve all IDs; do not renumber/delete/merge/reclassify before approval. |
