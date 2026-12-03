@@ -134,3 +134,6 @@ A Git-blob comparison of the five Batch 07 implementation/quality/work-package M
 
 
 **Batch 77 Central Citadel reconciliation:** All 51 non-empty blocks in the original Batch 02 Central Citadel Blueprint have explicit dispositions and are resolved against the current JVC-00 detailed blueprint. All seven neighborhoods and seven primary buildings are preserved; Executive Intelligence and Mission Control remain Command Tower facilities, and memory/policy/mission ownership boundaries are explicit. The Citadel's symbolic/navigation role may support treating JVC-00 as a hub outside the 12-district count, but OD-031 remains open for owner confirmation. Batch 02 progress: 292/592 reviewed; 281 resolved, 11 owner-decision items remain.
+
+
+**Batch 78 Intelligence District reconciliation:** All 75 non-empty blocks in the original Batch 02 Intelligence District Blueprint have explicit dispositions and are resolved. The canonical JVC-01 blueprint was expanded with Core Research Case fields, evidence item provenance/freshness/verification, specialist role profiles, external research safety and visual/performance acceptance. Research output remains advisory and does not authorize execution. Batch 02 progress: 367/592 reviewed; 356 resolved, 11 owner-decision items remain.
