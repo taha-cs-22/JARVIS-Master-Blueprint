@@ -6,7 +6,7 @@
   "branch": "docs/adr-expansion-2026-12-03",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 396,
+  "tracked_file_count": 397,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION": 2,
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 11,
@@ -39,7 +39,7 @@
     "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY": 5,
     "JARVIS_MASTER_DOCUMENTATION/19_CAPABILITY_DOSSIERS": 28,
     "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 5,
-    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 23,
+    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 24,
     "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 7,
     "JARVIS_MASTER_DOCUMENTATION/PHASE_07": 14,
     "ROOT": 1
@@ -82,7 +82,8 @@
     "62",
     "63",
     "64",
-    "65"
+    "65",
+    "66"
   ],
   "provenance": {
     "historical_archives": "Batch 01-08 ZIPs located/materialized/hashed in user Library",
@@ -115,7 +116,7 @@
     "json_schema_meta_validation": "pending",
     "json_schema_instance_validation": "pending",
     "validation_run_report": "VALIDATION_RUN_2026-12-03.md",
-    "current_git_blob_integrity_manifest": "Will be regenerated against the post-Batch-65 recursive Git tree; self-excludes only its own blob.",
+    "current_git_blob_integrity_manifest": "Will be regenerated against the post-Batch-66 recursive Git tree; self-excludes only its own blob.",
     "core_system_specifications": "Eight core specifications expanded in Batch 54; cross-document semantic validation remains pending",
     "experience_city_accessibility_depth": "Seven specifications expanded in Batch 55; cross-document semantic validation and platform-level accessibility verification remain pending",
     "archive_provenance_recheck": "10/10 Library ZIP copies matched registered size, SHA-256, entry count and unique paths; two large Batch 07 cumulative copies were byte-identical. Ten Batch 07–08 Markdown documents were manually content-reconciled; all substantive content is preserved, with formatting-only differences.",
@@ -133,10 +134,11 @@
     "batch_01_product_requirements_paragraph_reconciliation": "69/69 non-empty blocks in original Batch 01 Product Requirements source member explicitly dispositioned; all 17 historical PRD requirements retained/mapped; City taxonomy count verification deferred to Batch 02. Batch 01 total: 148/598 blocks reconciled, 450 remain.",
     "batch_01_functional_requirements_paragraph_reconciliation": "85/85 non-empty blocks in original Batch 01 Functional Requirements source member explicitly dispositioned; canonical FR specification expanded into testable contracts; later approved requirement families retained separately. Batch 01 total: 233/598 blocks reconciled, 365 remain.",
     "batch_01_non_functional_requirements_paragraph_reconciliation": "63/63 non-empty blocks in original Batch 01 Non-Functional Requirements source member explicitly dispositioned; canonical NFR specification preserves all 46 historical identifiers; quantitative targets remain benchmark-dependent. Batch 01 total: 296/598 blocks reconciled, 302 remain.",
-    "batch_01_system_context_paragraph_reconciliation": "35/35 non-empty blocks in original Batch 01 System Context source member explicitly dispositioned; canonical context expanded with actor/domain/trust/data-flow/deployment/failure contracts. Batch 01 total: 331/598 blocks reconciled, 267 remain."
+    "batch_01_system_context_paragraph_reconciliation": "35/35 non-empty blocks in original Batch 01 System Context source member explicitly dispositioned; canonical context expanded with actor/domain/trust/data-flow/deployment/failure contracts. Batch 01 total: 331/598 blocks reconciled, 267 remain.",
+    "batch_01_master_architecture_paragraph_reconciliation": "74/74 non-empty blocks in original Batch 01 Master Architecture source member explicitly dispositioned; canonical architecture addendum preserves component/authority catalog, IPC, mission flow, data ownership, event, gateway, resource, City and offline contracts. Batch 01 total: 405/598 blocks reconciled, 193 remain."
   },
   "pending": [
-    "Paragraph-level source-to-decision reconciliation remains open: Batch 01 has 331/598 inventoried source blocks reconciled (Batches 61–65); 267 Batch 01 blocks remain, in addition to Batch 02–06 and other historical material.",
+    "Paragraph-level source-to-decision reconciliation remains open: Batch 01 has 405/598 inventoried source blocks reconciled (Batches 61–66); 193 Batch 01 blocks remain, in addition to Batch 02–06 and other historical material.",
     "Specialist reference libraries and held-out benchmark fixtures",
     "Full JSON Schema Draft 2020-12 meta-schema and instance validation",
     "Transport-specific API/event binding and consumer compatibility tests",
@@ -144,7 +146,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "Tracked-file inventory updated for Batch 65: 396 tracked files total. The current Git blob integrity manifest excludes only itself.",
+  "inventory_basis": "Tracked-file inventory updated for Batch 66: 397 tracked files total. The current Git blob integrity manifest excludes only itself.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,
@@ -192,7 +194,8 @@
     "Batch 62: reconciled all 69 historical Batch 01 Product Requirements source blocks; strengthened canonical requirements and recorded City taxonomy cross-check as a Batch 02 task.",
     "Batch 63: reconciled all 85 historical Batch 01 Functional Requirements source blocks and expanded the canonical FR specification into explicit testable contracts.",
     "Batch 64: reconciled all 63 historical Batch 01 Non-Functional Requirements source blocks and expanded the canonical NFR specification into quality contracts and benchmark obligations.",
-    "Batch 65: reconciled all 35 historical Batch 01 System Context source blocks and expanded canonical actor, domain, trust-boundary, data-flow and failure contracts."
+    "Batch 65: reconciled all 35 historical Batch 01 System Context source blocks and expanded canonical actor, domain, trust-boundary, data-flow and failure contracts.",
+    "Batch 66: reconciled all 74 historical Batch 01 Master Architecture source blocks and added component/authority, IPC, event, provider, resource and offline architecture contracts."
   ],
   "detailed_district_blueprint_files": 14
 }
