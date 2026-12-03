@@ -89,3 +89,14 @@ Fetched and parsed all 47 registered JSON Schema files from the working branch. 
 - No issues were found by the basic recursive checks for supported `type` values, non-empty `enum` arrays, `required` keys declared in adjacent `properties`, or JavaScript-compilable `pattern` expressions.
 
 This is a basic structural scan, **not** formal JSON Schema meta-schema validation. Positive/negative instance fixtures, format-specific assertions, cross-schema compatibility and runtime consumer tests remain pending.
+
+
+## Follow-up verification — Batch 57 source inventory
+
+- Re-materialized the six registered Batch 01–06 ZIPs from the user's Library.
+- Verified the six ZIP byte sizes, entry counts and SHA-256 values against `90_SOURCE_ARCHIVES/SOURCE_ARCHIVE_REGISTER.md`.
+- Deduplicated cumulative archive members by exact SHA-256. The unique source set contains 78 Markdown files and six JSON manifests.
+- Counted 2,407 non-empty Markdown blocks and 63,661 whitespace-delimited words. These are structural inventory metrics only; headings count as blocks.
+- Added `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTORY_BASELINE.md` and updated the archive reconciliation, Master Status, changelog, manifest, completeness/consistency/release reports, open-decision register and validation checklist.
+- The working branch remains `docs/adr-expansion-2026-12-03`; PR #1 remains Draft and unmerged.
+- Paragraph-level semantic mapping, supersession/omission analysis and contradiction resolution remain pending. No final release or implementation-readiness claim is made.
