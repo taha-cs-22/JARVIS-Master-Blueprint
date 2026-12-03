@@ -1,3 +1,10 @@
+## 2026-12-03 — Batch 66: Batch 01 Master Architecture paragraph reconciliation
+- Reconciled all 74 non-empty blocks in the original Batch 01 02_MASTER_ARCHITECTURE.md source member; every block has an explicit disposition.
+- Added a canonical architecture addendum covering the 30-entry component/authority catalog, modular-monolith recommendation and extraction criteria, runtime/UI IPC, mission execution sequence, data ownership, event envelope, Model Gateway, resource/human-attention priority, City boundary, offline degradation and open technology decisions.
+- Preserved ADR status distinctions; ADR-0010 remains Proposed and no provider, IPC, broker, renderer, database or deployment technology was selected.
+- Added Batch 66 report and updated crosswalk, status, manifest, release manifest and integrity inventory. Batch 01 progress: 405/598 blocks reconciled; 193 remain.
+- Documentation-only; no implementation or host-system changes. PR remains Draft and unmerged.
+
 ## 2026-12-03 — Batch 65: Batch 01 System Context paragraph reconciliation
 - Reconciled all 35 non-empty blocks in the original Batch 01 01_SYSTEM_CONTEXT.md source member; every block has an explicit disposition.
 - Expanded canonical System Context with the six logical domains, human owner responsibilities, external actors/trust postures, data flow, trust-boundary rules, Windows deployment boundary, context-level failures and technology non-selection rules.
