@@ -1,6 +1,6 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 428 tracked files; 427 integrity entries (self-excluded).  
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 429 tracked files; 428 integrity entries (self-excluded).  
 **Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level; Batch 61 reconciled all 79 Product Vision source blocks. Batch 01 paragraph-level source reconciliation is closed (598/598 blocks). Batch 02 source-block accounting is closed (592/592 blocks dispositioned; 581 resolved; 11 owner decisions remain under OD-031/OD-032). Batch 03 source accounting is closed at 311/311 distinct blocks (298 new voice/experience specs + 13-block index version; manifest 10/10 verified). Batch 04 source accounting is also closed (405/405 blocks dispositioned; manifest 14/14 verified). Batch 05 source accounting is also closed (281/281 blocks dispositioned; manifest 12/12 verified). Batch 06 and remaining historical source reconciliation plus final release validation remain open; not released.
 
 ## Locked and approved product decisions
@@ -313,7 +313,7 @@ Batch 88 is documentation-only. No host security configuration, Sandbox, P3, run
 - Reproduced the manifest-compatible regex word count (10,140) and historical inventory whitespace word count (10,898); the difference is counting convention only.
 - Batch 06 source accounting is CLOSED: 220/220 blocks dispositioned, zero unaccounted blocks.
 - Batch 01–06 historical source-block accounting is now closed. OD-031/OD-032 owner decisions and independent final validation remain open.
-- Current working-branch inventory: 428 tracked files; 427 integrity entries (manifest self-excluded).
+- Current working-branch inventory: 429 tracked files; 428 integrity entries (manifest self-excluded).
 
 Batch 89 is documentation-only. No runtime, host configuration, Sandbox, P3, provider, credential, purchase, deployment, device control or permission change is authorized. PR #1 remains Draft and unmerged.
 
