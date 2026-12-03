@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 400 tracked files (Batch 69; integrity inventory contains 399 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 401 tracked files (Batch 70; integrity inventory contains 400 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -115,3 +115,8 @@ All 76 non-empty blocks in the original Batch 01 ADR register have explicit disp
 ## Batch 69 — Batch 01 Requirements Traceability paragraph reconciliation
 
 All 16 non-empty blocks in the original Batch 01 Requirements Traceability source member have explicit dispositions. All 43 historical requirement IDs are represented with intended verification methods; no implementation/test completion is claimed. Batch 01 progress is 550/598 blocks reconciled; 48 remain.
+
+
+## Batch 70 — Batch 01 README paragraph reconciliation
+
+All 39 non-empty blocks in the original Batch 01 README source member have explicit dispositions. Start Here now clarifies the documentation/local-workspace boundary and canonical handoff navigation. Batch 01 progress is 589/598 blocks reconciled; nine Documentation Index blocks and the source JSON manifest remain. This is not a final release gate clearance.
