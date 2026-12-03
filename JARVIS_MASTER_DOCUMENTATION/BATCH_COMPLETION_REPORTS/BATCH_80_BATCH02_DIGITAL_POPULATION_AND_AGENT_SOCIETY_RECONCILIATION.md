@@ -13,7 +13,7 @@
 - Source member: JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/09_DIGITAL_POPULATION_AND_AGENT_SOCIETY.md
 - Source member size: 6,216 bytes
 - Source structure: 37 non-empty Markdown blocks
-- Source member SHA-256: to be computed and inserted during integrity follow-up; archive-level SHA-256 and member size/path are verified here.
+- Source member SHA-256: 70408e90bec27e672b5ceedaf9727aa42fea2384c0bd7199a5aa338ebc8f716e
 
 ## 2. Paragraph/block disposition register
 
