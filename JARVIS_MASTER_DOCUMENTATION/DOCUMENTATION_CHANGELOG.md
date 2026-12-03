@@ -1,3 +1,11 @@
+## 2026-12-03 — Batch 58: Batch 01 FR/NFR identifier audit
+
+- Independently extracted unique identifiers from the current detailed FR and NFR specifications: 76 FR IDs and 46 NFR IDs.
+- Identified ten explicitly labeled later capability additions in the FR specification. Removing them leaves 66 current IDs outside that later-addition group, while the historical Batch 01 inventory checkpoint records 67 FR IDs.
+- Recorded the one-ID discrepancy as unresolved in the historical Batch 01 requirement crosswalk and added a dedicated Batch 58 audit report. No missing ID was guessed or fabricated.
+- NFR count parity (46/46) is recorded as an identifier-level check only, not semantic completeness.
+- Original Batch 01 source re-extraction and bidirectional item-level comparison remain required. Documentation-only; no implementation authorization.
+
 ## 2026-12-03 — Batch 57 follow-up: inventory report and status corrections
 
 - Added a standalone Batch 57 completion report documenting archive inventory scope, identifier-level checkpoint, evidence limits and remaining semantic reconciliation work.
