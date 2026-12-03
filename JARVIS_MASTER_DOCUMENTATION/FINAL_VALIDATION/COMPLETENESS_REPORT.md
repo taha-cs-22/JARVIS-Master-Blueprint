@@ -26,7 +26,7 @@
 - The validation run report records an earlier 373-file checkpoint; subsequent documented additions and reconciliations are included in the current 426-file working-branch tree.
 - All 47 schema files parse as JSON and declare Draft 2020-12; meta-schema, reference and instance validation remain open.
 - Seven key navigation documents passed local link checks; a full-repository scan remains open.
-- Recursive GitHub tree returned 357 blob entries; repository remains private.
+- The current working-branch recursive Git tree and integrity manifest are tracked separately in the current branch inventory; repository remains private.
 - Manifest directory counts are recomputed from direct parent paths in the same tree.
 - Structural presence does not prove semantic completeness.
 - Registered Batch 01–08 source reconciliation is complete: Batch 01–06 source blocks have explicit dispositions, and the ten Batch 07–08 Markdown source documents were manually compared in full with substantive content preserved; formatting/serialization differences only. Byte identity is not claimed. Eleven Batch 02 owner decisions remain under OD-031/OD-032.
@@ -58,3 +58,14 @@ See `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTORY_BASELINE.md` for per-batch 
 ## Batch 90 source reconciliation update
 
 The registered Batch 01–08 historical source set now has documented source-to-canonical dispositions. Batch 01–06 source-block accounting is closed; Batch 07–08 ten Markdown documents were manually compared in full with canonical counterparts. This closes historical source reconciliation, not semantic contradiction review, requirement/test traceability, schema/API validation or human release approval.
+
+
+## Current source-accounting status — Batch 90
+
+- Current working branch: `docs/adr-expansion-2026-12-03`.
+- Current tracked inventory at this reconciliation checkpoint: 427 files; the Git blob integrity manifest excludes itself and is refreshed against the recursive tree.
+- Batch 01: 598/598 source blocks; Batch 02: 592/592; Batch 03: 311/311 (298 new voice/experience specifications plus 13 blocks in the distinct updated Documentation Index version); Batch 04: 405/405; Batch 05: 281/281; Batch 06: 220/220.
+- Total Batch 01–06: **2,407/2,407 distinct source blocks accounted for**, matching the source inventory baseline.
+- Batch 07–08: ten source Markdown documents manually compared in full; substantive content preserved, with formatting/serialization differences only. Byte identity is not claimed.
+- OD-031/OD-032 remain owner decisions; 11 historical source statements are explicitly tracked as unresolved decisions, not missing source coverage.
+- Final completeness is not certified until all remaining validation gates and human release review are complete.
