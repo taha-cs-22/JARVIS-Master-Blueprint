@@ -76,3 +76,14 @@ The original Batch 01 `FR-*` identifiers are retained in `01_PRODUCT_FOUNDATION/
 
 ## Traceability status
 All historical Batch 01 requirement IDs are mapped to current design documents and intended verification groups. Code references, commits, actual test IDs/results, evidence artifacts and human acceptance remain pending until an implementation work package is separately authorized and executed.
+
+
+## Batch 57 follow-up — FR identifier count discrepancy (open)
+
+A static identifier extraction from the current `FUNCTIONAL_REQUIREMENTS_DETAILED.md` found 76 unique `FR-*` identifiers. Ten are explicitly labeled as later approved capability additions in the final section: `FR-DATA-001`, `FR-EVID-001`, `FR-TIME-001`, `FR-BRANCH-001`, `FR-RISK-001`, `FR-GROWTH-001`, `FR-CONTEXT-001`, `FR-CAP-001`, `FR-A11Y-001`, and `FR-META-001`. This leaves 66 identifiers in the current file outside that later-addition list.
+
+The historical source inventory/checkpoint records 67 historical Batch 01 `FR-*` identifiers. Therefore the current document-level count does **not** independently substantiate the claim that all 67 historical identifiers are retained: one historical identifier is either absent from the current detailed specification, represented under a different identifier, or the historical count needs correction. The original Batch 01 identifier list must be re-extracted from the source archive before deciding which explanation is correct.
+
+The current detailed NFR specification contains 46 unique `NFR-*` identifiers, matching the recorded historical count of 46 at the identifier-count level. This is not paragraph-level semantic proof.
+
+**Disposition:** unresolved traceability defect; no identifier has been invented or silently added. Do not claim complete FR identifier preservation until the original source list is compared item-by-item. This finding does not alter any approved product decision or authorize implementation.
