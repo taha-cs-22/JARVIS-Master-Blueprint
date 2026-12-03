@@ -1,3 +1,10 @@
+## 2026-12-03 — Batch 67: Batch 01 Architecture Principles paragraph reconciliation
+- Reconciled all 53 non-empty blocks in the original Batch 01 03_ARCHITECTURE_PRINCIPLES.md source member; every block has an explicit disposition.
+- Expanded the canonical Architecture Principles to preserve all 25 historical principles and the later approved voice-first, accessibility, human-sovereignty and continuous-evolution invariants.
+- Kept modular-monolith-first as a starting recommendation; ADR-0010 remains Proposed and technology choices remain evidence/benchmark gated.
+- Added Batch 67 report and updated crosswalk, status, manifest, release manifest and integrity inventory. Batch 01 progress: 458/598 blocks reconciled; 140 remain.
+- Documentation-only; no implementation or host-system changes. PR remains Draft and unmerged.
+
 ## 2026-12-03 — Batch 66: Batch 01 Master Architecture paragraph reconciliation
 - Reconciled all 74 non-empty blocks in the original Batch 01 02_MASTER_ARCHITECTURE.md source member; every block has an explicit disposition.
 - Added a canonical architecture addendum covering the 30-entry component/authority catalog, modular-monolith recommendation and extraction criteria, runtime/UI IPC, mission execution sequence, data ownership, event envelope, Model Gateway, resource/human-attention priority, City boundary, offline degradation and open technology decisions.
