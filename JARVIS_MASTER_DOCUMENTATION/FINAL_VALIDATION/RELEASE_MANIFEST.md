@@ -46,4 +46,4 @@ The private repository's ZIP archive can be obtained from GitHub after signing i
 
 ## Batch 56 provenance caveat
 
-All ten registered ZIP copies passed archive-level size/SHA-256/entry-count verification. However, all ten checked Batch 07–08 Markdown files currently in GitHub have blob hashes different from their original ZIP members. This is byte inequality only; semantic differences remain undetermined. Paragraph-level source reconciliation and text-diff review remain release blockers. The original ZIP archives remain the historical evidence.
+All ten registered ZIP copies passed archive-level size/SHA-256/entry-count verification. All ten checked Batch 07–08 Markdown files have Git blob hashes different from their original ZIP members, but manual full-text comparison confirmed substantive content preservation; observed differences are Markdown formatting/serialization only. Content reconciliation for these ten documents is complete; byte identity is not claimed. Paragraph-level reconciliation for Batch 01–06 and other historical material remains a release blocker. Original ZIP archives remain the historical evidence.
