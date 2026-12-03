@@ -122,3 +122,6 @@ A Git-blob comparison of the five Batch 07 implementation/quality/work-package M
 
 
 **Batch 73 Spatial Hierarchy and Registry reconciliation:** All 34 non-empty blocks in the original Batch 02 Spatial Hierarchy and Registry source member have explicit dispositions. Thirty-two are resolved; two identifier-pattern blocks remain open under OD-032 because the historical nested building ID format differs from the current canonical district-scoped building ID format. The registry contract was expanded without renaming existing IDs. Batch 02 progress: 92/592 blocks reviewed; 88 resolved, four unresolved under OD-031/OD-032.
+
+
+**Batch 74 District Directory reconciliation:** All 78 non-empty blocks in the original Batch 02 District Directory have explicit dispositions; 72 resolved, six count-semantics blocks remain open under OD-031. JVC-04 and JVC-11 historical purposes were mapped to later canonical district blueprints and their catalog rows were aligned; no capability was silently discarded. Batch 02 progress: 170/592 blocks reviewed; 160 resolved, 10 unresolved under OD-031/OD-032.
