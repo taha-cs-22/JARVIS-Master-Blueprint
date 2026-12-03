@@ -1204,8 +1204,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/15_ARCHITECTURE_DECISIONS/ADR-0011-TECHNOLOGY_SELECTION_BY_BENCHMARK.md",
-      "git_blob_sha": "82b7f2bc5bea153fb59bb09956b0fb71ba38abf1",
-      "size_bytes": 1166
+      "git_blob_sha": "e9a32d9e0f15e90962625241ba0e9938ddd00043",
+      "size_bytes": 12895
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/15_ARCHITECTURE_DECISIONS/ADR-0012-UNIVERSAL_VISUAL_PRESENTATION_ENGINE.md",
@@ -1214,8 +1214,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/15_ARCHITECTURE_DECISIONS/ADR-0013-ONE_OPERATIONAL_REALITY_MULTIPLE_VIEWS.md",
-      "git_blob_sha": "5cfe58c4b992d2e6d020dd2b068438e4bae56b3a",
-      "size_bytes": 983
+      "git_blob_sha": "cd85c2a7deda73a761987915d66006ebba0fc5d1",
+      "size_bytes": 11744
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/15_ARCHITECTURE_DECISIONS/ADR-0014-RESOURCE_AWARE_3D_STREAMING_AND_LOD.md",
@@ -1229,18 +1229,18 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/15_ARCHITECTURE_DECISIONS/ADR-0016-HYBRID_CIVILIZATION_CHARACTER.md",
-      "git_blob_sha": "4994924b22eddf525831dc26387160a4e9886f7e",
-      "size_bytes": 750
+      "git_blob_sha": "1c8c1a48d12ea6b122e410edf8b4d490f3190aaf",
+      "size_bytes": 11168
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/15_ARCHITECTURE_DECISIONS/ADR-0017-CONTINUOUS_EVOLUTION_CYCLE.md",
-      "git_blob_sha": "0a3fa2b02bec511575c7ac1ac965804f40db15f0",
-      "size_bytes": 950
+      "git_blob_sha": "6453d117e50d873f2e549d2877fa047a8d68982e",
+      "size_bytes": 11998
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/15_ARCHITECTURE_DECISIONS/ADR-0018-INFINITE_CITY_EXTENSIBILITY_AND_HYBRID_PLANNING.md",
-      "git_blob_sha": "81172079bae8f8f67b320552234b0f388beeaabb",
-      "size_bytes": 904
+      "git_blob_sha": "ee99114a568ca63e800d5ba453c174dbd4eb5058",
+      "size_bytes": 12372
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/16_DIAGRAMS/MASTER_ARCHITECTURE_AND_LIFECYCLE_DIAGRAMS.md",
@@ -1758,14 +1758,19 @@
       "size_bytes": 1205
     },
     {
+      "path": "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS/BATCH_53_ARCHITECTURE_DECISION_EXPANSION.md",
+      "git_blob_sha": "e7c6c5135a8b985d319806bf234f4f847a3613f7",
+      "size_bytes": 3181
+    },
+    {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_CHANGELOG.md",
-      "git_blob_sha": "dc0ca588da156608ef805dc5da45295d06bc06a5",
-      "size_bytes": 13104
+      "git_blob_sha": "dd57f127279a02382b5588e8d4a46e3e95405ccc",
+      "size_bytes": 15016
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_MANIFEST.json",
-      "git_blob_sha": "84bdada9e1fa3701450a53487f12b04d46f33f93",
-      "size_bytes": 9109
+      "git_blob_sha": "4b17816af1302d34a82ca297e48f959071ef4bbe",
+      "size_bytes": 9687
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/COMPLETENESS_REPORT.md",
@@ -1877,5 +1882,8 @@
       "git_blob_sha": "4fd80365b3da1fc84e8fe0e7a9b0d679b475b4bf",
       "size_bytes": 1998
     }
-  ]
+  ],
+  "current_tracked_files": 376,
+  "current_entry_count": 375,
+  "snapshot_note": "Entry hashes are refreshed for the Batch 53 working-branch snapshot. baseline_tree_sha and baseline_tracked_files retain the original 374-file baseline as historical lineage; they are not the current branch tree identity."
 }
