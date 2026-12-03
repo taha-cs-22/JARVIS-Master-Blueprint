@@ -3,30 +3,30 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private, `main`).  
-**Current inventory at this manifest update:** 375 tracked files.  
+**Current inventory at this manifest update:** 379 tracked files (Batch 56; integrity inventory contains 378 entries and self-excludes this file).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
 ## Verified structural coverage
 - 27 capability dossiers.
-- 18 current ADRs; all 21 historical Batch 01 ADR decisions have a crosswalk.
+- 18 current ADRs, all with expanded decision records; all 21 historical Batch 01 ADR decisions have a crosswalk.
 - 43 historical Batch 01 `JARVIS-REQ-*` IDs mapped.
 - 12 district blueprints plus Expansion Frontier (14 detailed files).
 - 87 building registry entries and 14 detailed building blueprint files.
 - Six professional-domain playbooks and six tool catalogs.
 - 47 JSON Schemas and 13 sequence/data-flow diagrams.
-- Historical Batch 01–08 archive register with SHA-256 inventory; original ZIP bytes remain in the user's Library.
+- Historical Batch 01–08 archive register with SHA-256 inventory; all ten registered ZIP copies were rechecked for byte size, SHA-256 and entry count in Batch 56. Original ZIP bytes remain in the user's Library.
 
 ## Validation evidence
 - Recursive Git tree inventory was not truncated.
 - Manifest file count and direct-directory counts are maintained from the Git tree.
 - All 47 JSON Schema files were fetched and parsed as JSON; all declare Draft 2020-12.
 - Seven key navigation documents passed local relative-link checks with no missing targets.
-- JVC-04/JVC-11 district taxonomy mismatch was reconciled.
+- JVC-04/JVC-11 district taxonomy mismatch was reconciled.\n- Batch 56 rechecked all ten ZIP copies against the archive register; two large Batch 07 cumulative copies were byte-identical. This verifies archive integrity, not paragraph-level semantic reconciliation.
 - See `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md`.
 
 ## Required before final release
-1. Paragraph-level reconciliation of all Batch 01–08 source documents and superseded decisions.
+1. Paragraph-level reconciliation of all Batch 01–08 source documents and superseded decisions (still open).
 2. Full Markdown link/path/anchor validation across the repository.
 3. JSON Schema meta-schema validation, internal `$ref` resolution, positive/negative instance fixtures and migration tests.
 4. API/event contract consumer compatibility and migration verification.
