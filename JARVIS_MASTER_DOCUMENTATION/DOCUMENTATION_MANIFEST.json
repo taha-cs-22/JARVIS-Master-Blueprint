@@ -1,19 +1,19 @@
 {
-  "manifest_version": "2.3",
+  "manifest_version": "2.4",
   "project": "JARVIS Master Blueprint",
   "repository": "taha-cs-22/JARVIS-Master-Blueprint",
   "visibility": "private",
   "branch": "main",
   "updated": "2026-12-03",
-  "status": "expanded-design-baseline-final-validation-pending",
-  "tracked_file_count": 229,
-  "total_blob_bytes": 335287,
-  "verified_tree_sha": "f140d1e2e2af1ea6108321263c6e2b5faf91297c",
+  "status": "expanded-design-baseline-source-reconciliation-in-progress",
+  "tracked_file_count": 233,
+  "total_blob_bytes": 361892,
+  "verified_tree_sha": "06c8eb8af5d0a9643b2935917e2c4da17ace86e4",
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 7,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 4,
     "JARVIS_MASTER_DOCUMENTATION/02_MASTER_ARCHITECTURE": 5,
-    "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT": 42,
+    "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT": 44,
     "JARVIS_MASTER_DOCUMENTATION/03_TECHNICAL_DATA_ARCHITECTURE": 19,
     "JARVIS_MASTER_DOCUMENTATION/04_SECURITY_GOVERNANCE_RELIABILITY": 13,
     "JARVIS_MASTER_DOCUMENTATION/04_VOICE_AND_EXPERIENCE": 10,
@@ -34,8 +34,8 @@
     "JARVIS_MASTER_DOCUMENTATION/16_DIAGRAMS": 2,
     "JARVIS_MASTER_DOCUMENTATION/17_SCHEMAS_AND_CONTRACTS": 21,
     "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY": 1,
-    "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 1,
-    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 3,
+    "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 2,
+    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 4,
     "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_CHANGELOG.md": 1,
     "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_MANIFEST.json": 1,
     "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 5,
@@ -48,6 +48,9 @@
   "detailed_building_blueprint_files": 14,
   "json_schema_files": 12,
   "json_schema_json_syntax_validation": "12/12 parsed successfully",
+  "historical_archive_entries": 223,
+  "unique_archive_content_hashes": 110,
+  "raw_zip_import_to_github": false,
   "adr_range": "ADR-0001 through ADR-0009",
   "documentation_batches": [
     "baseline",
@@ -55,10 +58,12 @@
     "20-21",
     "22",
     "23",
-    "24"
+    "24",
+    "25"
   ],
   "provenance": {
     "historical_archives": "Batch 01-08 ZIPs located/materialized/hashed in user Library",
+    "archive_reconciliation": "preliminary mapping published; paragraph-level reconciliation pending",
     "raw_zip_github_import": "not performed",
     "authored_specs": "newly-authored/integrated; not verbatim originals",
     "design_approval": "not implementation authorization"
@@ -67,6 +72,7 @@
     "repository_tree_inventory": "verified",
     "json_syntax": "verified",
     "major_invariant_review": "preliminary",
+    "canonical_city_taxonomy": "aligned-to-batch-02-directory",
     "cross_reference_validation": "pending",
     "full_json_schema_meta_validation": "pending",
     "instance_contract_tests": "pending",
@@ -75,7 +81,7 @@
     "final_release": "not declared"
   },
   "pending": [
-    "Source-to-decision reconciliation against original Batch 01-08 archives",
+    "Paragraph-level source-to-decision reconciliation against original Batch 01-08 archives",
     "Complete tool/reference/dataset catalogs and benchmark tasks",
     "Remaining machine-readable schemas and API/event contracts",
     "Complete sequence diagrams for integration/error/recovery paths",
