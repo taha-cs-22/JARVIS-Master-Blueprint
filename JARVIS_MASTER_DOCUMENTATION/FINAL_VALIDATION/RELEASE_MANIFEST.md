@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 390 tracked files (Batch 59; integrity inventory contains 389 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 391 tracked files (Batch 60; integrity inventory contains 390 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -65,3 +65,8 @@ The six Batch 01–06 archives were reverified and deduplicated into 78 unique M
 ## Batch 59 — Batch 01 identifier reconciliation
 
 The original Batch 01 ZIP was re-materialized and verified against the registered size, entry count and SHA-256. A bidirectional set comparison confirms all 67 historical FR IDs and 46 historical NFR IDs are present. The detailed FR specification contains 77 IDs (67 historical plus ten approved additions). Batch 58's 76-ID count was a regex defect because its family pattern excluded the digit in FR-A11Y-001; the requirement was already present and its wording was refined in Batch 59. This is identifier-level evidence only. Paragraph-level semantic reconciliation of Batch 01 source blocks remains a release blocker.
+
+
+## Batch 60 — Batch 01 Product Requirements crosswalk
+
+All 17 historical PRD-01 through PRD-17 sections and cross-cutting source sections have explicit canonical destinations in the Batch 60 report and source-to-canonical crosswalk. This is section-level mapping only; paragraph-by-paragraph semantic reconciliation, acceptance traceability and supersession review remain open release blockers.
