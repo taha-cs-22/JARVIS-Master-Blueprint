@@ -3,7 +3,7 @@
 **Status:** Preliminary mapping. Full source-to-decision content reconciliation is still pending.  
 **Source archives:** Eight ZIP archives inventoried and SHA-256 recorded in SOURCE_ARCHIVE_REGISTER.md.  
 **Archive shape:** 223 ZIP entries across cumulative archives; 110 unique content hashes after deduplication.  
-**Raw ZIP import to GitHub:** Not performed. Ten Batch 07–08 Markdown source documents have been text-recovered and republished at their original paths; byte-level equivalence is not yet verified.
+**Raw ZIP import to GitHub:** Not performed. Ten Batch 07–08 Markdown source documents have text-recovered/expanded counterparts at their canonical paths; Git blob comparison found all ten current GitHub files byte-different from their original ZIP members. Semantic reconciliation remains open.
 
 ## Batch 01 — Product and master architecture
 Original source groups: product vision; product requirements; functional requirements; non-functional requirements; system context; master architecture; architecture principles; initial ADR register; requirements traceability; entry-point README/index/manifests.
