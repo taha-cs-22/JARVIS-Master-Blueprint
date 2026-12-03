@@ -69,3 +69,8 @@ Batch 01–08 source reconciliation is complete for the registered archive set. 
 ## Batch 90 source accounting update
 
 The distinct updated Batch 03 Documentation Index version contains 13 non-empty blocks and is reconciled in Batch 90. Batch 03 therefore totals 311/311 (298 new specifications plus 13 index blocks). Across Batch 01–06, all 2,407 distinct source blocks are accounted for. Batch 07–08 ten Markdown documents were manually compared in full and preserve substantive content; formatting/serialization differences only, byte identity not claimed. OD-031/OD-032 remain owner decisions. Full semantic contradiction/dependency analysis, formal schema/instance validation, API/event compatibility, benchmarks, license/consent review and final human release approval remain open.
+
+
+## Batch 90 — Distinct Batch 03 index version
+
+The Batch 03 cumulative archive contains a distinct 13-block Documentation Index version; all 13 blocks are explicitly reconciled. Batch 03 therefore totals 311/311 distinct source blocks, not only the 298 blocks in its ten new subsystem specifications.
