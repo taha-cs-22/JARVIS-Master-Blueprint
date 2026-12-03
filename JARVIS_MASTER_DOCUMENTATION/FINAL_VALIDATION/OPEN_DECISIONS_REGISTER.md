@@ -3,7 +3,7 @@
 | ID | Topic | State | Required action |
 |---|---|---|---|
 | OD-001 | Raw Batch 01–08 ZIP import to GitHub | Not required for source use; not performed | Preserve archive hashes and source access; import only if a repository-local archive copy is explicitly desired |
-| OD-002 | Source-to-decision reconciliation | Batch 01 complete (598/598 blocks); Batch 02–06 and other historical material in progress | Continue paragraph-level mapping for remaining historical source members; record canonical targets, supersession, duplicates, rejections and unresolved items. Batch 01 JSON manifest verified 11/11 file records |
+| OD-002 | Source-to-decision reconciliation | CLOSED for registered Batch 01–08 source set | Batch 01–06 source blocks have explicit canonical dispositions; Batch 07–08 ten Markdown source documents were manually content-reconciled with substantive content preserved and formatting/serialization differences only (byte identity not claimed). Batch 01 JSON manifest verified 11/11; Batch 02 manifest 13/13; Batch 03 manifest 10/10; Batch 04/05/06 manifests verified. Eleven owner decisions OD-031/OD-032 remain open separately. |
 | OD-003 | Realtime voice framework | Candidate only | Benchmark Pipecat vs LiveKit |
 | OD-004 | Egyptian Arabic STT/TTS selection | Candidate only | Benchmark engines on consented dialect set |
 | OD-005 | Model/provider roster | Dynamic | Review quality, privacy, terms, cost, data classes |
@@ -37,3 +37,8 @@
 | OD-031 | Batch 02 City district-count semantics | Open — owner clarification required | Product-approved direction is 12 principal districts plus Expansion Frontier, but Batch 02/current registry enumerate JVC-00 through JVC-12 plus JVC-∞. Confirm whether JVC-00 Central Citadel is a hub outside the 12-principal count or whether the registry taxonomy must change. Preserve all IDs; do not renumber/delete/merge/reclassify before approval. |
 
 | OD-032 | Spatial entity/building identifier format | Open — owner clarification required | Batch 02 historical source embeds neighborhood/complex segments in building IDs; current canonical convention uses district-scoped building IDs with parent/neighborhood IDs stored separately. Confirm canonical ID versus navigational path/alias semantics. Preserve existing IDs; no bulk migration or renaming pending approval. |
+
+
+## Batch 90 status note
+
+OD-002 is closed for the registered historical Batch 01–08 source set. This does not close OD-031/OD-032, technology-selection decisions, host security/P3 gates or independent final repository validation.
