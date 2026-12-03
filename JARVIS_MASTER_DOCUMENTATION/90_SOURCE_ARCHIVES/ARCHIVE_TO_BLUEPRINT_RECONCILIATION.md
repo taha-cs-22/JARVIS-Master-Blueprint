@@ -107,3 +107,12 @@ Ten source Markdown documents have now been recovered from the extracted cumulat
 ## Batch 56 — Batch 07–08 byte-level follow-up
 
 The ten Markdown source documents represented by the small Batch 07 implementation package and the five Batch 08 runtime/intelligence additions were compared using Git blob SHA-1 computed from the original ZIP-member bytes. All ten current GitHub blobs have different hashes from their original ZIP members. A manual full-text comparison of all ten confirmed the same substantive sections, requirements, decisions and acceptance content; observed differences are Markdown serialization/formatting (list indentation, table syntax and line wrapping). Content reconciliation for this ten-document set is complete, but byte identity is not claimed. Paragraph-level reconciliation for Batch 01–06 and any other historical files remains open. Preserve the original archives as historical evidence.
+
+
+## Batch 57 — Batch 01–06 source inventory baseline
+
+The six registered Batch 01–06 ZIPs were re-materialized from the user's Library and independently rechecked against the archive register. Their byte sizes, entry counts and SHA-256 values matched. The unique source Markdown set was deduplicated by exact member-byte SHA-256 across cumulative archives.
+
+The resulting inventory contains **78 byte-distinct Markdown source files**, **six distinct JSON manifests**, **2,407 non-empty Markdown paragraph blocks**, and **63,661 whitespace-delimited words**. The counts are raw inventory metrics only; headings are included as paragraph blocks, and they do not measure semantic coverage. The per-batch breakdown, archive hashes, method and destination groups are recorded in `BATCH_01_06_SOURCE_INVENTORY_BASELINE.md`.
+
+This closes the source-archive integrity and source-volume inventory subtask for Batch 01–06. It does **not** close paragraph-level reconciliation, requirement/decision mapping, supersession analysis, or contradiction review. Each source paragraph still needs a documented disposition and canonical destination/heading or an explicit supersession/rejection/duplicate/unresolved rationale.
