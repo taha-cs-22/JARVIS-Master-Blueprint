@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 418 tracked files (Batch 83; integrity inventory contains 417 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 420 tracked files (Batch 84; integrity inventory contains 419 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -180,3 +180,8 @@ All 36 non-empty blocks in the original Batch 02 Transit and Network Systems sou
 ## Batch 83 — Living World Events and History
 
 All 39 non-empty blocks in the original Batch 02 Living World Events and History source member have explicit dispositions in the Batch 83 report. The canonical time-aware event/history contract is linked from City Activity/Weather/Event Model, Civilization OS, Documentation Index and OpenCode Read Order. Batch 02 progress is 553/592 blocks reviewed; 542 resolved; 11 owner-decision items remain under OD-031/OD-032. This is a source-reconciliation milestone, not final release approval or implementation authorization.
+
+
+## Batch 84 — Expansion and World Gate Governance
+
+All 28 non-empty blocks in the original Batch 02 Expansion and World Gate Governance source member have explicit dispositions in the Batch 84 report. The canonical expansion/world-gate governance contract is linked from JVC-12, Transit and Network Systems, Special City Systems, Documentation Index and OpenCode Read Order. Batch 02 progress is 581/592 blocks reviewed; 570 resolved; 11 owner-decision items remain under OD-031/OD-032. This is a source-reconciliation milestone, not final release approval or implementation authorization.
