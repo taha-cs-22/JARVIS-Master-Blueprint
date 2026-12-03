@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 425 tracked files (Batch 88; integrity inventory contains 424 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 426 tracked files (Batch 89; integrity inventory contains 425 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -27,7 +27,7 @@
 - See `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md`.
 
 ## Required before final release
-1. Paragraph-level reconciliation of remaining Batch 06 and any other historical source material not covered by verified comparisons. Batch 01 is closed (598/598); Batch 02 source accounting is closed (592/592 blocks dispositioned; 581 resolved, 11 owner decisions remain under OD-031/OD-032); Batch 03 source accounting is closed (298/298 blocks dispositioned; manifest 10/10 verified); Batch 04 source accounting is closed (405/405); Batch 05 source accounting is closed (281/281 blocks dispositioned; manifest 12/12 verified).
+1. Paragraph-level reconciliation of remaining Batch 07–08 and any other historical source material not covered by verified comparisons. Batch 01 is closed (598/598); Batch 02 source accounting is closed (592/592 blocks dispositioned; 581 resolved, 11 owner decisions remain under OD-031/OD-032); Batch 03 source accounting is closed (298/298 blocks dispositioned; manifest 10/10 verified); Batch 04 source accounting is closed (405/405); Batch 05 source accounting is closed (281/281 blocks dispositioned; manifest 12/12 verified); Batch 06 source accounting is closed (220/220 blocks dispositioned; manifest 16/16 verified).
 2. Full Markdown link/path/anchor validation across the repository.
 3. JSON Schema meta-schema validation, internal `$ref` resolution, positive/negative instance fixtures and migration tests.
 4. API/event contract consumer compatibility and migration verification.
