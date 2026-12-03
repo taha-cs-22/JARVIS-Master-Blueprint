@@ -70,7 +70,7 @@
 - `07_IMPLEMENTATION_BLUEPRINT_AND_DEPENDENCY_SEQUENCING/`
 - `PHASE_07/`
 - `12_IMPLEMENTATION_ROADMAP/`
-**Status:** Five Batch 07 Markdown documents have current GitHub counterparts, but all five Git blob hashes differ from their original ZIP members. Treat them as text-recovered/expanded integrations, not byte-identical source copies. Paragraph-level comparison and decision reconciliation remain open. Phase 07 candidate/reuse documents are supplemented by `PHASE_07/12_REPOSITORY_REUSE_AND_ADOPTION_GOVERNANCE.md`.
+**Status:** Five Batch 07 Markdown documents have current GitHub counterparts. All five Git blob hashes differ from their original ZIP members, but manual full-text comparison confirmed substantive content preservation; observed differences are Markdown formatting/serialization only. Content reconciliation is complete for these five documents; byte identity is not claimed. Phase 07 candidate/reuse documents are supplemented by `PHASE_07/12_REPOSITORY_REUSE_AND_ADOPTION_GOVERNANCE.md`.
 
 ## Batch 07 cumulative archive variant
 **Historical source:** `JARVIS_Documentation_Batch_07_Cumulative.zip` and `(1).zip` (58 entries, 135,856 bytes, identical SHA-256).  
@@ -80,7 +80,7 @@
 ## Batch 08 — Runtime intelligence and agent workforce
 **Historical source:** `JARVIS_Documentation_Batch_08_Cumulative.zip` (13 entries).  
 **Canonical destination:** `08_RUNTIME_INTELLIGENCE_AND_AGENT_WORKFORCE/`.  
-**Status:** Five Batch 08 Markdown documents have current GitHub counterparts, but all five Git blob hashes differ from their original ZIP members. Treat them as text-recovered/expanded integrations, not byte-identical source copies. Paragraph-level comparison and decision reconciliation remain open. The OpenCode master handoff and master architecture add further cross-system integration.
+**Status:** Five Batch 08 Markdown documents have current GitHub counterparts. All five Git blob hashes differ from their original ZIP members, but manual full-text comparison confirmed substantive content preservation; observed differences are Markdown formatting/serialization only. Content reconciliation is complete for these five documents; byte identity is not claimed. The OpenCode master handoff and master architecture add further cross-system integration.
 
 ## Provenance and reconciliation status
 - Original archive SHA-256 values and inventory are in `SOURCE_ARCHIVE_REGISTER.md`.
