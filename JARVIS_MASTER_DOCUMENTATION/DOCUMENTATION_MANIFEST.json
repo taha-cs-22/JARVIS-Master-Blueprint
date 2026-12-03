@@ -1,156 +1,85 @@
 {
-  "manifest_version": "1.2",
+  "manifest_version": "2.0",
   "project": "JARVIS Master Blueprint",
   "repository": "taha-cs-22/JARVIS-Master-Blueprint",
-  "branch": "main",
+  "visibility": "private",
+  "default_branch": "main",
   "updated": "2026-12-03",
-  "status": "design-baseline-published-source-import-pending",
-  "tracked_file_count_verified": 109,
+  "status": "expanded-design-baseline-final-validation-pending",
+  "tracked_file_count": 195,
+  "total_blob_bytes": 283892,
+  "tree_sha": "4cc18347dcd0c5f8e0430a9d55c642f41773edd5",
   "provenance_policy": {
-    "originals": "preserve-verbatim-when-available",
-    "reconstructed": "label-explicitly",
-    "newly_authored": "identify-as-newly-authored",
-    "design_approval": "not-implementation-authorization"
+    "historical_archives": "located-and-hashed-in-user-library; raw-zip-import-pending",
+    "newly_authored": "labelled-as-newly-authored-or-integrated",
+    "reconstructed": "must-be-labelled-reconstructed",
+    "design_approval": "never-implies-implementation-authorization"
   },
-  "published_document_sets": [
-    {
-      "directory": "00_START_HERE",
-      "files": 6
-    },
-    {
-      "directory": "01_PRODUCT_FOUNDATION",
-      "files": 1
-    },
-    {
-      "directory": "02_MASTER_ARCHITECTURE",
-      "files": 1
-    },
-    {
-      "directory": "03_CIVILIZATION_BLUEPRINT",
-      "files": 5
-    },
-    {
-      "directory": "03_TECHNICAL_DATA_ARCHITECTURE",
-      "files": 15
-    },
-    {
-      "directory": "04_VOICE_AND_EXPERIENCE",
-      "files": 2
-    },
-    {
-      "directory": "04_SECURITY_GOVERNANCE_RELIABILITY",
-      "files": 13
-    },
-    {
-      "directory": "05_INTELLIGENCE_AND_AGENTS",
-      "files": 4
-    },
-    {
-      "directory": "05_INFRASTRUCTURE_DEPLOYMENT_RESOURCE_ARCHITECTURE",
-      "files": 17
-    },
-    {
-      "directory": "06_MISSIONS_AND_OPERATIONS",
-      "files": 1
-    },
-    {
-      "directory": "07_DATA_MEMORY_AND_KNOWLEDGE",
-      "files": 3
-    },
-    {
-      "directory": "07_IMPLEMENTATION_BLUEPRINT_AND_DEPENDENCY_SEQUENCING",
-      "files": 4
-    },
-    {
-      "directory": "08_RUNTIME_INTELLIGENCE_AND_AGENT_WORKFORCE",
-      "files": 5
-    },
-    {
-      "directory": "08_SECURITY_AND_GOVERNANCE",
-      "files": 1
-    },
-    {
-      "directory": "09_INFRASTRUCTURE_AND_RESOURCES",
-      "files": 1
-    },
-    {
-      "directory": "10_SIMULATION_AND_EVOLUTION",
-      "files": 2
-    },
-    {
-      "directory": "11_VISUAL_AND_SPATIAL_ENGINE",
-      "files": 1
-    },
-    {
-      "directory": "12_IMPLEMENTATION_ROADMAP",
-      "files": 1
-    },
-    {
-      "directory": "13_TESTING_AND_ACCEPTANCE",
-      "files": 1
-    },
-    {
-      "directory": "14_OPERATIONS_AND_RECOVERY",
-      "files": 1
-    },
-    {
-      "directory": "15_ARCHITECTURE_DECISIONS",
-      "files": 1
-    },
-    {
-      "directory": "16_DIAGRAMS",
-      "files": 1
-    },
-    {
-      "directory": "17_SCHEMAS_AND_CONTRACTS",
-      "files": 1
-    },
-    {
-      "directory": "18_REQUIREMENT_TRACEABILITY",
-      "files": 1
-    },
-    {
-      "directory": "PHASE_07",
-      "files": 13
-    },
-    {
-      "directory": "FINAL_VALIDATION",
-      "files": 2
-    },
-    {
-      "directory": "90_SOURCE_ARCHIVES",
-      "files": 1
-    },
-    {
-      "root_files": [
-        "README.md",
-        "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_CHANGELOG.md",
-        "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_MANIFEST.json"
-      ]
-    }
+  "directory_file_counts": {
+    "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 7,
+    "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 4,
+    "JARVIS_MASTER_DOCUMENTATION/02_MASTER_ARCHITECTURE": 5,
+    "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT": 27,
+    "JARVIS_MASTER_DOCUMENTATION/03_TECHNICAL_DATA_ARCHITECTURE": 18,
+    "JARVIS_MASTER_DOCUMENTATION/04_SECURITY_GOVERNANCE_RELIABILITY": 13,
+    "JARVIS_MASTER_DOCUMENTATION/04_VOICE_AND_EXPERIENCE": 10,
+    "JARVIS_MASTER_DOCUMENTATION/05_INFRASTRUCTURE_DEPLOYMENT_RESOURCE_ARCHITECTURE": 17,
+    "JARVIS_MASTER_DOCUMENTATION/05_INTELLIGENCE_AND_AGENTS": 19,
+    "JARVIS_MASTER_DOCUMENTATION/06_MISSIONS_AND_OPERATIONS": 4,
+    "JARVIS_MASTER_DOCUMENTATION/07_DATA_MEMORY_AND_KNOWLEDGE": 5,
+    "JARVIS_MASTER_DOCUMENTATION/07_IMPLEMENTATION_BLUEPRINT_AND_DEPENDENCY_SEQUENCING": 4,
+    "JARVIS_MASTER_DOCUMENTATION/08_RUNTIME_INTELLIGENCE_AND_AGENT_WORKFORCE": 5,
+    "JARVIS_MASTER_DOCUMENTATION/08_SECURITY_AND_GOVERNANCE": 3,
+    "JARVIS_MASTER_DOCUMENTATION/09_INFRASTRUCTURE_AND_RESOURCES": 1,
+    "JARVIS_MASTER_DOCUMENTATION/10_SIMULATION_AND_EVOLUTION": 4,
+    "JARVIS_MASTER_DOCUMENTATION/11_VISUAL_AND_SPATIAL_ENGINE": 2,
+    "JARVIS_MASTER_DOCUMENTATION/12_IMPLEMENTATION_ROADMAP": 2,
+    "JARVIS_MASTER_DOCUMENTATION/13_TESTING_AND_ACCEPTANCE": 2,
+    "JARVIS_MASTER_DOCUMENTATION/14_OPERATIONS_AND_RECOVERY": 1,
+    "JARVIS_MASTER_DOCUMENTATION/15_ARCHITECTURE_DECISIONS": 9,
+    "JARVIS_MASTER_DOCUMENTATION/16_DIAGRAMS": 1,
+    "JARVIS_MASTER_DOCUMENTATION/17_SCHEMAS_AND_CONTRACTS": 8,
+    "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY": 1,
+    "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 1,
+    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 2,
+    "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_CHANGELOG.md": 1,
+    "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_MANIFEST.json": 1,
+    "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 4,
+    "JARVIS_MASTER_DOCUMENTATION/PHASE_07": 13,
+    "ROOT": 1
+  },
+  "capabilities": 27,
+  "adr_range": "ADR-0001 through ADR-0009",
+  "documentation_batches": [
+    "Baseline",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19"
   ],
-  "last_documentation_commits": [
-    "e1ca550a11a1f4779bb647d9c9c9925e10f6ff9e",
-    "41c406fb58669133eeae5e0ccdec8a290d6540df",
-    "21c9d5b6dc7d24a6cfeb68c74c51a993b5f04a10",
-    "6b498e20eec202c6ae3f38e27b21f144e9998d84",
-    "ce6bd83b5dd5cacdf6e4f24dee2eaab88805e504",
-    "c9d75ce460218884d678b82b6a07d21ed8ec6d81",
-    "448fa1fd8b94331768d3624f8332c7a15f7b05f5"
-  ],
-  "source_archives": {
-    "register": "90_SOURCE_ARCHIVES/SOURCE_ARCHIVE_REGISTER.md",
-    "batches_01_to_08": "located-and-hashed-in-user-library",
-    "github_import_status": "PENDING"
+  "validation": {
+    "structural_inventory": "verified",
+    "major_invariant_review": "preliminary",
+    "cross_reference_validation": "pending",
+    "complete_semantic_consistency": "pending",
+    "machine_readable_schema_completion": "pending",
+    "final_release": "not-declared"
   },
   "pending": [
-    "Verbatim import of original archive documents",
-    "Full detailed city and capability blueprints",
-    "Specialist domain playbooks, tools, projects and benchmarks",
-    "Complete schemas, APIs, events and diagrams",
-    "Expanded requirement traceability",
-    "Cross-document consistency/link validation",
-    "Per-file checksums and final release snapshot"
-  ],
-  "last_verified_commit": "1c34f54c71ca62af1cb078598cb6a935f8ec6bf6"
+    "Source-to-decision reconciliation against original Batch 01-08 archives",
+    "Optional raw ZIP import to GitHub",
+    "Per-building capability-level specifications",
+    "Complete tool/reference/dataset/benchmark catalogs",
+    "Complete machine-readable JSON Schemas and API/event definitions",
+    "Complete sequence/failure/recovery diagrams",
+    "Cross-reference, unique-ID, dependency-cycle, and contradiction validation",
+    "Final checksums and release approval"
+  ]
 }
