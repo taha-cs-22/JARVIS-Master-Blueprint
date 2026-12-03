@@ -1,51 +1,192 @@
-# JARVIS Runtime Architecture v1.0
+# JARVIS Runtime Architecture
 
-**Status:** APPROVED DESIGN target. **Implementation authorization:** None.
+**Document ID:** JARVIS-RT-001\
+**Version:** 1.0\
+**Status:** Proposed architecture baseline --- implementation requires a
+separate approval record\
+**Date:** 2026-12-02\
+**Depends on:** Batch 07 Implementation Blueprint; Quality Gates &
+Runtime Acceptance; Work Package & Approval Standard
 
-## 1. Runtime authority
-The background Runtime is the single authoritative owner of session, conversation, mission, work-package, agent, event, task and recovery state. Desktop, voice and City are clients/adapters/read models. Worker processes execute bounded work but never become state authorities.
+## 1. Purpose and boundary
 
-## 2. Process model
-- **JARVIS Runtime Host:** process lifecycle, dependency composition, event loop, durable state coordination, health and shutdown.
-- **Conversation Service:** dialogue/session state, turn management, context assembly.
-- **Control Plane Adapter:** identity, policy, approval, action gate and audit integration.
-- **Model Gateway:** provider selection, request normalization, budget and fallback.
-- **Scheduler/Worker Supervisor:** bounded workers, concurrency, cancellation and resource accounting.
-- **Voice Adapter:** local wake, audio capture, STT/TTS and device routing.
-- **Desktop Client:** attachable presentation, settings, notifications, Idea Workspace and City projection.
-- **Persistence Adapters:** authoritative records, event history, artifacts and derived indexes.
+Define the long-running execution environment that hosts JARVIS
+capabilities independently of the Desktop UI. The runtime is the
+operational core; the desktop is a client and visual control surface.
+Closing, restarting, or crashing the UI must not implicitly stop the
+runtime.
 
-These are logical boundaries; they may share a process in an early implementation if contracts and failure isolation remain explicit.
+This document is architectural planning. It does not authorize
+installing a Windows service/task, changing startup settings, modifying
+host security, or deploying code.
 
-## 3. Startup decision
-Approved target: per-user Scheduled Task after Windows logon; no pre-logon runtime requirement; accepted 20-second delay. Runtime starts in the background and must not open a window. Local wake and voice become available after login and runtime readiness. A single-instance lock prevents duplicate runtime processes. Startup configuration must be per-user and reversible.
+## 2. Runtime responsibilities
 
-## 4. Runtime state machine
-Stopped → Starting → Recovering → Ready → Degraded → ShuttingDown → Stopped. Fatal initialization failure transitions to Failed/Stopped and emits a diagnostic record. Recovery reconciles durable state before new work is dispatched. UI attach/reconnect never creates a second runtime.
+The runtime owns:
+- lifecycle and process supervision;
+- authenticated local client connections;
+- conversation/session coordination;
+- event distribution;
+- agent and workflow execution;
+- model and tool gateway access;
+- policy and approval enforcement;
+- memory and knowledge adapters;
+- audit, tracing, health, and resource telemetry;
+- graceful shutdown and recovery.
 
-## 5. Desktop lifecycle
-The user may open or close the Desktop independently. Closing the UI does not stop the Runtime. Reopening attaches to the existing session/runtime and retrieves a scoped read model. Hidden mode means no visible UI; the runtime and local wake path continue only as configured. No UI auto-open on startup or presentation change.
+The runtime does not own:
+- the only copy of user data;
+- an independent policy authority inside an LLM;
+- permission decisions delegated to memory;
+- visual-only presentation state that should be owned by the UI;
+- unapproved external actions.
 
-## 6. IPC and authentication
-Local IPC uses authenticated principal/session context, request IDs, correlation IDs, schema versions, deadlines, bounded message sizes and explicit operation classes. Loopback is not inherently trusted. Sensitive commands are revalidated by the control plane. IPC failure cannot silently downgrade to unauthenticated local calls.
+## 3. Logical process topology
 
-## 7. Durable state and recovery
-Persist state transitions needed to reconcile missions, approvals, agent work, tool invocations, events and artifacts. Record idempotency keys for retriable operations. On restart, identify interrupted work, query external side effects where safe, mark uncertain outcomes, and require review before retrying non-idempotent actions.
+Recommended logical separation:
+1. **Runtime Supervisor:** process lifecycle, health, restart policy, singleton enforcement.
+2. **Core Runtime:** session manager, event bus, workflow coordinator, capability registry.
+3. **Governance Plane:** identity, policy evaluation, approval validation, audit decisions.
+4. **Execution Plane:** agents, tools, model calls, bounded workers and sandboxes.
+5. **Data Plane:** conversation store, memory adapter, knowledge index, configuration.
+6. **Desktop Client:** presentation, input, local IPC client, reconnect logic.
 
-## 8. Security and governance
-Runtime validates identity, scope, policy, approval, budget and audit before action. Model outputs and tool results are untrusted. Missing identity/policy/approval/audit fails closed for restricted actions. Agent permissions are bounded by work-package scope. No self-approval or policy mutation.
+These may initially be packaged into fewer processes to reduce
+operational complexity. Logical boundaries and contracts should remain
+explicit so later separation is possible without a rewrite.
 
-## 9. Resource behavior
-Reserve headroom for Windows, voice, runtime and desktop responsiveness. Limit worker concurrency, memory, queue depth, token/API cost, storage and background indexing. Under pressure, pause nonurgent work and reduce visual effects; do not silently weaken security or send sensitive work to another provider.
+## 4. Runtime lifecycle state machine
 
-## 10. Failure modes
-- Runtime crash: recover durable state, prevent duplicate execution.
-- Model provider outage: report; use only an approved data-compatible fallback.
-- Worker crash: reconcile partial artifacts and mark task interrupted.
-- IPC disconnect: UI reconnects to same runtime; no new state owner.
-- Storage failure: stop writes and restricted actions; preserve diagnostic evidence.
-- Audit/policy unavailable: deny consequential action.
-- Device loss: retain runtime session; revalidate handoff.
+States:
+- `STOPPED`
+- `STARTING`
+- `INITIALIZING`
+- `READY`
+- `DEGRADED`
+- `DRAINING`
+- `STOPPING`
+- `FAILED`
 
-## 11. Acceptance
-Singleton startup; 20-second after-logon behavior; no auto-open UI; voice starts only after runtime readiness; UI attach/reconnect; UI close leaves runtime alive; Hidden mode; process crash recovery; cancellation; audit continuity; disk/RAM pressure; provider outage; no duplicate tool execution; exact tests and environment reported.
+Rules:
+- Only one authoritative runtime instance may own a given user profile.
+- `READY` requires critical dependencies and policy services to be available.
+- Optional capability failure may produce `DEGRADED`, not a false healthy state.
+- `DRAINING` rejects new nonessential work while allowing safe completion or cancellation.
+- Shutdown must have a bounded deadline and report unfinished work.
+- A second launch must attach to the existing instance or return a clear conflict; it must not silently create a duplicate.
+
+## 5. Windows startup architecture decision
+
+The product requirement is background startup after the user signs in,
+without automatically opening a Desktop window. Runtime must continue
+when the UI closes.
+
+A per-user logon Scheduled Task is a candidate for a user-session
+runtime. A Windows Service is a different deployment model with
+different session isolation, identity, privilege, and UI constraints.
+They are not interchangeable.
+
+Before selecting the mechanism, document:
+- whether operation before interactive logon is truly required;
+- whether microphone/wake-word access is needed in the interactive user session;
+- required access to user profile, encrypted credentials, and desktop session;
+- least-privilege identity and task/service ACLs;
+- recovery behavior after crash, logout, reboot, and shutdown;
+- installation, update, disable, and uninstall semantics.
+
+No startup mechanism is accepted until the relevant architecture
+decision and real Windows acceptance tests are complete.
+
+## 6. Desktop connection contract
+
+The UI connects through an authenticated local IPC boundary. The
+protocol should support:
+- runtime discovery and version negotiation;
+- authenticated session establishment;
+- health and capability discovery;
+- conversation and event streaming;
+- explicit user command and cancellation;
+- reconnect after UI restart;
+- graceful handling of runtime restart;
+- bounded message sizes and backpressure.
+
+The UI must never assume that its own in-memory state is the
+authoritative runtime state. It should reconstruct its view from runtime
+snapshots and event updates.
+
+## 7. Reliability patterns
+
+- **Singleton lock:** profile-scoped, robust to stale lock recovery.
+- **Heartbeat:** process and dependency health, with stale detection.
+- **Retry/backoff:** bounded exponential backoff with jitter where appropriate.
+- **Circuit breaker:** prevent repeated calls to unavailable providers.
+- **Bulkheads:** isolate voice, model, UI, and background workloads.
+- **Bounded queues:** reject, defer, or shed low-priority work instead of unbounded memory growth.
+- **Cancellation:** propagate cancellation through workflow, agent, tool, and model layers.
+- **Idempotency:** consequential commands require idempotency keys and recorded outcomes.
+- **Recovery:** restart from durable state; do not replay external side effects blindly.
+
+## 8. Security boundaries
+
+- Bind local IPC to the intended user/session and validate peer identity.
+- Do not expose an unauthenticated network listener by default.
+- Store secrets in OS-protected credential storage where practical.
+- Keep provider secrets out of logs, prompts, traces, and agent-visible files.
+- Use least privilege for process identity and filesystem access.
+- Separate policy evaluation from model-generated reasoning.
+- Require explicit approval for consequential operations.
+- Treat IPC payloads and retrieved content as untrusted input.
+
+## 9. Observability
+
+Every operation should carry:
+- correlation ID;
+- session ID;
+- actor/agent identity;
+- work package and approval references when applicable;
+- capability/tool identifier;
+- policy decision;
+- start/end timestamps;
+- outcome and error category;
+- resource measurements where available.
+
+Logs should be structured, privacy-aware, and redact secrets.
+User-visible diagnostics should explain what failed without exposing
+credentials or sensitive internal content.
+
+## 10. Resource management
+
+On constrained hardware:
+- use bounded concurrency;
+- prioritize interactive voice/UI work;
+- throttle background indexing and learning;
+- unload idle models when safe;
+- stream large results rather than buffering everything;
+- support quality tiers and reduced visual fidelity;
+- avoid requiring local heavyweight inference for every task.
+
+Resource scheduler inputs include CPU, RAM, storage headroom, thermal
+state where available, active workload, model footprint, and
+user-configured limits.
+
+## 11. Acceptance tests
+
+At minimum, implement the Batch 07 runtime lifecycle matrix: login,
+reboot, UI close/reopen, controlled crash, repeated crash, logout,
+shutdown, resource load, and orphan-process checks. Evidence must be
+captured on the actual target Windows installation. Compilation and unit
+tests alone are insufficient.
+
+## 12. Open decisions
+
+- UD-02: obtain exact definition, evidence, options, and recommendation from the current engineering record; do not infer its meaning.
+- UD-03: explicitly decide user-session logon runtime versus service/broker architecture based on the real pre-logon requirement.
+- Runtime packaging and IPC transport.
+- Credential storage mechanism.
+- Recovery limits and resource budgets.
+
+## 13. Non-goals
+
+This architecture does not authorize a service installation, task
+registration, firewall change, administrator privilege, remote access,
+or automatic execution of user actions.
