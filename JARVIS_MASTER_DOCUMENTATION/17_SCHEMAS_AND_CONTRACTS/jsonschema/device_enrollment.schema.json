@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jarvis.local/schemas/device_enrollment.schema.json",
+  "title": "JARVIS Device Enrollment",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "device_id",
+    "principal_id",
+    "trust_state",
+    "capabilities",
+    "schema_version"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "device_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "principal_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "display_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "device_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "trust_state": {
+      "enum": [
+        "pending",
+        "trusted",
+        "restricted",
+        "revoked"
+      ]
+    },
+    "capabilities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "public_key_fingerprint": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "enrolled_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "last_seen_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "revoked_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "policy_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

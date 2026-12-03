@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jarvis.local/schemas/accessibility_profile.schema.json",
+  "title": "JARVIS Accessibility Profile",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "profile_id",
+    "principal_id",
+    "preferences",
+    "schema_version"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "profile_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "principal_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "preferences": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "reduced_motion": {
+          "type": "boolean"
+        },
+        "high_contrast": {
+          "type": "boolean"
+        },
+        "captions": {
+          "type": "boolean"
+        },
+        "voice_rate": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 2
+        },
+        "text_scale": {
+          "type": "number",
+          "minimum": 0.75,
+          "maximum": 3
+        },
+        "screen_reader_mode": {
+          "type": "boolean"
+        },
+        "alternative_input": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "device_overrides": {
+      "type": "object"
+    }
+  }
+}
