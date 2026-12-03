@@ -8,7 +8,7 @@
   "status": "expanded-design-baseline-final-validation-in-progress",
   "tracked_file_count": 358,
   "directory_file_counts": {
-    "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 8,
+    "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 9,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
     "JARVIS_MASTER_DOCUMENTATION/02_MASTER_ARCHITECTURE": 5,
     "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/BUILDING_BLUEPRINTS": 16,
@@ -88,7 +88,11 @@
     "instance_contract_tests": "pending",
     "dependency_cycle_review": "pending",
     "complete_semantic_consistency": "pending",
-    "final_release": "not declared"
+    "final_release": "not declared",
+    "city_district_directory_alignment": "reconciled",
+    "detailed_district_blueprints": "12 districts plus Expansion Frontier present",
+    "capability_dossier_depth": "27 dossiers expanded; semantic review still pending",
+    "adr_depth": "ADR-0001..ADR-0009 expanded"
   },
   "pending": [
     "Paragraph-level source-to-decision reconciliation against original Batch 01-08 archives",
@@ -99,7 +103,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "GitHub recursive tree verified at 63413e3dccb110d78ccf3b7f71210425aa5864d2; 358 blob entries after adding OPENCODE_MASTER_HANDOFF.md.",
+  "inventory_basis": "GitHub recursive tree verified at 55845adb099dc995e83182e2ad2e2baefe96b2b0; 358 blob entries. Directory counts represent direct children only.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,

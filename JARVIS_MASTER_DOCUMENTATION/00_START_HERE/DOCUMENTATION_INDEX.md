@@ -33,6 +33,8 @@
 | Reports | BATCH_COMPLETION_REPORTS | Published batch completion records |
 
 ## OpenCode starting point
+
+The first required file is [OPENCODE_MASTER_HANDOFF.md](OPENCODE_MASTER_HANDOFF.md). It is an orientation document; it does not replace detailed subsystem specifications or implementation approvals.
 Read root README, then `00_START_HERE/README.md`, `MASTER_STATUS.md`, `DOCUMENTATION_RULES.md`, `OPENCODE_IMPLEMENTATION_CONTRACT.md`, `OPENCODE_READ_ORDER.md`, `MASTER_CAPABILITY_REGISTRY.md`, and all ADRs before implementation. Continue through subsystem specs, all 27 capability dossiers, contracts, tests and validation.
 
 ## Provenance

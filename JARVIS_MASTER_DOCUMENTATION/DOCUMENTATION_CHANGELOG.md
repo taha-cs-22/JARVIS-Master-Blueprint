@@ -71,3 +71,10 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - Added `00_START_HERE/OPENCODE_MASTER_HANDOFF.md` consolidating product identity, interaction, locked visual decisions, City, architecture, capabilities, autonomy, runtime, candidate technologies, host gate and mandatory implementation workflow.
 - Linked the master handoff from Start Here and made it the first required read in OpenCode Read Order.
 - Kept incident evidence and malware samples outside the documentation repository; the handoff records only that a separate host-validation gate remains open.
+
+
+## 2026-12-03 — Quality gates and final navigation
+- Expanded Quality Gates and Acceptance into a normative release contract with test layers, result semantics, human approval gates and stop conditions.
+- Expanded runtime resource budgeting and the machine-readable resource/cost contract.
+- Added the OpenCode Master Handoff as the first required reading and linked it from repository README, Start Here and Read Order.
+- Refreshed the Open Decisions Register and recomputed manifest file/directory counts from the verified Git tree.

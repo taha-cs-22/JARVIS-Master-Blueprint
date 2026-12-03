@@ -1,15 +1,22 @@
 # JARVIS Master Blueprint
 
-Private cumulative design repository for JARVIS: a local-first, voice-first personal desktop intelligent operations platform.
+Private cumulative design and OpenCode handoff repository for JARVIS: a local-first, voice-first personal desktop intelligent operations platform.
 
-## Start here
-1. [Documentation Index](JARVIS_MASTER_DOCUMENTATION/00_START_HERE/DOCUMENTATION_INDEX.md)
-2. [Master Status](JARVIS_MASTER_DOCUMENTATION/00_START_HERE/MASTER_STATUS.md)
-3. [OpenCode Implementation Contract](JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_IMPLEMENTATION_CONTRACT.md)
-4. [OpenCode Read Order](JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_READ_ORDER.md)
-5. [Product Requirements](JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION/PRODUCT_REQUIREMENTS_CATALOG.md)
-6. [Master Architecture](JARVIS_MASTER_DOCUMENTATION/02_MASTER_ARCHITECTURE/MASTER_SYSTEM_ARCHITECTURE.md)
+## Start here — mandatory for OpenCode
+1. [OpenCode Master Handoff](JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_MASTER_HANDOFF.md)
+2. [Start Here](JARVIS_MASTER_DOCUMENTATION/00_START_HERE/README.md)
+3. [Documentation Index](JARVIS_MASTER_DOCUMENTATION/00_START_HERE/DOCUMENTATION_INDEX.md)
+4. [Master Status](JARVIS_MASTER_DOCUMENTATION/00_START_HERE/MASTER_STATUS.md)
+5. [OpenCode Implementation Contract](JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_IMPLEMENTATION_CONTRACT.md)
+6. [OpenCode Read Order](JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_READ_ORDER.md)
 7. [Master Capability Registry](JARVIS_MASTER_DOCUMENTATION/00_START_HERE/MASTER_CAPABILITY_REGISTRY.md)
 
+## Key design coverage
+- Product vision, functional/non-functional requirements and nine accepted ADRs.
+- Voice-first Egyptian Arabic experience, locked visibility modes, adaptive visual presence and Idea Workspace.
+- Civilization City v2.0, all 12 district blueprints plus Expansion Frontier, and 14 building blueprint files.
+- 27 detailed capability dossiers and six professional-domain playbooks/tool catalogs.
+- Security/governance, data/memory/knowledge, infrastructure/runtime, simulation/evolution, schemas/contracts, testing, traceability and release validation.
+
 ## Important
-Approved design is not implementation authorization. Suggest autonomy and explicit approval are core invariants. Preserve provenance, avoid secrets and sensitive incident evidence, and verify all implementation claims against code and tests.
+Approved design is not implementation authorization. Suggest autonomy and explicit approval are core invariants. Preserve provenance, avoid secrets and sensitive incident evidence, and verify all implementation claims against code and tests. The P3/Windows Sandbox host-safety gate remains separate and must be cleared with explicit approval before resumption.
