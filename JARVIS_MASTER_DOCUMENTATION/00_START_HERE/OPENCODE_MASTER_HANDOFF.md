@@ -63,11 +63,12 @@ Continuous evolution is Observe → Discover → Challenge/Simulate → Propose 
 - Approved startup: per-user Scheduled Task after logon, 20-second delay accepted; no pre-logon runtime.
 - Runtime starts in background; Desktop UI does not auto-open.
 - Runtime and UI have separate lifecycles; UI attaches/reconnects to one existing runtime; no duplicate process/state owner.
+- Existing DODAIOS Desktop shell is the preferred reuse baseline: preserve proven window lifecycle, Windows integration, settings, events, notifications, hotkeys and backend connectivity where audit confirms fit; replace only the chat UI as intended. Do not modify DODAIOS before baseline, dependency and architecture audit. After P3 safety/acceptance, perform a dedicated Desktop Reuse & Transformation Audit.
 - Local-first/privacy-first. Prefer low-cost/free options initially. No paid provider, subscription, cloud deployment, model download or external account is selected by implication.
 - Hindsight client adapter and deterministic mock first; real backend deferred.
 - Candidate technologies are candidates only; benchmark license, security, privacy, Windows compatibility, resource footprint, cost and exit strategy before proposing adoption.
 
-Current target hardware was previously reported as a Windows desktop/laptop with Ryzen 5 PRO 3500U, integrated AMD Vega graphics, about 14 GB RAM and no NVIDIA GPU. Treat this as a planning baseline only; verify the actual machine before implementation and never assume CUDA/high VRAM. Keep workloads bounded and prefer D: where appropriate if confirmed.
+Current target hardware was previously reported as an HP EliteBook 745 G6 with Ryzen 5 PRO 3500U, integrated AMD Vega graphics, about 14 GB RAM and no NVIDIA GPU. Treat this as a planning baseline only; verify the actual machine and current Windows version/build before implementation (historical reports differ). Never assume CUDA/high VRAM. Keep workloads bounded and prefer D: where appropriate if confirmed. Free hosted model APIs, including NVIDIA-hosted options, may be evaluated through the provider gateway but are not selected.
 
 ## 8. Current implementation and host gate
 This repository is a design/documentation baseline. It does not authorize source changes, dependency installation, deployment, service activation, spending, external data transfer or permission changes.
