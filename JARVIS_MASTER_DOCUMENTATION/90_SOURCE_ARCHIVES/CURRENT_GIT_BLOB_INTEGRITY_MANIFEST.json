@@ -24,8 +24,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/MASTER_STATUS.md",
-      "git_blob_sha": "53e4954100c73fc8cb5df1b2e3ae6f5445c46ed0",
-      "size_bytes": 5815
+      "git_blob_sha": "1aa32851543a1f3b410bf11725a21038dc2ded22",
+      "size_bytes": 5991
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_FIRST_RUN_CHECKLIST.md",
@@ -1784,8 +1784,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_MANIFEST.json",
-      "git_blob_sha": "763381200c8dbfa76f17d651bbfa1fc341337fb7",
-      "size_bytes": 12656
+      "git_blob_sha": "22696d191eaa673022c8b07f75d4a9f9bb01d7d9",
+      "size_bytes": 13013
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/COMPLETENESS_REPORT.md",
@@ -1794,13 +1794,13 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/CONSISTENCY_REPORT.md",
-      "git_blob_sha": "11f59f3d6688212cfadd4b5e0736151cba97d18f",
-      "size_bytes": 5787
+      "git_blob_sha": "f7bcc62f2117e8f77ab25ea6a7210b0b3f5f945c",
+      "size_bytes": 6334
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/CROSS_DOCUMENT_VALIDATION_CHECKLIST.md",
-      "git_blob_sha": "5f266cecaaa92c4fbf241e1579b326a4982251b8",
-      "size_bytes": 2369
+      "git_blob_sha": "2e7955abe598ad214a772f70ad8b526593cf3dfb",
+      "size_bytes": 3397
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/JSON_SCHEMA_VALIDATION_REPORT.md",
@@ -1814,13 +1814,13 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/RELEASE_MANIFEST.md",
-      "git_blob_sha": "b429ec768c2c1a98d838a79928af3fa92228bd13",
-      "size_bytes": 3994
+      "git_blob_sha": "c2c38a52cea086804c35eeb35546682c055a2a17",
+      "size_bytes": 4898
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md",
-      "git_blob_sha": "51a35cd207035f588d1e8bf93ce7e07bd804d854",
-      "size_bytes": 6820
+      "git_blob_sha": "836ddaac29fc07ca319f48a02c3966c3a5a3c1cf",
+      "size_bytes": 7572
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/PHASE_07/00_PHASE_07_INDEX.md",
@@ -1902,7 +1902,7 @@
   "current_entry_count": 377,
   "snapshot_note": "Entry hashes are refreshed for the Batch 55 working-branch snapshot. baseline_tree_sha and baseline_tracked_files retain the original 374-file baseline as historical lineage; they are not the current branch tree identity.",
   "last_refreshed_branch": "docs/adr-expansion-2026-12-03",
-  "last_verified_commit_before_integrity_refresh": "d153f0e0ee08485930413325b46e8e02eb3398c7",
+  "last_verified_commit_before_integrity_refresh": "ea848ed502066e6ac56e2e35d7518701d5b9c24f",
   "last_refreshed_on": "2026-12-03",
-  "refresh_note": "Batch 56 integrity inventory refreshed for changed ADR, source provenance, validation, release, changelog, manifest, Master Status and OpenCode handoff documents. Ten Batch 07–08 source files were byte-different but manually content-reconciled with formatting-only differences. Untouched entries carried forward from the previously verified inventory. This file excludes only itself."
+  "refresh_note": "Batch 56 integrity inventory refreshed for schema static scan, validation checklist, consistency/release reports and Master Status. Prior source provenance and ADR updates remain represented. Untouched entries carried forward from the previously verified inventory. This file excludes only itself."
 }
