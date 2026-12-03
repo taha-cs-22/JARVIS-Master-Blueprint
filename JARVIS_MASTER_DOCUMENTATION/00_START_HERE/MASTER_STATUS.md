@@ -48,3 +48,5 @@ Paragraph-level reconciliation against original Batch 01–06 archives and other
 - Added a reproducible inventory baseline: 78 byte-distinct Markdown source members, six distinct JSON manifests, 2,407 raw paragraph blocks and 63,661 whitespace-delimited words after deduplicating cumulative archive members.
 - Added `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTORY_BASELINE.md` and linked its scope/status in the archive reconciliation document.
 - This is an inventory milestone only. Paragraph-level mapping, supersession decisions and semantic reconciliation for Batch 01–06 remain open; no final completeness or release claim is made.
+
+- Batch 01 identifier checkpoint: all 67 historical FR IDs are represented in the current detailed FR specification (77 total including 10 later additions); all 46 historical NFR IDs are represented; the 43 historical JARVIS-REQ IDs and 21 JARVIS-ADR decisions have corresponding crosswalks. This is identifier-level evidence only; paragraph-level semantic reconciliation remains open.
