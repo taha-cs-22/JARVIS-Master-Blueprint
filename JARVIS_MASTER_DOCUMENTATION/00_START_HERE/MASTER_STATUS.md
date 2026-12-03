@@ -323,7 +323,7 @@ Batch 89 is documentation-only. No runtime, host configuration, Sandbox, P3, pro
 - Batch 07–08: all ten registered source Markdown documents were manually compared in full with canonical counterparts; substantive sections, requirements, decisions and acceptance content are preserved, with formatting/serialization differences only. Byte identity is not claimed.
 - The registered historical source set is reconciled. OD-031 and OD-032 remain owner decisions; they are preserved and must not be silently resolved or renumbered.
 - Independent repository validation remains open: full Markdown link/anchor scan, requirement/ID traceability, semantic contradiction/dependency checks, schema meta/instance validation, API/event consumer compatibility, benchmarks/licenses/consent, reproducible release snapshot and human review.
-- Current working-branch inventory: 427 tracked files; 426 integrity entries (manifest self-excluded).
+- Current working-branch inventory: 429 tracked files; 428 integrity entries (manifest self-excluded).
 
 This closure is source reconciliation only, not final release approval or implementation authorization.
 
@@ -354,3 +354,10 @@ This is source reconciliation only, not final release approval or implementation
 ## Consolidated source closure record
 
 The consolidated Batch 90 source reconciliation report is at BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_RECONCILIATION_CLOSURE.md. It records the Batch 01–08 source totals, archive evidence, Batch 07–08 byte-difference/content-preservation distinction, OD-031/OD-032 and remaining final-release gates.
+
+
+## Batch 90 — Consolidated closure report and OpenCode handoff
+- Added `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_RECONCILIATION_AND_FINAL_STATIC_CHECKS.md` as the consolidated evidence record for Batch 01–08 source closure and bounded static checks.
+- Updated OpenCode Read Order so completed historical source reconciliation is not repeated; next work is independent final validation while preserving OD-031/OD-032.
+- Latest inventory after these updates: 429 tracked files; 428 integrity entries (manifest self-excluded).
+- PR #1 remains Draft and unmerged. No implementation, host/P3/Sandbox authorization or final release approval.
