@@ -1,3 +1,10 @@
+## 2026-12-03 — Batch 78: Batch 02 Intelligence District blueprint reconciliation
+- Reconciled all 75 non-empty blocks in the original Batch 02 Intelligence District Blueprint.
+- Expanded canonical JVC-01 with structured Research Case fields, evidence item model, specialist research role profiles, external research safety and visual/performance acceptance.
+- Preserved the no-private-system-probing rule without explicit authorization; research delivery remains separate from mission execution approval.
+- Added Batch 78 report and updated JVC-01 blueprint, source crosswalk, status, manifest, release manifest and integrity inventory. Batch 02 progress: 367/592 reviewed; 356 resolved, 11 owner-decision items remain.
+- Documentation-only; no research execution, private probing, agent instantiation, external access, cloud deployment or purchase. PR remains Draft and unmerged.
+
 ## 2026-12-03 — Batch 77: Batch 02 Central Citadel blueprint reconciliation
 - Reconciled all 51 non-empty blocks in the original Batch 02 Central Citadel Blueprint against the canonical JVC-00 detailed blueprint.
 - Confirmed all seven neighborhoods and seven primary buildings are preserved; Executive Intelligence and Mission Control remain Command Tower facilities.
