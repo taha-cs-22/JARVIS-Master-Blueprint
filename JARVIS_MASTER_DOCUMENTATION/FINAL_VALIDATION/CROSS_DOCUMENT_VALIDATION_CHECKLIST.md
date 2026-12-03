@@ -37,7 +37,7 @@
 - [ ] Markdown links resolve.
 - [ ] Manifest counts match Git tree.
 - [ ] Per-file checksums are generated and verified.
-- [ ] Source archive provenance and reconciliation state are accurate.
+- [x] Source archive provenance and reconciliation state are accurate for registered Batch 01–08 material; Batch 01–06 source blocks dispositioned, Batch 07–08 ten Markdown documents manually content-reconciled (formatting-only differences; byte identity not claimed).
 - [ ] Release manifest and completeness report match actual repository state.
 
 ## Final release
@@ -61,8 +61,22 @@ These completed checks do not complete the broader categories above. All uncheck
 - [x] Six registered Batch 01–06 ZIPs reverified for byte size, entry count and SHA-256.
 - [x] Cumulative archive members deduplicated by exact content hash; 78 unique Markdown files and six unique JSON manifests inventoried.
 - [x] Raw source review volume recorded: 2,407 non-empty Markdown blocks and 63,661 whitespace-delimited words.
-- [ ] Map every source paragraph/decision to a canonical destination and heading.
-- [ ] Record preserved, superseded, rejected, duplicate and unresolved dispositions with provenance.
+- [x] Map every registered Batch 01–08 source paragraph/decision to a canonical destination or explicit owner-decision disposition; see Batches 59–89 and archive crosswalk.
+- [x] Record preserved, superseded, rejected, duplicate and unresolved dispositions with provenance for registered Batch 01–08 source set; OD-031/OD-032 remain explicitly unresolved.
 - [ ] Resolve conflicts and verify no material requirement or decision was silently dropped.
 
 Inventory evidence is recorded in `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTORY_BASELINE.md`. The checked inventory items do not mark the unchecked semantic reconciliation items as complete.
+
+
+## Batch 90 source reconciliation closure
+
+- [x] Registered Batch 01–06 source blocks have per-batch completion reports and archive/manifest verification.
+- [x] Ten Batch 07–08 Markdown source documents were manually content-reconciled; substantive content preserved with formatting/serialization differences only. Byte identity is not claimed.
+- [x] OD-031/OD-032 remain explicit owner decisions; no automatic renumbering or migration.
+- [ ] Full-repository Markdown link/path/anchor scan.
+- [ ] Global stable-ID and requirement-to-acceptance traceability validation.
+- [ ] Dependency-cycle, duplicate-authority and semantic contradiction review.
+- [ ] Formal JSON Schema meta-schema and positive/negative instance validation.
+- [ ] API/event consumer compatibility and migration tests.
+- [ ] Specialist reference/benchmark and license/consent review.
+- [ ] Reproducible final snapshot and human release approval.
