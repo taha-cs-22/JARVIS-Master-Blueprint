@@ -46,3 +46,10 @@
 
 ## Completion rule
 Do not label the repository final, complete, or implementation-ready until every approved design decision is traceable to detailed requirements, architecture, contracts, dependencies, data/permission/resource rules, failure modes, acceptance criteria and OpenCode instructions—and all release gates above have evidence.
+
+
+## Batch 57 source inventory update
+
+The six registered Batch 01–06 ZIPs were reverified against their archive-register sizes, entry counts and SHA-256 values. Deduplication by exact member-byte SHA-256 produced 78 unique Markdown source members and six unique JSON manifests. The Markdown inventory contains 2,407 non-empty blank-line-separated blocks and 63,661 whitespace-delimited words.
+
+See `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTORY_BASELINE.md` for per-batch counts, method and canonical destination groups. This closes archive integrity and source-volume inventory only. Paragraph-level mapping, supersession, omission analysis and semantic contradiction resolution remain outstanding.
