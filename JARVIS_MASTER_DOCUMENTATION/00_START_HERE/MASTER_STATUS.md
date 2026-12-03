@@ -1,6 +1,6 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 400 tracked files; 399 integrity entries (self-excluded).  
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 401 tracked files; 400 integrity entries (self-excluded).  
 **Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level; Batch 61 reconciled all 79 Product Vision source blocks. Paragraph-level semantic reconciliation and final release validation remain open; not released.
 
 ## Locked and approved product decisions
@@ -138,3 +138,10 @@ Paragraph-level reconciliation against original Batch 01–06 archives and other
 - Reconciled all 16 non-empty blocks in the original Batch 01 Requirements Traceability source member.
 - Confirmed all 43 historical JARVIS-REQ IDs are represented with intended verification methods; implementation evidence remains pending.
 - Batch 01 progress: 550/598 inventoried source blocks reconciled; 48 remain.
+
+
+## Batch 70 — Batch 01 README paragraph reconciliation
+
+- Reconciled all 39 non-empty blocks in the original Batch 01 README source member.
+- Updated Start Here navigation/authority guidance and clarified the private documentation repository versus local implementation workspace boundary.
+- Batch 01 progress: 589/598 inventoried source blocks reconciled; nine Documentation Index blocks remain, plus the Batch 01 JSON manifest review.
