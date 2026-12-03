@@ -18,6 +18,8 @@
 - `18_REQUIREMENT_TRACEABILITY/HISTORICAL_BATCH_01_REQUIREMENT_ID_CROSSWALK.md`
 **Status:** Reconstructed and expanded from historical source and approved follow-up decisions. All 43 historical `JARVIS-REQ-*` IDs have a design crosswalk. Original FR/NFR ID families are retained in detailed requirement specifications. Code/test evidence remains pending.
 
+**Batch 60 PRD section map:** All 17 historical PRD-01..PRD-17 sections in `01_PRODUCT_FOUNDATION/02_PRODUCT_REQUIREMENTS.md` have explicit canonical destinations in `BATCH_COMPLETION_REPORTS/BATCH_60_BATCH01_PRODUCT_REQUIREMENTS_CROSSWALK.md`. The current detailed Product Requirements specification adds PRD-18..PRD-27 as later approved capabilities. This is a section-level map; paragraph-by-paragraph disposition, conflict resolution and acceptance traceability remain open.
+
 ## Batch 02 — Civilization City foundation
 **Historical source:** `JARVIS_Documentation_Batch_02.zip` (15 entries).  
 **Canonical destinations:**
