@@ -343,3 +343,9 @@ This is source reconciliation only, not final release approval or implementation
 - Verified Batch 03 archive identity: 118,111 bytes, 37 entries, SHA-256 05a422af7012f57be5221f4c135d20173caa934b96f131491e67315adc503a02.
 - Batch 03 total distinct source accounting is 311/311 blocks (298 new specifications + 13 index blocks). Batch 01–06 total is 2,407/2,407, matching the deduplicated source inventory.
 - No product/runtime authority changed; OD-031/OD-032 remain open owner decisions.
+
+
+## Batch 90 — Selected final-validation checks
+- Rechecked all 47 JSON Schemas: 47/47 parse as JSON, declare Draft 2020-12 and have unique non-empty $id values; no $ref-family keywords; 59 required arrays, 66 enums and 24 regex patterns passed basic static inspection with zero findings.
+- Checked local relative file/directory targets in seven key navigation documents; zero missing targets in the checked set.
+- These are bounded static checks only. Full-repository links/anchors, official JSON Schema meta-validation/instances, global IDs/traceability, dependency/contradiction analysis, API/event compatibility, benchmark/license/consent review and final human release approval remain open.
