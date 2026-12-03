@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 422 tracked files (Batch 86; integrity inventory contains 421 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 423 tracked files (Batch 87; integrity inventory contains 422 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -195,3 +195,8 @@ All 11 non-empty blocks in the original Batch 02 Documentation Index have explic
 ## Batch 86 — Batch 03 source-accounting closure
 
 All 298 non-empty blocks across the ten new Batch 03 voice/human-experience source documents have explicit canonical dispositions. The original BATCH_03_MANIFEST.json was verified 10/10 for source paths, byte sizes, whitespace word counts and SHA-256; total source words 6,860. Canonical destinations cover identity/persona, Egyptian Arabic, local wake/audio privacy, benchmark-gated STT/TTS, dialogue/context/approval, Energy Core, desktop, Universal Visual Presentation, accessibility/notifications and human acceptance. This closes Batch 03 source accounting only; technology choices and final release gates remain open.
+
+
+## Batch 87 — Batch 04 source mapping checkpoint
+
+Batch 04 archive and manifest are verified; 14/14 source files map to same-path canonical technical/data documents. The manifest-compatible word count is 9,354 and 405 non-empty source blocks were inventoried. Paragraph-level semantic dispositions remain pending, so Batch 04 is not source-reconciled and cannot be marked closed. This checkpoint is not final release approval.
