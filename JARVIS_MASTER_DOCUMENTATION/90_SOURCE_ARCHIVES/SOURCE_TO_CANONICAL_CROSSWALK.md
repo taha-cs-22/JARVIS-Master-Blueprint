@@ -24,6 +24,8 @@
 
 **Batch 62 Product Requirements paragraph reconciliation:** All 69 non-empty blocks in the original `02_PRODUCT_REQUIREMENTS.md` member have explicit dispositions in `BATCH_COMPLETION_REPORTS/BATCH_62_BATCH01_PRODUCT_REQUIREMENTS_PARAGRAPH_RECONCILIATION.md`. The canonical PRD was refined to make historical details explicit. No historical PRD requirement was rejected or left without a destination. The source's district identifiers are retained; count/taxonomy is deliberately deferred to the Batch 02 City source cross-check. Batch 01 now has 148/598 inventoried blocks reconciled (Batches 61–62); 450 remain.
 
+**Batch 63 Functional Requirements paragraph reconciliation:** All 85 non-empty blocks in the original 03_FUNCTIONAL_REQUIREMENTS.md member have explicit dispositions in BATCH_COMPLETION_REPORTS/BATCH_63_BATCH01_FUNCTIONAL_REQUIREMENTS_PARAGRAPH_RECONCILIATION.md. The canonical FR specification was expanded into explicit, testable requirement contracts while preserving later approved requirement families. Batch 01 progress is now 233/598 blocks; 365 remain.
+
 ## Batch 02 — Civilization City foundation
 **Historical source:** `JARVIS_Documentation_Batch_02.zip` (15 entries).  
 **Canonical destinations:**
