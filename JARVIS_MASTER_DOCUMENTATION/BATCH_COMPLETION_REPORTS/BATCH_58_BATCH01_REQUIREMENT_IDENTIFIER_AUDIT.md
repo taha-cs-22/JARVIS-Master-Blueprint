@@ -1,6 +1,6 @@
 # Batch 58 — Batch 01 Requirement Identifier Audit
 
-**Status:** Completed static identifier audit; one FR preservation discrepancy remains unresolved.  
+**Status:** Superseded by Batch 59. The original-source comparison resolved the historical FR count discrepancy and identified an omitted later accessibility addition.  
 **Date:** 2026-12-03  
 **Scope:** Documentation and repository metadata only.
 
@@ -13,7 +13,7 @@ The current canonical files were fetched directly from the working branch and un
 | Functional requirements | 76 | 67 historical FR identifiers | Count does not reconcile |
 | Non-functional requirements | 46 | 46 historical NFR identifiers | Count parity only |
 
-The detailed FR specification explicitly identifies ten later approved capability additions:
+The intended set of ten later approved capability additions was:
 - FR-DATA-001
 - FR-EVID-001
 - FR-TIME-001
@@ -25,19 +25,17 @@ The detailed FR specification explicitly identifies ten later approved capabilit
 - FR-A11Y-001
 - FR-META-001
 
-Removing those ten later additions from the 76 current FR identifiers leaves 66 identifiers, while the historical inventory checkpoint records 67 Batch 01 FR identifiers.
+The 76-ID current specification was missing the explicit requirement statement for `FR-A11Y-001`, although it was named in this addition list.
 
-## Finding
+## Finding (superseded by Batch 59)
 
-One historical FR identifier is not accounted for by the current detailed specification under the present grouping, or the historical count itself requires correction. The original Batch 01 FR list must be re-extracted from the original source archive and compared item-by-item before the discrepancy can be resolved.
-
-No missing identifier has been guessed, fabricated, or silently inserted. The Batch 01 requirement crosswalk now records this as an open traceability defect.
+The historical source archive comparison confirms all 67 original Batch 01 FR IDs are present in the current detailed specification. The discrepancy was caused by one later addition, `FR-A11Y-001`, being named in the list but omitted from the actual requirement text. Batch 59 restored that statement, bringing the detailed FR specification to 77 IDs (67 historical + 10 later additions).
 
 ## Interpretation limits
 
 - Identifier count parity is not semantic completeness.
 - The NFR count match does not prove that every original NFR statement, threshold, rationale, or constraint is preserved.
-- The FR count mismatch does not establish which requirement is missing until the original source list is inspected.
+- The original-source set comparison and the correction are documented in Batch 59.
 - No implementation, test execution, or acceptance claim is made.
 
 ## Next actions
