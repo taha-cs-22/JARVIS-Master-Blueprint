@@ -95,3 +95,8 @@ Registry integrity, versioning, operational projection, idempotency, access cont
 ## 17. City Economy contract
 
 The City-facing economy model is specified in CITY_ECONOMY_AND_RESOURCE_EXCHANGE.md. Civilization OS renders typed capacity and cost projections but does not enforce resource admission, mint capacity, approve spending or move data. Resource Manager/Scheduler own reservation, allocation, metering and hard caps; Policy owns provider, spending and egress approvals. Projections distinguish measured, provider-reported, estimated, reserved, forecast and unknown values and preserve source freshness and provenance.
+
+
+## 18. Living World events and history
+
+The detailed event/history contract is defined in LIVING_WORLD_EVENTS_AND_CIVILIZATION_HISTORY.md. Civilization OS owns spatial registry and projection metadata; authoritative runtime, mission, resource, governance and audit services own their events and source state. City history is a provenance-linked, access-filtered read model. It preserves event time/record time, version and supersession; it cannot rewrite source history, infer operational state from ambience or authorize the evolution cycle.
