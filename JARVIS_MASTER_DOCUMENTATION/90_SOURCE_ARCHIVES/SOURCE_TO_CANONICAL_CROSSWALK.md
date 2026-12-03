@@ -80,7 +80,7 @@
 ## Batch 08 — Runtime intelligence and agent workforce
 **Historical source:** `JARVIS_Documentation_Batch_08_Cumulative.zip` (13 entries).  
 **Canonical destination:** `08_RUNTIME_INTELLIGENCE_AND_AGENT_WORKFORCE/`.  
-**Status:** Runtime Architecture, Intelligence/Model Gateway, Agent Workforce/Orchestration and Memory/Knowledge Architecture source documents are retained. The OpenCode master handoff and master architecture add further cross-system integration.
+**Status:** Five Batch 08 Markdown documents have current GitHub counterparts, but all five Git blob hashes differ from their original ZIP members. Treat them as text-recovered/expanded integrations, not byte-identical source copies. Paragraph-level comparison and decision reconciliation remain open. The OpenCode master handoff and master architecture add further cross-system integration.
 
 ## Provenance and reconciliation status
 - Original archive SHA-256 values and inventory are in `SOURCE_ARCHIVE_REGISTER.md`.
