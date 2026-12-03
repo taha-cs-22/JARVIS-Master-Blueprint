@@ -1,24 +1,52 @@
 # OpenCode Implementation Contract
 
-**Purpose:** Mandatory operating contract for coding agents consuming this repository. This document does not itself authorize implementation.
+**Purpose:** Mandatory operating contract for OpenCode and any coding agent consuming this repository. This document does not itself authorize implementation.
 
-## Authority
-Human owner decisions and explicit approvals take precedence, followed by security/governance, ADRs, product requirements, subsystem contracts, roadmap, and implementation notes. Conflicts must be recorded and escalated rather than silently resolved.
+## Authority order
+1. Human owner decisions and explicit, scoped approvals.
+2. Security/governance and protected policy/approval contracts.
+3. Accepted ADRs and locked product invariants.
+4. Product requirements and master architecture.
+5. Subsystem contracts and the 27 canonical capability dossiers.
+6. Roadmap, work-package and acceptance specifications.
+7. Candidate technology notes and examples.
+
+Conflicts must be recorded and escalated rather than silently resolved. A later explicit user decision supersedes an older exploratory assistant suggestion. Historical source files are evidence of past design, not automatic current authority.
 
 ## Mandatory reading
-Read the full Start Here set, product foundation, master architecture, ADRs, voice/experience, city, technical/data, security, infrastructure, intelligence/agents, missions, simulation, visual engine, roadmap, tests, operations, schemas, traceability, and validation. Follow the read-order file. Do not infer requirements from filenames alone.
+Follow `OPENCODE_READ_ORDER.md` in full. At minimum read:
+- Entire `00_START_HERE` set, including registry, status, rules, ADRs and this contract.
+- Product vision, detailed product/functional/non-functional requirements and traceability.
+- Master architecture, system context, service ownership and integration matrix.
+- Voice/experience, Egyptian Arabic, wake/audio privacy, STT/TTS, locked modes, adaptive presentation, Idea Workspace and accessibility.
+- Civilization City master blueprint, all districts, neighborhood directory, all 14 building blueprint files, building catalog, spatial layers, events, transit, directors, economy, special systems and Product Factory.
+- All 27 capability dossiers in `19_CAPABILITY_DOSSIERS`, plus their linked subsystem specifications.
+- Technical/data architecture, logical API/event catalog, failure semantics, tool registry, model gateway, memory, graph, storage and observability.
+- Security/governance, data classification/flow matrix, privacy, approval, zero trust, audit, incident and recovery.
+- Infrastructure, Windows runtime, resource scheduling, worker isolation, deployment profiles and rollback.
+- All six professional-domain playbooks and six tool catalogs, benchmark task catalog, dataset governance and evaluation protocol.
+- Mission/work-package lifecycle, Personal OS, simulation, reality branches, systemic risk, Meta-Architecture.
+- All 47 JSON Schemas and their catalog; diagrams, acceptance matrix, test catalog, open decisions and final validation.
+
+Do not infer requirements from filenames alone. Read full relevant documents and follow cross-links.
 
 ## Product invariants
-Local-first desktop operations platform; voice-first natural conversation; Egyptian Arabic/code-switching first-class; local wake-word; background runtime after logon with no auto-open UI; Suggest autonomy; explicit approval before execution or consequential actions; locked Immersive/Compact/Hidden visibility; adaptive Energy Core/Avatar/Hybrid presentation cannot alter identity/persona/voice/memory/permissions/approval; Idea Workspace is collaborative design; City is runtime projection, not authority; agent consensus and model confidence are advisory; documentation approval is not implementation authorization.
+JARVIS is a local-first personal desktop operations platform, not a generic chatbot or a typed-prompt-first web app. Interaction is voice-first and conversational. Egyptian Arabic/code-switching is first-class. Wake word is local. Runtime starts in background after user logon and does not auto-open the UI. Autonomy mode is Suggest. Explicit approval is required before execution, delegation, external effects or consequential actions. Immersive/Compact/Hidden visibility modes are locked. Energy Core/Avatar/Hybrid are adaptive presentation identities but cannot alter JARVIS identity/persona/voice/memory/permissions/approval. Idea Workspace is collaborative design. City is a runtime projection, not authority. Agent consensus and model confidence are advisory. Documentation approval is not implementation authorization.
 
 ## Before code changes
-Produce a scoped work package: objective, files/modules, exclusions, dependencies, data classes, tools, permission ceiling, resource budget, acceptance tests, evidence, stop conditions, rollback, and required approval. Compare with current code and reuse strategy. Do not start until explicit approval covers the exact work.
+Produce a scoped work package with objective, rationale, exact files/modules, exclusions, current-code evidence, reuse plan, dependencies, data classes, tools, permission ceiling, resource/cost budget, acceptance tests, evidence, stop conditions, rollback, and required approval. Compare with current code and the relevant subsystem contracts. Do not start until explicit approval covers the exact work and action class.
 
 ## Repository and host safety
-Inspect branch, working tree, baseline, and tests. Never overwrite user work or use broad destructive commands. Never commit secrets, personal data, incident evidence, suspicious binaries, or credentials. Do not resume blocked host operations or P3 tasks while security/acceptance gates remain unresolved.
+Inspect branch, working tree, baseline, dependencies, tests and host state. Never overwrite user work or use broad destructive commands. Never commit secrets, credentials, personal-data exports, incident evidence, suspicious binaries or malware samples. Do not resume blocked host operations, Windows Sandbox reboot, or P3 tasks while the security incident/host assessment and acceptance gates remain unresolved.
 
 ## Technology adoption
-Candidates are not selections. Verify version, license, maintenance, dependencies, advisories, data egress, Windows compatibility, resource profile, and rollback. No dependency install, service start, model download, cloud resource, or cost without approval.
+Candidates are not selections. Verify exact version, license, maintenance, dependencies, advisories, data egress, Windows compatibility, resource profile, cost and rollback. No dependency install, service start, model download, cloud resource, connector grant, public exposure or cost without explicit approval.
 
-## Execution and reporting
-Use small commits and explicit paths. Keep deterministic mocks. Enforce single runtime ownership and adapter boundaries. Fail closed on missing authorization. Report exact files, commands, test selection, pass/fail/skip counts, environment, evidence, limitations, and risks. Stop for ambiguity, security findings, unplanned network/cost, destructive actions, failed controls, resource guard breaches, or changes to locked decisions.
+## Execution
+Use isolated workspaces and small commits. Keep deterministic mocks. Enforce one runtime state owner and adapter boundaries. Fail closed when identity, policy, scope, approval, budget or audit is unavailable. Never let model output, retrieved documents, agents, City UI, simulation or Meta-Architecture bypass the action gate.
+
+## Verification and reporting
+Run focused tests then required integration/security/performance/accessibility/recovery suites. Report exact files, commands, test selection, pass/fail/skip counts, environment, evidence, limitations and risks. A skipped test is not a pass; a partial suite is not full-suite green. Update status, ADRs, manifest, changelog, traceability and acceptance evidence.
+
+## Stop conditions
+Stop for ambiguity, security findings, unresolved host safety, unplanned network/cost, destructive action, missing approval, failed control, resource guard breach, unexpected data egress, or any proposed change to locked product decisions. Ask the human owner rather than inventing a decision.
