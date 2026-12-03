@@ -48,6 +48,8 @@ Read the canonical district directory, all district blueprints and all 14 buildi
 ## 5. System architecture and capabilities
 Architecture is organized around Intelligence, Civilization, Operations, Experience, Governance and Infrastructure. Shared services include identity/access, policy, approval/action gate, event bus, workflow/mission engine, resource scheduler, model gateway, tool registry, knowledge graph, memory, audit, observability, notification, backup/recovery, evaluation and capability lifecycle.
 
+The approved-for-exploration JARVIS Digital Industries overlay includes JARVIS Core, Virtual Universe (City/Labs/Factories/Companies/Markets), Digital Factories, Innovation Engine, Simulation & Testing, Knowledge & Asset System, Universal Product Genesis, Cross-Factory Collaboration and Digital Twin of Everything. Device & Invention Factory is a proposed JVC-02 complex with no canonical building ID yet; these concepts do not authorize purchases, manufacturing, physical actuation or external commerce.
+
 The 27 canonical capability dossiers (CAP-001..CAP-027) cover conversation, voice/presence, Civilization OS/City, agents, knowledge graph, digital twins, threat protection, Personal OS, Venture Studio, Engineering Lab, strategic foresight, digital legacy, device ecosystem, knowledge verification, decision intelligence, what-if, attention, data sovereignty, evidence provenance, temporal intelligence, reality branches, systemic risk, personal mastery, context continuity, capability lifecycle, accessibility and Meta-Architecture.
 
 Professional-domain intelligence initially covers defensive cybersecurity, software engineering, AI/ML, cloud/infrastructure/systems, business/entrepreneurship/monetization and research/science. Each domain requires curricula, skills, tools, safe labs, datasets/references, projects, benchmarks and evaluation evidence.
@@ -79,7 +81,7 @@ P3 acceptance is incomplete. A separate host security validation gate remains op
 Read `00_START_HERE/OPENCODE_IMPLEMENTATION_CONTRACT.md` and `OPENCODE_READ_ORDER.md` in full. Also read `90_SOURCE_ARCHIVES/SOURCE_ARCHIVE_REGISTER.md`, `SOURCE_TO_CANONICAL_CROSSWALK.md`, `18_REQUIREMENT_TRACEABILITY/HISTORICAL_BATCH_01_REQUIREMENT_ID_CROSSWALK.md` and `HISTORICAL_BATCH_01_ADR_CROSSWALK.md` to distinguish historical source, canonical integration and superseded material. Read all 27 capability dossiers, all 12 district blueprints plus Frontier, all 14 building blueprint files, relevant subsystem specifications, all 47 JSON Schemas, diagrams, acceptance criteria, ADRs, open decisions and final validation reports. Do not infer requirements from filenames or summaries.
 
 ## 10. Required workflow before any implementation
-1. Verify current branch, working tree, code baseline, host safety, dependencies and existing tests.
+1. Complete the read-only P0 baseline: branch/working tree, repository and module inventory, dependencies/licenses, tests/build baseline, runtime/data/API/event maps, security/permissions, host/hardware/resource state, and a requirements-to-code matrix for every approved requirement.
 2. Identify the authoritative requirement, ADR, capability, schema and acceptance evidence.
 3. Produce a scoped work package with objective, exact files/modules, exclusions, current-code evidence, reuse plan, dependencies, data classes, tools, permission ceiling, resource/cost budget, acceptance tests, rollback and stop conditions.
 4. Obtain explicit approval for that exact work package and action class.
@@ -87,6 +89,8 @@ Read `00_START_HERE/OPENCODE_IMPLEMENTATION_CONTRACT.md` and `OPENCODE_READ_ORDE
 6. Run focused and required integration/security/performance/accessibility/recovery tests.
 7. Report exact commands, selections, results, skips, failures, evidence, limitations and risks.
 8. Update ADRs, status, manifest, changelog, traceability and acceptance evidence.
+
+OpenCode should continue through already-authorized read-only and documentation phases without unnecessary pauses. A completed phase advances to the next authorized phase unless a blocker or human decision is required. P0 does not authorize code changes; after P0, wait for approval of the exact work package.
 
 ## 11. Conflict and stop rules
 Use authority order: explicit user decisions → locked ADRs and governance invariants → product requirements/master architecture → subsystem contracts → roadmap/proposals → historical notes. Record conflicts; do not silently resolve them. Stop for security findings, host uncertainty, missing approval, unplanned cost/network, destructive action, resource breach, policy/audit failure or proposed change to a locked decision.

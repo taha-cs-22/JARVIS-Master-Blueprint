@@ -60,5 +60,8 @@ Creation transforms user-approved ideas into versioned artifacts. It consumes an
 **Metrics:** Retrieval success, integrity verification, lineage completeness, storage footprint, retention compliance.  
 **Acceptance:** Every published artifact has owner, provenance, hash, access policy, retention rule, and export/recovery path.
 
+## Proposed future concept — Device & Invention Factory
+A Device & Invention Factory may be proposed as a future JVC-02 complex. It is not among the six canonical buildings in this document and has no canonical ID. Its proposed scope, safety limits, interfaces and staged lifecycle are defined in `DEVICE_AND_INVENTION_FACTORY_CONCEPT.md`. Registry inclusion requires a separate user-approved change.
+
 ## Cross-building handoff
 Product Factory creates the product brief; Design Atelier produces interaction artifacts; Software Foundry implements; Engineering Workshop validates hypotheses; Quality Works independently verifies; Artifact Vault preserves outputs. Each handoff is a typed artifact reference, not an implicit permission transfer.

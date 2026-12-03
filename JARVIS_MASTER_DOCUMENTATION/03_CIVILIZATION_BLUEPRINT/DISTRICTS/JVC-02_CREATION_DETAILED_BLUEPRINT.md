@@ -38,5 +38,8 @@ Track CPU/RAM, storage, build time, API/model usage, agent time, test compute, e
 ## 9. Failure and recovery
 Failed work packages remain visible with logs and partial artifacts; retries are bounded and idempotent. Conflicting edits branch rather than overwrite. A compromised worker is isolated and credentials revoked through governance. Failed release is rolled back only under an approved recovery plan.
 
-## 10. Acceptance
+## 10. Proposed expansion concepts (not canonical registry entries)
+The district may later host a **Device & Invention Factory** for hardware/device/embedded/robotics/invention research, CAD/electronics/firmware concepts, digital twins, safe prototyping and test dossiers. This is approved for concept exploration only; it has no canonical building ID and is not an active building. Cross-Factory Collaboration and Universal Product Genesis are shared workflow concepts, not new authority services. Do not add registry IDs, purchase components, contact suppliers, manufacture or actuate devices without separate design/implementation approval.
+
+## 11. Acceptance
 Demonstrate approved-scope intake, traceable requirements, isolated agent work, review separation, reproducible test evidence, explicit release approval, artifact provenance, bounded resource use, rollback plan and no City/UI permission bypass.

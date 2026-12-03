@@ -14,12 +14,12 @@
 Conflicts must be recorded and escalated rather than silently resolved. A later explicit user decision supersedes an older exploratory assistant suggestion. Historical source files are evidence of past design, not automatic current authority.
 
 ## Mandatory reading
-Follow `OPENCODE_READ_ORDER.md` in full. At minimum read:
+Follow `OPENCODE_READ_ORDER.md` in full. Read `DECISION_STATUS_AND_EVIDENCE_TAXONOMY.md` and `OPENCODE_CONTINUOUS_PHASE_EXECUTION_AND_P0_BASELINE.md` before planning work. At minimum read:
 - Entire `00_START_HERE` set, including registry, status, rules, ADRs and this contract.
 - Product vision, detailed product/functional/non-functional requirements and traceability.
 - Master architecture, system context, service ownership and integration matrix.
 - Voice/experience, Egyptian Arabic, wake/audio privacy, STT/TTS, locked modes, adaptive presentation, Idea Workspace and accessibility.
-- Civilization City master blueprint, all districts, neighborhood directory, all 14 building blueprint files, building catalog, spatial layers, events, transit, directors, economy, special systems and Product Factory.
+- Civilization City master blueprint, all districts, neighborhood directory, all 14 building blueprint files, building catalog, spatial layers, events, transit, directors, economy, special systems, Product Factory, JARVIS Digital Industries/Virtual Universe, Device & Invention Factory concept, Cross-Factory Collaboration and Innovation/Simulation/Knowledge Asset System.
 - All 27 capability dossiers in `19_CAPABILITY_DOSSIERS`, plus their linked subsystem specifications.
 - Technical/data architecture, logical API/event catalog, failure semantics, tool registry, model gateway, memory, graph, storage and observability.
 - Security/governance, data classification/flow matrix, privacy, approval, zero trust, audit, incident and recovery.
@@ -41,6 +41,9 @@ Inspect branch, working tree, baseline, dependencies, tests and host state. Neve
 
 ## Technology adoption
 Candidates are not selections. Verify exact version, license, maintenance, dependencies, advisories, data egress, Windows compatibility, resource profile, cost and rollback. No dependency install, service start, model download, cloud resource, connector grant, public exposure or cost without explicit approval.
+
+## Continuous phase progression
+Proceed phase-to-phase through already-authorized read-only analysis, research, documentation, traceability and planning without asking for approval after every phase. Complete P0 baseline and requirements-to-code matrix before any product change. After P0, present dependency-ordered work packages and wait for explicit approval before code changes. Do not treat a phase sequence as blanket implementation authority.
 
 ## Execution
 Use isolated workspaces and small commits. Keep deterministic mocks. Enforce one runtime state owner and adapter boundaries. Fail closed when identity, policy, scope, approval, budget or audit is unavailable. Never let model output, retrieved documents, agents, City UI, simulation or Meta-Architecture bypass the action gate.

@@ -80,3 +80,15 @@ If evidence is stale, mark analysis stale. If dependency data is incomplete, do 
 ## 10. Dependencies
 
 Capability Lifecycle and Compatibility, Evidence & Truth Provenance, Reality Versioning, Decision Intelligence, Systemic Risk Analysis, Universal Knowledge Graph, audit, policy/approval, repository inventory, and simulation engine.
+
+
+## 11. Continuous evolution authorization ladder
+
+The continuous evolution cycle is governed by five levels:
+- **L1 — Automatic learning/memory maintenance:** permitted organization, summarization, indexing and learning within existing data, retention and permission rules. No authority gain.
+- **L2 — Workflow/skill proposals:** propose new workflows, skills, roles and curricula. Activation or changes to active workflow/tool scope require approval.
+- **L3 — Isolated sandbox prototypes:** prototype only after explicit approval of the exact package, in verified isolation with bounded tools/resources and no production credentials.
+- **L4 — Production capability activation:** separate explicit approval for production capability, integration, external data flow, deployment or real-world operation.
+- **L5 — Core/policy/identity/permission changes:** a distinct explicit user decision and approval. Meta-Architecture, agents, models and simulations can never self-authorize L5.
+
+Learning may improve use of existing approved capabilities; it cannot create new permissions. See `10_SIMULATION_AND_EVOLUTION/CONTINUOUS_EVOLUTION_AND_AUTHORIZATION_LADDER.md`.
