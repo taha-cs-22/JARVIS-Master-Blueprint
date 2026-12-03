@@ -98,14 +98,14 @@ Use authority order: explicit user decisions → locked ADRs and governance inva
 ## 12. Source of truth
 The private GitHub repository is the cumulative documentation source of truth. Historical source archives are registered separately. Newly authored/reconstructed content must be labeled as such and never represented as verbatim historical text. Final release requires paragraph-level source reconciliation, cross-reference/schema/dependency/consistency validation, checksums and human review.
 
-## 11. Current documentation branch and provenance status — 2026-12-03
+## 13. Current documentation branch and provenance status — 2026-12-03
 
 - Canonical hosted documentation repository: private `taha-cs-22/JARVIS-Master-Blueprint`.
 - Current working branch: `docs/adr-expansion-2026-12-03`; PR #1 is Draft and unmerged. The default `main` branch has not been updated by this documentation work.
 - Working-branch inventory: 379 tracked files; current Git blob integrity inventory contains 378 entries and excludes itself.
 - Batch 56 expanded ADR-0010, ADR-0012, ADR-0014 and ADR-0015. Preserve their Proposed/Baseline/Partially Superseded statuses; do not treat these expansions as implementation authorization.
 - All ten ZIP copies in the historical archive register passed size, SHA-256, entry-count and unique-path checks. The two large Batch 07 cumulative copies are byte-identical.
-- A separate Git-blob comparison found all ten checked Batch 07–08 Markdown files byte-different from their original ZIP members. This proves byte inequality only, not semantic loss. Treat current GitHub files as text-recovered/expanded integrations, not byte-identical historical copies. Perform document-level text diffs and paragraph-level decision reconciliation before claiming faithful reproduction.
+- A Git-blob comparison found all ten Batch 07–08 Markdown files byte-different from their original ZIP members. Manual full-text comparison of all ten confirmed substantive content preservation; observed differences are Markdown formatting/serialization only. Content reconciliation is complete for these ten documents, but byte identity is not claimed. Paragraph-level reconciliation for Batch 01–06 and other historical material remains open.
 - Keep original ZIPs as historical evidence. Do not silently overwrite, discard or reinterpret original decisions.
 - Host-security remediation is a separate local-machine workflow. Do not place its reports, malware samples, forensic evidence or credentials in this repository. P3 and Windows Sandbox remain blocked until the user reviews the separate host-security result and explicitly approves resumption.
-- The documentation release is not final. Open gates include source reconciliation, full repository link/ID/dependency/contradiction checks, JSON Schema meta-validation and fixtures, API/event compatibility, specialist benchmark fixtures, final integrity verification and human release approval.
+- The documentation release is not final. Open gates include paragraph-level source reconciliation for Batch 01–06 and other historical material, full repository link/ID/dependency/contradiction checks, JSON Schema meta-validation and fixtures, API/event compatibility, specialist benchmark fixtures, final integrity verification and human release approval.
