@@ -49,15 +49,15 @@ Mission: isolated environments for hypotheses, designs, workflows, systems, risk
 - JVC-03-N-PERSONAL — Personal Simulation Quarter
 
 ## JVC-04 — Civilization District
-Mission: learning, enterprise, collaboration, services, products, and agent capability development.
-- JVC-04-N-EDUCATION — Education Quarter
-- JVC-04-N-ENTERPRISE — Enterprise Quarter
-- JVC-04-N-MARKET — Marketplace Quarter
-- JVC-04-N-CREATIVE — Creative Quarter
-- JVC-04-N-COLLAB — Collaboration Quarter
-- JVC-04-N-CUSTOMER — Customer Experience Quarter
-- JVC-04-N-ACADEMY — Agent Academy
-- JVC-04-N-INCUBATION — Product Incubation Quarter
+Mission: operate the City's canonical registry, lifecycle, relationships, digital workforce representation, resource economy, events, history, and archives.
+- JVC-04-N-REGISTRY — Registry Hall
+- JVC-04-N-LIFECYCLE — Lifecycle Quarter
+- JVC-04-N-SOCIETY — Agent Society Commons
+- JVC-04-N-ECONOMY — Economy Exchange
+- JVC-04-N-HISTORY — City History Museum
+- JVC-04-N-POPULATION — Population Services
+- JVC-04-N-ARCHIVE — Archive and Regeneration Complex
+- JVC-04-N-OBSERVATORY — Civilization Observatory
 
 ## JVC-05 — Governance District
 Mission: identity, permissions, privacy, security, audit, risk, and emergency controls.
@@ -119,15 +119,15 @@ Mission: govern controlled relationships with external providers, services, agen
 - JVC-10-N-MONITORING — External Monitoring Quarter
 
 ## JVC-11 — Living Systems District
-Mission: coordinate the living-world projection and civic systems: economy, transit, environment, population, events, and history.
-- JVC-11-N-ECONOMY — Economy Quarter
-- JVC-11-N-TRANSIT — Transit Quarter
-- JVC-11-N-ENVIRONMENT — Environment Quarter
-- JVC-11-N-POPULATION — Population Quarter
-- JVC-11-N-EVENTS — Events Quarter
-- JVC-11-N-HISTORY — History Quarter
-- JVC-11-N-LIVING — Living Engine Quarter
-- JVC-11-N-INFRA-LIFE — Infrastructure Life Quarter
+Mission: support user-directed goals, projects, commitments, routines, learning, mastery, attention, accessibility, and personal knowledge while respecting privacy and autonomy.
+- JVC-11-N-PERSONAL-OS — Personal OS Quarter
+- JVC-11-N-LEARNING — Learning Academy
+- JVC-11-N-MASTERY — Mastery Garden
+- JVC-11-N-ATTENTION — Attention Sanctuary
+- JVC-11-N-ACCESSIBILITY — Accessibility Commons
+- JVC-11-N-ROUTINE — Routine and Reflection Studio
+- JVC-11-N-CONTINUITY — Personal Continuity and Legacy
+- JVC-11-N-REVIEW — Goals and Progress Review
 
 ## JVC-12 — World Network District
 Mission: register, connect, isolate, and monitor internal, simulated, remote, or external worlds.
