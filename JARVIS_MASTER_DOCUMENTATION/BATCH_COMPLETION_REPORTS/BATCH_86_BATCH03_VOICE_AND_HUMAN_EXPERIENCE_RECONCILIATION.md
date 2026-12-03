@@ -70,3 +70,8 @@ The archive is cumulative and also contains Batch 01/02 members. Those inherited
 ## 6. Scope and release status
 
 Documentation-only. No source code, audio capture, microphone configuration, wake-word engine, STT/TTS provider, speaker recognition, runtime, cloud service, purchase, deployment, host setting or permission was changed. PR #1 remains Draft and unmerged. Batch 03 source accounting is closed; repository final release is not declared.
+
+
+## Supplemental Batch 03 source-version closure — Batch 90
+
+The 298-block total above covers the ten newly introduced subsystem specifications only. The cumulative archive also contains a distinct updated Documentation Index version with 13 non-empty blocks; all 13 are reconciled in BATCH_90_BATCH03_DOCUMENTATION_INDEX_VERSION_RECONCILIATION.md. Accordingly, Batch 03's complete distinct-source total is 311/311, not 298/298. This supplemental record closes the 13-block difference in the Batch 01–06 inventory.
