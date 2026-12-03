@@ -1,3 +1,10 @@
+## 2026-12-03 — Batch 87: Batch 04 Technical and Data Architecture source-accounting closure
+- Reconciled all 405 non-empty source blocks across the 14 Batch 04 technical/data architecture documents; all have explicit canonical dispositions.
+- Verified the archive identity (38,975 bytes, 15 entries, registered SHA-256) and all 14 manifest paths.
+- Reproduced the manifest's 9,354 regex-token count and the independent 10,466 whitespace-token count under their distinct counting conventions.
+- Kept technology decisions benchmark/owner-gated; contract tests, schema meta-validation and final release validation remain open.
+- Documentation-only; no runtime, provider, host setting, purchase, cloud deployment or permission change. PR #1 remains Draft and unmerged.
+
 ## 2026-12-03 — Batch 87: Batch 04 Technical and Data Architecture source mapping
 - Verified the original Batch 04 archive (38,975 bytes, 15 entries) and BATCH_MANIFEST.json.
 - Mapped all 14/14 listed source files to same-path canonical technical/data documents; verified 9,354 manifest-compatible word tokens and inventoried 405 non-empty source blocks.
