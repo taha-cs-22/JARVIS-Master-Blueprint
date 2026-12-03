@@ -48,3 +48,25 @@ Original Batch 01–08 archives are recorded in `90_SOURCE_ARCHIVES`. Authored i
 - `90_SOURCE_ARCHIVES/ARCHIVE_TO_BLUEPRINT_RECONCILIATION.md` — reconciliation criteria, source group mappings and current semantic reconciliation status.
 - `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTORY_BASELINE.md` — verified Batch 01–06 unique source inventory, raw paragraph volume and Batch 01 identifier checkpoint. Inventory is not paragraph-level completion evidence.
 - `90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json` — Git blob SHA-1/size inventory; self-excludes its own blob.
+
+
+## Historical Batch 01 reading order — canonical destinations
+
+The original Batch 01 index is retained as provenance in the Library archive. Its initial reading order maps to the current cumulative canonical documents as follows:
+
+| Historical source document | Current canonical destination |
+|---|---|
+| README | Start Here README, OpenCode Master Handoff, Documentation Rules and Implementation Contract |
+| Product Vision | 01_PRODUCT_FOUNDATION/PRODUCT_VISION_AND_NON_NEGOTIABLES.md |
+| Product Requirements | 01_PRODUCT_FOUNDATION/PRODUCT_REQUIREMENTS_DETAILED.md |
+| Functional Requirements | 01_PRODUCT_FOUNDATION/FUNCTIONAL_REQUIREMENTS_DETAILED.md |
+| Non-Functional Requirements | 01_PRODUCT_FOUNDATION/NON_FUNCTIONAL_REQUIREMENTS_DETAILED.md |
+| System Context | 02_MASTER_ARCHITECTURE/SYSTEM_CONTEXT_AND_EXTERNAL_ACTORS.md |
+| Master Architecture | 02_MASTER_ARCHITECTURE/MASTER_ARCHITECTURE_DETAILED.md |
+| Architecture Principles | 02_MASTER_ARCHITECTURE/ARCHITECTURE_PRINCIPLES_AND_INVARIANTS.md |
+| Architecture Decision Records | 15_ARCHITECTURE_DECISIONS/ADR-0001..ADR-0018 and 18_REQUIREMENT_TRACEABILITY/HISTORICAL_BATCH_01_ADR_CROSSWALK.md |
+| Requirements Traceability | 18_REQUIREMENT_TRACEABILITY/HISTORICAL_BATCH_01_REQUIREMENT_ID_CROSSWALK.md |
+
+## Batch 01 source reconciliation
+
+Batch 01's 11 historical Markdown members contain 598 non-empty blocks. All 598 have explicit dispositions in Batch 61–71 reports. The original Batch 01 JSON manifest's 11 per-document path, byte-size, whitespace-word-count and SHA-256 entries were recomputed from the ZIP and matched 11/11. Batch 01 source reconciliation is complete; Batch 02–06 and independent final-release validation remain open.
