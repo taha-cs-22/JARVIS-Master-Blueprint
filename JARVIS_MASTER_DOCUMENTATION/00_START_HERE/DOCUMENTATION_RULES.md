@@ -1,12 +1,18 @@
 # Documentation Rules
 
-1. This repository is the canonical cumulative design record.
-2. Every document states status, date/version, provenance, source basis, and authorization boundary.
+1. This repository is the canonical cumulative JARVIS design and handoff record.
+2. Every document states status, date/version, provenance, source basis, owner, and authorization boundary.
 3. Separate Approved Design from Implementation Authorized, Proposed, Deferred, and Blocked.
-4. Preserve imported originals verbatim; integrations are separate documents.
-5. Never claim a reconstruction is an original.
+4. Preserve imported originals verbatim; write integrations and expansions as separate documents.
+5. Never claim a reconstruction or newly authored specification is an original source file.
 6. Runtime/test/security/performance claims require dated evidence and exact scope.
-7. Specify ownership, interfaces, dependencies, lifecycle, failure modes, security, resources, observability, and acceptance.
-8. No secrets, credentials, personal-data exports, malware samples, or host forensic evidence.
-9. Each batch updates index, manifest, changelog, traceability, and batch report.
-10. Documentation does not authorize deployment, spending, publication, migration, or source changes.
+7. Specify purpose, ownership, interfaces, dependencies, data classes, permissions, lifecycle, failure modes, resource model, observability, and acceptance.
+8. Every capability links to requirements, owner, interfaces, dependencies, data, security, resource budget, lifecycle, tests and dossier.
+9. Every city building has a canonical ID and links to capabilities/read models; visualization never creates authority.
+10. Machine schemas require syntax, meta-schema, positive/negative instance, semantic and compatibility validation.
+11. Candidate tools/providers/frameworks are not selections. Verify license, security, maintenance, privacy, resources and rollback.
+12. No secrets, credentials, personal-data exports, malware samples, suspicious binaries, or host forensic evidence.
+13. Each batch updates index, manifest, changelog, traceability, OpenCode read order and batch report.
+14. Superseded decisions remain traceable; never silently resolve contradictions.
+15. Documentation does not authorize deployment, spending, publication, migration, connector activation, permission changes or source-code changes.
+16. Final completeness requires human review and evidence; file count or document presence alone is not acceptance.
