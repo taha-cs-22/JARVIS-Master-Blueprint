@@ -1,6 +1,6 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 397 tracked files; 396 integrity entries (self-excluded).  
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 398 tracked files; 397 integrity entries (self-excluded).  
 **Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level; Batch 61 reconciled all 79 Product Vision source blocks. Paragraph-level semantic reconciliation and final release validation remain open; not released.
 
 ## Locked and approved product decisions
@@ -115,3 +115,11 @@ Paragraph-level reconciliation against original Batch 01–06 archives and other
 - Added the logical component/authority catalog, modular-monolith boundary, IPC requirements, mission sequence, data ownership, event contracts, Model Gateway, resource priorities, City boundary and offline behavior to the canonical Master Architecture.
 - Preserved proposed/open technology decision statuses.
 - Batch 01 progress: 405/598 inventoried source blocks reconciled; 193 remain.
+
+
+## Batch 67 — Batch 01 Architecture Principles paragraph reconciliation
+
+- Reconciled all 53 non-empty blocks in the original Batch 01 Architecture Principles source member; every block has an explicit disposition.
+- Preserved all 25 historical principles and the later approved voice-first, accessibility, human-sovereignty and continuous-evolution invariants.
+- Preserved ADR status distinctions; ADR-0010 remains Proposed.
+- Batch 01 progress: 458/598 inventoried source blocks reconciled; 140 remain.
