@@ -1,3 +1,10 @@
+## 2026-12-03 — Batch 80: Batch 02 Digital Population and Agent Society reconciliation
+- Reconciled all 37 non-empty source blocks in the original Batch 02 Digital Population and Agent Society member.
+- Added the canonical Digital Population and Agent Society specification, separating identity, role, execution, runtime health and visual representation; defining evidence-based presence, demand-driven scheduling, handoff lineage, disagreement handling, resource accounting, privacy, failure/recovery and acceptance contracts.
+- Linked the specification from JVC-04, City Projection Read Models, Documentation Index, OpenCode Read Order and the source-to-canonical crosswalk.
+- Updated Batch 02 progress to 440/592 blocks reviewed, 429 resolved and 11 owner-decision items remaining under OD-031/OD-032.
+- Documentation-only; no agent instantiation, runtime, external access, credentials, deployment, purchase or permission change. PR #1 remains Draft and unmerged.
+
 ## 2026-12-03 — Batch 78: Batch 02 Intelligence District blueprint reconciliation
 - Reconciled all 75 non-empty blocks in the original Batch 02 Intelligence District Blueprint.
 - Expanded canonical JVC-01 with structured Research Case fields, evidence item model, specialist research role profiles, external research safety and visual/performance acceptance.
