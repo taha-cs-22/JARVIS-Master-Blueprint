@@ -87,3 +87,20 @@ The Batch 58 count of 76 was caused by an extraction-pattern defect: `FR-[A-Z]+-
 The original Batch 01 `04_NON_FUNCTIONAL_REQUIREMENTS.md` source member contains 46 unique `NFR-*` identifiers; all 46 are represented in the current detailed NFR specification.
 
 **Disposition:** historical Batch 01 FR/NFR identifier preservation is verified. Paragraph-level meaning, rationale, acceptance details, and supersession reconciliation remain open. No implementation or release claim follows from this check.
+
+
+## Batch 69 — Requirements Traceability source reconciliation
+
+All 16 non-empty blocks in the original Batch 01 REQUIREMENTS_TRACEABILITY.md source member have explicit dispositions in BATCH_COMPLETION_REPORTS/BATCH_69_BATCH01_REQUIREMENTS_TRACEABILITY_PARAGRAPH_RECONCILIATION.md.
+
+The original 43 unique JARVIS-REQ identifiers are all present in this canonical crosswalk. Each has a design destination and intended verification method. This remains design-level traceability: planned verification is not test evidence, and no requirement is marked IMPLEMENTATION_VERIFIED without target implementation and reproducible evidence.
+
+The historical status vocabulary is preserved distinctly:
+- APPROVED: explicit product direction.
+- BASELINE: consolidated requirement from approved direction.
+- PROPOSED: design recommendation awaiting owner acceptance.
+- BENCHMARK_REQUIRED: measured evaluation required.
+- OPEN: insufficiently specified.
+- IMPLEMENTATION_VERIFIED: target implementation tested with evidence.
+
+Batch 59 FR/NFR identifier evidence and Batch 60 PRD section mapping do not substitute for semantic paragraph reconciliation. Later approved requirement IDs remain separate from the historical 43 JARVIS-REQ IDs.
