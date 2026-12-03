@@ -1,3 +1,11 @@
+## 2026-12-03 — Batch 70: Batch 01 README paragraph reconciliation
+- Reconciled all 39 non-empty blocks in the original Batch 01 00_START_HERE/README.md source member.
+- Updated the current Start Here README as a concise navigation and authority entry point; detailed OpenCode, governance, host-safety, local-workspace, evidence and change-control rules remain in canonical dedicated documents.
+- Clarified that private documentation GitHub hosting is authorized, while the implementation workspace remains separate and source-code publishing/CI/deployment remain unauthorized.
+- Recorded the historical hardware profile as planning-only and preserved the fresh-verification requirement.
+- Added Batch 70 report and updated source crosswalk, status, manifest, release manifest and integrity inventory. Batch 01 progress: 589/598 blocks reconciled; nine remain.
+- Documentation-only; no implementation or host-system changes. PR remains Draft and unmerged.
+
 ## 2026-12-03 — Batch 69: Batch 01 Requirements Traceability paragraph reconciliation
 - Reconciled all 16 non-empty blocks in the original Batch 01 REQUIREMENTS_TRACEABILITY.md source member.
 - Confirmed all 43 unique historical JARVIS-REQ IDs are present in the canonical crosswalk, with design destinations and intended verification methods.
