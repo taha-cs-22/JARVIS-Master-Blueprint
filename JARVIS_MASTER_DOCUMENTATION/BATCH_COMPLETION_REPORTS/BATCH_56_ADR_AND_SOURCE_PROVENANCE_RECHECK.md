@@ -58,3 +58,22 @@ The documentation set remains **not final / not released**. This report is not a
 ## 5. Safety and authority boundary
 
 No host incident evidence, malware samples, credentials, personal records or security reports were copied into GitHub. The separate host-security remediation and P3/Sandbox gate remain independent. This documentation batch did not authorize source-code changes, local machine actions, external data transfers, paid services, CI/CD, deployment or PR merge.
+
+## 6. Batch 07–08 source-file byte comparison
+
+A follow-up comparison computed each original ZIP member's Git blob SHA-1 (`SHA1("blob " + byte_length + NUL + bytes)`) and compared it with the current GitHub blob SHA returned for the corresponding path. **All ten compared current GitHub files differ byte-for-byte from their original ZIP members.**
+
+| Original source document | Original ZIP-member Git blob SHA-1 | Current GitHub blob SHA-1 |
+|---|---|---|
+| Batch 07 Change Log & Manifest | `74d0859f51998fa0b9b2ce02032e2770ec7700aa` | `2f9a4804ff41f4e5b49efe7edb00258e7ed9499c` |
+| Batch 07 Component Adoption Strategy | `b0e1c003ee3b2cc5830ecf5dbe4510bc02d1bf41` | `24666758253a39eeccd49313fa97b4d8ee5116f8` |
+| Batch 07 Implementation Blueprint | `af03dfe8ed9d35c4321da96444aaa74d442c0cde` | `7da028d7ff8cb34349e321aef5d5a326595558eb` |
+| Batch 07 Quality Gates & Runtime Acceptance | `a26abe06bda9d6ee7810617bc73acebb2d3facb5` | `7a3e17bf9a59b10ada5cfd837fd4216e86a8af32` |
+| Batch 07 Work Package & Approval Standard | `e0aa369ac57d08271c306e00d01c1eebf01556a5` | `4c07ba9a979a31985c29b1809ea825ba749605a2` |
+| Batch 08 Agent Workforce & Orchestration | `47af5b1a8a8af1271c2e483cc78ddd8ae1119f6c` | `59234858555cb2b0a7778406d50f621eb0e02ba5` |
+| Batch 08 Change Log | `2271f554724b4e8127e18a8e4a0d4985c6cf2227` | `f21b5cb49181a73c99721f9ae1e8f7d129e5f941` |
+| Batch 08 Intelligence & Model Gateway | `0c7df63a25ff442a4029c5b607fbc0865486ffbc` | `52cc6148e3f627ca014226af8437de81f27fe425` |
+| Batch 08 Memory & Knowledge Architecture | `5f687a5211cb9e00cbfadd9d772433cccb9e8fad` | `b65fca579f61d851dc38f0dbc2c11bd8ceab1e5c` |
+| Batch 08 Runtime Architecture | `001a2ef02e8998a3bfdfa0ea902b142a8de71222` | `ea2cb03d0e43c3694504894584fff103915bfc4f` |
+
+A SHA mismatch proves byte inequality only. It does **not** establish whether the difference is formatting, normalization, editorial change, omission or semantic drift. No claim of semantic equivalence is made. The original ZIP members remain the authoritative historical evidence; a document-by-document content diff and paragraph-level reconciliation are still required before calling these files faithful reproductions.
