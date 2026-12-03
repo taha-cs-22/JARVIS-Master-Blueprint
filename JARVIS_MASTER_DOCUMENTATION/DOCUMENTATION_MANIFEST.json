@@ -109,7 +109,8 @@
     "current_git_blob_integrity_manifest": "created in same release commit; self-excludes only its own blob",
     "core_system_specifications": "Eight core specifications expanded in Batch 54; cross-document semantic validation remains pending",
     "experience_city_accessibility_depth": "Seven specifications expanded in Batch 55; cross-document semantic validation and platform-level accessibility verification remain pending",
-    "archive_provenance_recheck": "10/10 Library ZIP copies matched registered byte sizes, SHA-256 values, entry counts and unique internal paths; two large Batch 07 cumulative copies were byte-identical. Paragraph-level source reconciliation remains pending."
+    "archive_provenance_recheck": "10/10 Library ZIP copies matched registered byte sizes, SHA-256 values, entry counts and unique internal paths; two large Batch 07 cumulative copies were byte-identical. Paragraph-level source reconciliation remains pending.",
+    "adr_cross_reference_smoke_check": "14/14 direct document targets referenced by expanded ADR-0010, ADR-0012, ADR-0014 and ADR-0015 fetched successfully; full repository link/anchor scan remains pending."
   },
   "pending": [
     "Paragraph-level source-to-decision reconciliation against original Batch 01-08 archives",
