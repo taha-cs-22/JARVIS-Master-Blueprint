@@ -98,5 +98,5 @@ This is a basic structural scan, **not** formal JSON Schema meta-schema validati
 - Deduplicated cumulative archive members by exact SHA-256. The unique source set contains 78 Markdown files and six JSON manifests.
 - Counted 2,407 non-empty Markdown blocks and 63,661 whitespace-delimited words. These are structural inventory metrics only; headings count as blocks.
 - Added `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTORY_BASELINE.md` and updated the archive reconciliation, Master Status, changelog, manifest, completeness/consistency/release reports, open-decision register and validation checklist.
-- The working branch remains `docs/adr-expansion-2026-12-03`; PR #1 remains Draft and unmerged.
+- The working branch remains `docs/adr-expansion-2026-12-03`; PR #1 remains Draft and unmerged. The recursive Git tree contains 387 tracked files at this follow-up checkpoint.
 - Paragraph-level semantic mapping, supersession/omission analysis and contradiction resolution remain pending. No final release or implementation-readiness claim is made.
