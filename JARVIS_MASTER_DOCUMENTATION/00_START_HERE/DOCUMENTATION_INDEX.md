@@ -5,7 +5,7 @@
 | Start | 00_START_HERE | Status, rules, capability registry, OpenCode handoff |
 | Product | 01_PRODUCT_FOUNDATION | Vision and detailed requirements |
 | Architecture | 02_MASTER_ARCHITECTURE | Detailed planes, service ownership, authority, runtime and data flow |
-| Civilization | 03_CIVILIZATION_BLUEPRINT | City, districts, neighborhoods, 87 buildings, digital population, living world/events/history, transit/network systems, economy and resource exchange |
+| Civilization | 03_CIVILIZATION_BLUEPRINT | City, districts, neighborhoods, 87 buildings, digital population, living world/events/history, transit/network systems, expansion/world-gate governance, economy and resource exchange |
 | Technical | 03_TECHNICAL_DATA_ARCHITECTURE | Runtime, services, data, memory, APIs, events and failure semantics |
 | Voice/experience | 04_VOICE_AND_EXPERIENCE | Egyptian Arabic, voice, presence, Idea Workspace, accessibility, optional speaker recognition design |
 | Security | 04_SECURITY_GOVERNANCE_RELIABILITY | Threat model, identity, policy, zero trust, privacy, audit, recovery |
@@ -90,3 +90,8 @@ Read 03_CIVILIZATION_BLUEPRINT/TRANSIT_AND_NETWORK_SYSTEMS.md with City Transit 
 ## Living World, Events and Civilization History
 
 Read 03_CIVILIZATION_BLUEPRINT/LIVING_WORLD_EVENTS_AND_CIVILIZATION_HISTORY.md with City Activity/Weather/Event Model, Civilization OS and Temporal Intelligence. It defines the canonical time-aware event/history and provenance contract; ambient visuals remain separate from operational truth.
+
+
+## Expansion and World Gate Governance
+
+Read 03_CIVILIZATION_BLUEPRINT/EXPANSION_AND_WORLD_GATE_GOVERNANCE.md with the JVC-12 World Network blueprint and Transit and Network Systems. It governs proposals, world registration, gate scope, trust, data exchange, revocation and retirement; no connected world inherits unrestricted authority.
