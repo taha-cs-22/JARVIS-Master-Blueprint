@@ -1,51 +1,32 @@
-# JARVIS Source Archive Register
+# Historical JARVIS Documentation Archive Register
 
-**Purpose:** Record exact source archives located in the user's ChatGPT Library for later verbatim import.  
-**Status:** INVENTORIED — NOT YET IMPORTED INTO GITHUB.  
-**Date:** 2026-12-03
+**Purpose:** Preserve provenance for the original documentation batches and distinguish source archives from current canonical integrations.  
+**Source location:** User's ChatGPT Library. **Repository copy:** This register and crosswalk only; original ZIP bytes remain in the user's Library.  
+**Security:** No host incident evidence, malware samples, credentials or secrets are included.
 
-The following source archives were materialized and inspected locally. SHA-256 values are computed from the exact ZIP bytes. Entry counts are ZIP members, including manifests/indexes; cumulative archives intentionally repeat earlier batch content.
+## Archive inventory
 
-| Archive | Bytes | ZIP entries | SHA-256 |
-|---|---:|---:|---|
-| JARVIS_Documentation_Batch_01.zip | 45,668 | 12 | `ef872b889c7cdb015c05fd44fc7a209b34accbfe52ff1a5eb8ce2122cdacbe90` |
-| JARVIS_Documentation_Batch_02.zip | 47,929 | 15 | `5587390b085cae56024f11163db98e4cfcb64f40ef0047b652e05b787ed943f8` |
-| JARVIS_Documentation_Batch_03_Cumulative.zip | 118,111 | 37 | `05a422af7012f57be5221f4c135d20173caa934b96f131491e67315adc503a02` |
-| JARVIS_Documentation_Batch_04_Cumulative.zip | 38,975 | 15 | `22d3a5fdb941f1795348bfecdf46128204fe2b01d9526e2c844dc349ad6f06f8` |
-| JARVIS_Documentation_Batch_05_Cumulative.zip | 64,850 | 28 | `5bd8254c0f8eeba604ef313750b6aff31204abbcb4dcb7e94617fb0fce3d7512` |
-| JARVIS_Documentation_Batch_06_Cumulative.zip | 105,405 | 45 | `2c828d6306ced599389b65076d8abc88bed139b16b9a9d6b2c04d62d405d1b9f` |
-| JARVIS_Documentation_Batch_07_Cumulative.zip | 135,856 | 58 | `287776323818c75f3c84754aba0c763d75a982ba40a34d5a343602d40b1d1e20` |
-| JARVIS_Documentation_Batch_08_Cumulative.zip | 27,963 | 13 | `671daf129cd939439810be39b6eaeeaa4a94112653345eb14e37188a87886ed8` |
+| Archive | Size (bytes) | Entries | SHA-256 | Notes |
+|---|---:|---:|---|---|
+| JARVIS_Documentation_Batch_01.zip | 45,668 | 12 | `ef872b889c7cdb015c05fd44fc7a209b34accbfe52ff1a5eb8ce2122cdacbe90` | Product foundation, requirements, system context, master architecture and initial ADRs |
+| JARVIS_Documentation_Batch_02.zip | 47,929 | 15 | `5587390b085cae56024f11163db98e4cfcb64f40ef0047b652e05b787ed943f8` | Civilization master map, spatial hierarchy, districts, neighborhoods, building standard and city systems |
+| JARVIS_Documentation_Batch_03_Cumulative.zip | 118,111 | 37 | `05a422af7012f57be5221f4c135d20173caa934b96f131491e67315adc503a02` | Cumulative Batches 01–03 plus 10 voice/human-experience specifications |
+| JARVIS_Documentation_Batch_04_Cumulative.zip | 38,975 | 15 | `22d3a5fdb941f1795348bfecdf46128204fe2b01d9526e2c844dc349ad6f06f8` | Technical/data architecture baseline |
+| JARVIS_Documentation_Batch_05_Cumulative.zip | 64,850 | 28 | `5bd8254c0f8eeba604ef313750b6aff31204abbcb4dcb7e94617fb0fce3d7512` | Cumulative technical/data architecture plus security/governance/reliability |
+| JARVIS_Documentation_Batch_06_Cumulative.zip | 105,405 | 45 | `2c828d6306ced599389b65076d8abc88bed139b16b9a9d6b2c04d62d405d1b9f` | Cumulative Batches 04–06: technical/data, security/governance, infrastructure/deployment |
+| JARVIS_Documentation_Batch_07_Cumulative(2).zip | 13,766 | 7 | `625eae5ee865f98ef3b0178f3fc902d4af0b1a88df36589aaf6f6b461c84e0fe` | Actual small Batch 07 package: four implementation/quality/work-package docs, index, manifest and checksum file |
+| JARVIS_Documentation_Batch_07_Cumulative.zip | 135,856 | 58 | `287776323818c75f3c84754aba0c763d75a982ba40a34d5a343602d40b1d1e20` | Cumulative technical/security/infrastructure plus Phase 07; byte-identical to the (1) copy below |
+| JARVIS_Documentation_Batch_07_Cumulative(1).zip | 135,856 | 58 | `287776323818c75f3c84754aba0c763d75a982ba40a34d5a343602d40b1d1e20` | Duplicate of the preceding 135,856-byte archive; identical SHA-256 |
+| JARVIS_Documentation_Batch_08_Cumulative.zip | 27,963 | 13 | `671daf129cd939439810be39b6eaeeaa4a94112653345eb14e37188a87886ed8` | Batch 07 implementation docs plus runtime, model gateway, agent workforce and memory architecture |
 
-## Archive interpretation
-- Batch 01 contains product foundation, requirements, system context, master architecture, principles, ADRs, and entry-point manifests.
-- Batch 02 contains the detailed Civilization City map, spatial hierarchy, district/neighborhood directories, building standard, selected district blueprints, economy, transit, history, and governance.
-- Batch 03 is cumulative and includes Batches 01–02 plus voice/human-experience specifications.
-- Batch 04 contains the technical/data architecture set.
-- Batch 05 is cumulative: technical/data plus security/governance/reliability.
-- Batch 06 is cumulative: technical/data, security/governance/reliability, and infrastructure/deployment/resource architecture.
-- Batch 07 is cumulative and includes those architecture sets plus Phase 07 repository reuse/adapter/verification documents.
-- Batch 08 contains implementation blueprint/work-package/quality docs and runtime intelligence/agent/memory architecture docs, with indexes/manifests.
+## Reconciliation observations
+- Batch 03 is cumulative: it contains the Batch 01 and Batch 02 documents plus Batch 03 voice/experience specifications.
+- Batch 05 is cumulative: it contains the technical/data architecture set plus the security/governance/reliability set.
+- Batch 06 is cumulative: it adds the infrastructure/deployment/resource set.
+- The 135,856-byte Batch 07 archive contains the 45 Batch 06 entries plus 13 Phase 07 entries. Its two Library copies have identical SHA-256.
+- The 13,766-byte Batch 07 archive is the distinct implementation-blueprint package; it is not the same archive as the 135,856-byte cumulative archive.
+- Batch 08 contains the five Batch 07 implementation documents plus five runtime/intelligence/agent documents and supporting index/manifest files.
+- Original ZIPs were inspected and extracted locally for inventory and source reconciliation. They are not embedded in this GitHub repository. The current canonical documents are reconstructed/expanded integrations, not claims of byte-for-byte copies.
 
-## Inventory findings
-
-Across the eight ZIP archives there are **223 total ZIP entries**. Because Batches 03–08 are cumulative, deduplication by SHA-256 yields **110 unique content blobs**. The archives were materialized in the working environment and their member names, byte sizes, and ZIP-level hashes were checked. This inventory does not mean every original paragraph has been reconciled into the current blueprint.
-
-The preliminary mapping from archive groups to current specifications is in [Archive-to-Blueprint Reconciliation](ARCHIVE_TO_BLUEPRINT_RECONCILIATION.md). It explicitly distinguishes mapped subject areas from complete content reconciliation.
-
-## Import policy
-1. Preserve each batch's exact source archive or extracted original files without editing.
-2. Deduplicate cumulative copies only in the normalized integration layer; retain provenance to every source archive.
-3. Do not overwrite newly authored integration documents with historical text.
-4. Record per-file SHA-256 after import and compare against extracted source bytes.
-5. Keep the source archives in the user's Library until their exact bytes are committed to GitHub. This register is not proof of upload.
-
-
-## Batch 07–08 document recovery status (2026-12-03)
-The following 10 Markdown source documents were recovered from the extracted Batch 08 cumulative archive and republished at their original documentation paths:
-- Batch 07: Implementation Blueprint; Component Adoption & Repository Strategy; Work Package & Approval Standard; Quality Gates & Runtime Acceptance; Batch 07 Change Log & Manifest.
-- Batch 08: Runtime Architecture; Intelligence & Model Gateway; Agent Workforce & Orchestration; Memory & Knowledge Architecture; Batch 08 Change Log.
-
-**Important:** Their textual content has been recovered and republished. Exact byte-for-byte equivalence and per-file SHA-256 verification against the ZIP members have not yet been completed. The three archive-level packaging files (`MASTER_INDEX.md`, `README.md`, `MANIFEST_SHA256.txt`) are retained in the original ZIP and are not yet copied into the current repository. The raw ZIP archives themselves are not committed to GitHub.
-
-The current expanded runtime architecture and later approved decisions are recorded separately in `08_RUNTIME_INTELLIGENCE_AND_AGENT_WORKFORCE/JARVIS_Runtime_Architecture_Expanded_Addendum.md` and `BATCH_07_08_CURRENT_DECISION_RECONCILIATION.md`.
+## Source-of-truth rule
+Use the current canonical specifications in this repository for implementation planning. Use the original archives in the user's Library as historical source evidence when a provenance or wording question remains. Any unresolved conflict must be recorded in `FINAL_VALIDATION/OPEN_DECISIONS_REGISTER.md`; do not silently choose between versions.

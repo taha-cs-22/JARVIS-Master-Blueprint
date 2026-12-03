@@ -6,7 +6,7 @@
   "branch": "main",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 361,
+  "tracked_file_count": 363,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 9,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
@@ -104,7 +104,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "GitHub recursive tree verified at 0b7ce469c9332bb0315eaf48a02d14c63616c958; 361 blob entries after adding MASTER_ARCHITECTURE_DETAILED.md.",
+  "inventory_basis": "GitHub recursive tree verified at 78d0bc0730377889bde9b42fc31277ef0f303ce8; 363 blob entries after adding source archive register and requirement crosswalk.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,
@@ -131,7 +131,8 @@
     "Added OPENCODE_MASTER_HANDOFF.md as the single authoritative orientation and guardrail entry point for OpenCode.",
     "Added a detailed Phase 07 master specification for external repository reuse, technology candidate evaluation, adapter contracts, benchmark method, approval gates and rollback.",
     "Added an optional voice identity/speaker recognition design specification; it is explicitly pending user decision and disabled by default.",
-    "Added a detailed master system architecture blueprint covering planes, services, state ownership, request flow, runtime, data, agents, resources, failures, governance and acceptance."
+    "Added a detailed master system architecture blueprint covering planes, services, state ownership, request flow, runtime, data, agents, resources, failures, governance and acceptance.",
+    "Added historical source archive register with SHA-256 inventory and a 43-ID Batch 01 requirement crosswalk to current canonical specifications."
   ],
   "detailed_district_blueprint_files": 14
 }

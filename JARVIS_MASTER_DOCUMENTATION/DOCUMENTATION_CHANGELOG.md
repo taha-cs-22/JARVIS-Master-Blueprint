@@ -98,3 +98,10 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 ## 2026-12-03 — Detailed master architecture blueprint
 - Added a normative master architecture document defining six ownership domains, architectural planes, shared services, state/authority ownership, request-to-outcome flow, agent/tool execution, data lineage, runtime topology, resource scheduling, failure semantics, security boundaries and acceptance criteria.
 - Linked the detailed architecture into the OpenCode mandatory read order and documentation index.
+
+
+## 2026-12-03 — Historical source provenance and requirement crosswalk
+- Inspected the original Batch 01–08 ZIP archives from the user's Library; recorded archive sizes, entry counts, SHA-256 hashes, cumulative relationships and duplicate Batch 07 copies.
+- Added a source archive register. Original ZIP bytes remain in the user's Library; the repository contains the provenance register and canonical integrations, not the ZIP binaries.
+- Added a crosswalk for all 43 historical Batch 01 `JARVIS-REQ-*` IDs to current canonical specifications and verification groups.
+- Confirmed historical `FR-*` and `NFR-*` identifier families are retained in the detailed functional and non-functional requirements specifications.
