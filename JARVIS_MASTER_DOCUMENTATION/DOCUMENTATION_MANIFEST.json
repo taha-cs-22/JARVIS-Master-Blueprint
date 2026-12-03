@@ -6,7 +6,7 @@
   "branch": "docs/adr-expansion-2026-12-03",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 400,
+  "tracked_file_count": 401,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION": 2,
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 11,
@@ -39,7 +39,7 @@
     "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY": 5,
     "JARVIS_MASTER_DOCUMENTATION/19_CAPABILITY_DOSSIERS": 28,
     "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 5,
-    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 27,
+    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 28,
     "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 7,
     "JARVIS_MASTER_DOCUMENTATION/PHASE_07": 14,
     "ROOT": 1
@@ -86,7 +86,8 @@
     "66",
     "67",
     "68",
-    "69"
+    "69",
+    "70"
   ],
   "provenance": {
     "historical_archives": "Batch 01-08 ZIPs located/materialized/hashed in user Library",
@@ -119,7 +120,7 @@
     "json_schema_meta_validation": "pending",
     "json_schema_instance_validation": "pending",
     "validation_run_report": "VALIDATION_RUN_2026-12-03.md",
-    "current_git_blob_integrity_manifest": "Will be regenerated against the post-Batch-69 recursive Git tree; self-excludes only its own blob.",
+    "current_git_blob_integrity_manifest": "Will be regenerated against the post-Batch-70 recursive Git tree; self-excludes only its own blob.",
     "core_system_specifications": "Eight core specifications expanded in Batch 54; cross-document semantic validation remains pending",
     "experience_city_accessibility_depth": "Seven specifications expanded in Batch 55; cross-document semantic validation and platform-level accessibility verification remain pending",
     "archive_provenance_recheck": "10/10 Library ZIP copies matched registered size, SHA-256, entry count and unique paths; two large Batch 07 cumulative copies were byte-identical. Ten Batch 07–08 Markdown documents were manually content-reconciled; all substantive content is preserved, with formatting-only differences.",
@@ -141,10 +142,11 @@
     "batch_01_master_architecture_paragraph_reconciliation": "74/74 non-empty blocks in original Batch 01 Master Architecture source member explicitly dispositioned; canonical architecture addendum preserves component/authority catalog, IPC, mission flow, data ownership, event, gateway, resource, City and offline contracts. Batch 01 total: 405/598 blocks reconciled, 193 remain.",
     "batch_01_architecture_principles_paragraph_reconciliation": "53/53 non-empty blocks in original Batch 01 Architecture Principles source member explicitly dispositioned; all 25 historical principles preserved with later approved invariants; ADR-0010 remains Proposed. Batch 01 total: 458/598 blocks reconciled, 140 remain.",
     "batch_01_adr_paragraph_reconciliation": "76/76 non-empty blocks in original Batch 01 ADR register explicitly dispositioned; all 21 historical ADRs and 12 original open decisions mapped; original status distinctions preserved; OD-030 retains cloud provider topology as open/deferred. Batch 01 total: 534/598 blocks reconciled, 64 remain.",
-    "batch_01_traceability_paragraph_reconciliation": "16/16 non-empty blocks in original Batch 01 Requirements Traceability source member explicitly dispositioned; all 43 historical JARVIS-REQ IDs represented with intended verification methods; no implementation evidence claimed. Batch 01 total: 550/598 blocks reconciled, 48 remain."
+    "batch_01_traceability_paragraph_reconciliation": "16/16 non-empty blocks in original Batch 01 Requirements Traceability source member explicitly dispositioned; all 43 historical JARVIS-REQ IDs represented with intended verification methods; no implementation evidence claimed. Batch 01 total: 550/598 blocks reconciled, 48 remain.",
+    "batch_01_readme_paragraph_reconciliation": "39/39 non-empty blocks in original Batch 01 README source member explicitly dispositioned; Start Here updated to clarify current navigation, authority and local-workspace/documentation repository boundary. Batch 01 total: 589/598 blocks reconciled, nine remain."
   },
   "pending": [
-    "Paragraph-level source-to-decision reconciliation remains open: Batch 01 has 550/598 inventoried source blocks reconciled (Batches 61–69); 48 Batch 01 blocks remain, in addition to Batch 02–06 and other historical material.",
+    "Batch 01 Markdown paragraph reconciliation: 589/598 blocks dispositioned through Batch 70; nine Documentation Index blocks remain. The Batch 01 JSON manifest still requires field-by-field reconciliation. Batch 02–06 and other historical source reconciliation remain open.",
     "Specialist reference libraries and held-out benchmark fixtures",
     "Full JSON Schema Draft 2020-12 meta-schema and instance validation",
     "Transport-specific API/event binding and consumer compatibility tests",
@@ -152,7 +154,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "Tracked-file inventory updated for Batch 69: 400 tracked files total. The current Git blob integrity manifest excludes only itself.",
+  "inventory_basis": "Tracked-file inventory updated for Batch 70: 401 tracked files total. The current Git blob integrity manifest excludes only itself.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,
@@ -204,7 +206,8 @@
     "Batch 66: reconciled all 74 historical Batch 01 Master Architecture source blocks and added component/authority, IPC, event, provider, resource and offline architecture contracts.",
     "Batch 67: reconciled all 53 historical Batch 01 Architecture Principles source blocks; preserved all 25 historical principles and later approved invariants.",
     "Batch 68: reconciled all 76 historical Batch 01 ADR source blocks, mapped all 21 decisions and 12 open decisions, and preserved original decision states.",
-    "Batch 69: reconciled all 16 historical Batch 01 Requirements Traceability source blocks and confirmed all 43 historical requirement IDs have design mappings and intended verification methods."
+    "Batch 69: reconciled all 16 historical Batch 01 Requirements Traceability source blocks and confirmed all 43 historical requirement IDs have design mappings and intended verification methods.",
+    "Batch 70: reconciled all 39 historical Batch 01 README source blocks and clarified the private documentation repository versus local implementation workspace boundary."
   ],
   "detailed_district_blueprint_files": 14
 }
