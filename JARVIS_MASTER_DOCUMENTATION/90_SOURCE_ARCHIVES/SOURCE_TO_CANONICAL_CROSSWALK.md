@@ -1,6 +1,6 @@
 # Historical Source-to-Canonical Documentation Crosswalk
 
-**Status:** Batch 01 paragraph-level reconciliation completed (598/598 blocks); Batch 02 source accounting closed (592/592 blocks dispositioned; 581 resolved; 11 owner decisions remain); Batch 03 source accounting closed (298/298 blocks dispositioned; source manifest 10/10 verified); Batch 04 archive/manifest verified and 14/14 file-level mappings established; 405 paragraph-level semantic dispositions remain pending. Batch 05–06 and other historical source reconciliation remain in progress.  
+**Status:** Batch 01 paragraph-level reconciliation completed (598/598 blocks); Batch 02 source accounting closed (592/592 blocks dispositioned; 581 resolved; 11 owner decisions remain); Batch 03 source accounting closed (298/298 blocks dispositioned; source manifest 10/10 verified); Batch 04 source accounting closed (405/405 blocks dispositioned; 14/14 manifest paths verified; 9,354 regex-token and 10,466 whitespace-token counts reproduced). Batch 05–06 and other historical source reconciliation remain in progress.  
 **Purpose:** Show where each historical Batch 01–08 source group is represented in the current canonical repository.  
 **Rule:** Current canonical documents are authoritative for new implementation planning. Historical source archives are provenance inputs; conflicts must be recorded, not silently resolved.
 
@@ -164,3 +164,6 @@ A Git-blob comparison of the five Batch 07 implementation/quality/work-package M
 
 
 **Batch 87 Batch 04 Technical and Data Architecture reconciliation:** All 405 non-empty blocks across the 14 new Batch 04 source documents have explicit canonical dispositions in the same-name `03_TECHNICAL_DATA_ARCHITECTURE/` specifications and linked cross-cutting contracts. The Batch 04 cumulative archive identity is 38,975 bytes, 15 entries, SHA-256 `22d3a5fdb941f1795348bfecdf46128204fe2b01d9526e2c844dc349ad6f06f8`. The embedded manifest's 9,354 word count is reproduced using regex-style word tokens; the historical inventory's 10,466 count uses whitespace-delimited tokens. This is a counting-method distinction, not an integrity mismatch. Batch 04 source accounting is closed with zero unaccounted blocks; technology choices and final validation remain open.
+
+
+**Batch 87 Batch 04 Technical and Data Architecture reconciliation closure:** All 405 non-empty blocks across the 14 Batch 04 source members have explicit canonical dispositions in BATCH_87_BATCH04_TECHNICAL_DATA_ARCHITECTURE_RECONCILIATION.md. The archive is 38,975 bytes/15 entries with verified SHA-256; all 14 manifest paths exist. The manifest's 9,354 regex-style token count and the independent 10,466 whitespace-token inventory count are both reproduced under their respective methods. Canonical files are expanded integrations; byte identity is not claimed. Technology decisions, benchmark fixtures, schema meta-validation, API/event consumer tests and final release validation remain open.
