@@ -1,3 +1,10 @@
+## 2026-12-03 — Batch 72: Batch 02 Civilization Master Map reconciliation
+- Reconciled all 58 non-empty blocks in the original Batch 02 Civilization Master Map; 56 resolved, two explicitly unresolved.
+- Preserved City identity, three spatial layers, five network overlays, interaction depth, command landmarks, lifecycle, visual truth and resource-aware rendering.
+- Identified a source/current taxonomy conflict: approved intent is 12 principal districts plus Frontier, while the registry enumerates JVC-00..JVC-12 plus JVC-∞. Added OD-031; no district ID was deleted, renumbered or reclassified.
+- Added Batch 72 report and updated City Master Blueprint, Open Decisions Register and source crosswalk. Batch 02 progress: 58/592 blocks reviewed; 56 resolved, two unresolved.
+- Documentation-only; no implementation, physical actuation, cloud deployment or purchases. PR remains Draft and unmerged.
+
 ## 2026-12-03 — Batch 71: Batch 01 Documentation Index and manifest reconciliation
 - Reconciled all nine non-empty blocks in the original Batch 01 Documentation Index source member.
 - Parsed the original Batch_01_MANIFEST.json and verified all 11 document entries against actual ZIP members: exact path, byte size, whitespace-token word count and SHA-256 matched 11/11; archive has 12 entries including the manifest.
