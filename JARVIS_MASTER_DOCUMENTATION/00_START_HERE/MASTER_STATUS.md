@@ -1,7 +1,7 @@
 # Master Status — 2026-12-03
 
-**Repository:** Private, `main` branch. **Verified inventory:** 375 tracked files (latest recursive Git tree).  
-**Status:** Broad detailed design baseline published; semantic/source reconciliation and final release validation remain open.
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 379 tracked files; 378 integrity entries (self-excluded).  
+**Status:** Broad detailed design baseline published; Batch 56 added ADR depth and provenance findings. Semantic/source reconciliation and final release validation remain open; not released.
 
 ## Locked and approved product decisions
 - JARVIS is a local-first personal desktop intelligent operations platform, not a generic chatbot or web app.
@@ -30,7 +30,7 @@
 - Expanded Civilization City v2.0 and all 12 district/frontier blueprints; reconciled JVC-04 and JVC-11 neighborhood directory taxonomy with their detailed district/building blueprints.
 - Expanded all 27 capability dossiers and ADR-0001 through ADR-0018 and historical 21-decision crosswalk. Expanded the complete Batch 03 voice/experience specification set and added the Human Experience acceptance/test plan. Expanded all Phase 07 candidate/adoption/verification documents.
 - Expanded product/functional/non-functional requirements, professional domain intelligence, dataset governance, Product Factory, City building interaction, rendering, device integration, installation/update, scaling, resource and deployment profiles.
-- Manifest, changelog, OpenCode read order and final validation reports are maintained. All 47 schemas parse as JSON and declare Draft 2020-12; seven key navigation documents passed local-link checks. Full repository validation remains open. Optional speaker recognition/voice identity has a separate privacy specification but remains pending user decision and disabled by default.
+- Manifest, changelog, OpenCode read order and final validation reports are maintained. All 47 schemas were previously parsed as JSON and declare Draft 2020-12; seven key navigation documents passed local-link checks. Full repository validation remains open. Optional speaker recognition/voice identity has a separate privacy specification but remains pending user decision and disabled by default.\n- Batch 56 expanded ADR-0010, ADR-0012, ADR-0014 and ADR-0015 without changing their statuses; all 18 ADRs now have expanded records. Ten registered ZIP copies passed archive-level integrity checks. A separate Git-blob comparison found all ten checked Batch 07–08 Markdown files byte-different from their original ZIP members; this is not proof of semantic loss, and text-level/paragraph-level reconciliation remains required.
 
 ## Implementation status
 Documentation work only. No source changes, deployment, dependency installation, external service setup, spending, or permission changes are authorized by this repository.
@@ -39,4 +39,4 @@ Documentation work only. No source changes, deployment, dependency installation,
 A separate host security validation gate remains open following a reported security incident. Incident evidence is intentionally kept outside this documentation repository. Do not resume P3 or Windows Sandbox until the owner has reviewed the separate validation report and explicitly approved resumption.
 
 ## Remaining documentation validation
-Paragraph-level reconciliation against original Batch 01–08 archives; specialist reference/benchmark fixtures; JSON Schema Draft 2020-12 meta-schema and instance validation; API/event consumer compatibility; link/path/ID/dependency-cycle/contradiction checks; per-file checksums; final human release review.
+Paragraph-level reconciliation against original Batch 01–08 archives (including text diffs for ten non-identical Batch 07–08 files); specialist reference/benchmark fixtures; JSON Schema Draft 2020-12 meta-schema and instance validation; API/event consumer compatibility; full link/path/ID/dependency-cycle/contradiction checks; per-file checksums; reproducible release snapshot; final human release review.
