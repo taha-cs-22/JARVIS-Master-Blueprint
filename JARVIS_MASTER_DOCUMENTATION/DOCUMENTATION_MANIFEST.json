@@ -6,7 +6,7 @@
   "branch": "docs/adr-expansion-2026-12-03",
   "updated": "2026-12-03",
   "status": "expanded-design-baseline-final-validation-in-progress",
-  "tracked_file_count": 391,
+  "tracked_file_count": 392,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION": 2,
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 11,
@@ -39,7 +39,7 @@
     "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY": 5,
     "JARVIS_MASTER_DOCUMENTATION/19_CAPABILITY_DOSSIERS": 28,
     "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 5,
-    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 18,
+    "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 19,
     "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 7,
     "JARVIS_MASTER_DOCUMENTATION/PHASE_07": 14,
     "ROOT": 1
@@ -77,7 +77,8 @@
     "57",
     "58",
     "59",
-    "60"
+    "60",
+    "61"
   ],
   "provenance": {
     "historical_archives": "Batch 01-08 ZIPs located/materialized/hashed in user Library",
@@ -110,7 +111,7 @@
     "json_schema_meta_validation": "pending",
     "json_schema_instance_validation": "pending",
     "validation_run_report": "VALIDATION_RUN_2026-12-03.md",
-    "current_git_blob_integrity_manifest": "Regenerated after Batch 59 against the final recursive Git tree; 389 tracked-file entries; self-excludes only its own blob.",
+    "current_git_blob_integrity_manifest": "Will be regenerated against the post-Batch-61 recursive Git tree; self-excludes only its own blob.",
     "core_system_specifications": "Eight core specifications expanded in Batch 54; cross-document semantic validation remains pending",
     "experience_city_accessibility_depth": "Seven specifications expanded in Batch 55; cross-document semantic validation and platform-level accessibility verification remain pending",
     "archive_provenance_recheck": "10/10 Library ZIP copies matched registered size, SHA-256, entry count and unique paths; two large Batch 07 cumulative copies were byte-identical. Ten Batch 07–08 Markdown documents were manually content-reconciled; all substantive content is preserved, with formatting-only differences.",
@@ -123,10 +124,11 @@
     "batch_57_report": "Standalone completion report records verified archive inventory and Batch 01 identifier checkpoint; paragraph-level semantic reconciliation remains open.",
     "batch_01_fr_identifier_audit": "Batch 58's 76 count was a regex defect: [A-Z]+ excluded the digit in FR-A11Y-001. Corrected [A-Z0-9]+ extraction confirms 77 current FR IDs; all 67 historical IDs and ten later additions are present.",
     "batch_59_report": "Source-backed Batch 01 FR/NFR identifier reconciliation completed; 67/67 historical FR IDs and 46/46 historical NFR IDs represented; extraction-pattern defect corrected; paragraph-level semantic reconciliation remains open.",
-    "batch_01_prd_crosswalk": "Batch 60 mapped all 17 historical PRD-01..PRD-17 sections and cross-cutting source sections to canonical destinations. Section-level mapping only; paragraph-level semantic reconciliation remains pending."
+    "batch_01_prd_crosswalk": "Batch 60 mapped all 17 historical Batch 01 PRD sections and cross-cutting source sections to canonical destinations. Batch 61 separately reconciled all 79 Product Vision source blocks. PRD paragraph-level reconciliation remains pending.",
+    "batch_01_product_vision_paragraph_reconciliation": "79/79 non-empty blocks in original Batch 01 Product Vision source member explicitly dispositioned; no material contradiction found; canonical vision supplemented. Batch 01 total: 79/598 blocks reconciled, 519 remain."
   },
   "pending": [
-    "Paragraph-level source-to-decision reconciliation against the 78 unique Batch 01–06 Markdown source files (2,407 raw paragraph blocks) and other historical material; inventory is complete but semantic dispositions remain pending",
+    "Paragraph-level source-to-decision reconciliation remains open: Batch 01 has 79/598 inventoried source blocks reconciled (Batch 61 Product Vision); 519 Batch 01 blocks remain, in addition to the remaining Batch 02–06 and other historical material.",
     "Specialist reference libraries and held-out benchmark fixtures",
     "Full JSON Schema Draft 2020-12 meta-schema and instance validation",
     "Transport-specific API/event binding and consumer compatibility tests",
@@ -134,7 +136,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "Tracked-file inventory updated for Batch 58: 389 tracked files total. The current Git blob integrity manifest excludes only itself.",
+  "inventory_basis": "Tracked-file inventory updated for Batch 61: 392 tracked files total. The current Git blob integrity manifest excludes only itself.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,
@@ -177,7 +179,8 @@
     "Batch 57 follow-up: Batch 01 historical FR/NFR/REQ/ADR identifier families checked against canonical requirement specifications and crosswalks; semantic paragraph reconciliation remains open.",
     "Batch 57 follow-up: added a standalone historical source inventory completion report, corrected status/release metadata formatting and branch labels, and refreshed integrity inventory.",
     "Batch 59: source-backed Batch 01 FR/NFR identifier reconciliation; 67/67 historical FR IDs and 46/46 historical NFR IDs present; corrected alphanumeric extraction pattern; paragraph-level review remains open.",
-    "Batch 60: mapped all 17 historical Batch 01 PRD sections and cross-cutting source sections to canonical destinations; paragraph-level semantic review remains open."
+    "Batch 60: mapped all 17 historical Batch 01 PRD sections and cross-cutting source sections to canonical destinations; paragraph-level semantic review remains open.",
+    "Batch 61: reconciled all 79 historical Batch 01 Product Vision source blocks; supplemented canonical north star, target-user/usage model, evidence-based success measures, explicit non-goals and product responsibility boundary."
   ],
   "detailed_district_blueprint_files": 14
 }
