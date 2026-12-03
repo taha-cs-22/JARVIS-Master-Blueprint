@@ -80,3 +80,13 @@ Inventory evidence is recorded in `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTO
 - [ ] API/event consumer compatibility and migration tests.
 - [ ] Specialist reference/benchmark and license/consent review.
 - [ ] Reproducible final snapshot and human release approval.
+
+
+## Batch 90 — historical source closure (not final release sign-off)
+
+- [x] Batch 01–06: 2,407/2,407 distinct source blocks have explicit dispositions; Batch 03 includes its distinct 13-block updated Documentation Index version.
+- [x] Batch 07–08: ten source Markdown documents manually compared in full; substantive content preserved, formatting/serialization differences only; byte identity not claimed.
+- [x] Archive identities, manifests, source crosswalks and per-batch completion reports are linked from the current branch.
+- [ ] Resolve/accept OD-031 and OD-032 owner decisions; preserve all existing IDs until explicit owner resolution.
+- [ ] Complete full-repository links/anchors, requirement/ID/acceptance traceability, dependency-cycle and semantic contradiction checks.
+- [ ] Complete formal JSON Schema meta-schema and positive/negative instance tests, API/event consumer compatibility, benchmark/reference fixtures, license/consent review and final human release approval.
