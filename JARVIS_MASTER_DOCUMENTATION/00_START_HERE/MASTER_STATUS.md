@@ -313,7 +313,7 @@ Batch 88 is documentation-only. No host security configuration, Sandbox, P3, run
 - Reproduced the manifest-compatible regex word count (10,140) and historical inventory whitespace word count (10,898); the difference is counting convention only.
 - Batch 06 source accounting is CLOSED: 220/220 blocks dispositioned, zero unaccounted blocks.
 - Batch 01–06 historical source-block accounting is now closed. OD-031/OD-032 owner decisions and independent final validation remain open.
-- Current working-branch inventory: 426 tracked files; 425 integrity entries (manifest self-excluded).
+- Current working-branch inventory: 427 tracked files; 426 integrity entries (manifest self-excluded).
 
 Batch 89 is documentation-only. No runtime, host configuration, Sandbox, P3, provider, credential, purchase, deployment, device control or permission change is authorized. PR #1 remains Draft and unmerged.
 
@@ -326,3 +326,13 @@ Batch 89 is documentation-only. No runtime, host configuration, Sandbox, P3, pro
 - Current working-branch inventory: 426 tracked files; 425 integrity entries (manifest self-excluded).
 
 This closure is source reconciliation only, not final release approval or implementation authorization.
+
+
+## Batch 90 — Batch 03 Documentation Index version closure
+- Reconciled all 13 non-empty blocks in the distinct updated Batch 03 Documentation Index source member; see BATCH_90_BATCH03_DOCUMENTATION_INDEX_VERSION_RECONCILIATION.md.
+- Batch 03 total distinct source accounting is 311/311 (298 new subsystem-specification blocks plus 13 updated-index blocks).
+- Batch 01–06 total is 2,407/2,407 distinct source blocks, matching the verified inventory baseline.
+- Eleven explicit Batch 02 owner decisions remain open under OD-031/OD-032. Independent repository validation and human release approval remain open.
+- Current working-branch inventory: 427 tracked files; 426 integrity entries (manifest self-excluded).
+
+This is source reconciliation only, not final release approval or implementation authorization.
