@@ -55,7 +55,7 @@
 - `03_CIVILIZATION_BLUEPRINT/CITY_TRANSIT_AND_EXPLORATION_EXPERIENCE.md`
 - `03_CIVILIZATION_BLUEPRINT/CITY_ACTIVITY_WEATHER_AND_EVENT_MODEL.md`
 - `03_CIVILIZATION_BLUEPRINT/SPECIAL_CITY_SYSTEMS_NEXUS_UNKNOWN_VAULT_AND_REGENERATION.md`
-**Status:** Reconstructed and expanded. All 12 principal districts and Expansion Frontier have detailed blueprints; 14 building blueprint files and 87 building registry entries are present. The JVC-04/JVC-11 neighborhood directory mismatch was reconciled with detailed district/building specifications. Paragraph-level source reconciliation remains open.
+**Status:** Reconstructed and expanded. The canonical registry contains JVC-00 through JVC-12 plus JVC-∞. The approved product direction is 12 principal districts plus Expansion Frontier; the source/current registry count semantics are unresolved under OD-031. Preserve all IDs pending owner clarification. Fourteen building blueprint files and 87 building registry entries are present. The JVC-04/JVC-11 neighborhood directory mismatch was reconciled with detailed district/building specifications. Paragraph-level source reconciliation remains open.
 
 ## Batch 03 — Voice and human experience
 **Historical source:** `JARVIS_Documentation_Batch_03_Cumulative.zip` (37 entries, cumulative Batches 01–03).  
@@ -116,3 +116,6 @@
 ## Batch 56 provenance clarification — Batch 07–08
 
 A Git-blob comparison of the five Batch 07 implementation/quality/work-package Markdown files and five Batch 08 runtime/intelligence/workforce Markdown files found **10/10 current GitHub blobs are byte-different from the corresponding original ZIP members**. The current files remain canonical expanded integrations, not byte-for-byte copies. The original ZIP members remain historical evidence. Paragraph-level diff, decision preservation, omissions and supersession analysis are still open; a hash mismatch alone does not prove semantic drift.
+
+
+**Batch 72 Master Map reconciliation:** All 58 non-empty blocks in the original Batch 02 Civilization Master Map source member have explicit dispositions. Fifty-six are resolved; blocks 28–29 are explicitly unresolved pending OD-031 because the source text says 12 principal districts plus Frontier but enumerates JVC-00..JVC-12 plus Frontier. No ID is deleted, renumbered or reclassified. Batch 02 progress: 58/592 blocks reviewed; 56 resolved, two unresolved.
