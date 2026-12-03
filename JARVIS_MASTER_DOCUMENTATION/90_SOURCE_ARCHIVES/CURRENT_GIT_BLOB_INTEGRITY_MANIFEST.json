@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "repository": "taha-cs-22/JARVIS-Master-Blueprint",
   "branch": "docs/adr-expansion-2026-12-03",
-  "baseline_tree_sha": "4005de175e84a4d64d6fc615dd13030d7a664f45",
-  "baseline_tracked_files": 427,
+  "baseline_tree_sha": "635071519d6e5570e5add47ba7869cf31d2e38c8",
+  "baseline_tracked_files": 429,
   "self_excluded_path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json",
   "hash_semantics": "Git blob object SHA-1 as returned by the Git Trees API; this is not a SHA-256 digest of the raw file bytes.",
   "entries": [
@@ -49,13 +49,13 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_MASTER_HANDOFF.md",
-      "git_blob_sha": "db1320dbb48b409075eb0d038164aa04d6d7b9dc",
-      "size_bytes": 15988
+      "git_blob_sha": "a9a9c409c5725ab9a03f19cd19d43aff0563c174",
+      "size_bytes": 18161
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_READ_ORDER.md",
-      "git_blob_sha": "cf88721960ef1af475d3e5058bb9d31511b813fa",
-      "size_bytes": 8307
+      "git_blob_sha": "f3164ccc75b610e78876f9a0dda05971a454819c",
+      "size_bytes": 9851
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/README.md",
@@ -2011,6 +2011,16 @@
       "path": "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS/BATCH_89_BATCH06_INFRASTRUCTURE_RESOURCE_RECONCILIATION.md",
       "git_blob_sha": "85349c89f343734ac49681cfc74d4c0acad1a240",
       "size_bytes": 10318
+    },
+    {
+      "path": "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_RECONCILIATION_AND_FINAL_STATIC_CHECKS.md",
+      "git_blob_sha": "ec14095a525227de2173b03815f955d8ac40fa65",
+      "size_bytes": 5417
+    },
+    {
+      "path": "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_RECONCILIATION_CLOSURE.md",
+      "git_blob_sha": "e6d0fd26853fcc8eecba9f941f0252f9c543ffd9",
+      "size_bytes": 6298
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS/BATCH_90_BATCH03_DOCUMENTATION_INDEX_VERSION_RECONCILIATION.md",
