@@ -45,8 +45,8 @@ Preserve all current IDs. Do not renumber, delete, merge, reclassify or bulk-mig
 - Repository: private `taha-cs-22/JARVIS-Master-Blueprint`.
 - Working branch: `docs/adr-expansion-2026-12-03`.
 - PR #1: Draft, open, unmerged.
-- Recursive tree: 427 tracked blobs; not truncated.
-- Git blob integrity manifest: 426 entries, self-excluding.
+- Recursive tree: 429 tracked blobs; not truncated.
+- Git blob integrity manifest: 428 entries, self-excluding.
 - Latest verification: zero missing, zero mismatched and zero unlisted entries.
 - Documentation Manifest tracked-file count matches the recursive tree.
 
