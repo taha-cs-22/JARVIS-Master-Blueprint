@@ -72,13 +72,13 @@
 | JARVIS-REQ-SEC-001 | External integrations isolated and least privilege | External Relations; Security Governance | Connector isolation tests |
 
 ## Historical functional and non-functional IDs
-The original Batch 01 `FR-*` identifiers are retained in `01_PRODUCT_FOUNDATION/FUNCTIONAL_REQUIREMENTS_DETAILED.md` (FR-ASSIST, VOICE, UI, RUNTIME, DESKTOP, MISSION, WORKFLOW, AGENT, SKILL, TOOL, MEM, KNOW, CIV, VIS, GOV, RES, REL and EXT families). The original `NFR-*` identifiers are retained in `NON_FUNCTIONAL_REQUIREMENTS_DETAILED.md` (PERF, RES, REL, SEC, PRIV, UX, MAINT, INT, OBS and TEST families).
+All 67 original Batch 01 `FR-*` identifiers were re-extracted from `JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION/03_FUNCTIONAL_REQUIREMENTS.md` in the original Batch 01 ZIP and compared bidirectionally with `01_PRODUCT_FOUNDATION/FUNCTIONAL_REQUIREMENTS_DETAILED.md`. All 67 historical IDs are present; no historical ID is missing, renamed, or unexpectedly substituted. The current detailed specification now contains 77 unique IDs: 67 historical requirements plus ten later approved additions, including the restored `FR-A11Y-001`. The 46 original Batch 01 `NFR-*` identifiers were independently confirmed in the original `04_NON_FUNCTIONAL_REQUIREMENTS.md` source and are present in `NON_FUNCTIONAL_REQUIREMENTS_DETAILED.md` (identifier-level evidence only).
 
 ## Traceability status
 All historical Batch 01 requirement IDs are mapped to current design documents and intended verification groups. Code references, commits, actual test IDs/results, evidence artifacts and human acceptance remain pending until an implementation work package is separately authorized and executed.
 
 
-## Batch 57 follow-up — FR identifier count discrepancy (open)
+## Batch 59 follow-up — FR identifier reconciliation (resolved at identifier level)
 
 A static identifier extraction from the current `FUNCTIONAL_REQUIREMENTS_DETAILED.md` found 76 unique `FR-*` identifiers. Ten are explicitly labeled as later approved capability additions in the final section: `FR-DATA-001`, `FR-EVID-001`, `FR-TIME-001`, `FR-BRANCH-001`, `FR-RISK-001`, `FR-GROWTH-001`, `FR-CONTEXT-001`, `FR-CAP-001`, `FR-A11Y-001`, and `FR-META-001`. This leaves 66 identifiers in the current file outside that later-addition list.
 
