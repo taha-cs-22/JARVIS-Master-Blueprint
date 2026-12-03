@@ -2,20 +2,30 @@
 
 **Status:** APPROVED DESIGN. **Implementation authorization:** None.
 
-## Nexus
-A city-wide coordination and navigation hub that connects runtime-backed services, districts, missions, knowledge, and device contexts. It provides discovery and routing metadata, not a parallel orchestrator. Every link resolves to a registered capability or an explicitly labeled proposal.
+## 1. Nexus
+A city-wide coordination and navigation hub connecting runtime-backed services, districts, missions, knowledge, devices and specialist worlds. It resolves typed references and shows relationships, dependencies, trust paths and current read-model status. It is not a parallel orchestrator. Every link resolves to a registered capability or an explicitly labeled proposal.
 
-## Unknown Vault
-A governed registry for unresolved questions, ambiguous entities, missing evidence, contradictions, unknown dependencies, and unclassified components. Entries include source, uncertainty, impact, owner, review priority, expiry, and resolution path. Unknowns are not silently converted into facts.
+**Inputs:** Capability registry, service catalog, event bus, mission graph, device registry, knowledge graph.  
+**Outputs:** Navigation intents, relationship views, route proposals, cross-domain context pointers.  
+**Failure:** Unresolved ID or stale source is shown as unavailable; never invent a destination.
 
-## Possibility Observatory
-A foresight and opportunity surface that displays plausible scenarios, emerging signals, capability gaps, and user-approved watch topics. Each item is labeled fact, signal, hypothesis, forecast, or speculation and links to evidence and assumptions. It proposes experiments and decisions; it does not initiate them.
+## 2. Unknown Vault
+A governed registry for unresolved questions, ambiguous entities, missing evidence, contradictions, unknown dependencies, unclassified components and incomplete source mappings.
 
-## Regeneration Complex
-A resilience capability for restoration, cleanup planning, capability repair, documentation reconciliation, and post-incident learning. It operates through approved recovery plans, immutable evidence, tested backups, and independent validation. It cannot erase audit history or perform broad destructive cleanup.
+Each entry contains unknown_id, statement/question, domain, source, evidence refs, uncertainty type, impact, owner, review priority, sensitivity, expiry/review date and resolution path. States: New, Triaged, Investigating, Awaiting Evidence, Contested, Resolved, Accepted Unknown, Superseded.
 
-## Shared rules
-All four systems use common identity, policy, audit, data classification, resource budgets, and lifecycle governance. City visuals are read-only projections. Operational claims must cite authoritative runtime records.
+Unknowns are not silently converted into facts. “Accepted Unknown” means consciously left unresolved, not verified.
 
-## Acceptance
-Unknowns remain explicit; Nexus has no hidden execution path; forecasts expose uncertainty; recovery is evidence-verified; and all consequential actions pass the normal approval gate.
+## 3. Possibility Observatory
+A foresight and opportunity surface showing plausible scenarios, emerging signals, capability gaps and user-approved watch topics. Each item is labeled Fact, Signal, Hypothesis, Forecast or Speculation and links to evidence, assumptions, model version and confidence. It proposes experiments and decisions; it does not initiate them.
+
+## 4. Regeneration Complex
+A resilience capability for restoration, capability repair proposals, documentation reconciliation, migration planning, post-incident learning and verified recovery.
+
+**Workflow:** Select restore objective → identify known-good snapshot/artifacts → verify hashes and provenance → inspect dependency compatibility → prepare isolated restore → test → produce recovery proposal → obtain approval → execute bounded restore → verify → record outcome. It cannot erase audit history or perform broad destructive cleanup.
+
+## 5. Shared governance
+All systems use common identity, policy, audit, data classification, resource budgets and lifecycle governance. City visuals are read-only projections. Operational claims must cite authoritative runtime records. External sources and imported files are untrusted data.
+
+## 6. Acceptance
+Unknowns remain explicit; Nexus has no hidden execution path; forecasts expose uncertainty; recovery is evidence-verified; no automatic capability activation; all consequential actions pass the normal approval gate.
