@@ -25,4 +25,4 @@ Every service has one authoritative owner. Other components consume typed APIs/e
 
 Policy, approval, audit, identity, or action-gate failures block consequential execution. UI failure does not terminate runtime. Provider failure does not corrupt session state. Memory failure does not grant broader access. City rendering failure does not affect missions.
 
-Acceptance: explicit ownership, acyclic critical synchronous dependencies, contract tests for access boundaries, and failure-injection evidence.
+Acceptance: explicit ownership, acyclic critical dependencies, contract tests for access boundaries, and failure-injection evidence.
