@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "repository": "taha-cs-22/JARVIS-Master-Blueprint",
   "branch": "docs/adr-expansion-2026-12-03",
-  "baseline_tree_sha": "cd65a0a5b0625ae45393a9f0b107ffc674ec43df",
+  "baseline_tree_sha": "b7233b929aa20f97efde4fdf16cf707a086c0114",
   "baseline_tracked_files": 412,
   "self_excluded_path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json",
   "hash_semantics": "Git blob object SHA-1 as returned by the Git Trees API; this is not a SHA-256 digest of the raw file bytes.",
@@ -234,8 +234,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/CITY_PROJECTION_READ_MODELS_AND_OPERATIONAL_DASHBOARDS.md",
-      "git_blob_sha": "0920c883c8121cbc81aecde2a9429a3b7f6d3acf",
-      "size_bytes": 4633
+      "git_blob_sha": "d09bf8320064fd3dceea8905d9134a4b69b63ced",
+      "size_bytes": 4630
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/CITY_TRANSIT_AND_EXPLORATION_EXPERIENCE.md",
