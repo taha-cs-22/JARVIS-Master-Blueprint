@@ -28,5 +28,8 @@
 - Batch 08 contains the five Batch 07 implementation documents plus five runtime/intelligence/agent documents and supporting index/manifest files.
 - Original ZIPs were inspected and extracted locally for inventory and source reconciliation. They are not embedded in this GitHub repository. The current canonical documents are reconstructed/expanded integrations, not claims of byte-for-byte copies.
 
+## Legacy checksum file note
+The historical `MANIFEST_SHA256.txt` shipped with Batch 07 is a source-archive artifact, not a current checksum manifest for the evolving GitHub tree. Use the current Git tree and final integrity manifest generated at release.
+
 ## Source-of-truth rule
 Use the current canonical specifications in this repository for implementation planning. Use the original archives in the user's Library as historical source evidence when a provenance or wording question remains. Any unresolved conflict must be recorded in `FINAL_VALIDATION/OPEN_DECISIONS_REGISTER.md`; do not silently choose between versions.

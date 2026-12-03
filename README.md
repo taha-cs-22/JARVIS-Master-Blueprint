@@ -12,7 +12,7 @@ Private cumulative design and OpenCode handoff repository for JARVIS: a local-fi
 7. [Master Capability Registry](JARVIS_MASTER_DOCUMENTATION/00_START_HERE/MASTER_CAPABILITY_REGISTRY.md)
 
 ## Key design coverage
-- Product vision, functional/non-functional requirements and nine accepted ADRs.
+- Product vision, functional/non-functional requirements and 18 ADRs (including proposed/benchmark-required decisions) and a crosswalk of all 21 historical ADRs.
 - Voice-first Egyptian Arabic experience, locked visibility modes, adaptive visual presence and Idea Workspace.
 - Civilization City v2.0, all 12 district blueprints plus Expansion Frontier, and 14 building blueprint files.
 - 27 detailed capability dossiers and six professional-domain playbooks/tool catalogs.
