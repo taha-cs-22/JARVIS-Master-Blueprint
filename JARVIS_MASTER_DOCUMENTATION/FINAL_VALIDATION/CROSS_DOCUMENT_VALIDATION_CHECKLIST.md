@@ -187,3 +187,14 @@ This is a source inventory, not a completed facility architecture. OD-014 remain
 - [ ] Assign facility IDs only after the identity convention is approved and record owner/service/contracts, data/permissions, resource, dependencies, health/failure/recovery and acceptance.
 
 Proposal coverage is not approval or implementation. OD-014 remains OPEN.
+
+
+## Requirement traceability expansion — 2026-12-05
+- [x] 35/35 canonical requirements mapped to one or more canonical capability IDs.
+- [x] Acceptance test themes linked for each requirement.
+- [ ] Exact executable test IDs and fixtures assigned for every requirement.
+- [ ] Requirement-to-component/service implementation links populated after implementation authorization.
+- [ ] Test execution evidence, environment/build, pass/fail/skip and reviewer recorded.
+- [ ] Human acceptance recorded per requirement/capability.
+
+The new matrix is design-level only; no implementation or test pass is claimed.
