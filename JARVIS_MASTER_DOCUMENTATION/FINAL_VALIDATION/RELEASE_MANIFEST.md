@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 429 tracked files (Batch 90; integrity inventory contains 428 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 430 tracked files (post building-decomposition audit; integrity inventory contains 429 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -255,7 +255,7 @@ The consolidated report `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_REC
 ## Current finalization audit — 2026-12-04
 
 - Current working branch: `docs/adr-expansion-2026-12-03`; PR #1 remains Draft, open and unmerged.
-- Recursive Git tree: 429 tracked files, not truncated. The integrity manifest contains 428 entries (self-excluded) and was checked against the tree: zero missing, zero mismatched, zero unlisted.
+- Recursive Git tree: 430 tracked files, not truncated. The integrity manifest contains 429 entries (self-excluded) and was checked against the prior 429-file tree before this audit file was added; it must be refreshed after this commit.
 - Registered Batch 01–08 historical source reconciliation is closed. No additional historical source import or repeated reconciliation is required for the registered set.
 - The 27 capability dossiers have acceptance sections; this is design-level structural coverage, not implementation evidence.
 - The 87 building entries are represented in 14 grouped blueprint files. The grouped documents do not consistently satisfy every mandatory per-building field; OD-014 remains open.
