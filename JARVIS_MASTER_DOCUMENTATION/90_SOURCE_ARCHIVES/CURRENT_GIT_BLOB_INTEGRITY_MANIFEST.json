@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "repository": "taha-cs-22/JARVIS-Master-Blueprint",
   "branch": "docs/adr-expansion-2026-12-03",
-  "baseline_tree_sha": "9ed1a40c367815a2233363fa3a730b9cebd81e39",
+  "baseline_tree_sha": "3deb4d4e92e11e663fa55bde3bc26e7b9411001e",
   "baseline_tracked_files": 430,
   "self_excluded_path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json",
   "hash_semantics": "Git blob object SHA-1 as returned by the Git Trees API; this is not a SHA-256 digest of the raw file bytes.",
@@ -29,8 +29,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/MASTER_STATUS.md",
-      "git_blob_sha": "71ca717364b3bdc96982b4c0541216a5b79fd252",
-      "size_bytes": 37910
+      "git_blob_sha": "56878cfb75b1988cb8cddf4719a4656baf858303",
+      "size_bytes": 38536
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_CONTINUOUS_PHASE_EXECUTION_AND_P0_BASELINE.md",
@@ -2044,13 +2044,13 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/COMPLETENESS_REPORT.md",
-      "git_blob_sha": "e51b49a983e32ba096939596d54030389126f8d2",
-      "size_bytes": 10012
+      "git_blob_sha": "874b1f6482849added3dbb6445071947a214d262",
+      "size_bytes": 10638
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/CONSISTENCY_REPORT.md",
-      "git_blob_sha": "f6f57cdc2d1c3d6449961a3cfad4648679f08c9f",
-      "size_bytes": 11467
+      "git_blob_sha": "43a26b86f502c2981aaa50d46484eefcf6394e48",
+      "size_bytes": 12093
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/CROSS_DOCUMENT_VALIDATION_CHECKLIST.md",
@@ -2074,8 +2074,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md",
-      "git_blob_sha": "919087064c4cf10c5f61e9c1065147040b4db5f9",
-      "size_bytes": 17813
+      "git_blob_sha": "9c14ba80c081acf96f93b86798058326ad1e8032",
+      "size_bytes": 18439
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/PHASE_07/00_PHASE_07_INDEX.md",
