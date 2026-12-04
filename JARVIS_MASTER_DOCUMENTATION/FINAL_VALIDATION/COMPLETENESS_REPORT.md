@@ -29,13 +29,13 @@
 - The current working-branch recursive Git tree and integrity manifest are tracked separately in the current branch inventory; repository remains private.
 - Manifest directory counts are recomputed from direct parent paths in the same tree.
 - Structural presence does not prove semantic completeness.
-- Registered Batch 01–08 source reconciliation is complete: Batch 01–06 source blocks have explicit dispositions, and the ten Batch 07–08 Markdown source documents were manually compared in full with substantive content preserved; formatting/serialization differences only. Byte identity is not claimed. Eleven Batch 02 owner decisions remain under OD-031/OD-032.
+- Registered Batch 01–08 source reconciliation is complete: Batch 01–06 source blocks have explicit dispositions, and the ten Batch 07–08 Markdown source documents were manually compared in full with substantive content preserved; formatting/serialization differences only. Byte identity is not claimed. OD-031 and OD-032 are CLOSED by owner approval; Batch 02 is 592/592 resolved.
 - All 47 JSON Schema files were fetched and parsed successfully as JSON; all declare Draft 2020-12. This is syntax/dialect declaration verification only, not meta-schema validation, reference resolution or instance-fixture validation.
 - API/event transport binding and downstream consumer compatibility remain pending.
 - All district and capability specs remain design artifacts; no implementation is authorized.
 
 ## Outstanding release gates
-1. Resolve or explicitly defer OD-031/OD-032; registered Batch 01–08 source reconciliation is complete.
+1. OD-031 and OD-032 are CLOSED by owner approval; preserve existing IDs and verify aliases individually. Registered Batch 01–08 source reconciliation is complete.
 2. Audit each approved requirement/capability for purpose, scope, owner, interfaces, data classes, permissions, dependencies, resources, lifecycle, failure behavior and acceptance evidence.
 3. Validate internal links, paths, stable IDs, ADR mappings and requirement-to-test traceability.
 4. Validate all 47 schemas against Draft 2020-12 and positive/negative fixtures.
@@ -67,7 +67,7 @@ The registered Batch 01–08 historical source set now has documented source-to-
 - Batch 01: 598/598 source blocks; Batch 02: 592/592; Batch 03: 311/311 (298 new voice/experience specifications plus 13 blocks in the distinct updated Documentation Index version); Batch 04: 405/405; Batch 05: 281/281; Batch 06: 220/220.
 - Total Batch 01–06: **2,407/2,407 distinct source blocks accounted for**, matching the source inventory baseline.
 - Batch 07–08: ten source Markdown documents manually compared in full; substantive content preserved, with formatting/serialization differences only. Byte identity is not claimed.
-- OD-031/OD-032 remain owner decisions; 11 historical source statements are explicitly tracked as unresolved decisions, not missing source coverage.
+- OD-031 and OD-032 are closed; all 592 Batch 02 source blocks are resolved. Historical reports retain their original as-of-time counts as provenance.
 - Final completeness is not certified until all remaining validation gates and human release review are complete.
 
 
@@ -88,7 +88,7 @@ The Batch 03 cumulative archive contains a separate 13-block Documentation Index
 - JSON Schema status remains syntax/dialect and bounded static inspection only (47/47 parse; Draft 2020-12; unique IDs; earlier basic checks zero findings). Official meta-schema validation, positive/negative instance fixtures, cross-field/policy invariants, migration and runtime-consumer tests remain unverified.
 - API/event documents define logical operations and delivery semantics, but concrete transport bindings, consumer inventories, compatibility matrices and migration/contract-test evidence remain incomplete.
 - Specialist domain framework and playbooks exist; canonical reference entries with verified edition/version, license/terms, retrieval date, checksum and held-out benchmark fixtures are not yet evidenced comprehensively.
-- OD-031 and OD-032 remain owner decisions. Existing IDs and taxonomy must not be silently renumbered, merged or migrated. Technology choices, target-hardware measurements, host security/P3 and implementation approvals remain outside this documentation closure.
+- OD-031 and OD-032 are CLOSED. Existing IDs and taxonomy must not be silently renumbered, merged or migrated. Technology choices, target-hardware measurements, host security/P3 and implementation approvals remain outside this documentation closure.
 - Final release remains BLOCKED until the unresolved owner decisions are resolved or explicitly deferred by the owner, the listed validation gates have evidence, a reproducible snapshot is produced, and the owner explicitly approves release.
 
 
