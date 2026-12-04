@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 432 tracked files (integrity inventory contains 431 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 433 tracked files (integrity inventory contains 432 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -27,7 +27,7 @@
 - See `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md`.
 
 ## Required before final release
-1. OD-031 is CLOSED by owner approval on 2026-12-04 (JVC-00 Central Hub outside the 12 principal districts JVC-01..JVC-12; JVC-∞ separate Expansion Frontier). Resolve or explicitly defer OD-032; preserve all existing IDs and no-renumber/no-migration constraints. Registered Batch 01–08 source reconciliation is complete: Batch 01–06 source blocks have explicit dispositions and the ten Batch 07–08 Markdown source documents were manually content-reconciled; byte identity is not claimed. Batch 01 is closed (598/598); Batch 02 source accounting is closed (592/592 blocks dispositioned; current disposition 589 resolved, three remain under OD-032; eight former OD-031 blocks resolved by owner approval on 2026-12-04); Batch 03 source accounting is closed (311/311 distinct blocks: 298 new specifications plus 13-block index version; manifest 10/10 verified); Batch 04 source accounting is closed (405/405); Batch 05 source accounting is closed (281/281 blocks dispositioned; manifest 12/12 verified); Batch 06 source accounting is closed (220/220 blocks dispositioned; manifest 16/16 verified).
+1. OD-031 is CLOSED by owner approval on 2026-12-04 (JVC-00 Central Hub outside the 12 principal districts JVC-01..JVC-12; JVC-∞ separate Expansion Frontier). OD-032 is CLOSED by owner approval on 2026-12-05 (Option A); preserve all existing IDs and no-renumber/no-migration constraints. Registered Batch 01–08 source reconciliation is complete: Batch 01–06 source blocks have explicit dispositions and the ten Batch 07–08 Markdown source documents were manually content-reconciled; byte identity is not claimed. Batch 01 is closed (598/598); Batch 02 source accounting is closed (592/592 blocks dispositioned; current disposition 592 resolved, zero remain under OD-032; eight former OD-031 blocks resolved by owner approval on 2026-12-04); Batch 03 source accounting is closed (311/311 distinct blocks: 298 new specifications plus 13-block index version; manifest 10/10 verified); Batch 04 source accounting is closed (405/405); Batch 05 source accounting is closed (281/281 blocks dispositioned; manifest 12/12 verified); Batch 06 source accounting is closed (220/220 blocks dispositioned; manifest 16/16 verified).
 2. Full Markdown link/path/anchor validation across the repository.
 3. JSON Schema meta-schema validation, internal `$ref` resolution, positive/negative instance fixtures and migration tests.
 4. API/event contract consumer compatibility and migration verification.
