@@ -1,6 +1,6 @@
 # Master Status — 2026-12-05
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 432 tracked files; 431 integrity entries (self-excluded); recursive tree not truncated.  
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 433 tracked files; 432 integrity entries (self-excluded); recursive tree not truncated.  
 **Status:** Detailed design baseline published. Registered Batch 01–08 historical source reconciliation is CLOSED; Batch 01–06 accounts for 2,407/2,407 distinct source blocks, and ten Batch 07–08 Markdown documents were manually content-reconciled. Independent repository validation and human release approval remain open; not released.
 
 ## Locked and approved product decisions
@@ -40,7 +40,7 @@ Documentation work only. No source changes, deployment, dependency installation,
 A separate host security validation gate remains open following a reported security incident. Incident evidence is intentionally kept outside this documentation repository. Do not resume P3 or Windows Sandbox until the owner has reviewed the separate validation report and explicitly approved resumption.
 
 ## Remaining documentation validation
-Registered Batch 01–08 historical source reconciliation is CLOSED. Remaining gates are: per-building decomposition audit (OD-014); requirement-to-component/test/evidence traceability; official JSON Schema Draft 2020-12 meta-schema and positive/negative instance validation; API/event consumer compatibility and migration tests; full-repository link/anchor/ID/ownership/dependency-cycle/contradiction checks; licensed specialist references and held-out benchmarks; target-hardware measurements; OD-031 and OD-032 are closed by owner approval (2026-12-04 and 2026-12-05); reproducible release snapshot and human release approval. The Git blob integrity manifest currently matches the 430-file tree (429 entries, self-excluded, zero missing/mismatched/unlisted). Host security/P3 remains a separate blocked gate.
+Registered Batch 01–08 historical source reconciliation is CLOSED. Remaining gates are: per-building decomposition audit (OD-014); requirement-to-component/test/evidence traceability; official JSON Schema Draft 2020-12 meta-schema and positive/negative instance validation; API/event consumer compatibility and migration tests; full-repository link/anchor/ID/ownership/dependency-cycle/contradiction checks; licensed specialist references and held-out benchmarks; target-hardware measurements; OD-031 and OD-032 are closed by owner approval (2026-12-04 and 2026-12-05); reproducible release snapshot and human release approval. The Git blob integrity manifest currently matches the 433-file tree (432 entries, self-excluded, zero missing/mismatched/unlisted). Host security/P3 remains a separate blocked gate.
 
 
 ## Batch 57 — Historical source inventory
@@ -321,7 +321,7 @@ Batch 89 is documentation-only. No runtime, host configuration, Sandbox, P3, pro
 ## Batch 90 — Registered Batch 01–08 source reconciliation closure
 - Batch 01–06 source blocks all have explicit canonical dispositions, with per-batch completion reports and verified archive/manifest evidence.
 - Batch 07–08: all ten registered source Markdown documents were manually compared in full with canonical counterparts; substantive sections, requirements, decisions and acceptance content are preserved, with formatting/serialization differences only. Byte identity is not claimed.
-- The registered historical source set is reconciled. At the time of this historical entry, OD-031 and OD-032 remained owner decisions; subsequent owner approval closed OD-031 on 2026-12-04. OD-032 remains open and existing IDs are preserved.
+- The registered historical source set is reconciled. At the time of this historical entry, OD-031 and OD-032 remained owner decisions; subsequent owner approvals closed OD-031 on 2026-12-04 and OD-032 on 2026-12-05. Existing IDs are preserved.
 - Independent repository validation remains open: full Markdown link/anchor scan, requirement/ID traceability, semantic contradiction/dependency checks, schema meta/instance validation, API/event consumer compatibility, benchmarks/licenses/consent, reproducible release snapshot and human review.
 - Current working-branch inventory: 429 tracked files; 428 integrity entries (manifest self-excluded).
 
@@ -332,7 +332,7 @@ This closure is source reconciliation only, not final release approval or implem
 - Reconciled all 13 non-empty blocks in the distinct updated Batch 03 Documentation Index source member; see BATCH_90_BATCH03_DOCUMENTATION_INDEX_VERSION_RECONCILIATION.md.
 - Batch 03 total distinct source accounting is 311/311 (298 new subsystem-specification blocks plus 13 updated-index blocks).
 - Batch 01–06 total is 2,407/2,407 distinct source blocks, matching the verified inventory baseline.
-- Eleven explicit Batch 02 owner decisions remain open under OD-031/OD-032. Independent repository validation and human release approval remain open.
+- Eleven explicit Batch 02 owner decisions were tracked at this historical checkpoint. Subsequent owner approvals closed OD-031 and OD-032; Batch 02 is now 592/592 resolved. Independent repository validation and human release approval remain open.
 - Current working-branch inventory: 427 tracked files; 426 integrity entries (manifest self-excluded).
 
 This is source reconciliation only, not final release approval or implementation authorization.
@@ -342,7 +342,7 @@ This is source reconciliation only, not final release approval or implementation
 - Reconciled all 13 blocks in the distinct Batch 03 Documentation Index source member; it is a separate historical version from the Batch 01 and Batch 02 indexes.
 - Verified Batch 03 archive identity: 118,111 bytes, 37 entries, SHA-256 05a422af7012f57be5221f4c135d20173caa934b96f131491e67315adc503a02.
 - Batch 03 total distinct source accounting is 311/311 blocks (298 new specifications + 13 index blocks). Batch 01–06 total is 2,407/2,407, matching the deduplicated source inventory.
-- No product/runtime authority changed; OD-031/OD-032 remain open owner decisions.
+- No product/runtime authority changed; OD-031/OD-032 were open at the time of this historical checkpoint and are now closed by later owner approvals.
 
 
 ## Batch 90 — Selected final-validation checks
@@ -388,7 +388,7 @@ The addition of `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` increased the
 - Principal districts: JVC-01 through JVC-12 (exactly 12).
 - Expansion Frontier: JVC-∞, separate from the 12 principal districts.
 - Existing IDs, neighborhoods, buildings and historical source records are preserved; no renumbering, deletion or migration.
-- OD-031 is CLOSED. OD-032 remains OPEN and is not implied to be resolved.
+- OD-031 is CLOSED. OD-032 was open at this historical checkpoint and was later closed by owner approval on 2026-12-05.
 
 
 ## Batch 02 owner-decision accounting update — 2026-12-04
@@ -407,7 +407,7 @@ The normalized Building Decomposition Register contains one record for each of t
 
 
 ## OD-032 owner decision required — 2026-12-04
-A decision brief is available at `FINAL_VALIDATION/OD-032_OWNER_DECISION_BRIEF.md`. Recommended option: preserve the current district-scoped building IDs as the only canonical identities; keep neighborhood/complex hierarchy as separate spatial fields and navigation paths; accept historical nested IDs only as verified one-to-one compatibility aliases. This is a proposal, not an approved decision. OD-032 remains OPEN; no ID changes or migration occurred.
+The owner approved Option A on 2026-12-05. The binding decision is recorded in `FINAL_VALIDATION/OD-032_DECISION_RECORD.md`: preserve district-scoped building IDs as the only canonical identities; keep neighborhood/complex hierarchy as separate spatial fields/navigation paths; accept historical nested IDs only as verified one-to-one compatibility aliases. OD-032 is CLOSED; no ID changes or migration occurred.
 
 
 ## Owner decision closure — OD-032 (2026-12-05)
