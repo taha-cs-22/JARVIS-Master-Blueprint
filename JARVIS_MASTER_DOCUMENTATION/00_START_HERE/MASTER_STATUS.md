@@ -1,6 +1,6 @@
 # Master Status — 2026-12-05
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 440 tracked files; 439 integrity entries (self-excluded); recursive tree not truncated.  
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 441 tracked files; 440 integrity entries (self-excluded); recursive tree not truncated.  
 **Status:** Detailed design baseline published. Registered Batch 01–08 historical source reconciliation is CLOSED; Batch 01–06 accounts for 2,407/2,407 distinct source blocks, and ten Batch 07–08 Markdown documents were manually content-reconciled. Independent repository validation and human release approval remain open; not released.
 
 ## Locked and approved product decisions
@@ -444,3 +444,8 @@ Added `BUILDING_FACILITY_INVENTORY_AND_GAP_REGISTER.md`: all 87 building source 
 ## Facility decomposition proposal — 2026-12-05
 
 Added `PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md`: the 68 buildings whose source descriptions lacked structured Facilities lists now have conceptual functional groupings derived from their documented purpose and boundaries. The 19 source-explicit Facilities lists remain preserved. No facility IDs, service owners, processes or runtime bindings were assigned. These are proposals pending owner/architecture review; OD-014 remains OPEN.
+
+
+## Requirement traceability expansion — 2026-12-05
+
+Added `REQUIREMENT_CAPABILITY_ACCEPTANCE_TRACEABILITY_MATRIX.md`, mapping 35/35 canonical requirements to one or more capability IDs and acceptance test themes. Exact executable test IDs, fixtures, component/service implementation references, test runs, evidence and human acceptance remain pending. All rows remain DESIGN_ONLY / NOT_EXECUTED; no test pass is claimed.
