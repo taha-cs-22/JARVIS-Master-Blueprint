@@ -211,3 +211,7 @@ OD-031 and OD-032 remain OPEN — owner decision required. Existing IDs and taxo
 ## Post-audit inventory refresh — 2026-12-04
 
 The addition of `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` increased the working-branch inventory from the preceding 429-file audit checkpoint to **430 tracked files**. The Documentation Manifest records 430; the Git blob integrity manifest contains 429 entries because it self-excludes. The recursive tree is not truncated, and the post-refresh integrity comparison reports zero missing, zero mismatched and zero unlisted files. PR #1 remains Draft and unmerged. This inventory refresh does not close OD-014, OD-031/OD-032 or the remaining independent release gates.
+
+
+## Owner decision update — 2026-12-04
+OD-031 is CLOSED by owner approval: JVC-00 is the Central Hub outside the 12 principal districts JVC-01..JVC-12; JVC-∞ remains the separate Expansion Frontier. This resolves eight Batch 02 source blocks (two Batch 72, six Batch 74). Batch 02 cumulative accounting remains 592/592 dispositioned; current disposition is 589 resolved and three remain under OD-032. Historical batch reports retain their original as-of-time status. OD-032 remains open; no IDs were changed.
