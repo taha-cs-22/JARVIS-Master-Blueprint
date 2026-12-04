@@ -486,3 +486,11 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - Batch 03 total distinct source accounting is 311/311: 298 blocks across ten new subsystem specifications (Batch 86) plus 13 updated-index blocks (Batch 90).
 - Closed the 13-block difference in the Batch 01–06 inventory; all 2,407 distinct source blocks are now accounted for.
 - Eleven explicit Batch 02 owner decisions remain open under OD-031/OD-032; independent repository validation and human release approval remain open.
+
+
+## 2026-12-04 — normalized 87-building decomposition register
+- Added a canonical decomposition register with one record for each of the 87 building catalog entries.
+- Matched all 87 records to their existing source building sections; no missing sections or catalog/name mismatches.
+- Preserved source descriptions and canonical IDs; added explicit binding, lifecycle, workforce, owner, facility/interface, data, permission, resource, dependency, health/failure, visual/accessibility and acceptance-evidence fields.
+- Unknown values remain explicit `TBD_*` blockers; every unverified operational binding is `CONCEPTUAL_ONLY`. No service, agent, budget, test result or operational state was fabricated.
+- Closed record-coverage subtask only. OD-014 remains open pending verified service ownership, resource/data/dependency details, test evidence and owner review.
