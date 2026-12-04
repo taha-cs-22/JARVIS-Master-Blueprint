@@ -58,3 +58,7 @@ Both patterns can represent hierarchy, but they are not interchangeable without 
 Documentation-only. No source code, runtime, City implementation, physical actuation, cloud deployment, purchase, ID migration or permission change was performed. No implementation authorization is created.
 
 Batch 01 remains closed. Batch 02 remains open. PR #1 remains Draft and unmerged.
+
+
+## Owner decision disposition — OD-032 (2026-12-05)
+The owner approved the district-scoped canonical-ID / separate spatial-path / verified-alias-only rule. This resolves the owner-decision disposition for the relevant historical source material without rewriting the original source or promoting unverified aliases. Batch 02 is now 592/592 resolved; OD-032 is CLOSED. The historical report's original as-authored checkpoint remains preserved above as provenance. See FINAL_VALIDATION/OD-032_DECISION_RECORD.md.
