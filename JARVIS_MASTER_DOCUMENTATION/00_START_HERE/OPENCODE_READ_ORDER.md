@@ -12,7 +12,7 @@ Root README; `00_START_HERE/README.md`; Documentation Index; Master Status; Docu
 System Context and External Actors; Master System Architecture; JARVIS Master Architecture — Detailed System Blueprint; Architecture Principles and Invariants; Service Ownership and System Boundaries; Cross-Capability Integration Matrix; Voice-First Conversational Experience; Assistant Identity/Persona/Voice Governance; Egyptian Arabic STT/TTS Evaluation; Optional Voice Identity and Speaker Recognition Privacy Design; Wake Word/Audio/Privacy Pipeline; Voice Runtime and Dialogue State Machine; Energy Core and Visual Interaction; Visual Presence and Idea Workspace; Desktop Workspaces and Navigation; Accessibility/Notifications/Presence; Universal Interface and Device Ecosystem. Treat the three visibility modes as locked and the three presentation forms as a separate adaptive layer.
 
 ## 3 — Civilization City
-Civilization City Master Blueprint v2.0; district/neighborhood directory; all district files in `03_CIVILIZATION_BLUEPRINT/DISTRICTS/`; specifically read detailed blueprints for JVC-00 Central Citadel, JVC-01 Intelligence, JVC-02 Creation, JVC-03 Simulation Worlds and JVC-04 Civilization, then the remaining district blueprints and JVC-Infinity Frontier. Read Building ID/Registry Convention; Building Blueprint and Lifecycle Standard; all 14 files in `BUILDING_BLUEPRINTS/`; City Layers and Spatial Coordinates; City Activity/Weather/Event Model; City Directors/Agent Population/Governance; City Transit/Exploration; Civilization OS Economy/Transit/History; City Projection Read Models; City Building Interaction/Dashboards; Special City Systems; Product Factory. Do not treat the City as execution authority.
+Civilization City Master Blueprint v2.0; district/neighborhood directory; all district files in `03_CIVILIZATION_BLUEPRINT/DISTRICTS/`; specifically read detailed blueprints for JVC-00 Central Citadel, JVC-01 Intelligence, JVC-02 Creation, JVC-03 Simulation Worlds and JVC-04 Civilization, then the remaining district blueprints and JVC-Infinity Frontier. Read Building ID/Registry Convention; Building Blueprint and Lifecycle Standard; all 14 files in `BUILDING_BLUEPRINTS/`; City Layers and Spatial Coordinates; City Activity/Weather/Event Model; Living World Events and Civilization History; City Directors/Agent Population/Governance; City Transit/Exploration; Transit and Network Systems; Expansion and World Gate Governance; Civilization OS Economy/Transit/History; Digital Population and Agent Society; City Economy and Resource Exchange; City Projection Read Models; City Building Interaction/Dashboards; Special City Systems; Product Factory. Do not treat the City as execution authority.
 
 ## 4 — Capability dossiers
 Read all 27 dossiers indexed in `19_CAPABILITY_DOSSIERS/README.md`, CAP-001 through CAP-027. For each, follow the referenced subsystem documents. Pay particular attention to CAP-018 Data Sovereignty, CAP-019 Evidence/Truth Provenance, CAP-024 Context Continuity, CAP-025 Capability Lifecycle/Compatibility and CAP-027 Meta-Architecture. Dossiers do not replace detailed subsystem contracts.
@@ -27,7 +27,7 @@ Memory/Knowledge Architecture; Universal Knowledge Graph; Evidence Provenance; T
 Read all documents under `03_TECHNICAL_DATA_ARCHITECTURE/`, `04_SECURITY_GOVERNANCE_RELIABILITY/`, `05_INFRASTRUCTURE_DEPLOYMENT_RESOURCE_ARCHITECTURE/`, `08_SECURITY_AND_GOVERNANCE/`, and `09_INFRASTRUCTURE_AND_RESOURCES/`. Include identity/access, policy/approval, zero-trust tools, secrets/supply chain, privacy/retention, audit, incident response, backup/recovery, Windows background runtime, Desktop attach/reconnect, workers, storage, network, providers, resource scheduling, installation/update, device integration and rollback.
 
 ## 8 — Contracts, diagrams, schemas and validation
-Logical API Operation/Event Catalog; API/IPC/Error Contracts; Tool Registry; Event Envelope/Catalog; Policy/Approval/Action Gate; Agent/Mission/Work Package; Memory/Knowledge/Evidence; Device Context/Handoff; Resource Budget/Cost; Capability Version/Compatibility. Read all diagrams and all 47 JSON Schemas plus schema catalog. Read `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md` for checks completed and outstanding gates. Read requirement traceability, acceptance catalog, quality gates, cross-document validation checklist, completeness/consistency reports, open decisions and release manifest.
+Logical API Operation/Event Catalog; API/IPC/Error Contracts; Tool Registry; Event Envelope/Catalog; Policy/Approval/Action Gate; Agent/Mission/Work Package; Memory/Knowledge/Evidence; Device Context/Handoff; Resource Budget/Cost; Capability Version/Compatibility. Read all diagrams and all 47 JSON Schemas plus schema catalog. Read `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md` for checks completed and outstanding gates. Read requirement traceability, acceptance catalog, quality gates, building decomposition audit, cross-document validation checklist, completeness/consistency reports, open decisions and release manifest.
 
 ## 8.5 — Historical source provenance
 Read `90_SOURCE_ARCHIVES/SOURCE_ARCHIVE_REGISTER.md` and `SOURCE_TO_CANONICAL_CROSSWALK.md` to understand which documents are historical, reconstructed, expanded or superseded.
@@ -43,3 +43,104 @@ Phase 07 repository reuse and candidate assessments; Implementation Blueprint; c
 - Present exact work-package scope, exclusions, dependencies, data classes, permissions, resource/cost budget, tests, evidence, rollback and stop conditions before coding.
 - Stop at security/host safety gates. Do not resume P3/Sandbox until the separate security validation and explicit approval.
 - Never silently change locked product decisions, policies, permissions, identity or approval behavior.
+
+
+### Historical source reconciliation — mandatory before claiming source completeness
+
+Read `90_SOURCE_ARCHIVES/SOURCE_ARCHIVE_REGISTER.md`, `SOURCE_TO_CANONICAL_CROSSWALK.md`, `ARCHIVE_TO_BLUEPRINT_RECONCILIATION.md` and `BATCH_01_06_SOURCE_INVENTORY_BASELINE.md`. Treat the inventory as source-volume evidence only. Registered Batch 01–08 historical source reconciliation is complete: Batch 01–06 source blocks have explicit dispositions (2,407/2,407 distinct blocks, including the separate 13-block Batch 03 Documentation Index version); the ten Batch 07–08 Markdown source documents were manually compared in full with canonical counterparts, with substantive content preserved and formatting/serialization differences only (byte identity is not claimed). OD-031 is CLOSED by owner approval (2026-12-04): JVC-00 is the Central Hub outside the 12 principal districts JVC-01..JVC-12; JVC-∞ remains a separate Expansion Frontier. OD-032 was subsequently CLOSED by owner approval on 2026-12-05; all three source blocks are dispositioned and Batch 02 is 592/592 resolved. Preserve existing IDs; no renumbering or migration occurred. For current source status, read Batch 90 reports and `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md`. Do not repeat completed historical reconciliation; proceed to independent final validation. Preserve the explicit host-security/P3 gate and do not import host incident artifacts into this repository.
+
+
+### Batch 01 closure evidence
+
+Before relying on Batch 01 as reconciled, read Batch Completion Reports 61–71 and Batch 71's manifest verification. All 598 historical Markdown blocks have explicit dispositions; all 11 JSON manifest file records match the original ZIP by path, byte size, whitespace word count and SHA-256. This is source reconciliation evidence, not implementation or final release evidence.
+
+
+### Batch 90 — current source closure and validation handoff
+
+Before further work, read:
+- `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH03_DOCUMENTATION_INDEX_VERSION_RECONCILIATION.md`
+- `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_RECONCILIATION_AND_FINAL_STATIC_CHECKS.md`
+- `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md`
+- `FINAL_VALIDATION/JSON_SCHEMA_VALIDATION_REPORT.md`
+- `FINAL_VALIDATION/CROSS_DOCUMENT_VALIDATION_CHECKLIST.md`
+
+Batch 01–08 source reconciliation is complete for the registered source set. The next work is independent final validation: full-repository links/anchors, global stable IDs and requirement-to-acceptance traceability, dependency cycles and semantic contradictions, formal JSON Schema Draft 2020-12 meta-validation plus instance fixtures, API/event consumer compatibility and migration tests, specialist references/benchmarks, license/consent review, reproducible release snapshot and human approval. Treat OD-031 as CLOSED (owner-approved city taxonomy) and OD-032 as the only remaining owner decision in this pair. No implementation or host/P3/Sandbox authorization is implied.
+
+
+
+## Finalization audit — 2026-12-04
+
+- Registered Batch 01–08 historical source reconciliation remains CLOSED: 2,407/2,407 distinct Batch 01–06 source blocks dispositioned; the ten Batch 07–08 Markdown source documents were manually compared in full with substantive content preserved (formatting/serialization differences only; byte identity is not claimed).
+- Current working branch: `docs/adr-expansion-2026-12-03`; PR #1 remains Draft, open and unmerged. Recursive Git tree checkpoint: 430 tracked files, not truncated; integrity manifest has 429 entries because it excludes itself.
+- Structural coverage reconfirmed: 27 capability dossiers; 87 canonical building registry entries across 14 grouped building-blueprint files; 47 JSON Schemas; six domain playbooks and six tool catalogs.
+- All 27 capability dossiers have an acceptance section and identify a mission/scope or equivalent capability contract. This is a structural dossier check, not implementation or test evidence.
+- Building decomposition is NOT closed: the 14 grouped files do not consistently provide every mandatory per-building field in the Building Blueprint and Lifecycle Standard (notably named accountable owner, service/interface bindings, data/permission classification, resource envelope, dependencies, lifecycle/health source and failure/recovery evidence). The 87 registry rows are not proof of complete operational blueprints.
+- Requirement traceability remains design-level: 35 REQ rows map to design documents and verification descriptions, but component IDs, executable test IDs, evidence artifacts and human acceptance are not populated as completed evidence.
+- JSON Schema status remains syntax/dialect and bounded static inspection only (47/47 parse; Draft 2020-12; unique IDs; earlier basic checks zero findings). Official meta-schema validation, positive/negative instance fixtures, cross-field/policy invariants, migration and runtime-consumer tests remain unverified.
+- API/event documents define logical operations and delivery semantics, but concrete transport bindings, consumer inventories, compatibility matrices and migration/contract-test evidence remain incomplete.
+- Specialist domain framework and playbooks exist; canonical reference entries with verified edition/version, license/terms, retrieval date, checksum and held-out benchmark fixtures are not yet evidenced comprehensively.
+- OD-031 is CLOSED: JVC-00 is the Central Hub outside JVC-01..JVC-12; JVC-∞ is the separate Expansion Frontier. OD-032 was subsequently CLOSED by owner approval on 2026-12-05. Existing IDs must not be silently renumbered, merged or migrated. Technology choices, target-hardware measurements, host security/P3 and implementation approvals remain outside this documentation closure.
+- Final release remains BLOCKED until OD-032 is resolved or explicitly deferred by the owner, the listed validation gates have evidence, a reproducible snapshot is produced, and the owner explicitly approves release.
+
+## Work order for remaining closure
+1. Complete the per-building decomposition audit and normalize every building record against the mandatory blueprint standard without changing stable IDs.
+2. Close requirement-to-component/test/evidence traceability with explicit NOT IMPLEMENTED / NOT TESTED states where evidence does not exist.
+3. Run official JSON Schema validation and instance/compatibility fixtures in a controlled validation environment.
+4. Complete API/event consumer and migration contract tests.
+5. Verify all local links/anchors, IDs, ownership, dependency cycles and semantic authority invariants across the full tree.
+6. Populate licensed reference records and held-out benchmark fixtures; verify terms before use.
+7. Re-measure target hardware and preserve host-security/P3 gates separately.
+8. Generate a reproducible release snapshot and obtain explicit owner release approval.
+
+
+## Building decomposition audit
+Before claiming City building readiness, read `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md`. It confirms 87 catalog entries and 14 grouped blueprint files are present, but OD-014 remains open because mandatory per-building fields are not consistently complete. Preserve all IDs under the owner-approved OD-032 rule; no migration is authorized.
+
+
+## Normalized building records and OD-032 decision
+Read `03_CIVILIZATION_BLUEPRINT/BUILDING_DECOMPOSITION_REGISTER.md` in full alongside `03_CIVILIZATION_BLUEPRINT/BUILDING_BLUEPRINT_AND_LIFECYCLE_STANDARD.md`, the master building catalog and all 14 grouped source blueprints. The register contains 87/87 normalized source-backed records; `TBD_*` fields are unresolved blockers, not completed values. OD-014 remains open.
+
+Read `FINAL_VALIDATION/OD-032_DECISION_RECORD.md`. The owner approved Option A on 2026-12-05: district-scoped immutable canonical IDs, separate hierarchy/navigation paths and historical aliases only after verified one-to-one provenance/collision checks. OD-032 is CLOSED; preserve every existing ID and do not migrate.
+
+
+## Binding building identity decision — OD-032 CLOSED
+Read FINAL_VALIDATION/OD-032_DECISION_RECORD.md before modifying any City registry, schema, path or alias. The owner approved district-scoped immutable canonical building IDs, separate typed spatial hierarchy/navigation paths, and historical nested identifiers as aliases only after provenance and collision-free one-to-one verification. OD-032 is CLOSED; no migration or alias bulk promotion is authorized. OD-014 remains OPEN because mandatory per-building semantic/operational fields and evidence are incomplete.
+
+
+## OD-014 service ownership reconciliation — next work
+
+Read `03_CIVILIZATION_BLUEPRINT/BUILDING_TO_SERVICE_OWNERSHIP_CANDIDATE_CROSSWALK.md` alongside `02_MASTER_ARCHITECTURE/SERVICE_OWNERSHIP_AND_SYSTEM_BOUNDARIES.md` and `03_TECHNICAL_DATA_ARCHITECTURE/02_SERVICE_BOUNDARIES_AND_COMPONENT_CATALOG.md`. The 87-row crosswalk is a candidate mapping, not a binding. Resolve every candidate by owner confirmation, identify missing logical service IDs/contract ownership without creating one service per building, then complete facility-level data/permission/resource/dependency/health/failure/accessibility and acceptance evidence. OD-014 remains OPEN until independently verified.
+
+
+## OD-014 data and resource baselines
+
+Also read `03_CIVILIZATION_BLUEPRINT/BUILDING_DATA_CLASSIFICATION_AND_ACCESS_BASELINE.md` and `BUILDING_RESOURCE_ENVELOPE_BASELINE.md`. Both contain 87-row proposed design baselines, not enforced ACLs or measured budgets. Complete field-level data flows, exact permissions, numeric target-hardware measurements and benchmark evidence before declaring closure.
+
+
+## Full OD-014 review package
+
+Read these five 87-row baselines with the normalized register and lifecycle standard: service ownership candidate crosswalk; data classification/access baseline; resource envelope baseline; failure/recovery baseline; stewardship/workforce role baseline. Treat every mapping as a proposal, not an authoritative binding. Confirm owner/service IDs and exact contracts, complete facility-level data and permission maps, measure numeric resource envelopes, validate typed dependencies and health/recovery sources, and run authorized accessibility/acceptance tests. OD-014 remains OPEN until evidence and owner review.
+
+
+## Facility decomposition
+
+Read `03_CIVILIZATION_BLUEPRINT/BUILDING_FACILITY_INVENTORY_AND_GAP_REGISTER.md`. It identifies the 19 buildings with source-explicit Facilities lists and the 68 buildings that need a structured facility decomposition or justified projection-only/not-applicable decision. Do not invent facility IDs or assume one facility equals one service/process.
+
+
+## Proposed facility decomposition
+
+Read `03_CIVILIZATION_BLUEPRINT/PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md` for conceptual functional groupings derived from the 68 source descriptions that lacked a structured Facilities list. Treat every grouping as a proposal only; do not mint facility IDs or assume a new process/service. Review, consolidate/reject, then assign owner/service/contracts only after approval.
+
+
+## Proposed facility decomposition for the 68 source gaps
+Read `03_CIVILIZATION_BLUEPRINT/PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md` with the facility inventory. Treat all groupings as CONCEPTUAL_ONLY proposals derived from source responsibilities. No facility IDs, service bindings or runtime components are assigned. Obtain owner/architecture review before adopting, merging or splitting them.
+
+
+## Requirement traceability handoff
+
+Read `18_REQUIREMENT_TRACEABILITY/REQUIREMENT_CAPABILITY_ACCEPTANCE_TRACEABILITY_MATRIX.md` with `TRACEABILITY_BASELINE.md`, `PRODUCT_AND_FUNCTIONAL_ID_TRACEABILITY.md`, `13_TESTING_AND_ACCEPTANCE/CAPABILITY_ACCEPTANCE_MATRIX.md` and `MASTER_ACCEPTANCE_TEST_CATALOG.md`. The matrix maps 35 requirements to capabilities and test themes, but exact executable test IDs, fixtures, evidence and human acceptance are still missing. Do not treat test themes as executed tests.
+
+
+## Service/API/event contract traceability
+
+Read `17_SCHEMAS_AND_CONTRACTS/SERVICE_CONTRACT_CONSUMER_TRACEABILITY_MATRIX.md` with `03_TECHNICAL_DATA_ARCHITECTURE/02_SERVICE_BOUNDARIES_AND_COMPONENT_CATALOG.md`, `20_API_EVENT_CONTRACTS_AND_FAILURE_SEMANTICS.md`, the event catalog and all relevant schemas. It maps 24 logical services to candidate building consumers but does not define concrete transport endpoints, producer/consumer event bindings or compatibility evidence. Resolve consumer gaps and exact contracts before implementation.
