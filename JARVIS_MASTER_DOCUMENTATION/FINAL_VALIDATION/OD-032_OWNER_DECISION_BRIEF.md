@@ -1,6 +1,6 @@
 # OD-032 — Owner Decision Brief: Canonical Building IDs vs Spatial Paths
 
-**State:** OPEN — owner decision required. **Prepared:** 2026-12-04. **No identifier migration is authorized.**
+**State:** CLOSED — owner approved 2026-12-05. **Prepared:** 2026-12-04; decision recorded 2026-12-05. **No identifier migration is authorized.**
 
 ## Decision to make
 The current registry uses district-scoped immutable building IDs such as `JVC-00-B01`. The historical Batch 02 source proposes a nested path-like identifier embedding neighborhood/complex segments. The system needs one unambiguous rule for identity, navigation, compatibility and historical references.
@@ -9,7 +9,7 @@ The current registry uses district-scoped immutable building IDs such as `JVC-00
 
 **Keep the existing district-scoped building ID as the immutable canonical identity. Treat neighborhood/complex hierarchy as separate spatial registry fields and navigation paths. Treat any historical nested identifier as a compatibility alias that resolves to exactly one canonical ID, never as a second building identity.**
 
-This is a recommendation only. It becomes policy only after explicit owner approval and a versioned decision record.
+Owner approval received on 2026-12-05. The normative decision is recorded in [`OD-032_DECISION_RECORD.md`](OD-032_DECISION_RECORD.md).
 
 ## Proposed normative rules
 
@@ -48,8 +48,8 @@ This is a recommendation only. It becomes policy only after explicit owner appro
 - Add positive/negative fixtures for canonical IDs, aliases, unknown aliases, collisions and moved-parent paths.
 - Document versioning, backward compatibility and rollback before any schema migration.
 
-## Exact owner question
+## Owner decision — 2026-12-05
 
-**Do you approve Option A: keep current district-scoped IDs (for example `JVC-00-B01`) as the only canonical building IDs, store neighborhood/complex hierarchy separately as spatial fields/navigation paths, and treat historical nested IDs only as verified compatibility aliases?**
+**Approved: Option A.** Keep current district-scoped IDs (for example `JVC-00-B01`) as the only canonical building IDs; store neighborhood/complex hierarchy separately as spatial fields/navigation paths; treat historical nested IDs only as verified one-to-one compatibility aliases. See [`OD-032_DECISION_RECORD.md`](OD-032_DECISION_RECORD.md) for the binding decision and retained verification obligations.
 
-Until an explicit yes/no decision is recorded, OD-032 remains OPEN, current IDs remain unchanged, and no migration or alias promotion occurs.
+OD-032 is CLOSED. Current IDs remain unchanged. This decision does not authorize alias promotion, schema migration, implementation or release.
