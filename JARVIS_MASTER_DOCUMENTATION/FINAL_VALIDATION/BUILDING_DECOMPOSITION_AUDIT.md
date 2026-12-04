@@ -148,3 +148,12 @@ Added two further 87-row design baselines:
 - [`BUILDING_RESOURCE_ENVELOPE_BASELINE.md`](../03_CIVILIZATION_BLUEPRINT/BUILDING_RESOURCE_ENVELOPE_BASELINE.md) assigns qualitative P0–P5 resource profiles to all 87 buildings, with local constrained-hardware degradation. No numeric budgets or measurements are claimed.
 
 Together with the service-ownership candidate crosswalk, this establishes three reviewable 87-row baselines. They do not close OD-014: owner confirmation, facility-level contracts, workforce, typed dependencies, authoritative health/failure/recovery, accessibility and executed acceptance evidence remain open.
+
+
+## 11. Stewardship, workforce and operational baseline coverage — 2026-12-05
+
+Added two further 87-row design baselines:
+- [`BUILDING_FAILURE_AND_RECOVERY_BASELINE.md`](../03_CIVILIZATION_BLUEPRINT/BUILDING_FAILURE_AND_RECOVERY_BASELINE.md) assigns a source-derived safe failure profile to every building and defines health/recovery contract requirements. No health endpoint, recovery run or test pass is asserted.
+- [`BUILDING_STEWARDSHIP_AND_WORKFORCE_ROLE_BASELINE.md`](../03_CIVILIZATION_BLUEPRINT/BUILDING_STEWARDSHIP_AND_WORKFORCE_ROLE_BASELINE.md) proposes accountable role titles and skill categories for all 87 buildings. It invents no person, agent population, staffing number or permission.
+
+**Current OD-014 design coverage:** normalized records 87/87; candidate service mapping 87/87; data-class/access baseline 87/87; qualitative resource profile 87/87; failure/recovery profile 87/87; stewardship/workforce role proposal 87/87. These are structural/design baselines, not authoritative owner confirmations, implementation evidence or executed acceptance. OD-014 remains OPEN.
