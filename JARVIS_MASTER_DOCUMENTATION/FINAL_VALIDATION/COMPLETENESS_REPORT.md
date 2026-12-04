@@ -1,7 +1,7 @@
 # Documentation Completeness Report
 
 **As of:** 2026-12-05  
-**Verified working-branch inventory:** 438 tracked files on `docs/adr-expansion-2026-12-03` (recursive Git tree; PR #1 Draft, unmerged).  
+**Verified working-branch inventory:** 439 tracked files on `docs/adr-expansion-2026-12-03` (recursive Git tree; PR #1 Draft, unmerged).  
 **Status:** Broad design baseline with detailed subsystem coverage; final completeness is **not yet certified**.
 
 ## Structural coverage
@@ -102,7 +102,7 @@ The addition of `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` increased the
 - The normalized decomposition register contains 87/87 canonical records matched to 87/87 source building sections, with zero missing sections or catalog/name mismatches.
 - This closes record coverage only. Owner roles, concrete service IDs/bindings, workforce, field-level data classification, resource envelopes, typed dependencies, health sources, full failure/recovery mappings and exact test/evidence references remain unresolved. All unverified bindings are `CONCEPTUAL_ONLY`; OD-014 remains OPEN.
 - OD-031 and OD-032 are CLOSED by owner approval. OD-032 preserves immutable district-scoped canonical IDs, separate spatial paths and verified-alias-only semantics. No migration occurred.
-- Working branch inventory is 438 tracked blobs, with 437 integrity entries excluding the integrity manifest. Latest tree is not truncated; exact comparison of all non-self blobs reports zero missing, mismatched or extra entries (see current integrity manifest).
+- Working branch inventory is 439 tracked blobs, with 438 integrity entries excluding the integrity manifest. Latest tree is not truncated; exact comparison of all non-self blobs reports zero missing, mismatched or extra entries (see current integrity manifest).
 - PR #1 remains Draft, open and unmerged. Release remains NOT FINAL / NOT RELEASED.
 
 
@@ -139,3 +139,8 @@ The 87/87 normalized building register is now accompanied by five additional 87-
 - `BUILDING_FACILITY_INVENTORY_AND_GAP_REGISTER.md` — source-derived facility inventory for all 87 buildings; 19 contain explicit Facilities lists and 68 do not yet enumerate facilities in a structured field. No facility IDs were invented.
 
 Facility inventory checkpoint: 87/87 source descriptions checked; 19 explicitly enumerate facilities and 68 require facility decomposition or a justified projection-only/not-applicable disposition. No facility IDs or bindings invented. OD-014 remains OPEN.
+
+
+## Facility inventory update — 2026-12-05
+
+All 87 source-backed building records were checked for explicitly enumerated facilities. Nineteen include a structured `Facilities:` list; 68 do not and are recorded as facility-decomposition gaps. No facility IDs or bindings were invented. OD-014 remains OPEN until facility decomposition, ownership/contracts and remaining technical/evidence fields are complete.
