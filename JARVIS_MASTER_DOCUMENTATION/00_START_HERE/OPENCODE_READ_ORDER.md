@@ -101,3 +101,7 @@ Before claiming City building readiness, read `FINAL_VALIDATION/BUILDING_DECOMPO
 Read `03_CIVILIZATION_BLUEPRINT/BUILDING_DECOMPOSITION_REGISTER.md` in full alongside `03_CIVILIZATION_BLUEPRINT/BUILDING_BLUEPRINT_AND_LIFECYCLE_STANDARD.md`, the master building catalog and all 14 grouped source blueprints. The register contains 87/87 normalized source-backed records; `TBD_*` fields are unresolved blockers, not completed values. OD-014 remains open.
 
 Read `FINAL_VALIDATION/OD-032_OWNER_DECISION_BRIEF.md` and obtain the owner's explicit decision before changing identifier semantics. The recommended rule is district-scoped immutable canonical IDs, separate hierarchy/navigation paths and verified historical aliases only. Until approval, preserve every existing ID and do not migrate.
+
+
+## Binding building identity decision — OD-032 CLOSED
+Read FINAL_VALIDATION/OD-032_DECISION_RECORD.md before modifying any City registry, schema, path or alias. The owner approved district-scoped immutable canonical building IDs, separate typed spatial hierarchy/navigation paths, and historical nested identifiers as aliases only after provenance and collision-free one-to-one verification. OD-032 is CLOSED; no migration or alias bulk promotion is authorized. OD-014 remains OPEN because mandatory per-building semantic/operational fields and evidence are incomplete.
