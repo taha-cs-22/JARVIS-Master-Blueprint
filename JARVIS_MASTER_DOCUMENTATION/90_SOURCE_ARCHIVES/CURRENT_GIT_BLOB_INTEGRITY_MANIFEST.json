@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "repository": "taha-cs-22/JARVIS-Master-Blueprint",
   "branch": "docs/adr-expansion-2026-12-03",
-  "baseline_tree_sha": "1a65fb892b2ebdfbae27ddba40b6ae663add5dd4",
-  "baseline_commit": "8ee5a90fae56782e556975ed7105b536a3ce3731",
+  "baseline_tree_sha": "cb90535055bfc595397c1631bc7939abf2407768",
+  "baseline_commit": "47e7f8d779b608b3cda1c571b6f6b3ca7e55a7ce",
   "baseline_tracked_files": 442,
   "self_excluded_path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json",
   "hash_semantics": "Git blob object SHA-1 and size from Git Trees API; not SHA-256 of raw bytes.",
@@ -2085,8 +2085,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_MANIFEST.json",
-      "git_blob_sha": "85c762cdde1c4c3d89d5a626fe5ca554d627bfef",
-      "size_bytes": 41377
+      "git_blob_sha": "3e01e851291ea963e8ab8e6b68e558be83efe6cd",
+      "size_bytes": 41653
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md",
@@ -2216,7 +2216,7 @@
   ],
   "updated": "2026-12-05",
   "verification": {
-    "tree_sha": "1a65fb892b2ebdfbae27ddba40b6ae663add5dd4",
+    "tree_sha": "cb90535055bfc595397c1631bc7939abf2407768",
     "tracked_blob_count": 442,
     "manifest_entry_count": 441,
     "missing": 0,
