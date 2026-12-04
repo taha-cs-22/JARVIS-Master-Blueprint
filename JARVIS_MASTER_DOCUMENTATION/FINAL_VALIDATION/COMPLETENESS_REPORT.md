@@ -111,3 +111,10 @@ The addition of `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` increased the
 - Batch 02 is 592/592 resolved; zero source blocks remain under OD-032.
 - This decision does not close OD-014. The 87/87 normalized records retain unresolved mandatory owner/service/workforce/data/resource/dependency/health/failure/recovery/accessibility/test-evidence fields. Bindings remain CONCEPTUAL_ONLY.
 - Independent validation, formal schema/instance fixtures, API/event compatibility, full-repository consistency checks, specialist benchmark/license evidence, target-hardware measurements, reproducible release snapshot and human release approval remain open. PR #1 remains Draft/unmerged; NOT FINAL / NOT RELEASED.
+
+
+## OD-014 progress update — 2026-12-05
+
+- Added an 87-row building-to-service ownership candidate crosswalk. Every catalog building has a proposed logical service mapping or an explicit catalog gap; no live binding or new service ID is asserted.
+- The crosswalk exposed inconsistencies between the high-level service-ownership overview and coded component catalog, plus missing domain boundaries (storage, network/IPC, simulation/twin/branching, sandbox, privacy/rights, backup/recovery, threat intelligence, asset/license provenance, partner collaboration, Personal OS/learning/attention/routines, world handoff and quarantine).
+- OD-014 remains OPEN. Candidate mapping is not owner confirmation. Facility contracts, field-level data classification/permissions, resource envelopes, typed dependencies, authoritative health/failure/recovery sources, accessibility evidence and acceptance fixtures remain to be completed.
