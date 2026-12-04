@@ -134,3 +134,8 @@ Read `03_CIVILIZATION_BLUEPRINT/PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md`
 
 ## Proposed facility decomposition for the 68 source gaps
 Read `03_CIVILIZATION_BLUEPRINT/PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md` with the facility inventory. Treat all groupings as CONCEPTUAL_ONLY proposals derived from source responsibilities. No facility IDs, service bindings or runtime components are assigned. Obtain owner/architecture review before adopting, merging or splitting them.
+
+
+## Requirement traceability handoff
+
+Read `18_REQUIREMENT_TRACEABILITY/REQUIREMENT_CAPABILITY_ACCEPTANCE_TRACEABILITY_MATRIX.md` with `TRACEABILITY_BASELINE.md`, `PRODUCT_AND_FUNCTIONAL_ID_TRACEABILITY.md`, `13_TESTING_AND_ACCEPTANCE/CAPABILITY_ACCEPTANCE_MATRIX.md` and `MASTER_ACCEPTANCE_TEST_CATALOG.md`. The matrix maps 35 requirements to capabilities and test themes, but exact executable test IDs, fixtures, evidence and human acceptance are still missing. Do not treat test themes as executed tests.
