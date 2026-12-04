@@ -513,3 +513,13 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - Closed OD-032 and dispositioned the three remaining Batch 02 source blocks; Batch 02 is now 592/592 resolved.
 - Added the binding decision record and updated the owner-decision brief, open-decision register and Master Status.
 - Preserved all 87 existing building IDs. No alias bulk promotion, schema migration, implementation, deployment, policy/permission change or release approval occurred. OD-014 and independent release gates remain open.
+
+
+## 2026-12-05 — OD-014 five-baseline expansion
+- Added an 87-row candidate service ownership crosswalk for all canonical buildings, identifying candidate logical owners, supporting services, projection boundaries and service-catalog gaps.
+- Added an 87-row proposed data classification/access baseline; these are class floors and interaction boundaries, not enforced ACLs.
+- Added an 87-row qualitative resource envelope baseline using P0–P5 profiles and adaptive degradation; no numeric budget or target-hardware benchmark is claimed.
+- Added an 87-row failure/recovery baseline with explicit fail-safe patterns; no live health source or recovery test is claimed.
+- Added an 87-row stewardship/workforce role baseline; no human identities, permanent agent population or staffing figures are invented.
+- Updated the building register, OD-014 audit, open-decision register, documentation index, OpenCode read order, completeness report and documentation manifest.
+- OD-014 remains OPEN pending owner/service confirmation, facility-level contracts, measured resources, typed dependencies, health/recovery evidence, accessibility and acceptance tests. No implementation or release approval occurred.
