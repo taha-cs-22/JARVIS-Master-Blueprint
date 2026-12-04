@@ -99,3 +99,8 @@ The Batch 03 cumulative archive contains a distinct 13-block Documentation Index
 
 ### Decision and release state
 OD-031 and OD-032 remain OPEN — owner decision required. Existing IDs and taxonomy are preserved; no renumbering or migration was performed. PR #1 remains Draft and unmerged. Release remains NOT FINAL / NOT RELEASED.
+
+
+## Post-audit inventory refresh — 2026-12-04
+
+The addition of `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` increased the working-branch inventory from the preceding 429-file audit checkpoint to **430 tracked files**. The Documentation Manifest records 430; the Git blob integrity manifest contains 429 entries because it self-excludes. The recursive tree is not truncated, and the post-refresh integrity comparison reports zero missing, zero mismatched and zero unlisted files. PR #1 remains Draft and unmerged. This inventory refresh does not close OD-014, OD-031/OD-032 or the remaining independent release gates.
