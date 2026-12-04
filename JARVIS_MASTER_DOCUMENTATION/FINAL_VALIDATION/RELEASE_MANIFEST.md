@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 439 tracked files (integrity inventory contains 438 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 440 tracked files (integrity inventory contains 439 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -281,7 +281,7 @@ The owner decision resolves eight previously open district-count source blocks: 
 - The normalized register contains 87/87 source-backed records; no catalog IDs changed.
 - Per-building operational completeness is not certified: owner/service/data/resource/dependency/health/test fields retain explicit unresolved markers; all bindings remain `CONCEPTUAL_ONLY`. OD-014 remains OPEN.
 - OD-032 remains OPEN pending the owner decision in `OD-032_OWNER_DECISION_BRIEF.md`. Recommended option: preserve district-scoped canonical IDs and represent spatial hierarchy as separate navigation paths; historical nested identifiers may be verified aliases only.
-- Current inventory: 439 tracked Git blobs, 438 integrity entries (self-excluded), recursive tree not truncated; comparison reports zero missing, mismatched or extra entries.
+- Current inventory: 440 tracked Git blobs, 439 integrity entries (self-excluded), recursive tree not truncated; comparison reports zero missing, mismatched or extra entries.
 - PR #1 remains Draft and unmerged. Release remains NOT FINAL / NOT RELEASED.
 
 
@@ -302,3 +302,8 @@ Current inventory checkpoint before the final integrity-manifest self-excluded r
 ## Facility enumeration update — 2026-12-05
 
 The 87-building facility inventory identifies **19/87** source descriptions with an explicit Facilities list and **68/87** without a structured facility list. Missing facility lists remain gaps; no IDs, services or operational facilities were fabricated. OD-014 remains OPEN pending approved facility decomposition, service ownership/contracts and acceptance evidence.
+
+
+## Facility decomposition proposal — 2026-12-05
+
+The 19 source-explicit facility lists are preserved. The remaining 68 buildings now have conceptual facility groupings in `PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md`, derived from existing purpose and responsibility text. These are not approved facility definitions; no facility IDs, owners, service bindings or runtime processes are assigned. Owner/architecture review and facility-level contracts remain outstanding. OD-014 remains OPEN.
