@@ -1,7 +1,7 @@
 # Documentation Completeness Report
 
 **As of:** 2026-12-04  
-**Verified working-branch inventory:** 432 tracked files on `docs/adr-expansion-2026-12-03` (recursive Git tree; PR #1 Draft, unmerged).  
+**Verified working-branch inventory:** 433 tracked files on `docs/adr-expansion-2026-12-03` (recursive Git tree; PR #1 Draft, unmerged).  
 **Status:** Broad design baseline with detailed subsystem coverage; final completeness is **not yet certified**.
 
 ## Structural coverage
@@ -102,7 +102,7 @@ The addition of `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` increased the
 - The normalized decomposition register contains 87/87 canonical records matched to 87/87 source building sections, with zero missing sections or catalog/name mismatches.
 - This closes record coverage only. Owner roles, concrete service IDs/bindings, workforce, field-level data classification, resource envelopes, typed dependencies, health sources, full failure/recovery mappings and exact test/evidence references remain unresolved. All unverified bindings are `CONCEPTUAL_ONLY`; OD-014 remains OPEN.
 - OD-031 is CLOSED by owner approval. OD-032 remains OPEN; an explicit decision brief recommends immutable district-scoped canonical IDs with separate hierarchy/navigation paths and verified historical aliases. No migration occurred.
-- Working branch inventory is 432 tracked blobs, with 431 integrity entries excluding the integrity manifest. Latest tree is not truncated; exact comparison of all non-self blobs reports zero missing, mismatched or extra entries.
+- Working branch inventory is 433 tracked blobs, with 432 integrity entries excluding the integrity manifest. Latest tree is not truncated; exact comparison of all non-self blobs reports zero missing, mismatched or extra entries.
 - PR #1 remains Draft, open and unmerged. Release remains NOT FINAL / NOT RELEASED.
 
 
