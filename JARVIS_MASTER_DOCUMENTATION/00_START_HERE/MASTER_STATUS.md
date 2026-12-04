@@ -1,4 +1,4 @@
-# Master Status — 2026-12-04
+# Master Status — 2026-12-05
 
 **Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 432 tracked files; 431 integrity entries (self-excluded); recursive tree not truncated.  
 **Status:** Detailed design baseline published. Registered Batch 01–08 historical source reconciliation is CLOSED; Batch 01–06 accounts for 2,407/2,407 distinct source blocks, and ten Batch 07–08 Markdown documents were manually content-reconciled. Independent repository validation and human release approval remain open; not released.
@@ -40,7 +40,7 @@ Documentation work only. No source changes, deployment, dependency installation,
 A separate host security validation gate remains open following a reported security incident. Incident evidence is intentionally kept outside this documentation repository. Do not resume P3 or Windows Sandbox until the owner has reviewed the separate validation report and explicitly approved resumption.
 
 ## Remaining documentation validation
-Registered Batch 01–08 historical source reconciliation is CLOSED. Remaining gates are: per-building decomposition audit (OD-014); requirement-to-component/test/evidence traceability; official JSON Schema Draft 2020-12 meta-schema and positive/negative instance validation; API/event consumer compatibility and migration tests; full-repository link/anchor/ID/ownership/dependency-cycle/contradiction checks; licensed specialist references and held-out benchmarks; target-hardware measurements; explicit owner decision OD-032 (three source blocks; OD-031 closed 2026-12-04); reproducible release snapshot and human release approval. The Git blob integrity manifest currently matches the 430-file tree (429 entries, self-excluded, zero missing/mismatched/unlisted). Host security/P3 remains a separate blocked gate.
+Registered Batch 01–08 historical source reconciliation is CLOSED. Remaining gates are: per-building decomposition audit (OD-014); requirement-to-component/test/evidence traceability; official JSON Schema Draft 2020-12 meta-schema and positive/negative instance validation; API/event consumer compatibility and migration tests; full-repository link/anchor/ID/ownership/dependency-cycle/contradiction checks; licensed specialist references and held-out benchmarks; target-hardware measurements; OD-031 and OD-032 are closed by owner approval (2026-12-04 and 2026-12-05); reproducible release snapshot and human release approval. The Git blob integrity manifest currently matches the 430-file tree (429 entries, self-excluded, zero missing/mismatched/unlisted). Host security/P3 remains a separate blocked gate.
 
 
 ## Batch 57 — Historical source inventory
@@ -408,3 +408,15 @@ The normalized Building Decomposition Register contains one record for each of t
 
 ## OD-032 owner decision required — 2026-12-04
 A decision brief is available at `FINAL_VALIDATION/OD-032_OWNER_DECISION_BRIEF.md`. Recommended option: preserve the current district-scoped building IDs as the only canonical identities; keep neighborhood/complex hierarchy as separate spatial fields and navigation paths; accept historical nested IDs only as verified one-to-one compatibility aliases. This is a proposal, not an approved decision. OD-032 remains OPEN; no ID changes or migration occurred.
+
+
+## Owner decision closure — OD-032 (2026-12-05)
+
+- **Decision:** Option A approved. Existing district-scoped building IDs (e.g. `JVC-00-B01`) remain the sole immutable canonical identities.
+- **Spatial hierarchy:** District/neighborhood/complex parent relationships are separate typed fields; navigation paths are derived and may change without changing identity.
+- **Historical identifiers:** Nested historical forms are compatibility aliases only after source provenance, collision-free status and one-to-one canonical resolution are verified. No alias bulk promotion occurred.
+- **Source accounting:** Batch 02 is 592/592 resolved. OD-031 and OD-032 are CLOSED.
+- **Unchanged boundaries:** No building IDs were changed; no schema migration, implementation, deployment, host remediation, permission/policy change or release approval was performed.
+- **Still open:** OD-014 per-building semantic/operational completion; full repository validation; schema meta-validation/fixtures; API/event compatibility; specialist benchmark/license evidence; target-hardware evidence; reproducible release snapshot and human release approval. Host security/P3 remains a separate blocked gate.
+
+**Disposition remains NOT FINAL / NOT RELEASED.**
