@@ -104,3 +104,10 @@ The addition of `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` increased the
 - OD-031 is CLOSED by owner approval. OD-032 remains OPEN; an explicit decision brief recommends immutable district-scoped canonical IDs with separate hierarchy/navigation paths and verified historical aliases. No migration occurred.
 - Working branch inventory is 432 tracked blobs, with 431 integrity entries excluding the integrity manifest. Latest tree is not truncated; exact comparison of all non-self blobs reports zero missing, mismatched or extra entries.
 - PR #1 remains Draft, open and unmerged. Release remains NOT FINAL / NOT RELEASED.
+
+
+## Owner decision closure — 2026-12-05
+- OD-032 is CLOSED by explicit owner approval (Option A). Existing district-scoped building IDs remain the sole immutable canonical identities; spatial hierarchy/navigation paths are separate; historical nested identifiers are aliases only after individual verification.
+- Batch 02 is 592/592 resolved; zero source blocks remain under OD-032.
+- This decision does not close OD-014. The 87/87 normalized records retain unresolved mandatory owner/service/workforce/data/resource/dependency/health/failure/recovery/accessibility/test-evidence fields. Bindings remain CONCEPTUAL_ONLY.
+- Independent validation, formal schema/instance fixtures, API/event compatibility, full-repository consistency checks, specialist benchmark/license evidence, target-hardware measurements, reproducible release snapshot and human release approval remain open. PR #1 remains Draft/unmerged; NOT FINAL / NOT RELEASED.
