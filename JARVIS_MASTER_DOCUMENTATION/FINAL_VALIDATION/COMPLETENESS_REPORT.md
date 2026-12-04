@@ -135,3 +135,7 @@ These baselines are proposals to accelerate architecture/security/owner review. 
 ## OD-014 expansion — current design baseline (2026-12-05)
 
 The 87/87 normalized building register is now accompanied by five additional 87-row baselines: candidate service ownership, proposed data classification/access, qualitative resource profiles, safe failure/recovery profiles and stewardship/workforce role candidates. They expose service-catalog gaps and per-building review boundaries without claiming authoritative bindings, enforced ACLs, measured budgets, assigned personnel, live health sources or passed tests. OD-014 remains OPEN pending owner confirmation and technical evidence.
+
+- `BUILDING_FACILITY_INVENTORY_AND_GAP_REGISTER.md` — source-derived facility inventory for all 87 buildings; 19 contain explicit Facilities lists and 68 do not yet enumerate facilities in a structured field. No facility IDs were invented.
+
+Facility inventory checkpoint: 87/87 source descriptions checked; 19 explicitly enumerate facilities and 68 require facility decomposition or a justified projection-only/not-applicable disposition. No facility IDs or bindings invented. OD-014 remains OPEN.
