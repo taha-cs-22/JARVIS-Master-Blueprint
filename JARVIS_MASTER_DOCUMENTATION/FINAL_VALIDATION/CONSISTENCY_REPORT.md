@@ -127,3 +127,7 @@ The 87-building source audit found 19 explicit Facilities lists and 68 buildings
 
 ## Facility decomposition proposal update — 2026-12-05
 The 19 source-explicit Facilities lists remain preserved; 68 additional buildings now have conceptual facility groupings derived from their documented purposes. The proposal assigns no IDs, services, owners or runtime processes. All require architecture/owner review and technical contracts. OD-014 remains OPEN.
+
+
+## Requirement traceability update — 2026-12-05
+A new 35-row matrix maps each canonical requirement to capability IDs and acceptance test themes. This improves design traceability but does not create exact executable test IDs, implementation links, test runs or acceptance evidence. All 35 remain DESIGN_ONLY / NOT_EXECUTED.
