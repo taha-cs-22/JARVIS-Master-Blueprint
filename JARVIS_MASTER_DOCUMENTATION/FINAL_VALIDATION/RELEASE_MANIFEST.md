@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 430 tracked files (post building-decomposition audit; integrity inventory contains 429 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 432 tracked files (integrity inventory contains 431 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -12,7 +12,7 @@
 - 18 current ADRs, all with expanded decision records; all 21 historical Batch 01 ADR decisions have a crosswalk.
 - 43 historical Batch 01 `JARVIS-REQ-*` IDs mapped.
 - 12 district blueprints plus Expansion Frontier (14 detailed files).
-- 87 building registry entries and 14 detailed building blueprint files.
+- 87 building registry entries, 14 grouped blueprint files, and a normalized 87/87 per-building decomposition register.
 - Six professional-domain playbooks and six tool catalogs.
 - 47 JSON Schemas and 13 sequence/data-flow diagrams.
 - Historical Batch 01–08 archive register with SHA-256 inventory; all ten registered ZIP copies were rechecked for byte size, SHA-256 and entry count in Batch 56. Original ZIP bytes remain in the user's Library.
@@ -275,3 +275,11 @@ The owner approved the canonical district-count interpretation: **JVC-00 Central
 
 ## Batch 02 disposition update after OD-031 closure — 2026-12-04
 The owner decision resolves eight previously open district-count source blocks: two in Batch 72 and six in Batch 74. Cumulative Batch 02 accounting remains 592/592 blocks dispositioned; current disposition is **589 resolved, three remaining under OD-032**. Historical batch reports retain their original contemporaneous status as provenance. No source blocks are unaccounted for, and no IDs were changed.
+
+
+## Latest decomposition and owner-decision checkpoint — 2026-12-04
+- The normalized register contains 87/87 source-backed records; no catalog IDs changed.
+- Per-building operational completeness is not certified: owner/service/data/resource/dependency/health/test fields retain explicit unresolved markers; all bindings remain `CONCEPTUAL_ONLY`. OD-014 remains OPEN.
+- OD-032 remains OPEN pending the owner decision in `OD-032_OWNER_DECISION_BRIEF.md`. Recommended option: preserve district-scoped canonical IDs and represent spatial hierarchy as separate navigation paths; historical nested identifiers may be verified aliases only.
+- Current inventory: 432 tracked Git blobs, 431 integrity entries (self-excluded), recursive tree not truncated; comparison reports zero missing, mismatched or extra entries.
+- PR #1 remains Draft and unmerged. Release remains NOT FINAL / NOT RELEASED.
