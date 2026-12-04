@@ -494,3 +494,9 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - Preserved source descriptions and canonical IDs; added explicit binding, lifecycle, workforce, owner, facility/interface, data, permission, resource, dependency, health/failure, visual/accessibility and acceptance-evidence fields.
 - Unknown values remain explicit `TBD_*` blockers; every unverified operational binding is `CONCEPTUAL_ONLY`. No service, agent, budget, test result or operational state was fabricated.
 - Closed record-coverage subtask only. OD-014 remains open pending verified service ownership, resource/data/dependency details, test evidence and owner review.
+
+
+## 2026-12-04 — OD-032 owner decision brief
+- Added `FINAL_VALIDATION/OD-032_OWNER_DECISION_BRIEF.md` with three options, recommended canonical-ID/path/alias semantics, consequences, migration safeguards and closure tests.
+- Recommendation: retain existing district-scoped building IDs as canonical; store neighborhood/complex hierarchy separately as spatial fields/navigation paths; treat historical nested IDs only as verified one-to-one compatibility aliases.
+- The recommendation is not approved. OD-032 remains OPEN pending the owner's explicit decision; no identifier changes, alias promotion or migration occurred.
