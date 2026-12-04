@@ -178,3 +178,12 @@ These checked items represent document coverage only. OD-014 remains OPEN; no im
 - [ ] Assign stable facility IDs only through an approved convention; map each facility to owner/service, contracts, data, permissions, resources, dependencies, health/failure/recovery and acceptance evidence.
 
 This is a source inventory, not a completed facility architecture. OD-014 remains OPEN.
+
+
+## Facility proposal coverage — 2026-12-05
+- [x] Preserve 19 source-explicit Facilities lists in the source-backed inventory.
+- [x] Provide conceptual functional facility groupings for the 68 source entries lacking a structured Facilities list.
+- [ ] Owner/architecture review of each proposed facility; merge/split/reject with rationale.
+- [ ] Assign facility IDs only after the identity convention is approved and record owner/service/contracts, data/permissions, resource, dependencies, health/failure/recovery and acceptance.
+
+Proposal coverage is not approval or implementation. OD-014 remains OPEN.
