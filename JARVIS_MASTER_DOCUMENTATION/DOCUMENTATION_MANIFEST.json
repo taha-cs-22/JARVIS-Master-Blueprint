@@ -12,7 +12,7 @@
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
     "JARVIS_MASTER_DOCUMENTATION/02_MASTER_ARCHITECTURE": 6,
     "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/BUILDING_BLUEPRINTS": 16,
-    "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT": 23,
+    "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT": 24,
     "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/DISTRICTS": 28,
     "JARVIS_MASTER_DOCUMENTATION/03_TECHNICAL_DATA_ARCHITECTURE": 23,
     "JARVIS_MASTER_DOCUMENTATION/04_SECURITY_GOVERNANCE_RELIABILITY": 14,
@@ -204,7 +204,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "Current tracked-file inventory: 430 tracked blobs total. CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json excludes only itself; 429 entries after final refresh.",
+  "inventory_basis": "Current tracked-file inventory includes the normalized 87-building decomposition register; integrity manifest self-excludes its own blob.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,
@@ -305,7 +305,8 @@
     ],
     "owner_decision_source_block_accounting": "Batch 02: 592/592 dispositioned; current 589 resolved, three remain under OD-032. OD-031 closure resolved eight former district-count blocks (two Batch 72, six Batch 74).",
     "city_taxonomy": "JVC-00 Central Hub (outside principal-district count); JVC-01..JVC-12 are the 12 principal districts; JVC-∞ Expansion Frontier is separate",
-    "building_decomposition_register": "87/87 catalog-to-record matches; source sections 87/87; zero ID changes; OD-014 remains open pending mandatory field evidence"
+    "building_decomposition_register": "87/87 catalog-to-record matches; source sections 87/87; zero ID changes; OD-014 remains open pending mandatory field evidence",
+    "integrity_manifest_entries": "pending final tree refresh; expected tracked blobs minus the integrity manifest itself"
   },
   "building_decomposition_register": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/BUILDING_DECOMPOSITION_REGISTER.md"
 }
