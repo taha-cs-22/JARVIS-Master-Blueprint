@@ -47,7 +47,7 @@ Phase 07 repository reuse and candidate assessments; Implementation Blueprint; c
 
 ### Historical source reconciliation — mandatory before claiming source completeness
 
-Read `90_SOURCE_ARCHIVES/SOURCE_ARCHIVE_REGISTER.md`, `SOURCE_TO_CANONICAL_CROSSWALK.md`, `ARCHIVE_TO_BLUEPRINT_RECONCILIATION.md` and `BATCH_01_06_SOURCE_INVENTORY_BASELINE.md`. Treat the inventory as source-volume evidence only. Registered Batch 01–08 historical source reconciliation is complete: Batch 01–06 source blocks have explicit dispositions (2,407/2,407 distinct blocks, including the separate 13-block Batch 03 Documentation Index version); the ten Batch 07–08 Markdown source documents were manually compared in full with canonical counterparts, with substantive content preserved and formatting/serialization differences only (byte identity is not claimed). OD-031 is CLOSED by owner approval (2026-12-04): JVC-00 is the Central Hub outside the 12 principal districts JVC-01..JVC-12; JVC-∞ remains a separate Expansion Frontier. OD-032 remains OPEN (three source blocks). Preserve existing IDs; do not silently renumber or migrate them. For current source status, read Batch 90 reports and `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md`. Do not repeat completed historical reconciliation; proceed to independent final validation. Preserve the explicit host-security/P3 gate and do not import host incident artifacts into this repository.
+Read `90_SOURCE_ARCHIVES/SOURCE_ARCHIVE_REGISTER.md`, `SOURCE_TO_CANONICAL_CROSSWALK.md`, `ARCHIVE_TO_BLUEPRINT_RECONCILIATION.md` and `BATCH_01_06_SOURCE_INVENTORY_BASELINE.md`. Treat the inventory as source-volume evidence only. Registered Batch 01–08 historical source reconciliation is complete: Batch 01–06 source blocks have explicit dispositions (2,407/2,407 distinct blocks, including the separate 13-block Batch 03 Documentation Index version); the ten Batch 07–08 Markdown source documents were manually compared in full with canonical counterparts, with substantive content preserved and formatting/serialization differences only (byte identity is not claimed). OD-031 is CLOSED by owner approval (2026-12-04): JVC-00 is the Central Hub outside the 12 principal districts JVC-01..JVC-12; JVC-∞ remains a separate Expansion Frontier. OD-032 was subsequently CLOSED by owner approval on 2026-12-05; all three source blocks are dispositioned and Batch 02 is 592/592 resolved. Preserve existing IDs; no renumbering or migration occurred. For current source status, read Batch 90 reports and `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md`. Do not repeat completed historical reconciliation; proceed to independent final validation. Preserve the explicit host-security/P3 gate and do not import host incident artifacts into this repository.
 
 
 ### Batch 01 closure evidence
@@ -79,7 +79,7 @@ Batch 01–08 source reconciliation is complete for the registered source set. T
 - JSON Schema status remains syntax/dialect and bounded static inspection only (47/47 parse; Draft 2020-12; unique IDs; earlier basic checks zero findings). Official meta-schema validation, positive/negative instance fixtures, cross-field/policy invariants, migration and runtime-consumer tests remain unverified.
 - API/event documents define logical operations and delivery semantics, but concrete transport bindings, consumer inventories, compatibility matrices and migration/contract-test evidence remain incomplete.
 - Specialist domain framework and playbooks exist; canonical reference entries with verified edition/version, license/terms, retrieval date, checksum and held-out benchmark fixtures are not yet evidenced comprehensively.
-- OD-031 is CLOSED: JVC-00 is the Central Hub outside JVC-01..JVC-12; JVC-∞ is the separate Expansion Frontier. OD-032 remains OPEN (three source blocks). Existing IDs must not be silently renumbered, merged or migrated. Technology choices, target-hardware measurements, host security/P3 and implementation approvals remain outside this documentation closure.
+- OD-031 is CLOSED: JVC-00 is the Central Hub outside JVC-01..JVC-12; JVC-∞ is the separate Expansion Frontier. OD-032 was subsequently CLOSED by owner approval on 2026-12-05. Existing IDs must not be silently renumbered, merged or migrated. Technology choices, target-hardware measurements, host security/P3 and implementation approvals remain outside this documentation closure.
 - Final release remains BLOCKED until OD-032 is resolved or explicitly deferred by the owner, the listed validation gates have evidence, a reproducible snapshot is produced, and the owner explicitly approves release.
 
 ## Work order for remaining closure
@@ -94,13 +94,13 @@ Batch 01–08 source reconciliation is complete for the registered source set. T
 
 
 ## Building decomposition audit
-Before claiming City building readiness, read `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md`. It confirms 87 catalog entries and 14 grouped blueprint files are present, but OD-014 remains open because mandatory per-building fields are not consistently complete. Preserve all IDs while OD-032 remains open.
+Before claiming City building readiness, read `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md`. It confirms 87 catalog entries and 14 grouped blueprint files are present, but OD-014 remains open because mandatory per-building fields are not consistently complete. Preserve all IDs under the owner-approved OD-032 rule; no migration is authorized.
 
 
 ## Normalized building records and OD-032 decision
 Read `03_CIVILIZATION_BLUEPRINT/BUILDING_DECOMPOSITION_REGISTER.md` in full alongside `03_CIVILIZATION_BLUEPRINT/BUILDING_BLUEPRINT_AND_LIFECYCLE_STANDARD.md`, the master building catalog and all 14 grouped source blueprints. The register contains 87/87 normalized source-backed records; `TBD_*` fields are unresolved blockers, not completed values. OD-014 remains open.
 
-Read `FINAL_VALIDATION/OD-032_OWNER_DECISION_BRIEF.md` and obtain the owner's explicit decision before changing identifier semantics. The recommended rule is district-scoped immutable canonical IDs, separate hierarchy/navigation paths and verified historical aliases only. Until approval, preserve every existing ID and do not migrate.
+Read `FINAL_VALIDATION/OD-032_DECISION_RECORD.md`. The owner approved Option A on 2026-12-05: district-scoped immutable canonical IDs, separate hierarchy/navigation paths and historical aliases only after verified one-to-one provenance/collision checks. OD-032 is CLOSED; preserve every existing ID and do not migrate.
 
 
 ## Binding building identity decision — OD-032 CLOSED
