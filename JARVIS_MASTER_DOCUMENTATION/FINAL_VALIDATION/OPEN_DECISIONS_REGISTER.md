@@ -3,7 +3,7 @@
 | ID | Topic | State | Required action |
 |---|---|---|---|
 | OD-001 | Raw Batch 01–08 ZIP import to GitHub | Not required for source use; not performed | Preserve archive hashes and source access; import only if a repository-local archive copy is explicitly desired |
-| OD-002 | Source-to-decision reconciliation | CLOSED for registered Batch 01–08 source set | Batch 01–06 source blocks have explicit canonical dispositions; Batch 07–08 ten Markdown source documents were manually content-reconciled with substantive content preserved and formatting/serialization differences only (byte identity not claimed). Batch 01 JSON manifest verified 11/11; Batch 02 manifest 13/13; Batch 03: 311/311 distinct blocks (298 new specs + 13-block index version), new-document manifest 10/10; Batch 04/05/06 manifests verified. Eleven owner decisions OD-031/OD-032 remain open separately. |
+| OD-002 | Source-to-decision reconciliation | CLOSED for registered Batch 01–08 source set | Batch 01–06 source blocks have explicit canonical dispositions; Batch 07–08 ten Markdown source documents were manually content-reconciled with substantive content preserved and formatting/serialization differences only (byte identity not claimed). Batch 01 JSON manifest verified 11/11; Batch 02 manifest 13/13; Batch 03: 311/311 distinct blocks (298 new specs + 13-block index version), new-document manifest 10/10; Batch 04/05/06 manifests verified. OD-031 is closed by owner approval (2026-12-04); eight source blocks are thereby resolved. OD-032 remains open for three source blocks. |
 | OD-003 | Realtime voice framework | Candidate only | Benchmark Pipecat vs LiveKit |
 | OD-004 | Egyptian Arabic STT/TTS selection | Candidate only | Benchmark engines on consented dialect set |
 | OD-005 | Model/provider roster | Dynamic | Review quality, privacy, terms, cost, data classes |
@@ -47,7 +47,7 @@ OD-002 is closed for the registered historical Batch 01–08 source set. OD-031 
 ## Finalization audit addendum — 2026-12-04
 
 ### Verified on the current working branch
-- Recursive Git tree: 429 tracked blobs; not truncated.
+- Recursive Git tree: 430 tracked files; not truncated.
 - Structural counts: 27 capability dossiers, 87 building registry entries, 14 grouped building-blueprint files, 47 JSON Schemas, six domain playbooks and six tool catalogs.
 - All 27 capability dossiers were inspected at heading/structure level; each contains a dedicated Acceptance section. This does not establish implementation or test completion.
 - All 14 grouped building-blueprint files were inspected. Coverage is uneven: several districts provide per-building purpose/controls/acceptance prose, while a number of entries omit mandatory standard fields such as accountable owner, explicit facilities/interfaces, data classes/permissions, resource envelope, dependencies, lifecycle/health source and failure/recovery behavior. OD-014 remains OPEN.
@@ -66,4 +66,4 @@ OD-002 is closed for the registered historical Batch 01–08 source set. OD-031 
 - Target-hardware measurements, host security clearance, P3/Sandbox approval or implementation readiness.
 
 ### Decision and release state
-OD-031 and OD-032 remain OPEN — owner decision required. Existing IDs and taxonomy are preserved; no renumbering or migration was performed. PR #1 remains Draft and unmerged. Release remains NOT FINAL / NOT RELEASED.
+OD-031 is CLOSED by owner approval (2026-12-04): JVC-00 is the Central Hub outside the 12 principal districts JVC-01..JVC-12; JVC-∞ is the separate Expansion Frontier. Eight Batch 02 source blocks formerly held under OD-031 are now resolved. OD-032 remains OPEN for three source blocks — owner decision required on canonical ID versus navigational path/alias semantics. Existing IDs are preserved; no renumbering or migration was performed. PR #1 remains Draft and unmerged. Release remains NOT FINAL / NOT RELEASED.
