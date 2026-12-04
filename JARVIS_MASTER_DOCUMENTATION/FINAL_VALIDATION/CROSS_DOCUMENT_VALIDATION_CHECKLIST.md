@@ -118,3 +118,14 @@ Inventory evidence is recorded in `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTO
 
 ### Decision and release state
 OD-031 and OD-032 remain OPEN — owner decision required. Existing IDs and taxonomy are preserved; no renumbering or migration was performed. PR #1 remains Draft and unmerged. Release remains NOT FINAL / NOT RELEASED.
+
+
+## 2026-12-04 building decomposition follow-up
+- [x] Every catalog building has one normalized source-backed record: 87/87.
+- [x] All 87 records match their source blueprint section and catalog name; zero missing sections or name mismatches.
+- [x] Existing canonical IDs preserved; no renumbering or migration.
+- [ ] Complete owner-backed service/facility mappings, workforce, data classes, permissions, resources, typed dependencies, health, failure/recovery and test evidence. OD-014 remains open.
+- [ ] Resolve OD-032 owner decision before any ID/path/alias migration.
+
+## Current owner and release state
+OD-031 is CLOSED by owner approval (2026-12-04). OD-032 remains OPEN pending the decision brief. PR #1 remains Draft/open/unmerged. Release remains NOT FINAL / NOT RELEASED.
