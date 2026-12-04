@@ -27,7 +27,7 @@
 - See `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md`.
 
 ## Required before final release
-1. Resolve or explicitly defer the 11 owner decisions OD-031/OD-032 and preserve their no-renumber/no-migration constraints. Registered Batch 01–08 source reconciliation is complete: Batch 01–06 source blocks have explicit dispositions and the ten Batch 07–08 Markdown source documents were manually content-reconciled; byte identity is not claimed. Batch 01 is closed (598/598); Batch 02 source accounting is closed (592/592 blocks dispositioned; 581 resolved, 11 owner decisions remain under OD-031/OD-032); Batch 03 source accounting is closed (311/311 distinct blocks: 298 new specifications plus 13-block index version; manifest 10/10 verified); Batch 04 source accounting is closed (405/405); Batch 05 source accounting is closed (281/281 blocks dispositioned; manifest 12/12 verified); Batch 06 source accounting is closed (220/220 blocks dispositioned; manifest 16/16 verified).
+1. OD-031 is CLOSED by owner approval on 2026-12-04 (JVC-00 Central Hub outside the 12 principal districts JVC-01..JVC-12; JVC-∞ separate Expansion Frontier). Resolve or explicitly defer OD-032; preserve all existing IDs and no-renumber/no-migration constraints. Registered Batch 01–08 source reconciliation is complete: Batch 01–06 source blocks have explicit dispositions and the ten Batch 07–08 Markdown source documents were manually content-reconciled; byte identity is not claimed. Batch 01 is closed (598/598); Batch 02 source accounting is closed (592/592 blocks dispositioned; 581 resolved, 11 owner decisions remain under OD-031/OD-032); Batch 03 source accounting is closed (311/311 distinct blocks: 298 new specifications plus 13-block index version; manifest 10/10 verified); Batch 04 source accounting is closed (405/405); Batch 05 source accounting is closed (281/281 blocks dispositioned; manifest 12/12 verified); Batch 06 source accounting is closed (220/220 blocks dispositioned; manifest 16/16 verified).
 2. Full Markdown link/path/anchor validation across the repository.
 3. JSON Schema meta-schema validation, internal `$ref` resolution, positive/negative instance fixtures and migration tests.
 4. API/event contract consumer compatibility and migration verification.
@@ -219,7 +219,7 @@ All 281 non-empty blocks across the 12 new Batch 05 Security, Governance and Rel
 
 ## Batch 89 — Batch 06 source-accounting closure
 
-All 220 non-empty blocks across the 16 new Batch 06 Infrastructure, Deployment and Resource Architecture source documents have explicit canonical dispositions. The cumulative archive identity is 105,405 bytes, 45 entries and the registered SHA-256; all 16 new paths are present. The manifest's 10,140 regex-style word count and historical inventory's 10,898 whitespace-delimited word count are both reproduced. Batch 06 source accounting is closed with zero unaccounted blocks. Batch 01–06 source-block accounting is closed; OD-031/OD-032 owner decisions, independent repository validation and human release approval remain open. This is not final release approval or implementation authorization.
+All 220 non-empty blocks across the 16 new Batch 06 Infrastructure, Deployment and Resource Architecture source documents have explicit canonical dispositions. The cumulative archive identity is 105,405 bytes, 45 entries and the registered SHA-256; all 16 new paths are present. The manifest's 10,140 regex-style word count and historical inventory's 10,898 whitespace-delimited word count are both reproduced. Batch 06 source accounting is closed with zero unaccounted blocks. Batch 01–06 source-block accounting is closed; OD-032 owner decision, independent repository validation and human release approval remain open; OD-031 was closed by owner approval on 2026-12-04. This is not final release approval or implementation authorization.
 
 
 ## Batch 90 — Registered Batch 01–08 source reconciliation closure
@@ -262,7 +262,12 @@ The consolidated report `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_REC
 - Requirement traceability remains design-level; component/test/evidence/human-acceptance links are incomplete.
 - JSON Schema formal meta-validation and instance/compatibility fixtures remain pending; API/event consumer compatibility remains pending.
 - Full-repository link/anchor, global ID, ownership, dependency-cycle and semantic contradiction scans remain pending.
-- Licensed domain-reference records, held-out benchmark fixtures, target-hardware performance evidence, OD-031/OD-032 owner decisions and human release approval remain outstanding.
+- Licensed domain-reference records, held-out benchmark fixtures, target-hardware performance evidence, OD-032 owner decision and human release approval remain outstanding; OD-031 was closed by owner approval on 2026-12-04.
 - No implementation, host remediation, P3/Sandbox, provider adoption, purchase, deployment, or permission/policy change was performed or authorized.
 
 **Current disposition: NOT FINAL / NOT RELEASED.** This manifest is a release gate record, not a release declaration.
+
+
+## Owner decision closure — OD-031 (2026-12-04)
+
+The owner approved the canonical district-count interpretation: **JVC-00 Central Citadel is the Central Hub and is not counted among the 12 principal districts; JVC-01 through JVC-12 are the 12 principal districts; JVC-∞ / Expansion Frontier is a separate expansion domain.** All existing IDs and historical source records remain unchanged. No renumbering, deletion, migration or implementation authorization follows from this decision. OD-031 is CLOSED; OD-032 remains OPEN. This is not final release approval.
