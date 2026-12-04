@@ -78,3 +78,7 @@ Closing source accounting does not resolve those decisions, authorize implementa
 ## 6. Scope and release status
 
 Documentation-only. No source code, runtime, host configuration, P3, Windows Sandbox, network activation, world connection, purchase, cloud deployment, device control, credential or permission change was performed. PR #1 remains Draft and unmerged. Repository final release is not declared.
+
+
+## Owner decision disposition — OD-032 (2026-12-05)
+The owner approved the district-scoped canonical-ID / separate spatial-path / verified-alias-only rule. This resolves the owner-decision disposition for the relevant historical source material without rewriting the original source or promoting unverified aliases. Batch 02 is now 592/592 resolved; OD-032 is CLOSED. The historical report's original as-authored checkpoint remains preserved above as provenance. See FINAL_VALIDATION/OD-032_DECISION_RECORD.md.
