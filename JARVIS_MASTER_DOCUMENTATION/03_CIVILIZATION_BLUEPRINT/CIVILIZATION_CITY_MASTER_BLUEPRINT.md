@@ -29,9 +29,9 @@ Layer switching changes the view, not the underlying entity identity or access p
 
 ## 4. District directory
 
-The approved 12 principal districts and Expansion Frontier are:
+The approved city structure comprises one central hub (JVC-00), 12 principal districts (JVC-01 through JVC-12), and a separate Expansion Frontier (JVC-∞):
 
-- **JVC-00 Central Citadel:** central orchestration, command, identity of the civilization, high-level situational awareness and routing.
+- **JVC-00 Central Citadel — Central Hub (not counted among the 12 principal districts):** central orchestration, command, identity of the civilization, high-level situational awareness and routing.
 - **JVC-01 Intelligence District:** research, knowledge, reasoning, verification, decision intelligence, strategic analysis.
 - **JVC-02 Creation District:** software/product creation, engineering, design, media, production and Product Factory.
 - **JVC-03 Simulation Worlds:** digital twins, sandboxes, scenario branches, experiments and what-if environments.
@@ -134,6 +134,6 @@ Civilization OS registry/lifecycle, event bus, read-model projection, agent work
 
 ## Historical Batch 02 Master Map reconciliation — district-count clarification
 
-The approved product direction is **12 principal districts plus JVC-∞ Expansion Frontier**. The historical Batch 02 Master Map says "twelve principal districts plus the Expansion Frontier" but enumerates JVC-00 through JVC-12, which is 13 named district IDs if JVC-00 is counted as a district. The current directory and detailed blueprints retain these IDs while other canonical summaries say 12 principal districts.
+The approved product structure is **JVC-00 Central Hub + 12 principal districts (JVC-01..JVC-12) + JVC-∞ Expansion Frontier**. The historical Batch 02 Master Map enumerates JVC-00 through JVC-12 plus JVC-∞; the owner has clarified that JVC-00 is a central hub outside the 12-district count.
 
-A plausible interpretation is that JVC-00 Central Citadel is a central hub/citadel outside the count of 12 principal districts (JVC-01..JVC-12). However, source documents call JVC-00 a district. This interpretation is **not adopted without owner confirmation**. See OD-031. Until resolved, preserve every existing ID and do not delete, renumber, merge or reclassify a district. Do not state that the district-count taxonomy is fully reconciled.
+**Resolution (2026-12-04):** the owner approved JVC-00 Central Citadel as the central hub/citadel outside the 12 principal districts. JVC-01..JVC-12 are the 12 principal districts; JVC-∞ is the separate Expansion Frontier. Historical source wording that calls JVC-00 a district remains preserved as provenance, but the current canonical taxonomy treats it as a hub. No IDs were changed. OD-031 is closed; OD-032 remains separate and open.
