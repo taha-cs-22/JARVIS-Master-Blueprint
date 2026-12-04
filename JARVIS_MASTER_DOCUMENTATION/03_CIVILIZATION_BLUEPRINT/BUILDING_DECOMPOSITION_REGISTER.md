@@ -2226,11 +2226,21 @@ No self-expansion of permissions, no autonomous infrastructure procurement, no u
 
 ## Remaining closure work for OD-014
 
-1. Resolve the owner-approved canonical-ID versus path/alias convention (OD-032) without renaming existing IDs unless separately authorized.
-2. Map every building and facility to an existing authoritative owner role and service/component ID, or document a justified not-applicable case.
-3. Complete workforce, facilities, interfaces, data classifications, permissions, resource envelopes, typed dependencies, health sources and building-specific failure/recovery behavior.
+1. Apply the CLOSED OD-032 canonical-ID rule; preserve all existing IDs and verify each historical alias individually before use.
+2. Confirm/reject the candidate owner/service mapping in BUILDING_TO_SERVICE_OWNERSHIP_CANDIDATE_CROSSWALK.md for every building; map facilities to an authoritative owner/service or document a justified not-applicable case.
+3. Complete workforce, facility interfaces, field-level data classifications/permissions, typed dependencies, authoritative health/failure/recovery sources and measured resource budgets. Candidate baselines are documented in BUILDING_DATA_CLASSIFICATION_AND_ACCESS_BASELINE.md and BUILDING_RESOURCE_ENVELOPE_BASELINE.md; they are not final ACLs or measured budgets.
 4. Attach exact acceptance test IDs and reproducible evidence after execution; keep all future tests marked planned until then.
 5. Validate every parent, alias, typed relationship, schema version, service/event reference and lifecycle transition against canonical registries.
 6. Re-run the audit against a named tree SHA and obtain owner review before closing OD-014.
 
 **Disposition:** Record coverage is complete (87/87); per-building semantic/operational decomposition is still incomplete. **OD-014 OPEN. NOT FINAL / NOT RELEASED.**
+
+
+## OD-014 supplemental baselines — 2026-12-05
+
+Three supplemental design artifacts now accompany the 87/87 normalized register:
+- `BUILDING_TO_SERVICE_OWNERSHIP_CANDIDATE_CROSSWALK.md`: all 87 buildings mapped to candidate existing logical services or an explicit service-catalog gap. No authoritative runtime bindings are asserted.
+- `BUILDING_DATA_CLASSIFICATION_AND_ACCESS_BASELINE.md`: proposed minimum data-classification floors and interaction boundaries for all 87 buildings. Field-level data flows and exact ACLs remain unverified.
+- `BUILDING_RESOURCE_ENVELOPE_BASELINE.md`: qualitative resource/admission profiles for all 87 buildings, including adaptive degradation for constrained local hardware. Numeric budgets and target-hardware benchmarks remain unmeasured.
+
+These documents advance the design baseline but do not close OD-014. Owner confirmation, authoritative contracts, workforce/facility detail, typed dependencies, health and recovery sources, accessibility evidence and acceptance fixtures remain required.
