@@ -506,3 +506,10 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - Updated OpenCode Read Order and Documentation Index to require the new 87-building decomposition register and OD-032 owner decision brief.
 - Updated Completeness Report, Release Manifest and Cross-Document Validation Checklist with the latest 87/87 record-coverage checkpoint, unresolved OD-014 fields, OD-032 proposal and current NOT FINAL / NOT RELEASED state.
 - No implementation, migration, test execution, operational activation or release approval occurred.
+
+
+## 2026-12-05 — Owner decision closure: OD-032
+- Recorded explicit owner approval of Option A: district-scoped building IDs remain the sole immutable canonical identities; neighborhood/complex hierarchy is separate typed spatial data and navigable paths; historical nested IDs are compatibility aliases only after provenance and one-to-one collision-free verification.
+- Closed OD-032 and dispositioned the three remaining Batch 02 source blocks; Batch 02 is now 592/592 resolved.
+- Added the binding decision record and updated the owner-decision brief, open-decision register and Master Status.
+- Preserved all 87 existing building IDs. No alias bulk promotion, schema migration, implementation, deployment, policy/permission change or release approval occurred. OD-014 and independent release gates remain open.
