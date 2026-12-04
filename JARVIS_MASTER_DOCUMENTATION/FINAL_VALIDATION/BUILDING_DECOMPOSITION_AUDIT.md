@@ -164,3 +164,10 @@ Added two further 87-row design baselines:
 Added [`BUILDING_FACILITY_INVENTORY_AND_GAP_REGISTER.md`](../03_CIVILIZATION_BLUEPRINT/BUILDING_FACILITY_INVENTORY_AND_GAP_REGISTER.md), which checks all 87 source-backed building records. **19/87** contain an explicitly labeled `Facilities:` list; **68/87** do not enumerate facilities in a structured source field. The missing lists are recorded as gaps, not silently inferred or fabricated. No facility IDs were created.
 
 This gives OD-014 a measurable facility-enumeration baseline. The 19 explicit lists still need facility IDs, ownership, interfaces and lifecycle details; the 68 missing lists require an approved decomposition or a reasoned projection-only/not-applicable disposition. OD-014 remains OPEN.
+
+
+## 13. Proposed decomposition for the 68 source gaps — 2026-12-05
+
+Added [`PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md`](../03_CIVILIZATION_BLUEPRINT/PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md). It proposes functional facility groupings for all 68 buildings whose source descriptions did not explicitly enumerate a Facilities list. The proposals derive from existing purpose/responsibility/controls text and remain `CONCEPTUAL_ONLY`; no facility IDs, service owners, runtime processes or bindings were created. The 19 source-explicit facility lists remain intact.
+
+This moves all 87 buildings to either source-explicit facility inventory (19) or proposed facility decomposition (68). It does **not** mean all facilities are approved or fully specified. Each proposed facility still needs review, owner/service assignment, interfaces, data/permissions, resource, dependencies, health/failure/recovery, accessibility and acceptance evidence. OD-014 remains OPEN.
