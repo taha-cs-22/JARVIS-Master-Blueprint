@@ -1,6 +1,6 @@
 # Master Status — 2026-12-05
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 441 tracked files; 440 integrity entries (self-excluded); recursive tree not truncated.  
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 442 tracked files; 441 integrity entries (self-excluded); recursive tree not truncated.  
 **Status:** Detailed design baseline published. Registered Batch 01–08 historical source reconciliation is CLOSED; Batch 01–06 accounts for 2,407/2,407 distinct source blocks, and ten Batch 07–08 Markdown documents were manually content-reconciled. Independent repository validation and human release approval remain open; not released.
 
 ## Locked and approved product decisions
@@ -449,3 +449,8 @@ Added `PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md`: the 68 buildings whose 
 ## Requirement traceability expansion — 2026-12-05
 
 Added `REQUIREMENT_CAPABILITY_ACCEPTANCE_TRACEABILITY_MATRIX.md`, mapping 35/35 canonical requirements to one or more capability IDs and acceptance test themes. Exact executable test IDs, fixtures, component/service implementation references, test runs, evidence and human acceptance remain pending. All rows remain DESIGN_ONLY / NOT_EXECUTED; no test pass is claimed.
+
+
+## API/event contract traceability expansion — 2026-12-05
+
+Added `SERVICE_CONTRACT_CONSUMER_TRACEABILITY_MATRIX.md`: 24 logical services mapped to candidate City building consumers (326 candidate service mentions). SVC-SKL and SVC-WFL currently lack building consumer mapping. This is logical design traceability only; concrete endpoint/event bindings, authorization scopes, idempotency, timeout/cancellation/retry/health semantics, consumer compatibility and migration tests remain pending. OD-017 remains OPEN.
