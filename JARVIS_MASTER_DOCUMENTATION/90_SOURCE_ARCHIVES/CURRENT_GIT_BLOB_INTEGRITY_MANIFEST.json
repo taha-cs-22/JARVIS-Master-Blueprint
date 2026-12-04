@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "repository": "taha-cs-22/JARVIS-Master-Blueprint",
   "branch": "docs/adr-expansion-2026-12-03",
-  "baseline_tree_sha": "6cdf56783b007ce5f0d25d81db00a58c06616f03",
-  "baseline_commit": "dc5a36fa1db6aaebe2cc861a11b10301511ed930",
+  "baseline_tree_sha": "3709140a5a66594b529eafa7c298ce499269a7fa",
+  "baseline_commit": "3fe99b5a5f639e2c08da6d2d57d989f9a2669c60",
   "baseline_tracked_files": 440,
   "self_excluded_path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json",
   "hash_semantics": "Git blob object SHA-1 and size from Git Trees API; not SHA-256 of raw bytes.",
@@ -2115,8 +2115,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/OPEN_DECISIONS_REGISTER.md",
-      "git_blob_sha": "4f22993f7e922630d4059f2df73ba32e3bfa4348",
-      "size_bytes": 11277
+      "git_blob_sha": "3159dbb3ff4a886526fed598cb5877bb9c9c6b01",
+      "size_bytes": 11407
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/RELEASE_MANIFEST.md",
@@ -2206,7 +2206,7 @@
   ],
   "updated": "2026-12-05",
   "verification": {
-    "tree_sha": "6cdf56783b007ce5f0d25d81db00a58c06616f03",
+    "tree_sha": "3709140a5a66594b529eafa7c298ce499269a7fa",
     "tracked_blob_count": 440,
     "manifest_entry_count": 439,
     "missing": 0,
