@@ -2244,3 +2244,15 @@ Three supplemental design artifacts now accompany the 87/87 normalized register:
 - `BUILDING_RESOURCE_ENVELOPE_BASELINE.md`: qualitative resource/admission profiles for all 87 buildings, including adaptive degradation for constrained local hardware. Numeric budgets and target-hardware benchmarks remain unmeasured.
 
 These documents advance the design baseline but do not close OD-014. Owner confirmation, authoritative contracts, workforce/facility detail, typed dependencies, health and recovery sources, accessibility evidence and acceptance fixtures remain required.
+
+
+## OD-014 per-building supplemental baselines — 2026-12-05
+
+The following review artifacts now cover all 87 canonical building IDs:
+- `BUILDING_TO_SERVICE_OWNERSHIP_CANDIDATE_CROSSWALK.md` — proposed primary/supporting logical services and explicit catalog gaps; candidate only, no live binding.
+- `BUILDING_DATA_CLASSIFICATION_AND_ACCESS_BASELINE.md` — proposed minimum data-class floors and interaction boundaries; not enforced ACLs.
+- `BUILDING_RESOURCE_ENVELOPE_BASELINE.md` — qualitative P0–P5 resource profiles and admission/degradation rules; no numeric budget or benchmark claimed.
+- `BUILDING_FAILURE_AND_RECOVERY_BASELINE.md` — per-building safe failure profile and recovery expectations; no live health source or recovery test claimed.
+- `BUILDING_STEWARDSHIP_AND_WORKFORCE_ROLE_BASELINE.md` — proposed accountable role and skill categories; no human owner, agent population or staffing level invented.
+
+These baselines are proposals to accelerate architecture/security/owner review. They do not replace exact service contracts, facility IDs, field-level data maps, measured resource budgets, authoritative health sources, verified recovery procedures, accessibility test evidence or human approval. OD-014 remains OPEN.
