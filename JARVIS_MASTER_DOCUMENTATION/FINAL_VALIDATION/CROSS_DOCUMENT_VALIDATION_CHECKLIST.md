@@ -169,3 +169,12 @@ These checked items represent document coverage only. OD-014 remains OPEN; no im
 - [x] Ten core City/decomposition/navigation documents checked for relative Markdown link targets: 7 relative links checked, zero broken targets.
 - [ ] Full-repository Markdown link/path/anchor scan remains open.
 - [ ] Official Draft 2020-12 meta-schema validation and positive/negative instance fixtures remain open.
+
+
+## Facility decomposition checkpoint — 2026-12-05
+- [x] 87/87 source-backed building descriptions checked for explicit facility enumeration.
+- [x] 19 source-explicit facility lists inventoried; 68 missing structured facility lists recorded as gaps.
+- [ ] Approve facility decomposition or projection-only/not-applicable rationale for each of the 68 gaps.
+- [ ] Assign stable facility IDs only through an approved convention; map each facility to owner/service, contracts, data, permissions, resources, dependencies, health/failure/recovery and acceptance evidence.
+
+This is a source inventory, not a completed facility architecture. OD-014 remains OPEN.
