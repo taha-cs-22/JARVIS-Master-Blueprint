@@ -1,6 +1,6 @@
 # Master Status — 2026-12-04
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 431 tracked files; 430 integrity entries (self-excluded); recursive tree not truncated.  
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 432 tracked files; 431 integrity entries (self-excluded); recursive tree not truncated.  
 **Status:** Detailed design baseline published. Registered Batch 01–08 historical source reconciliation is CLOSED; Batch 01–06 accounts for 2,407/2,407 distinct source blocks, and ten Batch 07–08 Markdown documents were manually content-reconciled. Independent repository validation and human release approval remain open; not released.
 
 ## Locked and approved product decisions
@@ -404,3 +404,7 @@ OD-031 closure resolves the eight Batch 02 source blocks previously held for dis
 
 ## Building decomposition checkpoint — 2026-12-04
 The normalized Building Decomposition Register contains one record for each of the 87 catalog entries and preserves all 87 matching source sections (zero missing sections or catalog/name mismatches). The register closes record-coverage only. Every unverified service binding remains `CONCEPTUAL_ONLY`; owner, workforce, data classification, resource envelope, typed dependencies, health source, detailed recovery and exact test evidence remain explicitly unresolved. OD-014 remains OPEN; no implementation or operational readiness is claimed.
+
+
+## OD-032 owner decision required — 2026-12-04
+A decision brief is available at `FINAL_VALIDATION/OD-032_OWNER_DECISION_BRIEF.md`. Recommended option: preserve the current district-scoped building IDs as the only canonical identities; keep neighborhood/complex hierarchy as separate spatial fields and navigation paths; accept historical nested IDs only as verified one-to-one compatibility aliases. This is a proposal, not an approved decision. OD-032 remains OPEN; no ID changes or migration occurred.
