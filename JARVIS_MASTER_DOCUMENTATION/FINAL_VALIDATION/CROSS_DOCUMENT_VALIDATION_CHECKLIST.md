@@ -125,10 +125,10 @@ OD-031 and OD-032 remain OPEN — owner decision required. Existing IDs and taxo
 - [x] All 87 records match their source blueprint section and catalog name; zero missing sections or name mismatches.
 - [x] Existing canonical IDs preserved; no renumbering or migration.
 - [ ] Complete owner-backed service/facility mappings, workforce, data classes, permissions, resources, typed dependencies, health, failure/recovery and test evidence. OD-014 remains open.
-- [ ] Resolve OD-032 owner decision before any ID/path/alias migration.
+- [x] OD-032 owner decision recorded and closed; preserve canonical IDs and verify aliases individually before use.
 
 ## Current owner and release state
-OD-031 is CLOSED by owner approval (2026-12-04). OD-032 remains OPEN pending the decision brief. PR #1 remains Draft/open/unmerged. Release remains NOT FINAL / NOT RELEASED.
+OD-031 and OD-032 are CLOSED by owner approvals (2026-12-04 and 2026-12-05). PR #1 remains Draft/open/unmerged. Release remains NOT FINAL / NOT RELEASED.
 
 
 ## OD-032 owner decision closure — 2026-12-05
@@ -143,3 +143,29 @@ OD-031 is CLOSED by owner approval (2026-12-04). OD-032 remains OPEN pending the
 - [ ] No schema migration until separate plan, compatibility tests and rollback are reviewed.
 
 OD-032 is CLOSED as an owner policy decision. These technical verification tasks remain prerequisites to using aliases or changing schemas; they do not reopen the owner decision. OD-014 remains OPEN.
+
+
+## OD-014 design baseline coverage — 2026-12-05 (not final sign-off)
+
+- [x] 87/87 canonical building IDs map to 87/87 normalized records and source sections.
+- [x] 87/87 candidate service ownership rows documented, with explicit catalog gaps and projection-only boundaries.
+- [x] 87/87 proposed data-class/access rows documented; not enforced ACLs.
+- [x] 87/87 qualitative resource profiles assigned; no numeric budgets or target-hardware measurements claimed.
+- [x] 87/87 failure/recovery design profiles assigned; no health sources or recovery tests claimed.
+- [x] 87/87 stewardship/workforce role candidates documented; no named people or staffing/agent counts invented.
+- [ ] Owner confirms/rejects candidate service and stewardship roles.
+- [ ] Facility-level IDs, API/query/event contracts, schema versions and authoritative health sources verified.
+- [ ] Field-level data classification, retention, exact permissions and external egress validated.
+- [ ] Numeric resource budgets measured on target hardware and resource admission tested.
+- [ ] Typed dependency graph, parent references and acyclicity validated.
+- [ ] Failure/recovery procedures and restore sources verified; failure-injection tests executed.
+- [ ] Accessibility evidence and exact acceptance fixtures executed and recorded.
+
+These checked items represent document coverage only. OD-014 remains OPEN; no implementation or operational readiness is claimed.
+
+## Latest bounded validation — 2026-12-05
+
+- [x] All 47 JSON Schemas individually re-fetched and parsed; 47/47 declare Draft 2020-12; no `$ref` keywords found in the set.
+- [x] Ten core City/decomposition/navigation documents checked for relative Markdown link targets: 7 relative links checked, zero broken targets.
+- [ ] Full-repository Markdown link/path/anchor scan remains open.
+- [ ] Official Draft 2020-12 meta-schema validation and positive/negative instance fixtures remain open.
