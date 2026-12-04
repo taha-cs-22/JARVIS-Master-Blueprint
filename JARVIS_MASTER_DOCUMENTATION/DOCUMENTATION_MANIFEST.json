@@ -4,9 +4,9 @@
   "repository": "taha-cs-22/JARVIS-Master-Blueprint",
   "visibility": "private",
   "branch": "docs/adr-expansion-2026-12-03",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "status": "finalization-audit-in-progress",
-  "tracked_file_count": 432,
+  "tracked_file_count": 433,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 11,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
@@ -42,7 +42,7 @@
     "JARVIS_MASTER_DOCUMENTATION": 2,
     "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 10,
     "JARVIS_MASTER_DOCUMENTATION/PHASE_07": 14,
-    "ROOT": 1
+    "ROOT": 0
   },
   "capabilities_in_registry": 27,
   "city_districts": 12,
@@ -111,14 +111,23 @@
   ],
   "provenance": {
     "historical_archives": "Batch 01-08 ZIPs located/materialized/hashed in user Library",
-    "archive_reconciliation": "Registered Batch 01–08 historical source reconciliation is closed. OD-031 was closed by owner approval on 2026-12-04; this resolves eight Batch 02 district-count source blocks. OD-032 remains open for three source blocks. Independent semantic, schema, link, contract, benchmark and final human release validation remain open.",
+    "archive_reconciliation": "Registered Batch 01–08 historical source reconciliation is closed. Batch 02 is 592/592 resolved; OD-031 and OD-032 are closed by owner approval. Independent semantic, schema, link, contract, benchmark and final human release validation remain open.",
     "raw_zip_github_import": "not performed",
     "authored_specs": "newly-authored/integrated; not verbatim originals",
     "design_approval": "not implementation authorization",
-    "batch_01_08_source_reconciliation": "CLOSED for the registered historical source set. OD-031 is closed by owner approval (2026-12-04); OD-032 remains open for three source blocks. Independent final validation remains open.",
+    "batch_01_08_source_reconciliation": "CLOSED for the registered historical source set. OD-031 and OD-032 are closed by owner approval; Batch 02 is 592/592 resolved. Independent final validation remains open.",
     "batch_02_master_map_reconciliation": "Historical source discrepancy resolved by owner approval (2026-12-04): JVC-00 Central Hub is outside the 12 principal districts JVC-01..JVC-12; JVC-∞ remains separate Expansion Frontier. No IDs changed.",
     "batch_02_district_directory_reconciliation": "Current disposition: 78/78 source blocks dispositioned; six district-count blocks formerly held under OD-031 are resolved by owner approval (2026-12-04).",
-    "batch_02_source_accounting": "CLOSED: 592/592 original Batch 02 Markdown blocks dispositioned; current disposition 589 resolved and three remain under OD-032; zero unaccounted blocks. Historical reports retain original as-of-time counts."
+    "batch_02_source_accounting": "CLOSED: 592/592 original Batch 02 Markdown blocks dispositioned; current disposition 589 resolved and three remain under OD-032; zero unaccounted blocks. Historical reports retain original as-of-time counts.",
+    "owner_decisions_closed": [
+      "OD-031",
+      "OD-032"
+    ],
+    "owner_decision_source_block_accounting": "Batch 02: 592/592 blocks dispositioned and resolved; OD-031 closure resolved eight district-count blocks; OD-032 closure resolved three canonical-ID/path/alias blocks.",
+    "integrity_manifest_entries": "pending final tree refresh; expected tracked blobs minus the integrity manifest itself",
+    "od032_recommendation": "APPROVED Option A (2026-12-05): district-scoped IDs are the sole immutable canonical identities; spatial hierarchy/navigation paths are separate; historical nested identifiers are aliases only after verified one-to-one provenance/collision checks.",
+    "od032_decision_record": "FINAL_VALIDATION/OD-032_DECISION_RECORD.md",
+    "release_status": "not-final-not-released"
   },
   "validation": {
     "repository_tree_inventory": "verified",
