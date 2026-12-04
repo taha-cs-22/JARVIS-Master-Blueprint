@@ -307,3 +307,9 @@ The 87-building facility inventory identifies **19/87** source descriptions with
 ## Facility decomposition proposal — 2026-12-05
 
 The 19 source-explicit facility lists are preserved. The remaining 68 buildings now have conceptual facility groupings in `PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md`, derived from existing purpose and responsibility text. These are not approved facility definitions; no facility IDs, owners, service bindings or runtime processes are assigned. Owner/architecture review and facility-level contracts remain outstanding. OD-014 remains OPEN.
+
+
+## Requirement → capability → acceptance traceability
+
+Read `REQUIREMENT_CAPABILITY_ACCEPTANCE_TRACEABILITY_MATRIX.md` for a 35/35 requirement mapping to canonical capability IDs and acceptance groups. This is design-level mapping only; exact executable test IDs, fixtures, build/environment references, execution results and human acceptance remain pending. All 35 rows are DESIGN_ONLY / NOT_EXECUTED.
+Requirement traceability matrix: 35/35 requirement rows mapped to canonical capability IDs and acceptance themes. All mappings remain DESIGN_ONLY / NOT_EXECUTED; no executable test IDs, test passes or human acceptance are claimed.
