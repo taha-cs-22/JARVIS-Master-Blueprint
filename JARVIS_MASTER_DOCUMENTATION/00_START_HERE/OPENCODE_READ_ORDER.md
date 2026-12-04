@@ -80,7 +80,7 @@ Batch 01–08 source reconciliation is complete for the registered source set. T
 - API/event documents define logical operations and delivery semantics, but concrete transport bindings, consumer inventories, compatibility matrices and migration/contract-test evidence remain incomplete.
 - Specialist domain framework and playbooks exist; canonical reference entries with verified edition/version, license/terms, retrieval date, checksum and held-out benchmark fixtures are not yet evidenced comprehensively.
 - OD-031 is CLOSED: JVC-00 is the Central Hub outside JVC-01..JVC-12; JVC-∞ is the separate Expansion Frontier. OD-032 remains OPEN (three source blocks). Existing IDs must not be silently renumbered, merged or migrated. Technology choices, target-hardware measurements, host security/P3 and implementation approvals remain outside this documentation closure.
-- Final release remains BLOCKED until the unresolved owner decisions are resolved or explicitly deferred by the owner, the listed validation gates have evidence, a reproducible snapshot is produced, and the owner explicitly approves release.
+- Final release remains BLOCKED until OD-032 is resolved or explicitly deferred by the owner, the listed validation gates have evidence, a reproducible snapshot is produced, and the owner explicitly approves release.
 
 ## Work order for remaining closure
 1. Complete the per-building decomposition audit and normalize every building record against the mandatory blueprint standard without changing stable IDs.
