@@ -282,7 +282,8 @@
     "Batch 90: added consolidated Batch 01–08 source reconciliation closure report and linked it from OpenCode Read Order, Master Status and Release Manifest.",
     "Added normalized per-building decomposition register: 87/87 canonical catalog entries matched to source sections; unknown owner/service/data/resource/dependency/test evidence remains explicit and OD-014 stays open.",
     "Added OD-032 owner decision brief recommending immutable district-scoped canonical building IDs with separate spatial navigation paths and verified historical aliases; decision remains open pending owner approval.",
-    "Added OD-032 owner decision brief; recommended canonical-ID/path/alias rule is pending owner approval, with no migration or identifier change."
+    "Added OD-032 owner decision brief; recommended canonical-ID/path/alias rule is pending owner approval, with no migration or identifier change.",
+    "Updated OpenCode Read Order, Documentation Index, Completeness Report, Release Manifest and Cross-Document Validation Checklist for the 87-building decomposition register and OD-032 owner decision brief."
   ],
   "detailed_district_blueprint_files": 14,
   "finalization_audit": {
