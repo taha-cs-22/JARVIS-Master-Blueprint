@@ -6,7 +6,7 @@
   "branch": "docs/adr-expansion-2026-12-03",
   "updated": "2026-12-04",
   "status": "finalization-audit-in-progress",
-  "tracked_file_count": 429,
+  "tracked_file_count": 430,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 11,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
@@ -40,7 +40,7 @@
     "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 5,
     "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 51,
     "JARVIS_MASTER_DOCUMENTATION": 2,
-    "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 7,
+    "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 8,
     "JARVIS_MASTER_DOCUMENTATION/PHASE_07": 14,
     "ROOT": 1
   },
@@ -281,7 +281,7 @@
   "finalization_audit": {
     "audited_on": "2026-12-04",
     "branch": "docs/adr-expansion-2026-12-03",
-    "tracked_file_count": 429,
+    "tracked_file_count": 430,
     "recursive_tree_truncated": false,
     "capability_dossiers_inspected": 27,
     "canonical_building_registry_entries": 87,
@@ -294,6 +294,7 @@
       "OD-031",
       "OD-032"
     ],
-    "release_status": "not-final-not-released"
+    "release_status": "not-final-not-released",
+    "building_decomposition_audit": "FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md"
   }
 }
