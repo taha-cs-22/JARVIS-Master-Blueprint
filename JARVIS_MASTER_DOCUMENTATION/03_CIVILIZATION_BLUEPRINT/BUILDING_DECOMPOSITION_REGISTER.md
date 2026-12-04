@@ -2256,3 +2256,8 @@ The following review artifacts now cover all 87 canonical building IDs:
 - `BUILDING_STEWARDSHIP_AND_WORKFORCE_ROLE_BASELINE.md` — proposed accountable role and skill categories; no human owner, agent population or staffing level invented.
 
 These baselines are proposals to accelerate architecture/security/owner review. They do not replace exact service contracts, facility IDs, field-level data maps, measured resource budgets, authoritative health sources, verified recovery procedures, accessibility test evidence or human approval. OD-014 remains OPEN.
+
+
+## Facility enumeration checkpoint — 2026-12-05
+
+Added `BUILDING_FACILITY_INVENTORY_AND_GAP_REGISTER.md`. It checks all 87 source descriptions: 19 explicitly enumerate facilities and 68 do not. The 68 are marked as source gaps rather than filled with invented facilities. No facility IDs or runtime bindings were invented. Every facility still requires an owner/service, interfaces, data/permissions, resource, dependency, health/failure/recovery and acceptance record before it can be treated as a complete design component.
