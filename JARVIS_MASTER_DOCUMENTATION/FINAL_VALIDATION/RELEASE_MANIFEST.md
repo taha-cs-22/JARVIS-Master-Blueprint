@@ -283,3 +283,10 @@ The owner decision resolves eight previously open district-count source blocks: 
 - OD-032 remains OPEN pending the owner decision in `OD-032_OWNER_DECISION_BRIEF.md`. Recommended option: preserve district-scoped canonical IDs and represent spatial hierarchy as separate navigation paths; historical nested identifiers may be verified aliases only.
 - Current inventory: 432 tracked Git blobs, 431 integrity entries (self-excluded), recursive tree not truncated; comparison reports zero missing, mismatched or extra entries.
 - PR #1 remains Draft and unmerged. Release remains NOT FINAL / NOT RELEASED.
+
+
+## Owner decision closure — OD-032 (2026-12-05)
+
+OD-032 is CLOSED by explicit owner approval of Option A. Existing district-scoped IDs remain the sole immutable canonical building identities; spatial hierarchy and navigation paths are separate; historical nested IDs are aliases only after individual provenance and collision-free one-to-one verification. The three remaining Batch 02 source blocks are resolved (592/592). No ID changed, no alias was bulk promoted and no migration was performed. See OD-032_DECISION_RECORD.md.
+
+OD-014 remains OPEN. The 87/87 record register is source-backed design coverage only; unresolved mandatory fields and CONCEPTUAL_ONLY bindings prevent operational-completeness claims. All independent validation and human release gates remain outstanding. NOT FINAL / NOT RELEASED.
