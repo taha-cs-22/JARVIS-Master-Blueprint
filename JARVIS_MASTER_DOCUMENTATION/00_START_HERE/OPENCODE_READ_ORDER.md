@@ -27,7 +27,7 @@ Memory/Knowledge Architecture; Universal Knowledge Graph; Evidence Provenance; T
 Read all documents under `03_TECHNICAL_DATA_ARCHITECTURE/`, `04_SECURITY_GOVERNANCE_RELIABILITY/`, `05_INFRASTRUCTURE_DEPLOYMENT_RESOURCE_ARCHITECTURE/`, `08_SECURITY_AND_GOVERNANCE/`, and `09_INFRASTRUCTURE_AND_RESOURCES/`. Include identity/access, policy/approval, zero-trust tools, secrets/supply chain, privacy/retention, audit, incident response, backup/recovery, Windows background runtime, Desktop attach/reconnect, workers, storage, network, providers, resource scheduling, installation/update, device integration and rollback.
 
 ## 8 — Contracts, diagrams, schemas and validation
-Logical API Operation/Event Catalog; API/IPC/Error Contracts; Tool Registry; Event Envelope/Catalog; Policy/Approval/Action Gate; Agent/Mission/Work Package; Memory/Knowledge/Evidence; Device Context/Handoff; Resource Budget/Cost; Capability Version/Compatibility. Read all diagrams and all 47 JSON Schemas plus schema catalog. Read `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md` for checks completed and outstanding gates. Read requirement traceability, acceptance catalog, quality gates, cross-document validation checklist, completeness/consistency reports, open decisions and release manifest.
+Logical API Operation/Event Catalog; API/IPC/Error Contracts; Tool Registry; Event Envelope/Catalog; Policy/Approval/Action Gate; Agent/Mission/Work Package; Memory/Knowledge/Evidence; Device Context/Handoff; Resource Budget/Cost; Capability Version/Compatibility. Read all diagrams and all 47 JSON Schemas plus schema catalog. Read `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md` for checks completed and outstanding gates. Read requirement traceability, acceptance catalog, quality gates, building decomposition audit, cross-document validation checklist, completeness/consistency reports, open decisions and release manifest.
 
 ## 8.5 — Historical source provenance
 Read `90_SOURCE_ARCHIVES/SOURCE_ARCHIVE_REGISTER.md` and `SOURCE_TO_CANONICAL_CROSSWALK.md` to understand which documents are historical, reconstructed, expanded or superseded.
@@ -91,3 +91,7 @@ Batch 01–08 source reconciliation is complete for the registered source set. T
 6. Populate licensed reference records and held-out benchmark fixtures; verify terms before use.
 7. Re-measure target hardware and preserve host-security/P3 gates separately.
 8. Generate a reproducible release snapshot and obtain explicit owner release approval.
+
+
+## Building decomposition audit
+Before claiming City building readiness, read `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md`. It confirms 87 catalog entries and 14 grouped blueprint files are present, but OD-014 remains open because mandatory per-building fields are not consistently complete. Preserve all IDs while OD-032 remains open.
