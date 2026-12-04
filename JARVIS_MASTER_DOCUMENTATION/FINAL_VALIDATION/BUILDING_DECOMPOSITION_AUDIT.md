@@ -123,3 +123,10 @@ Added [`03_CIVILIZATION_BLUEPRINT/BUILDING_DECOMPOSITION_REGISTER.md`](../03_CIV
 - Test passes claimed: **0**; source acceptance criteria remain planned and exact test/evidence references are pending.
 
 This closes the one-record-per-catalog-entry coverage subtask, not OD-014 itself. The normalized records deliberately retain `TBD_*` blockers for owner role, workforce, facility/service IDs, data classification, resource envelope, typed dependencies, health source, visual/accessibility evidence and exact tests. These are not treated as completed mandatory fields. OD-014 remains **OPEN** until the acceptance criteria in this audit are met and the result is reviewed against a named tree SHA.
+
+
+## 7. Owner decision closure — OD-032 (2026-12-05)
+
+The owner approved Option A. Existing district-scoped building IDs are the sole immutable canonical identities; neighborhood/complex hierarchy is stored separately as typed spatial relationships and navigation paths are derived, mutable locators. Historical nested identifiers remain source-history text unless individually verified as collision-free one-to-one aliases. No ID was renamed, no alias was bulk promoted and no schema migration occurred. The three Batch 02 source blocks formerly held under OD-032 are now dispositioned; Batch 02 is 592/592 resolved. The binding decision is recorded in OD-032_DECISION_RECORD.md.
+
+This closes OD-032 only. **OD-014 remains OPEN** because the 87 building records still contain unresolved TBD owner, service, data, resource, dependency, health, failure/recovery, accessibility and test-evidence fields. All bindings remain CONCEPTUAL_ONLY; no implementation, commissioning or operational readiness is claimed.
