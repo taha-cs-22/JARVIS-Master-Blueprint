@@ -124,3 +124,12 @@ The distinct Batch 03 cumulative-archive version of the historical Documentation
 ## Batch 90 — historical source closure and final validation handoff
 
 The registered Batch 01–08 historical source set has completed source-to-canonical reconciliation. Read `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_RECONCILIATION_AND_FINAL_STATIC_CHECKS.md` for the consolidated source-block totals, bounded JSON Schema/navigation checks, Git integrity evidence and remaining release gates. Batch 03's distinct 13-block Documentation Index version is documented in `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH03_DOCUMENTATION_INDEX_VERSION_RECONCILIATION.md`. Eleven Batch 02 owner decisions remain open under OD-031/OD-032. Continue independent final validation; do not repeat completed source reconciliation or silently resolve those decisions. See `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md` and `00_START_HERE/OPENCODE_READ_ORDER.md`.
+
+
+## Building Decomposition Register
+
+Read `03_CIVILIZATION_BLUEPRINT/BUILDING_DECOMPOSITION_REGISTER.md` for the normalized 87/87 canonical building records, source descriptions and explicit unresolved fields. Read it with `BUILDING_BLUEPRINT_AND_LIFECYCLE_STANDARD.md`, `MASTER_BUILDING_CATALOG.md` and the 14 grouped building blueprint files. OD-014 remains open; record coverage is not operational readiness.
+
+## Owner Decision — OD-032
+
+Read `FINAL_VALIDATION/OD-032_OWNER_DECISION_BRIEF.md` for the proposed canonical ID versus spatial path/alias rule. It is a recommendation pending owner approval, not a closed decision.
