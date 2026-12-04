@@ -250,3 +250,19 @@ See BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_RECONCILIATION_CLOSURE.m
 ## Batch 90 — Consolidated evidence and current inventory
 
 The consolidated report `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_RECONCILIATION_AND_FINAL_STATIC_CHECKS.md` records registered Batch 01–08 source reconciliation closure, the 47-schema bounded structural inspection, the seven-document navigation smoke check and current integrity evidence. The OpenCode Read Order now points to independent final validation rather than repeating closed historical reconciliation. Current inventory after the report and navigation update: 429 tracked files; 428 integrity entries (manifest self-excluded). PR #1 remains Draft and unmerged; final release approval remains absent.
+
+
+## Current finalization audit — 2026-12-04
+
+- Current working branch: `docs/adr-expansion-2026-12-03`; PR #1 remains Draft, open and unmerged.
+- Recursive Git tree: 429 tracked files, not truncated. The integrity manifest contains 428 entries (self-excluded) and was checked against the tree: zero missing, zero mismatched, zero unlisted.
+- Registered Batch 01–08 historical source reconciliation is closed. No additional historical source import or repeated reconciliation is required for the registered set.
+- The 27 capability dossiers have acceptance sections; this is design-level structural coverage, not implementation evidence.
+- The 87 building entries are represented in 14 grouped blueprint files. The grouped documents do not consistently satisfy every mandatory per-building field; OD-014 remains open.
+- Requirement traceability remains design-level; component/test/evidence/human-acceptance links are incomplete.
+- JSON Schema formal meta-validation and instance/compatibility fixtures remain pending; API/event consumer compatibility remains pending.
+- Full-repository link/anchor, global ID, ownership, dependency-cycle and semantic contradiction scans remain pending.
+- Licensed domain-reference records, held-out benchmark fixtures, target-hardware performance evidence, OD-031/OD-032 owner decisions and human release approval remain outstanding.
+- No implementation, host remediation, P3/Sandbox, provider adoption, purchase, deployment, or permission/policy change was performed or authorized.
+
+**Current disposition: NOT FINAL / NOT RELEASED.** This manifest is a release gate record, not a release declaration.
