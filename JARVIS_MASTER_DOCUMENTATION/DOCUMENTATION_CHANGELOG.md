@@ -1,3 +1,9 @@
+## 2026-12-04 — Owner decision closure: OD-031
+- Recorded the owner's approval that JVC-00 Central Citadel is the Central Hub outside the 12 principal districts; JVC-01..JVC-12 are the 12 principal districts; JVC-∞ remains a separate Expansion Frontier.
+- Closed OD-031 in the decision register and updated the current canonical city master blueprint, district directory, building decomposition audit, Master Status and release gate record.
+- Preserved all existing IDs, historical source wording and registry entries. No renumbering, deletion, migration, implementation or release approval was performed.
+- OD-032 remains OPEN as a separate owner decision.
+
 ## 2026-12-04 — 87-building decomposition audit
 - Added `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` after reviewing the building standard, 87-entry catalog and all 14 grouped blueprint files.
 - Confirmed registry/file inventory coverage but did not claim all buildings meet the mandatory operational blueprint fields; OD-014 remains open with explicit closure criteria.
