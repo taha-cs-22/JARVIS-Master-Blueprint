@@ -120,3 +120,8 @@ Also read `03_CIVILIZATION_BLUEPRINT/BUILDING_DATA_CLASSIFICATION_AND_ACCESS_BAS
 ## Full OD-014 review package
 
 Read these five 87-row baselines with the normalized register and lifecycle standard: service ownership candidate crosswalk; data classification/access baseline; resource envelope baseline; failure/recovery baseline; stewardship/workforce role baseline. Treat every mapping as a proposal, not an authoritative binding. Confirm owner/service IDs and exact contracts, complete facility-level data and permission maps, measure numeric resource envelopes, validate typed dependencies and health/recovery sources, and run authorized accessibility/acceptance tests. OD-014 remains OPEN until evidence and owner review.
+
+
+## Facility decomposition
+
+Read `03_CIVILIZATION_BLUEPRINT/BUILDING_FACILITY_INVENTORY_AND_GAP_REGISTER.md`. It identifies the 19 buildings with source-explicit Facilities lists and the 68 buildings that need a structured facility decomposition or justified projection-only/not-applicable decision. Do not invent facility IDs or assume one facility equals one service/process.
