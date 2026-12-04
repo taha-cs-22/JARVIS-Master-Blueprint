@@ -6,12 +6,12 @@
 
 ## 1. Contract interpretation
 
-- The SVC IDs and interface names below are logical contracts, not deployed endpoints or runtime bindings.
+- SVC IDs and interface names are logical contracts, not deployed endpoints or runtime bindings.
 - Building consumers are candidate relationships from the 87-row crosswalk; they are not owner-approved dependencies.
 - Each service remains the sole authoritative owner of its domain. Other buildings consume typed APIs/events or read models; no cross-service private-store writes.
 - A service may be consolidated into the same process as another service without collapsing its logical ownership boundary.
 - City buildings are projections/entry points and do not automatically own the underlying service.
-- Where a service has no candidate building consumer in the current crosswalk, this is an explicit traceability gap, not a reason to invent a consumer.
+- A service with no candidate building consumer requires an explicit domain-placement decision or documented non-City rationale.
 
 ## 2. Service catalog and candidate building consumers
 
@@ -27,8 +27,8 @@
 | `SVC-PLN` | Planning Service | Plans, dependencies and estimates | CreatePlan, ValidatePlan | `JVC-00-B02`, `JVC-01-B01`, `JVC-01-B06`, `JVC-02-B02`, `JVC-07-B02`, `JVC-07-B06`, `JVC-XF-B02`, `JVC-XF-B03` | LOGICAL_ONLY / NOT_BOUND |
 | `SVC-MIS` | Mission Service | Mission/task lifecycle and assignments | CreateMission, TransitionMission | `JVC-00-B02`, `JVC-00-B07`, `JVC-02-B01`, `JVC-02-B02`, `JVC-04-B03`, `JVC-08-B02`, `JVC-08-B04`, `JVC-09-B01`, `JVC-11-B01`, `JVC-12-B03` | LOGICAL_ONLY / NOT_BOUND |
 | `SVC-AGT` | Agent Registry & Runtime | Agent definitions, invocation and state | ResolveAgent, InvokeAgent | `JVC-00-B02`, `JVC-02-B01`, `JVC-04-B03`, `JVC-06-B02` | LOGICAL_ONLY / NOT_BOUND |
-| `SVC-SKL` | Skill Registry | Skill contracts, versions and tests | ResolveSkill | **NO BUILDING CONSUMER MAPPED** | LOGICAL_ONLY / NOT_BOUND |
-| `SVC-WFL` | Workflow Service | Durable workflow definitions and runs | StartWorkflow, ResumeWorkflow | **NO BUILDING CONSUMER MAPPED** | LOGICAL_ONLY / NOT_BOUND |
+| `SVC-SKL` | Skill Registry | Skill contracts, versions and tests | ResolveSkill | `JVC-01-B07`, `JVC-02-B01`, `JVC-04-B03`, `JVC-12-B01` | LOGICAL_ONLY / NOT_BOUND |
+| `SVC-WFL` | Workflow Service | Durable workflow definitions and runs | StartWorkflow, ResumeWorkflow | `JVC-00-B02`, `JVC-02-B01`, `JVC-02-B02`, `JVC-06-B01`, `JVC-08-B02`, `JVC-12-B03`, `JVC-XF-B03` | LOGICAL_ONLY / NOT_BOUND |
 | `SVC-TOL` | Tool Registry & Broker | Tool metadata and governed invocation | DiscoverTool, InvokeTool | `JVC-01-B02`, `JVC-01-B07`, `JVC-02-B01`, `JVC-02-B04`, `JVC-02-B05`, `JVC-03-B04`, `JVC-05-B04`, `JVC-05-B05`, `JVC-06-B04`, `JVC-07-B03`, `JVC-07-B04`, `JVC-08-B01`, `JVC-08-B02`, `JVC-09-B06`, `JVC-10-B02`, `JVC-10-B04`, `JVC-XF-B04` | LOGICAL_ONLY / NOT_BOUND |
 | `SVC-MDL` | Model Gateway | Provider abstraction, routing and usage | Generate, Embed, Stream | `JVC-00-B01`, `JVC-01-B04`, `JVC-04-B04`, `JVC-06-B02`, `JVC-10-B01` | LOGICAL_ONLY / NOT_BOUND |
 | `SVC-KNW` | Knowledge Service | Sources, evidence, indexing and retrieval | IngestSource, RetrieveEvidence | `JVC-00-B07`, `JVC-01-B02`, `JVC-01-B03`, `JVC-01-B05`, `JVC-01-B06`, `JVC-01-B07`, `JVC-02-B06`, `JVC-03-B01`, `JVC-03-B03`, `JVC-03-B06`, `JVC-04-B01`, `JVC-05-B04`, `JVC-05-B05`, `JVC-05-B06`, `JVC-06-B03`, `JVC-07-B01`, `JVC-07-B02`, `JVC-07-B03`, `JVC-07-B04`, `JVC-07-B05`, `JVC-07-B06`, `JVC-08-B01`, `JVC-09-B02`, `JVC-09-B03`, `JVC-09-B06`, `JVC-10-B06`, `JVC-11-B02`, `JVC-11-B03`, `JVC-12-B02`, `JVC-12-B04`, `JVC-XF-B01`, `JVC-XF-B02`, `JVC-XF-B04` | LOGICAL_ONLY / NOT_BOUND |
@@ -44,34 +44,33 @@
 
 ## 3. Required contract record for every service interface
 
-Before a logical interface can be implemented or consumed, its contract must define:
+Before implementation or consumption, define:
 1. Stable operation/event name and major/minor schema version.
 2. Command/query/stream/artifact-transfer/admin classification.
-3. Request and response/event schema, required/optional fields and unknown-field behavior.
-4. Authenticated principal, tenant/user/project scope, data class, permission and approval requirements.
+3. Request/response/event schema, required/optional fields and unknown-field behavior.
+4. Authenticated principal, scope, data class, permission and approval requirements.
 5. Idempotency key, correlation/causation IDs, ordering/partition guarantees and replay behavior.
 6. Timeout, cancellation, retry/backoff, dead-letter, partial-result and compensation semantics.
-7. Health/capability endpoint, freshness/availability semantics and degraded/unavailable behavior.
+7. Health/capability endpoint, freshness limit, availability and degraded/unavailable behavior.
 8. Data ownership, retention, audit event, redaction and deletion propagation.
-9. Consumer compatibility policy, deprecation window, migration and rollback.
+9. Consumer compatibility, deprecation window, migration and rollback.
 10. Positive/negative fixtures, consumer contract tests, failure injection and attributable evidence.
 
 ## 4. Current cross-catalog gaps
 
-- **Consumer mapping gaps:** Any SVC row with no building consumer needs an explicit domain-placement decision or a documented non-City service rationale.
 - **Service identity gaps:** Runtime Supervisor and Device Gateway are named in the high-level service ownership overview but have no SVC ID in the coded component catalog.
-- **Domain service gaps:** Storage/persistence, network/IPC, simulation/twin/branching, sandbox, privacy/rights, backup/recovery, threat intelligence/defensive operations, asset/license provenance, partner collaboration, Personal OS, learning, attention/notification, routines, world handoff and quarantine have no dedicated coded SVC ID. Reuse existing services where justified; do not create one service per building.
-- **API binding gaps:** The logical interface names do not specify HTTP/IPC route, method, message framing, payload schemas, transport security, timeout or compatibility details.
-- **Event binding gaps:** The event catalog is conceptual and does not yet map every producer/consumer pair, schema version, partition key, replay retention or delivery guarantee to a service.
-- **Health gaps:** The service catalog requires health/capability endpoints, but exact endpoints, signal owners and freshness thresholds are not specified.
+- **Domain service gaps:** Storage/persistence, network/IPC, simulation/twin/branching, sandbox, privacy/rights, backup/recovery, threat intelligence/defensive operations, asset/license provenance, partner collaboration, egress review, Personal OS, learning, attention/notification, routines, world handoff and quarantine have no dedicated coded SVC ID. Reuse existing services where justified; do not create one service per building.
+- **API binding gaps:** Logical interface names do not specify HTTP/IPC route, method, message framing, payload schemas, transport security, timeout or compatibility details.
+- **Event binding gaps:** The event catalog is conceptual and does not map every producer/consumer pair, schema version, partition key, replay retention or delivery guarantee to a service.
+- **Health gaps:** Exact health endpoints, signal owners and freshness thresholds are not specified.
 - **Compatibility gaps:** No downstream consumer contract-test or migration result is claimed.
 
 ## 5. Validation
 
 - Logical services parsed from catalog: **24**.
-- Candidate building/service links derived: **326** service mentions across 87 building rows (a building may mention multiple candidate services).
-- Services with no candidate building consumer: **SVC-SKL, SVC-WFL**.
+- Candidate service/building links: **337**.
+- Services with no candidate building consumer: **0**.
 - Runtime endpoints/transport bindings asserted: **0**.
 - Consumer compatibility tests claimed: **0**.
 - Migration tests claimed: **0**.
-- OD-017: **OPEN** pending concrete endpoint/event catalog, consumer mapping confirmation, compatibility tests and migration evidence.
+- OD-017: **OPEN** pending concrete endpoint/event catalog, owner-confirmed consumer mapping, compatibility tests and migration evidence.
