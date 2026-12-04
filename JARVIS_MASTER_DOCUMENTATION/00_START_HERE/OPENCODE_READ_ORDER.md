@@ -110,3 +110,8 @@ Read FINAL_VALIDATION/OD-032_DECISION_RECORD.md before modifying any City regist
 ## OD-014 service ownership reconciliation — next work
 
 Read `03_CIVILIZATION_BLUEPRINT/BUILDING_TO_SERVICE_OWNERSHIP_CANDIDATE_CROSSWALK.md` alongside `02_MASTER_ARCHITECTURE/SERVICE_OWNERSHIP_AND_SYSTEM_BOUNDARIES.md` and `03_TECHNICAL_DATA_ARCHITECTURE/02_SERVICE_BOUNDARIES_AND_COMPONENT_CATALOG.md`. The 87-row crosswalk is a candidate mapping, not a binding. Resolve every candidate by owner confirmation, identify missing logical service IDs/contract ownership without creating one service per building, then complete facility-level data/permission/resource/dependency/health/failure/accessibility and acceptance evidence. OD-014 remains OPEN until independently verified.
+
+
+## OD-014 data and resource baselines
+
+Also read `03_CIVILIZATION_BLUEPRINT/BUILDING_DATA_CLASSIFICATION_AND_ACCESS_BASELINE.md` and `BUILDING_RESOURCE_ENVELOPE_BASELINE.md`. Both contain 87-row proposed design baselines, not enforced ACLs or measured budgets. Complete field-level data flows, exact permissions, numeric target-hardware measurements and benchmark evidence before declaring closure.
