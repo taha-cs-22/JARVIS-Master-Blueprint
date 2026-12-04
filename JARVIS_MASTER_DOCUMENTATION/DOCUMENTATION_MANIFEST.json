@@ -111,16 +111,20 @@
   ],
   "provenance": {
     "historical_archives": "Batch 01-08 ZIPs located/materialized/hashed in user Library",
-    "archive_reconciliation": "Batch 01–06 source-block accounting is closed at 2,407/2,407 distinct blocks. Batch 03 totals 311/311 (298 new subsystem specifications plus 13 updated Documentation Index blocks). Batch 07–08 ten source Markdown documents were manually compared in full; substantive content preserved with formatting/serialization differences only. Eleven explicit Batch 02 owner decisions remain under OD-031/OD-032. Independent semantic, schema, link, contract, benchmark and final human release validation remain open.",
+    "archive_reconciliation": "Registered Batch 01–08 historical source reconciliation is closed. OD-031 was closed by owner approval on 2026-12-04; this resolves eight Batch 02 district-count source blocks. OD-032 remains open for three source blocks. Independent semantic, schema, link, contract, benchmark and final human release validation remain open.",
     "raw_zip_github_import": "not performed",
     "authored_specs": "newly-authored/integrated; not verbatim originals",
-    "design_approval": "not implementation authorization"
+    "design_approval": "not implementation authorization",
+    "batch_01_08_source_reconciliation": "CLOSED for the registered historical source set. OD-031 is closed by owner approval (2026-12-04); OD-032 remains open for three source blocks. Independent final validation remains open.",
+    "batch_02_master_map_reconciliation": "Historical source discrepancy resolved by owner approval (2026-12-04): JVC-00 Central Hub is outside the 12 principal districts JVC-01..JVC-12; JVC-∞ remains separate Expansion Frontier. No IDs changed.",
+    "batch_02_district_directory_reconciliation": "Current disposition: 78/78 source blocks dispositioned; six district-count blocks formerly held under OD-031 are resolved by owner approval (2026-12-04).",
+    "batch_02_source_accounting": "CLOSED: 592/592 original Batch 02 Markdown blocks dispositioned; current disposition 589 resolved and three remain under OD-032; zero unaccounted blocks. Historical reports retain original as-of-time counts."
   },
   "validation": {
     "repository_tree_inventory": "verified",
     "json_syntax": "47/47 syntax verified",
     "major_invariant_review": "preliminary",
-    "canonical_city_taxonomy": "aligned-to-batch-02-directory",
+    "canonical_city_taxonomy": "Owner-approved: JVC-00 Central Hub outside the 12 principal districts JVC-01..JVC-12; JVC-∞ Expansion Frontier separate.",
     "cross_reference_validation": "pending",
     "full_json_schema_meta_validation": "pending",
     "instance_contract_tests": "pending",
@@ -140,7 +144,7 @@
     "json_schema_meta_validation": "pending",
     "json_schema_instance_validation": "pending",
     "validation_run_report": "VALIDATION_RUN_2026-12-03.md",
-    "current_git_blob_integrity_manifest": "Final refresh after consolidated Batch 01–08 source closure and static-check records: 429 blobs total, 428 manifest entries, zero missing, zero mismatched and zero unlisted; recursive tree not truncated; manifest self-excludes only its own blob.",
+    "current_git_blob_integrity_manifest": "Refresh for the latest 430-file tracked tree: 429 entries, self-excluded; final exact tree comparison recorded after this commit.",
     "core_system_specifications": "Eight core specifications expanded in Batch 54; cross-document semantic validation remains pending",
     "experience_city_accessibility_depth": "Seven specifications expanded in Batch 55; cross-document semantic validation and platform-level accessibility verification remain pending",
     "archive_provenance_recheck": "10/10 Library ZIP copies matched registered size, SHA-256, entry count and unique paths; two large Batch 07 cumulative copies were byte-identical. Ten Batch 07–08 Markdown documents were manually content-reconciled; all substantive content is preserved, with formatting-only differences.",
@@ -192,7 +196,7 @@
     "batch_01_08_source_reconciliation": "CLOSED for the registered historical source set. Batch 01–06 source blocks have per-batch disposition reports and archive/manifest evidence; Batch 07–08 ten Markdown documents manually compared in full with substantive content preserved and formatting/serialization-only differences. OD-031/OD-032 remain open owner decisions."
   },
   "pending": [
-    "Registered Batch 01–08 source reconciliation is complete. OD-031/OD-032 remain owner decisions. Independent final validation remains open: full repository links/anchors, global IDs/traceability, dependency/contradiction analysis, official JSON Schema meta-validation and fixtures, API/event compatibility, benchmark/license/consent review, reproducible release snapshot and human approval.",
+    "OD-032: resolve canonical building ID versus navigational path/alias semantics for three Batch 02 source blocks.",
     "Specialist reference libraries and held-out benchmark fixtures",
     "Full JSON Schema Draft 2020-12 meta-schema and instance validation",
     "Transport-specific API/event binding and consumer compatibility tests",
@@ -200,7 +204,7 @@
     "Per-file checksums and final human release approval"
   ],
   "building_blueprint_support_files": 2,
-  "inventory_basis": "Tracked-file inventory updated for Batch 90: 427 tracked blobs total. CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json excludes only itself; post-batch tree verification is recorded in the integrity manifest.",
+  "inventory_basis": "Current tracked-file inventory: 430 tracked blobs total. CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json excludes only itself; 429 entries after refresh.",
   "capability_dossier_count": 27,
   "canonical_building_registry_entries": 87,
   "logical_api_catalog": true,
@@ -291,10 +295,14 @@
     "json_schema": "47/47 syntax and dialect checks previously recorded; formal meta-schema and instance/compatibility validation pending",
     "api_event_compatibility": "logical baseline only; consumer/migration evidence pending",
     "owner_decisions_open": [
-      "OD-031",
       "OD-032"
     ],
     "release_status": "not-final-not-released",
-    "building_decomposition_audit": "FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md"
+    "building_decomposition_audit": "FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md",
+    "owner_decisions_closed": [
+      "OD-031"
+    ],
+    "owner_decision_source_block_accounting": "Batch 02: 592/592 dispositioned; current 589 resolved, three remain under OD-032. OD-031 closure resolved eight former district-count blocks (two Batch 72, six Batch 74).",
+    "city_taxonomy": "JVC-00 Central Hub (outside principal-district count); JVC-01..JVC-12 are the 12 principal districts; JVC-∞ Expansion Frontier is separate"
   }
 }
