@@ -15,7 +15,7 @@
 | OD-011 | P3 final acceptance | Incomplete | Exact acceptance report after safety gate |
 | OD-012 | Implementation sequence | Design only | Separate implementation approval |
 | OD-013 | Machine-readable schemas | 47 schemas published; 47/47 JSON parse and declare Draft 2020-12 | Meta-schema validation, internal reference resolution, instance fixtures, cross-field invariants and migration tests |
-| OD-014 | Per-building capability decomposition | In progress | Validate all building facilities, service interfaces, and IDs |
+| OD-014 | Per-building capability decomposition | **OPEN — structured design normalization in progress** | 87/87 catalog IDs and source sections map to normalized records; added 87-row candidate service-ownership crosswalk. Still requires owner confirmation, authoritative service IDs/contracts, facility/data/permission/resource/dependency/health/failure/recovery/accessibility fields and acceptance evidence. All bindings remain CONCEPTUAL_ONLY; no operational readiness claimed. See `BUILDING_DECOMPOSITION_AUDIT.md` and `BUILDING_TO_SERVICE_OWNERSHIP_CANDIDATE_CROSSWALK.md`. |
 | OD-015 | Specialist references and benchmark fixtures | Pending | Curate licensed/consented references and held-out datasets |
 | OD-016 | Final cross-document validation | Pending | Run link, ID, dependency, and consistency checks |
 | OD-017 | Complete API/event contracts | Baseline published | Define concrete endpoint/event catalog and consumer compatibility tests |
