@@ -149,3 +149,9 @@ All 87 source-backed building records were checked for explicitly enumerated fac
 ## Facility decomposition proposal update — 2026-12-05
 
 The 19 source-explicit Facilities lists remain preserved. For the 68 buildings whose source descriptions lacked a structured Facilities list, `PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md` now supplies conceptual functional groupings derived from their documented responsibilities. No facility IDs, owners, services or runtime bindings are assigned. These proposals require owner/architecture review and may be merged, split or rejected. This advances design coverage but does not close OD-014.
+
+
+## Requirement → capability → acceptance traceability
+
+Read `REQUIREMENT_CAPABILITY_ACCEPTANCE_TRACEABILITY_MATRIX.md` for a 35/35 requirement mapping to canonical capability IDs and acceptance groups. This is design-level mapping only; exact executable test IDs, fixtures, build/environment references, execution results and human acceptance remain pending. All 35 rows are DESIGN_ONLY / NOT_EXECUTED.
+Requirement traceability now has a 35-row requirement-to-capability-to-acceptance matrix. It improves mapping completeness only; exact test IDs, implementation links, execution evidence and human acceptance remain pending.
