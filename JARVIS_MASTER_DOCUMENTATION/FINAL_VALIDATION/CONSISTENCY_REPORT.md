@@ -123,3 +123,7 @@ All 87 building IDs now have a normalized record plus five 87-row design baselin
 
 ## Facility enumeration checkpoint — 2026-12-05
 The 87-building source audit found 19 explicit Facilities lists and 68 buildings without a structured Facilities list. Missing lists are recorded as gaps, not inferred. This makes the next decomposition step measurable; it does not close OD-014.
+
+
+## Facility decomposition proposal update — 2026-12-05
+The 19 source-explicit Facilities lists remain preserved; 68 additional buildings now have conceptual facility groupings derived from their documented purposes. The proposal assigns no IDs, services, owners or runtime processes. All require architecture/owner review and technical contracts. OD-014 remains OPEN.
