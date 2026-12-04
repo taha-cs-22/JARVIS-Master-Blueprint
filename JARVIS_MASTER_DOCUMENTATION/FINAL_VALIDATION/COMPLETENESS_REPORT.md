@@ -1,7 +1,7 @@
 # Documentation Completeness Report
 
-**As of:** 2026-12-04  
-**Verified working-branch inventory:** 433 tracked files on `docs/adr-expansion-2026-12-03` (recursive Git tree; PR #1 Draft, unmerged).  
+**As of:** 2026-12-05  
+**Verified working-branch inventory:** 438 tracked files on `docs/adr-expansion-2026-12-03` (recursive Git tree; PR #1 Draft, unmerged).  
 **Status:** Broad design baseline with detailed subsystem coverage; final completeness is **not yet certified**.
 
 ## Structural coverage
@@ -23,7 +23,7 @@
 - Rendering, device/OS integration, installation/updates, scaling, resource/cost and deployment/recovery profiles.
 
 ## Verification basis and limitations
-- The validation run report records an earlier 373-file checkpoint; subsequent documented additions and reconciliations are included in the current 429-file working-branch tree.
+- The validation run report records an earlier 373-file checkpoint; subsequent documented additions and reconciliations are included in the current 438-file working-branch tree.
 - All 47 schema files parse as JSON and declare Draft 2020-12; meta-schema, reference and instance validation remain open.
 - Seven key navigation documents passed local link checks; a full-repository scan remains open.
 - The current working-branch recursive Git tree and integrity manifest are tracked separately in the current branch inventory; repository remains private.
@@ -101,8 +101,8 @@ The addition of `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` increased the
 
 - The normalized decomposition register contains 87/87 canonical records matched to 87/87 source building sections, with zero missing sections or catalog/name mismatches.
 - This closes record coverage only. Owner roles, concrete service IDs/bindings, workforce, field-level data classification, resource envelopes, typed dependencies, health sources, full failure/recovery mappings and exact test/evidence references remain unresolved. All unverified bindings are `CONCEPTUAL_ONLY`; OD-014 remains OPEN.
-- OD-031 is CLOSED by owner approval. OD-032 remains OPEN; an explicit decision brief recommends immutable district-scoped canonical IDs with separate hierarchy/navigation paths and verified historical aliases. No migration occurred.
-- Working branch inventory is 433 tracked blobs, with 432 integrity entries excluding the integrity manifest. Latest tree is not truncated; exact comparison of all non-self blobs reports zero missing, mismatched or extra entries.
+- OD-031 and OD-032 are CLOSED by owner approval. OD-032 preserves immutable district-scoped canonical IDs, separate spatial paths and verified-alias-only semantics. No migration occurred.
+- Working branch inventory is 438 tracked blobs, with 437 integrity entries excluding the integrity manifest. Latest tree is not truncated; exact comparison of all non-self blobs reports zero missing, mismatched or extra entries (see current integrity manifest).
 - PR #1 remains Draft, open and unmerged. Release remains NOT FINAL / NOT RELEASED.
 
 
@@ -130,3 +130,8 @@ The following review artifacts now cover all 87 canonical building IDs:
 - `BUILDING_STEWARDSHIP_AND_WORKFORCE_ROLE_BASELINE.md` — proposed accountable role and skill categories; no human owner, agent population or staffing level invented.
 
 These baselines are proposals to accelerate architecture/security/owner review. They do not replace exact service contracts, facility IDs, field-level data maps, measured resource budgets, authoritative health sources, verified recovery procedures, accessibility test evidence or human approval. OD-014 remains OPEN.
+
+
+## OD-014 expansion — current design baseline (2026-12-05)
+
+The 87/87 normalized building register is now accompanied by five additional 87-row baselines: candidate service ownership, proposed data classification/access, qualitative resource profiles, safe failure/recovery profiles and stewardship/workforce role candidates. They expose service-catalog gaps and per-building review boundaries without claiming authoritative bindings, enforced ACLs, measured budgets, assigned personnel, live health sources or passed tests. OD-014 remains OPEN pending owner confirmation and technical evidence.
