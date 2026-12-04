@@ -40,7 +40,7 @@ Documentation work only. No source changes, deployment, dependency installation,
 A separate host security validation gate remains open following a reported security incident. Incident evidence is intentionally kept outside this documentation repository. Do not resume P3 or Windows Sandbox until the owner has reviewed the separate validation report and explicitly approved resumption.
 
 ## Remaining documentation validation
-Registered Batch 01–08 historical source reconciliation is CLOSED. Remaining gates are: per-building decomposition audit (OD-014); requirement-to-component/test/evidence traceability; official JSON Schema Draft 2020-12 meta-schema and positive/negative instance validation; API/event consumer compatibility and migration tests; full-repository link/anchor/ID/ownership/dependency-cycle/contradiction checks; licensed specialist references and held-out benchmarks; target-hardware measurements; explicit owner decision OD-032 (OD-031 closed 2026-12-04); reproducible release snapshot and human release approval. The Git blob integrity manifest currently matches the 429-file tree (428 entries, self-excluded, zero missing/mismatched/unlisted). Host security/P3 remains a separate blocked gate.
+Registered Batch 01–08 historical source reconciliation is CLOSED. Remaining gates are: per-building decomposition audit (OD-014); requirement-to-component/test/evidence traceability; official JSON Schema Draft 2020-12 meta-schema and positive/negative instance validation; API/event consumer compatibility and migration tests; full-repository link/anchor/ID/ownership/dependency-cycle/contradiction checks; licensed specialist references and held-out benchmarks; target-hardware measurements; explicit owner decision OD-032 (three source blocks; OD-031 closed 2026-12-04); reproducible release snapshot and human release approval. The Git blob integrity manifest currently matches the 430-file tree (429 entries, self-excluded, zero missing/mismatched/unlisted). Host security/P3 remains a separate blocked gate.
 
 
 ## Batch 57 — Historical source inventory
@@ -389,3 +389,7 @@ The addition of `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` increased the
 - Expansion Frontier: JVC-∞, separate from the 12 principal districts.
 - Existing IDs, neighborhoods, buildings and historical source records are preserved; no renumbering, deletion or migration.
 - OD-031 is CLOSED. OD-032 remains OPEN and is not implied to be resolved.
+
+
+## Batch 02 owner-decision accounting update — 2026-12-04
+OD-031 closure resolves the eight Batch 02 source blocks previously held for district-count semantics: two blocks in Batch 72 and six blocks in Batch 74. Batch 02's cumulative 592/592 source-block disposition remains intact; the current disposition is 589 resolved and three remaining owner-decision blocks under OD-032. Historical completion reports retain their original as-of-time counts as provenance.
