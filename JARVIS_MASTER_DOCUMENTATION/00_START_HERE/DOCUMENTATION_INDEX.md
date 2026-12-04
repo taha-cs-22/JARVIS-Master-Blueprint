@@ -146,3 +146,12 @@ Read FINAL_VALIDATION/OD-032_DECISION_RECORD.md for the owner-approved rule: cur
 - `03_CIVILIZATION_BLUEPRINT/BUILDING_TO_SERVICE_OWNERSHIP_CANDIDATE_CROSSWALK.md` — 87-row candidate mapping to existing logical services, with projection boundaries and service-catalog gaps. Candidate mappings are not authoritative runtime bindings.
 - `03_CIVILIZATION_BLUEPRINT/BUILDING_BLUEPRINT_AND_LIFECYCLE_STANDARD.md` — mandatory per-building design/lifecycle requirements.
 - `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` — OD-014 findings, closure criteria and current status. OD-014 remains OPEN.
+
+
+## Additional 87-building design baselines
+
+- `03_CIVILIZATION_BLUEPRINT/BUILDING_TO_SERVICE_OWNERSHIP_CANDIDATE_CROSSWALK.md` — proposed service ownership and catalog gaps.
+- `03_CIVILIZATION_BLUEPRINT/BUILDING_DATA_CLASSIFICATION_AND_ACCESS_BASELINE.md` — proposed data-class floors and access boundaries; not enforced ACLs.
+- `03_CIVILIZATION_BLUEPRINT/BUILDING_RESOURCE_ENVELOPE_BASELINE.md` — qualitative resource profiles and admission/degradation rules; not measured budgets.
+
+All three cover 87/87 buildings and remain design proposals pending owner/security/architecture validation. OD-014 remains OPEN.
