@@ -176,3 +176,8 @@ Together with the normalized register and lifecycle standard, these provide the 
 ## Proposed facility decomposition for the 68 source gaps
 
 - `03_CIVILIZATION_BLUEPRINT/PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md` — conceptual facility groupings for all 68 buildings lacking structured source Facilities lists. No IDs or service bindings assigned; owner review required.
+
+
+## Proposed facility decomposition
+
+- `03_CIVILIZATION_BLUEPRINT/PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md` — conceptual functional facility groupings for 68 buildings lacking structured source Facilities lists; no IDs or bindings assigned.
