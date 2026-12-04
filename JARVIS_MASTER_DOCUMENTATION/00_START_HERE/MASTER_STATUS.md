@@ -1,6 +1,6 @@
 # Master Status — 2026-12-04
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 430 tracked files; 429 integrity entries (self-excluded).  
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 431 tracked files; 430 integrity entries (self-excluded), pending final tree refresh.  
 **Status:** Detailed design baseline published. Registered Batch 01–08 historical source reconciliation is CLOSED; Batch 01–06 accounts for 2,407/2,407 distinct source blocks, and ten Batch 07–08 Markdown documents were manually content-reconciled. Independent repository validation and human release approval remain open; not released.
 
 ## Locked and approved product decisions
@@ -19,7 +19,7 @@
 ## Verified structural coverage
 - 27 canonical capability dossiers, all expanded with purpose, scope, ownership, interfaces/dependencies, governance, failure behavior and acceptance criteria.
 - 12 principal district blueprints plus Expansion Frontier detailed blueprint.
-- 87 canonical building registry entries and 14 detailed building blueprint files.
+- 87 canonical building registry entries, 14 grouped building-blueprint files, and a normalized 87/87 per-building decomposition register. Each record preserves source description and explicit unknowns; OD-014 remains open.
 - Six specialist-domain playbooks and six tool catalogs; domain intelligence framework and dataset/reference governance.
 - 47 JSON Schema files and 13 critical sequence/data-flow diagrams.
 - Product foundation, master architecture, voice/experience, City, agent workforce, missions, data/memory/knowledge, security/governance, infrastructure/runtime, simulation/evolution, visual/spatial, implementation roadmap, acceptance/testing, operations/recovery, ADRs, contracts, traceability and OpenCode handoff.
@@ -393,3 +393,10 @@ The addition of `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` increased the
 
 ## Batch 02 owner-decision accounting update — 2026-12-04
 OD-031 closure resolves the eight Batch 02 source blocks previously held for district-count semantics: two blocks in Batch 72 and six blocks in Batch 74. Batch 02's cumulative 592/592 source-block disposition remains intact; the current disposition is 589 resolved and three remaining owner-decision blocks under OD-032. Historical completion reports retain their original as-of-time counts as provenance.
+
+
+## 2026-12-04 — normalized building decomposition pass
+- Added `03_CIVILIZATION_BLUEPRINT/BUILDING_DECOMPOSITION_REGISTER.md` with 87/87 canonical building records matched to the catalog and source sections (zero missing sections or name mismatches).
+- Preserved all canonical IDs; no renumbering or migration.
+- Every record explicitly distinguishes conceptual design from implementation, commissioning and operational status. Runtime bindings remain `CONCEPTUAL_ONLY`; owner, workforce, data, resource, typed dependency, health, visual and test evidence gaps remain marked `TBD_*`.
+- OD-014 remains open: record coverage is complete, but mandatory per-building semantic/operational fields and evidence are not yet complete. No implementation or test success is claimed.
