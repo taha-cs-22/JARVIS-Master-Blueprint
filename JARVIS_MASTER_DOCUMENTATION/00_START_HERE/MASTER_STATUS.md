@@ -1,6 +1,6 @@
 # Master Status — 2026-12-04
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 429 tracked files; 428 integrity entries (self-excluded).  
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 430 tracked files; 429 integrity entries (self-excluded).  
 **Status:** Detailed design baseline published. Registered Batch 01–08 historical source reconciliation is CLOSED; Batch 01–06 accounts for 2,407/2,407 distinct source blocks, and ten Batch 07–08 Markdown documents were manually content-reconciled. Independent repository validation and human release approval remain open; not released.
 
 ## Locked and approved product decisions
@@ -366,7 +366,7 @@ The consolidated Batch 90 source reconciliation report is at BATCH_COMPLETION_RE
 ## Finalization audit — 2026-12-04
 
 - Registered Batch 01–08 historical source reconciliation remains CLOSED: 2,407/2,407 distinct Batch 01–06 source blocks dispositioned; the ten Batch 07–08 Markdown source documents were manually compared in full with substantive content preserved (formatting/serialization differences only; byte identity is not claimed).
-- Current working branch: `docs/adr-expansion-2026-12-03`; PR #1 remains Draft, open and unmerged. Recursive Git tree checkpoint: 429 tracked blobs, not truncated; integrity manifest has 428 entries because it excludes itself.
+- Current working branch: `docs/adr-expansion-2026-12-03`; PR #1 remains Draft, open and unmerged. Recursive Git tree checkpoint: 430 tracked blobs, not truncated; integrity manifest has 429 entries because it excludes itself.
 - Structural coverage reconfirmed: 27 capability dossiers; 87 canonical building registry entries across 14 grouped building-blueprint files; 47 JSON Schemas; six domain playbooks and six tool catalogs.
 - All 27 capability dossiers have an acceptance section and identify a mission/scope or equivalent capability contract. This is a structural dossier check, not implementation or test evidence.
 - Building decomposition is NOT closed: the 14 grouped files do not consistently provide every mandatory per-building field in the Building Blueprint and Lifecycle Standard (notably named accountable owner, service/interface bindings, data/permission classification, resource envelope, dependencies, lifecycle/health source and failure/recovery evidence). The 87 registry rows are not proof of complete operational blueprints.
