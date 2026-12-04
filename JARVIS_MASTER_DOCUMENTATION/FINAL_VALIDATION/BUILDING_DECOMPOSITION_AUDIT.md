@@ -107,3 +107,19 @@ Neither decision is silently resolved by this audit.
 - OD-014: **OPEN — audit confirms further normalization is required**.
 - OD-031: **CLOSED — owner approved 2026-12-04**. OD-032: **OPEN — owner decision required**.
 - Implementation/operational readiness: **NOT CLAIMED**.
+
+
+## 8. Normalized 87-building register — 2026-12-04
+
+Added [`03_CIVILIZATION_BLUEPRINT/BUILDING_DECOMPOSITION_REGISTER.md`](../03_CIVILIZATION_BLUEPRINT/BUILDING_DECOMPOSITION_REGISTER.md). It contains one normalized record for every catalog entry, preserving all 87 source building descriptions and adding a consistent governance/implementation envelope.
+
+- Catalog entries matched to records: **87/87**.
+- Source building sections matched: **87/87**.
+- Missing source sections: **0**.
+- Catalog/section name mismatches: **0**.
+- Existing canonical IDs changed: **0**.
+- Runtime bindings asserted: **0**; all records explicitly remain `CONCEPTUAL_ONLY` pending verified owner-backed service mapping.
+- Implementation/commissioning/operational claims: **0**.
+- Test passes claimed: **0**; source acceptance criteria remain planned and exact test/evidence references are pending.
+
+This closes the one-record-per-catalog-entry coverage subtask, not OD-014 itself. The normalized records deliberately retain `TBD_*` blockers for owner role, workforce, facility/service IDs, data classification, resource envelope, typed dependencies, health source, visual/accessibility evidence and exact tests. These are not treated as completed mandatory fields. OD-014 remains **OPEN** until the acceptance criteria in this audit are met and the result is reviewed against a named tree SHA.
