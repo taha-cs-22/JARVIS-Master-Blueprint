@@ -115,3 +115,8 @@ Read `03_CIVILIZATION_BLUEPRINT/BUILDING_TO_SERVICE_OWNERSHIP_CANDIDATE_CROSSWAL
 ## OD-014 data and resource baselines
 
 Also read `03_CIVILIZATION_BLUEPRINT/BUILDING_DATA_CLASSIFICATION_AND_ACCESS_BASELINE.md` and `BUILDING_RESOURCE_ENVELOPE_BASELINE.md`. Both contain 87-row proposed design baselines, not enforced ACLs or measured budgets. Complete field-level data flows, exact permissions, numeric target-hardware measurements and benchmark evidence before declaring closure.
+
+
+## Full OD-014 review package
+
+Read these five 87-row baselines with the normalized register and lifecycle standard: service ownership candidate crosswalk; data classification/access baseline; resource envelope baseline; failure/recovery baseline; stewardship/workforce role baseline. Treat every mapping as a proposal, not an authoritative binding. Confirm owner/service IDs and exact contracts, complete facility-level data and permission maps, measure numeric resource envelopes, validate typed dependencies and health/recovery sources, and run authorized accessibility/acceptance tests. OD-014 remains OPEN until evidence and owner review.
