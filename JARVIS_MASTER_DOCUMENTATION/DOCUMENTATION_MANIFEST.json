@@ -124,7 +124,7 @@
       "OD-032"
     ],
     "owner_decision_source_block_accounting": "Batch 02: 592/592 dispositioned and resolved; zero owner-decision blocks remain. OD-031 resolved eight district-count blocks; OD-032 resolved three canonical-ID/path/alias blocks.",
-    "integrity_manifest_entries": "441 entries; manifest self-excluded; final refresh pending after latest contract traceability edits.",
+    "integrity_manifest_entries": "441 entries; manifest self-excluded; direct comparison against current complete recursive tree reports zero missing, zero mismatched and zero extra entries.",
     "od032_recommendation": "APPROVED Option A (2026-12-05): district-scoped IDs are the sole immutable canonical identities; spatial hierarchy/navigation paths are separate; historical nested identifiers are aliases only after verified one-to-one provenance/collision checks.",
     "od032_decision_record": "FINAL_VALIDATION/OD-032_DECISION_RECORD.md",
     "release_status": "not-final-not-released",
@@ -140,7 +140,8 @@
       "03_CIVILIZATION_BLUEPRINT/BUILDING_FACILITY_INVENTORY_AND_GAP_REGISTER.md",
       "03_CIVILIZATION_BLUEPRINT/PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md"
     ],
-    "od017_service_consumer_traceability": "24 coded logical services mapped to 337 candidate service/building links; all 24 have at least one candidate building consumer after including SVC-SKL and SVC-WFL. Candidate only; no authoritative binding or compatibility test claimed. OD-017 remains open."
+    "od017_service_consumer_traceability": "24 coded logical services mapped to 337 candidate service/building links; all 24 have at least one candidate building consumer after adding SVC-SKL and SVC-WFL. Candidate only; no authoritative binding or compatibility test claimed.",
+    "requirement_acceptance_traceability": "35/35 canonical requirements mapped to capability IDs and acceptance themes; exact executable test IDs, fixtures, execution evidence and human acceptance remain pending. DESIGN_ONLY / NOT_EXECUTED."
   },
   "validation": {
     "repository_tree_inventory": "verified",
