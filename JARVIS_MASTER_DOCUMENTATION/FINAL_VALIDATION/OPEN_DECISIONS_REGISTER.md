@@ -34,14 +34,14 @@
 
 | OD-030 | Cloud provider topology | Open/deferred; no topology selected | Preserve local-first operation; evaluate privacy, data residency, egress, reliability, latency, cost and operational burden only if a demonstrated need exists. Any cloud deployment requires separate explicit user authorization. This carries forward historical JARVIS-OPEN-010. |
 
-| OD-031 | Batch 02 City district-count semantics | Open — owner clarification required | Product-approved direction is 12 principal districts plus Expansion Frontier, but Batch 02/current registry enumerate JVC-00 through JVC-12 plus JVC-∞. Confirm whether JVC-00 Central Citadel is a hub outside the 12-principal count or whether the registry taxonomy must change. Preserve all IDs; do not renumber/delete/merge/reclassify before approval. |
+| OD-031 | Batch 02 City district-count semantics | **CLOSED — owner approved 2026-12-04** | JVC-00 Central Citadel is the central hub/citadel and is explicitly outside the count of the 12 principal districts. JVC-01 through JVC-12 are the 12 principal districts. JVC-∞ / Expansion Frontier remains a separate expansion domain, not a thirteenth principal district. Preserve all existing IDs and source history; no renumbering, deletion or migration. |
 
 | OD-032 | Spatial entity/building identifier format | Open — owner clarification required | Batch 02 historical source embeds neighborhood/complex segments in building IDs; current canonical convention uses district-scoped building IDs with parent/neighborhood IDs stored separately. Confirm canonical ID versus navigational path/alias semantics. Preserve existing IDs; no bulk migration or renaming pending approval. |
 
 
 ## Batch 90 status note
 
-OD-002 is closed for the registered historical Batch 01–08 source set. This does not close OD-031/OD-032, technology-selection decisions, host security/P3 gates or independent final repository validation.
+OD-002 is closed for the registered historical Batch 01–08 source set. OD-031 is closed by owner approval on 2026-12-04; OD-032 remains open. Technology-selection decisions, host security/P3 gates and independent final repository validation remain separate.
 
 
 ## Finalization audit addendum — 2026-12-04
