@@ -133,3 +133,8 @@ Read `03_CIVILIZATION_BLUEPRINT/BUILDING_DECOMPOSITION_REGISTER.md` for the norm
 ## Owner Decision — OD-032
 
 Read `FINAL_VALIDATION/OD-032_OWNER_DECISION_BRIEF.md` for the proposed canonical ID versus spatial path/alias rule. It is a recommendation pending owner approval, not a closed decision.
+
+
+## Owner decision — OD-032 (CLOSED)
+
+Read FINAL_VALIDATION/OD-032_DECISION_RECORD.md for the owner-approved rule: current district-scoped building IDs are the only canonical identities; spatial hierarchy is represented separately; historical nested identifiers are compatibility aliases only after individual one-to-one verification. OD-032 is CLOSED. No IDs or schemas were migrated. OD-014 remains open.
