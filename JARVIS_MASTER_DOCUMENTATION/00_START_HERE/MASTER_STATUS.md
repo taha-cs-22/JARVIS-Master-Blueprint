@@ -1,4 +1,4 @@
-# Master Status — 2026-12-03
+# Master Status — 2026-12-04
 
 **Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 429 tracked files; 428 integrity entries (self-excluded).  
 **Status:** Detailed design baseline published. Registered Batch 01–08 historical source reconciliation is CLOSED; Batch 01–06 accounts for 2,407/2,407 distinct source blocks, and ten Batch 07–08 Markdown documents were manually content-reconciled. Independent repository validation and human release approval remain open; not released.
@@ -40,7 +40,7 @@ Documentation work only. No source changes, deployment, dependency installation,
 A separate host security validation gate remains open following a reported security incident. Incident evidence is intentionally kept outside this documentation repository. Do not resume P3 or Windows Sandbox until the owner has reviewed the separate validation report and explicitly approved resumption.
 
 ## Remaining documentation validation
-Paragraph-level reconciliation against original Batch 01–06 archives and other historical material not covered by the completed Batch 07–08 ten-document content comparison; specialist reference/benchmark fixtures; JSON Schema Draft 2020-12 meta-schema and instance validation; API/event consumer compatibility; full link/path/ID/dependency-cycle/contradiction checks; per-file checksums; reproducible release snapshot; final human release review.
+Registered Batch 01–08 historical source reconciliation is CLOSED. Remaining gates are: per-building decomposition audit (OD-014); requirement-to-component/test/evidence traceability; official JSON Schema Draft 2020-12 meta-schema and positive/negative instance validation; API/event consumer compatibility and migration tests; full-repository link/anchor/ID/ownership/dependency-cycle/contradiction checks; licensed specialist references and held-out benchmarks; target-hardware measurements; explicit owner decisions OD-031/OD-032; reproducible release snapshot and human release approval. The Git blob integrity manifest currently matches the 429-file tree (428 entries, self-excluded, zero missing/mismatched/unlisted). Host security/P3 remains a separate blocked gate.
 
 
 ## Batch 57 — Historical source inventory
