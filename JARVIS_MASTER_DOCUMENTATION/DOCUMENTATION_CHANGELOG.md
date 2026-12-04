@@ -1,3 +1,9 @@
+## 2026-12-04 — Finalization audit and status correction
+- Corrected the Master Status top-level state to reflect Batch 01–08 source reconciliation closure and the still-open independent validation/release gates.
+- Added a current evidence-based finalization audit to Master Status, Completeness Report and OpenCode Read Order.
+- Reconfirmed the 429-file working-branch tree and structural inventory; explicitly recorded that grouped building blueprints do not yet prove complete per-building decomposition.
+- Preserved OD-031/OD-032, schema/API compatibility, specialist benchmark, hardware, host security/P3 and human release gates as open; no IDs, policies, implementation state or permissions were changed.
+
 ## 2026-12-03 — Batch 90 consolidated source closure and OpenCode handoff
 - Added the consolidated Batch 01–08 source reconciliation and selected static validation report.
 - Updated OpenCode Read Order to stop repeating completed historical reconciliation and proceed to independent final validation; OD-031/OD-032 remain owner decisions.
