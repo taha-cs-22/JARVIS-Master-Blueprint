@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "repository": "taha-cs-22/JARVIS-Master-Blueprint",
   "branch": "docs/adr-expansion-2026-12-03",
-  "baseline_tree_sha": "025872427f5e0cc8aa07bdd171856e50f0449252",
-  "baseline_tracked_files": 430,
+  "baseline_tree_sha": "918df4405f1aeda1ab049942d6fff99a13b1ec68",
+  "baseline_tracked_files": 431,
   "self_excluded_path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json",
   "hash_semantics": "Git blob object SHA-1 as returned by the Git Trees API; this is not a SHA-256 digest of the raw file bytes.",
   "entries": [
@@ -29,8 +29,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/MASTER_STATUS.md",
-      "git_blob_sha": "320343191bdb977da98fc918ae1190735a7963fa",
-      "size_bytes": 39993
+      "git_blob_sha": "d11d568377d6afddc86fbe070ba0a41bd8558797",
+      "size_bytes": 41537
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_CONTINUOUS_PHASE_EXECUTION_AND_P0_BASELINE.md",
@@ -63,24 +63,24 @@
       "size_bytes": 3246
     },
     {
-      "path": "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION/FUNCTIONAL_REQUIREMENTS_DETAILED.md",
-      "git_blob_sha": "2c98244a73c8009be8db173bea68d55bbcc1013d",
-      "size_bytes": 19730
-    },
-    {
       "path": "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION/FUNCTIONAL_REQUIREMENTS.md",
       "git_blob_sha": "8c75c1eb8ff5f9343d744f98a6ba274487d61c29",
       "size_bytes": 2951
     },
     {
-      "path": "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION/NON_FUNCTIONAL_REQUIREMENTS_DETAILED.md",
-      "git_blob_sha": "c30688c909e0e0065368476561aef35ad95a0ec7",
-      "size_bytes": 13017
+      "path": "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION/FUNCTIONAL_REQUIREMENTS_DETAILED.md",
+      "git_blob_sha": "2c98244a73c8009be8db173bea68d55bbcc1013d",
+      "size_bytes": 19730
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION/NON_FUNCTIONAL_REQUIREMENTS.md",
       "git_blob_sha": "3d650cc8fcaece6f1d99e61597d56a2b28e4e04e",
       "size_bytes": 2639
+    },
+    {
+      "path": "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION/NON_FUNCTIONAL_REQUIREMENTS_DETAILED.md",
+      "git_blob_sha": "c30688c909e0e0065368476561aef35ad95a0ec7",
+      "size_bytes": 13017
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION/PRODUCT_REQUIREMENTS_CATALOG.md",
@@ -126,11 +126,6 @@
       "path": "JARVIS_MASTER_DOCUMENTATION/02_MASTER_ARCHITECTURE/SYSTEM_CONTEXT_AND_EXTERNAL_ACTORS.md",
       "git_blob_sha": "0a245bf061def3f1d05dbc6d9372adaaa53b6288",
       "size_bytes": 10418
-    },
-    {
-      "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/BUILDING_BLUEPRINT_AND_LIFECYCLE_STANDARD.md",
-      "git_blob_sha": "27abf052d6f44f6b53df126e35712209fba928e7",
-      "size_bytes": 8427
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/BUILDING_BLUEPRINTS/BUILDING_ID_AND_REGISTRY_CONVENTION.md",
@@ -213,6 +208,16 @@
       "size_bytes": 2218
     },
     {
+      "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/BUILDING_BLUEPRINT_AND_LIFECYCLE_STANDARD.md",
+      "git_blob_sha": "27abf052d6f44f6b53df126e35712209fba928e7",
+      "size_bytes": 8427
+    },
+    {
+      "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/BUILDING_DECOMPOSITION_REGISTER.md",
+      "git_blob_sha": "6614c90f0926f9e487e2cc085095e9a99daa1d66",
+      "size_bytes": 282077
+    },
+    {
       "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/CITY_ACTIVITY_WEATHER_AND_EVENT_MODEL.md",
       "git_blob_sha": "f95772f336757adfe3a2d5911be58b0ed9297871",
       "size_bytes": 3525
@@ -273,24 +278,14 @@
       "size_bytes": 17600
     },
     {
-      "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/DISTRICT_AND_NEIGHBORHOOD_DIRECTORY.md",
-      "git_blob_sha": "42fd14b97264935e47cc9cfb7555911e9f48b015",
-      "size_bytes": 8900
-    },
-    {
-      "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/DISTRICT_BLUEPRINT_CATALOG.md",
-      "git_blob_sha": "7a0679bc9f4b792a283897f94a6f625a15cd0559",
-      "size_bytes": 4230
+      "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/DISTRICTS/JVC-00_CENTRAL_CITADEL.md",
+      "git_blob_sha": "6f6d776a00879365a0a645158e734d61e9400338",
+      "size_bytes": 1512
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/DISTRICTS/JVC-00_CENTRAL_CITADEL_DETAILED_BLUEPRINT.md",
       "git_blob_sha": "ab374f2c287e7212755fddef2be6efd91f16648c",
       "size_bytes": 5304
-    },
-    {
-      "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/DISTRICTS/JVC-00_CENTRAL_CITADEL.md",
-      "git_blob_sha": "6f6d776a00879365a0a645158e734d61e9400338",
-      "size_bytes": 1512
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/DISTRICTS/JVC-01_INTELLIGENCE_DETAILED_BLUEPRINT.md",
@@ -421,6 +416,16 @@
       "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/DISTRICTS/JVC-INFINITY_FRONTIER_DETAILED_BLUEPRINT.md",
       "git_blob_sha": "91d05e47f102b74ee640864638659fec47a23e22",
       "size_bytes": 3102
+    },
+    {
+      "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/DISTRICT_AND_NEIGHBORHOOD_DIRECTORY.md",
+      "git_blob_sha": "42fd14b97264935e47cc9cfb7555911e9f48b015",
+      "size_bytes": 8900
+    },
+    {
+      "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/DISTRICT_BLUEPRINT_CATALOG.md",
+      "git_blob_sha": "7a0679bc9f4b792a283897f94a6f625a15cd0559",
+      "size_bytes": 4230
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/EXPANSION_AND_WORLD_GATE_GOVERNANCE.md",
@@ -1338,6 +1343,26 @@
       "size_bytes": 4256
     },
     {
+      "path": "JARVIS_MASTER_DOCUMENTATION/17_SCHEMAS_AND_CONTRACTS/MEMORY_KNOWLEDGE_AND_EVIDENCE_CONTRACTS.md",
+      "git_blob_sha": "cf2eea9a75909e29e1522b05850be976b6568a01",
+      "size_bytes": 1393
+    },
+    {
+      "path": "JARVIS_MASTER_DOCUMENTATION/17_SCHEMAS_AND_CONTRACTS/MISSION_AGENT_AND_WORK_PACKAGE_CONTRACTS.md",
+      "git_blob_sha": "8b6c6cfaf559fc3c1e3e18f62abbe751b2140f85",
+      "size_bytes": 1547
+    },
+    {
+      "path": "JARVIS_MASTER_DOCUMENTATION/17_SCHEMAS_AND_CONTRACTS/POLICY_APPROVAL_AND_ACTION_GATE_CONTRACTS.md",
+      "git_blob_sha": "5c6a8f274dc2a8f82ec94a7b810dedfc0fb9f14e",
+      "size_bytes": 1459
+    },
+    {
+      "path": "JARVIS_MASTER_DOCUMENTATION/17_SCHEMAS_AND_CONTRACTS/RESOURCE_BUDGET_AND_COST_CONTRACTS.md",
+      "git_blob_sha": "d649d8e0ba9e283a8648f208d28c39fa04c4e429",
+      "size_bytes": 1602
+    },
+    {
       "path": "JARVIS_MASTER_DOCUMENTATION/17_SCHEMAS_AND_CONTRACTS/jsonschema/accessibility_profile.schema.json",
       "git_blob_sha": "9db55f49b96ca7e2a88042f4572ec78e96457fc9",
       "size_bytes": 1477
@@ -1571,26 +1596,6 @@
       "path": "JARVIS_MASTER_DOCUMENTATION/17_SCHEMAS_AND_CONTRACTS/jsonschema/workflow_definition.schema.json",
       "git_blob_sha": "9819f2cb54b02d724bf8e0b79d6c1d8b37edcaa5",
       "size_bytes": 2147
-    },
-    {
-      "path": "JARVIS_MASTER_DOCUMENTATION/17_SCHEMAS_AND_CONTRACTS/MEMORY_KNOWLEDGE_AND_EVIDENCE_CONTRACTS.md",
-      "git_blob_sha": "cf2eea9a75909e29e1522b05850be976b6568a01",
-      "size_bytes": 1393
-    },
-    {
-      "path": "JARVIS_MASTER_DOCUMENTATION/17_SCHEMAS_AND_CONTRACTS/MISSION_AGENT_AND_WORK_PACKAGE_CONTRACTS.md",
-      "git_blob_sha": "8b6c6cfaf559fc3c1e3e18f62abbe751b2140f85",
-      "size_bytes": 1547
-    },
-    {
-      "path": "JARVIS_MASTER_DOCUMENTATION/17_SCHEMAS_AND_CONTRACTS/POLICY_APPROVAL_AND_ACTION_GATE_CONTRACTS.md",
-      "git_blob_sha": "5c6a8f274dc2a8f82ec94a7b810dedfc0fb9f14e",
-      "size_bytes": 1459
-    },
-    {
-      "path": "JARVIS_MASTER_DOCUMENTATION/17_SCHEMAS_AND_CONTRACTS/RESOURCE_BUDGET_AND_COST_CONTRACTS.md",
-      "git_blob_sha": "d649d8e0ba9e283a8648f208d28c39fa04c4e429",
-      "size_bytes": 1602
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/18_REQUIREMENT_TRACEABILITY/HISTORICAL_BATCH_01_ADR_CROSSWALK.md",
@@ -2029,18 +2034,18 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_CHANGELOG.md",
-      "git_blob_sha": "c8be55d0f40599f2d8efaa4f5a75c0620bd42795",
-      "size_bytes": 55911
+      "git_blob_sha": "6bcade6386e5d39741bf65a405611a964aa340f0",
+      "size_bytes": 56778
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_MANIFEST.json",
-      "git_blob_sha": "6c3474ecbb163a1fad12dc2a90a98b8f76b1c24c",
-      "size_bytes": 37286
+      "git_blob_sha": "5ab1e5f2cf5737ea9733772c69bc571f601e1fb2",
+      "size_bytes": 37905
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md",
-      "git_blob_sha": "1109d46a3174fecdfe247c1a73ee2e9cdfae4661",
-      "size_bytes": 10078
+      "git_blob_sha": "37389be4abb2ae43fb22d57f386c074d42aa8561",
+      "size_bytes": 11456
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/COMPLETENESS_REPORT.md",
@@ -2154,5 +2159,15 @@
     }
   ],
   "updated": "2026-12-04",
-  "baseline_commit": "85d7bc47ac98ed3c72f04a52b23efe68ec45aa02"
+  "baseline_commit": "85d7bc47ac98ed3c72f04a52b23efe68ec45aa02",
+  "verification": {
+    "tree_sha": "918df4405f1aeda1ab049942d6fff99a13b1ec68",
+    "tracked_blob_count": 431,
+    "manifest_entry_count": 430,
+    "missing": 0,
+    "mismatch": 0,
+    "extra": 0,
+    "recursive_tree_truncated": false,
+    "verified_at": "2026-12-04"
+  }
 }
