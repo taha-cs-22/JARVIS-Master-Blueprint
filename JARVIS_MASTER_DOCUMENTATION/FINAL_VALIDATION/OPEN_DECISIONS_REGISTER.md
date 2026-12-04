@@ -36,12 +36,12 @@
 
 | OD-031 | Batch 02 City district-count semantics | **CLOSED — owner approved 2026-12-04** | JVC-00 Central Citadel is the central hub/citadel and is explicitly outside the count of the 12 principal districts. JVC-01 through JVC-12 are the 12 principal districts. JVC-∞ / Expansion Frontier remains a separate expansion domain, not a thirteenth principal district. Preserve all existing IDs and source history; no renumbering, deletion or migration. |
 
-| OD-032 | Spatial entity/building identifier format | Open — owner clarification required | Batch 02 historical source embeds neighborhood/complex segments in building IDs; current canonical convention uses district-scoped building IDs with parent/neighborhood IDs stored separately. Confirm canonical ID versus navigational path/alias semantics. Preserve existing IDs; no bulk migration or renaming pending approval. |
+| OD-032 | Spatial entity/building identifier format | **CLOSED — owner approved 2026-12-05 (Option A)** | Existing district-scoped IDs (e.g. `JVC-00-B01`) are the sole immutable canonical building identities. Neighborhood/complex hierarchy is separate typed spatial data and navigation paths. Historical nested IDs are compatibility aliases only after provenance, collision-free one-to-one resolution is verified. Three Batch 02 source blocks are dispositioned; 592/592 resolved. No ID changes, alias bulk promotion or migration. See `OD-032_DECISION_RECORD.md`. |
 
 
 ## Batch 90 status note
 
-OD-002 is closed for the registered historical Batch 01–08 source set. OD-031 is closed by owner approval on 2026-12-04; OD-032 remains open. Technology-selection decisions, host security/P3 gates and independent final repository validation remain separate.
+OD-002 is closed for the registered historical Batch 01–08 source set. OD-031 is closed by owner approval on 2026-12-04; OD-032 is closed by owner approval on 2026-12-05. Technology-selection decisions, host security/P3 gates and independent final repository validation remain separate.
 
 
 ## Finalization audit addendum — 2026-12-04
@@ -66,9 +66,14 @@ OD-002 is closed for the registered historical Batch 01–08 source set. OD-031 
 - Target-hardware measurements, host security clearance, P3/Sandbox approval or implementation readiness.
 
 ### Decision and release state
-OD-031 is CLOSED by owner approval (2026-12-04): JVC-00 is the Central Hub outside the 12 principal districts JVC-01..JVC-12; JVC-∞ is the separate Expansion Frontier. Eight Batch 02 source blocks formerly held under OD-031 are now resolved. OD-032 remains OPEN for three source blocks — owner decision required on canonical ID versus navigational path/alias semantics. Existing IDs are preserved; no renumbering or migration was performed. PR #1 remains Draft and unmerged. Release remains NOT FINAL / NOT RELEASED.
+OD-031 is CLOSED by owner approval (2026-12-04): JVC-00 is the Central Hub outside the 12 principal districts JVC-01..JVC-12; JVC-∞ is the separate Expansion Frontier. Eight Batch 02 source blocks formerly held under OD-031 are now resolved. OD-032 is CLOSED by owner approval on 2026-12-05 (Option A); the three source blocks are dispositioned. Existing IDs are preserved; no renumbering or migration was performed. Historical aliases remain unaccepted until individually verified. PR #1 remains Draft and unmerged. Release remains NOT FINAL / NOT RELEASED.
 
 
 ## OD-032 owner decision brief — 2026-12-04
 
 See [`OD-032_OWNER_DECISION_BRIEF.md`](OD-032_OWNER_DECISION_BRIEF.md) for the explicit options, recommended resolution, consequences, migration safeguards and verification criteria. Recommendation for owner review: retain existing district-scoped IDs as the only canonical identities; store neighborhood/complex hierarchy as separate spatial fields/navigation paths; retain historical nested IDs only as verified one-to-one compatibility aliases. This recommendation is **not approved** and does not change the OPEN state. No ID rename, alias promotion or migration is authorized.
+
+
+## Owner decision closure — OD-032 (2026-12-05)
+
+The owner approved Option A: retain existing district-scoped building IDs as the sole immutable canonical identities; represent neighborhood/complex hierarchy through separate typed spatial relationships and navigable paths; accept historical nested identifiers only as verified one-to-one compatibility aliases. The three Batch 02 source blocks formerly held under OD-032 are dispositioned; Batch 02 is 592/592 resolved. No existing IDs changed, no aliases were bulk promoted, and no schema migration or implementation was performed. See `OD-032_DECISION_RECORD.md`. OD-014 and independent validation/release gates remain open.
