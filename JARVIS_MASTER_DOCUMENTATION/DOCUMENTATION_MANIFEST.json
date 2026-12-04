@@ -6,7 +6,7 @@
   "branch": "docs/adr-expansion-2026-12-03",
   "updated": "2026-12-04",
   "status": "finalization-audit-in-progress",
-  "tracked_file_count": 431,
+  "tracked_file_count": 432,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 11,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
@@ -40,7 +40,7 @@
     "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES": 5,
     "JARVIS_MASTER_DOCUMENTATION/BATCH_COMPLETION_REPORTS": 51,
     "JARVIS_MASTER_DOCUMENTATION": 2,
-    "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 8,
+    "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION": 9,
     "JARVIS_MASTER_DOCUMENTATION/PHASE_07": 14,
     "ROOT": 1
   },
@@ -280,7 +280,8 @@
     "Batch 89: reconciled all 220 Batch 06 infrastructure/deployment/resource source blocks; historical Batch 01–06 source-block accounting is now closed.",
     "Batch 90: reconciled the distinct 13-block Batch 03 Documentation Index version; Batch 03 totals 311/311 and Batch 01–06 totals 2,407/2,407 distinct source blocks.",
     "Batch 90: added consolidated Batch 01–08 source reconciliation closure report and linked it from OpenCode Read Order, Master Status and Release Manifest.",
-    "Added normalized per-building decomposition register: 87/87 canonical catalog entries matched to source sections; unknown owner/service/data/resource/dependency/test evidence remains explicit and OD-014 stays open."
+    "Added normalized per-building decomposition register: 87/87 canonical catalog entries matched to source sections; unknown owner/service/data/resource/dependency/test evidence remains explicit and OD-014 stays open.",
+    "Added OD-032 owner decision brief recommending immutable district-scoped canonical building IDs with separate spatial navigation paths and verified historical aliases; decision remains open pending owner approval."
   ],
   "detailed_district_blueprint_files": 14,
   "finalization_audit": {
