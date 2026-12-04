@@ -119,3 +119,7 @@ All 87 building IDs now have a normalized record plus five 87-row design baselin
 - All 47 JSON Schemas were re-fetched individually and parsed successfully; all declare Draft 2020-12 and the set contains no `$ref` keywords. Official meta-schema and instance fixtures remain outstanding.
 - Ten key City/decomposition/navigation documents had seven relative Markdown links checked; no broken target was found. This is not a full-repository link/anchor scan.
 - The 87-row service, data/access, resource, failure/recovery and stewardship matrices were compared with the catalog ID set: each has exactly 87 unique IDs, with no missing or extra building IDs.
+
+
+## Facility enumeration checkpoint — 2026-12-05
+The 87-building source audit found 19 explicit Facilities lists and 68 buildings without a structured Facilities list. Missing lists are recorded as gaps, not inferred. This makes the next decomposition step measurable; it does not close OD-014.
