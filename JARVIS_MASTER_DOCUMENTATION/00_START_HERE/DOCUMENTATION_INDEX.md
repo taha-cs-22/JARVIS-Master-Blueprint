@@ -187,3 +187,8 @@ Together with the normalized register and lifecycle standard, these provide the 
 
 - `18_REQUIREMENT_TRACEABILITY/TRACEABILITY_BASELINE.md` — 35 canonical requirement rows.
 - `18_REQUIREMENT_TRACEABILITY/REQUIREMENT_CAPABILITY_ACCEPTANCE_TRACEABILITY_MATRIX.md` — 35/35 requirements mapped to capabilities and acceptance groups; no executable test IDs or passes claimed.
+
+
+## Service contract and consumer traceability
+
+- `17_SCHEMAS_AND_CONTRACTS/SERVICE_CONTRACT_CONSUMER_TRACEABILITY_MATRIX.md` — 24 logical services mapped to candidate City building consumers; 326 candidate service mentions; SVC-SKL and SVC-WFL have no current building consumer mapping. Logical only; no endpoints or compatibility tests asserted.
