@@ -133,3 +133,8 @@ Do not silently treat a broad paragraph as a verified facility list. Do not crea
 ## 5. Relationship to OD-014
 
 This inventory closes only the source-facility enumeration audit. It does not close facility-level interface contracts, service ownership, data classification, resource budgets, health/failure/recovery, accessibility or acceptance evidence. **OD-014 remains OPEN.**
+
+
+## Proposed facility decomposition added — 2026-12-05
+
+The 68 source descriptions without structured Facilities lists now have a separate proposed functional decomposition in `PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md`. These are CONCEPTUAL_ONLY groupings derived from each building's documented purpose and controls. They do not assign facility IDs, owners, service bindings or runtime processes. They require review and may be merged, split or rejected. The 19 source-explicit lists remain separately preserved. The source-enumeration gap is therefore supplemented by a proposal for all 68 missing entries, not treated as an approved final inventory.
