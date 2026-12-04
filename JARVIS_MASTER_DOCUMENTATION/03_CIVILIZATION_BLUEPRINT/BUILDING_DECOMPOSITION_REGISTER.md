@@ -2261,3 +2261,8 @@ These baselines are proposals to accelerate architecture/security/owner review. 
 ## Facility enumeration checkpoint — 2026-12-05
 
 Added `BUILDING_FACILITY_INVENTORY_AND_GAP_REGISTER.md`. It checks all 87 source descriptions: 19 explicitly enumerate facilities and 68 do not. The 68 are marked as source gaps rather than filled with invented facilities. No facility IDs or runtime bindings were invented. Every facility still requires an owner/service, interfaces, data/permissions, resource, dependency, health/failure/recovery and acceptance record before it can be treated as a complete design component.
+
+
+## Proposed facility decomposition added — 2026-12-05
+
+The 68 source descriptions without structured Facilities lists now have a separate proposed functional decomposition in `PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md`. These are CONCEPTUAL_ONLY groupings derived from each building's documented purpose and controls. They do not assign facility IDs, owners, service bindings or runtime processes. They require review and may be merged, split or rejected. The 19 source-explicit lists remain separately preserved. The source-enumeration gap is therefore supplemented by a proposal for all 68 missing entries, not treated as an approved final inventory.
