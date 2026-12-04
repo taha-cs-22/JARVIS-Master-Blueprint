@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 438 tracked files (integrity inventory contains 437 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 439 tracked files (integrity inventory contains 438 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -281,7 +281,7 @@ The owner decision resolves eight previously open district-count source blocks: 
 - The normalized register contains 87/87 source-backed records; no catalog IDs changed.
 - Per-building operational completeness is not certified: owner/service/data/resource/dependency/health/test fields retain explicit unresolved markers; all bindings remain `CONCEPTUAL_ONLY`. OD-014 remains OPEN.
 - OD-032 remains OPEN pending the owner decision in `OD-032_OWNER_DECISION_BRIEF.md`. Recommended option: preserve district-scoped canonical IDs and represent spatial hierarchy as separate navigation paths; historical nested identifiers may be verified aliases only.
-- Current inventory: 438 tracked Git blobs, 437 integrity entries (self-excluded), recursive tree not truncated; comparison reports zero missing, mismatched or extra entries.
+- Current inventory: 439 tracked Git blobs, 438 integrity entries (self-excluded), recursive tree not truncated; comparison reports zero missing, mismatched or extra entries.
 - PR #1 remains Draft and unmerged. Release remains NOT FINAL / NOT RELEASED.
 
 
@@ -297,3 +297,8 @@ OD-014 remains OPEN. The 87/87 record register is source-backed design coverage 
 The normalized 87/87 building register is now supplemented by five complete 87-row design baselines: (1) candidate service ownership crosswalk; (2) proposed data-classification/access boundaries; (3) qualitative resource/admission profiles; (4) failure/recovery response profiles; and (5) stewardship/workforce role candidates. The crosswalk explicitly records service-catalog gaps. These additions improve design completeness but are not owner-approved runtime bindings, enforced ACLs, measured budgets, staffed teams, live health contracts or test evidence. **OD-014 remains OPEN.**
 
 Current inventory checkpoint before the final integrity-manifest self-excluded refresh: 438 tracked files. PR #1 remains Draft and unmerged. Release remains NOT FINAL / NOT RELEASED.
+
+
+## Facility enumeration update — 2026-12-05
+
+The 87-building facility inventory identifies **19/87** source descriptions with an explicit Facilities list and **68/87** without a structured facility list. Missing facility lists remain gaps; no IDs, services or operational facilities were fabricated. OD-014 remains OPEN pending approved facility decomposition, service ownership/contracts and acceptance evidence.
