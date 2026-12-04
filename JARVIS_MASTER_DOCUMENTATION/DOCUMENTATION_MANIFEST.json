@@ -6,7 +6,7 @@
   "branch": "docs/adr-expansion-2026-12-03",
   "updated": "2026-12-04",
   "status": "finalization-audit-in-progress",
-  "tracked_file_count": 430,
+  "tracked_file_count": 431,
   "directory_file_counts": {
     "JARVIS_MASTER_DOCUMENTATION/00_START_HERE": 11,
     "JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION": 7,
@@ -279,18 +279,19 @@
     "Batch 88: reconciled all 281 Batch 05 security/governance/reliability source blocks and preserved approval, least-privilege, privacy, audit and release-gate invariants.",
     "Batch 89: reconciled all 220 Batch 06 infrastructure/deployment/resource source blocks; historical Batch 01–06 source-block accounting is now closed.",
     "Batch 90: reconciled the distinct 13-block Batch 03 Documentation Index version; Batch 03 totals 311/311 and Batch 01–06 totals 2,407/2,407 distinct source blocks.",
-    "Batch 90: added consolidated Batch 01–08 source reconciliation closure report and linked it from OpenCode Read Order, Master Status and Release Manifest."
+    "Batch 90: added consolidated Batch 01–08 source reconciliation closure report and linked it from OpenCode Read Order, Master Status and Release Manifest.",
+    "Added normalized per-building decomposition register: 87/87 canonical catalog entries matched to source sections; unknown owner/service/data/resource/dependency/test evidence remains explicit and OD-014 stays open."
   ],
   "detailed_district_blueprint_files": 14,
   "finalization_audit": {
     "audited_on": "2026-12-04",
     "branch": "docs/adr-expansion-2026-12-03",
-    "tracked_file_count": 430,
+    "tracked_file_count": 431,
     "recursive_tree_truncated": false,
     "capability_dossiers_inspected": 27,
     "canonical_building_registry_entries": 87,
     "grouped_building_blueprint_files": 14,
-    "building_decomposition": "open; grouped files do not consistently satisfy every mandatory field in the blueprint standard",
+    "building_decomposition": "record coverage complete; per-building semantic/operational decomposition remains open",
     "requirement_traceability": "design-level; component/test/evidence/human-acceptance links incomplete",
     "json_schema": "47/47 syntax and dialect checks previously recorded; formal meta-schema and instance/compatibility validation pending",
     "api_event_compatibility": "logical baseline only; consumer/migration evidence pending",
@@ -303,6 +304,8 @@
       "OD-031"
     ],
     "owner_decision_source_block_accounting": "Batch 02: 592/592 dispositioned; current 589 resolved, three remain under OD-032. OD-031 closure resolved eight former district-count blocks (two Batch 72, six Batch 74).",
-    "city_taxonomy": "JVC-00 Central Hub (outside principal-district count); JVC-01..JVC-12 are the 12 principal districts; JVC-∞ Expansion Frontier is separate"
-  }
+    "city_taxonomy": "JVC-00 Central Hub (outside principal-district count); JVC-01..JVC-12 are the 12 principal districts; JVC-∞ Expansion Frontier is separate",
+    "building_decomposition_register": "87/87 catalog-to-record matches; source sections 87/87; zero ID changes; OD-014 remains open pending mandatory field evidence"
+  },
+  "building_decomposition_register": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/BUILDING_DECOMPOSITION_REGISTER.md"
 }
