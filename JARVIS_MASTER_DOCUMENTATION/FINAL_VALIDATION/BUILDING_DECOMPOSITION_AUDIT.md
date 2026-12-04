@@ -1,0 +1,109 @@
+# Building Decomposition Audit — 2026-12-04
+
+**Scope:** Read-only design-document audit of the canonical building catalog, all 14 grouped building-blueprint files, the Building Blueprint and Lifecycle Standard, the district/neighborhood directory, and the current open-decision register.  
+**Branch:** `docs/adr-expansion-2026-12-03`.  
+**Disposition:** OD-014 remains OPEN. This report does not claim implementation, commissioning, or operational readiness.
+
+## 1. Inventory confirmed
+
+The canonical catalog contains 87 building IDs in the current district-scoped format. They are grouped into 14 district/frontier blueprint files:
+
+| Blueprint group | Canonical ID range | Registry entries |
+|---|---|---:|
+| JVC-00 Central Citadel | JVC-00-B01..B07 | 7 |
+| JVC-01 Intelligence | JVC-01-B01..B07 | 7 |
+| JVC-02 Creation | JVC-02-B01..B06 | 6 |
+| JVC-03 Simulation Worlds | JVC-03-B01..B06 | 6 |
+| JVC-04 Civilization | JVC-04-B01..B06 | 6 |
+| JVC-05 Governance | JVC-05-B01..B06 | 6 |
+| JVC-06 Infrastructure | JVC-06-B01..B06 | 6 |
+| JVC-07 Exploration | JVC-07-B01..B06 | 6 |
+| JVC-08 Resilience | JVC-08-B01..B06 | 6 |
+| JVC-09 Assets | JVC-09-B01..B06 | 6 |
+| JVC-10 External Relations | JVC-10-B01..B06 | 6 |
+| JVC-11 Living Systems | JVC-11-B01..B07 | 7 |
+| JVC-12 World Network | JVC-12-B01..B06 | 6 |
+| JVC-Infinity Expansion Frontier | JVC-XF-B01..B06 | 6 |
+| **Total** | | **87** |
+
+The registry is a catalog of logical entities. Presence in the catalog does not prove that a corresponding service, agent, facility, runtime binding, or operational capability exists.
+
+## 2. Required standard fields
+
+The current Building Blueprint and Lifecycle Standard requires substantially more than a name and responsibility. Each building must define, as applicable:
+
+1. **Identity:** immutable canonical ID, canonical/display name, district, neighborhood, spatial parent, type, schema/blueprint version, lifecycle and design state.
+2. **Purpose and boundary:** mission, users, value, included responsibilities, exclusions, outputs, measurable success criteria and acceptance evidence.
+3. **Stewardship:** accountable owner/steward role, deputy or backup where justified, escalation path, and decision limits.
+4. **Workforce:** agent role categories, skill requirements, human review/escalation, capacity/concurrency and lifecycle. A visual population is not evidence of a real worker.
+5. **Facilities:** facility IDs, purpose, inputs/outputs, owning service, access policy, resource needs, health/readiness signals, dependencies and failure behavior.
+6. **Service contracts:** authoritative runtime owner, commands and approval gates, read models/freshness, emitted/consumed events and schema versions, availability/degradation/recovery, observability and audit.
+7. **Resources and connections:** CPU/RAM/storage/network/GPU where available, model/API/tool quotas, concurrency, human attention, cost, allocation/saturation behavior, and typed spatial/service/knowledge/trust/mission/world-gate relationships.
+8. **Governance:** data classes, identity/access, allowed operations, approvals, risk/isolation, audit, credentials, egress and emergency stop where applicable.
+9. **Lifecycle and reliability:** state transitions, version/change history, dependency compatibility, health source, failure modes, degraded behavior, recovery/rollback and retirement.
+10. **Acceptance:** observable criteria, exact verification method, evidence artifact or explicit NOT IMPLEMENTED / NOT TESTED state.
+
+A building may declare a binding as `CONCEPTUAL_ONLY`, `SIMULATION_ONLY`, `READ_MODEL_REFERENCE` or `AUTHORITATIVE_REFERENCE` as appropriate. This is preferable to inventing a runtime service that does not exist.
+
+## 3. Audit findings by group
+
+| Group | Current documentation pattern | Audit result |
+|---|---|---|
+| JVC-00 | Most structured group: several entries specify facilities, inputs, outputs, controls and acceptance | **Partial.** Still lacks a uniform accountable-owner, service-binding, resource, lifecycle, dependency and failure/recovery record for every building |
+| JVC-01 | Building-level mission/behavior, inputs or outputs, and acceptance prose | **Partial.** No consistent full standard-field record per building |
+| JVC-02 | Mixed detail; some buildings include workflows, facilities, controls, metrics, failure modes and acceptance | **Partial.** Depth is uneven and fields are not normalized across all six |
+| JVC-03 | Stronger twin/simulation descriptions with inputs, controls, outputs and acceptance in several entries | **Partial.** Per-building ownership, service binding, resource/lifecycle and operational health evidence are not consistently explicit |
+| JVC-04 | Concise building responsibilities plus district-level interface/failure summary | **Partial.** District-level summary does not substitute for each building's owner, facilities, contracts, data, resources and recovery fields |
+| JVC-05 | Governance responsibilities and controls are described for each building | **Partial.** Per-building interfaces, dependencies, resource profile, health source and failure/recovery evidence need normalization |
+| JVC-06 | Runtime/infrastructure purpose and acceptance are described per building | **Partial.** Several acceptance items are future tests; owner, exact service contract, data classes and measured resource evidence remain incomplete |
+| JVC-07 | Purpose, proposal/research boundaries and acceptance are described | **Partial.** Per-building ownership, facilities, service/data contracts, resources and recovery are not fully specified |
+| JVC-08 | Defensive/resilience responsibilities and approval boundaries are described | **Partial.** Exact service bindings, operational metrics, owner, resource profile and recovery evidence need per-building records |
+| JVC-09 | Asset/project/artifact responsibilities and acceptance are described | **Partial.** Data ownership, interfaces, retention, resource and failure semantics need consistent per-building detail |
+| JVC-10 | Provider/connector/federation/egress responsibilities and controls are described | **Partial.** Per-building service contracts, data-flow schemas, owner, health and failure/revocation evidence need normalization |
+| JVC-11 | User-facing Personal OS, learning, attention, accessibility and control responsibilities are described | **Partial.** Each building needs explicit interfaces, data classes, owner, resource/failure behavior and acceptance evidence |
+| JVC-12 | Specialist-world federation and lifecycle responsibilities are described | **Partial.** Per-building contracts, version compatibility, data/permission rules, health and failure/revocation behavior need normalization |
+| Expansion Frontier | Proposal/quarantine/review boundaries and acceptance are described | **Partial.** Needs explicit owner, service/data/resource contracts, lifecycle and failure evidence per building |
+
+**Result:** The 14 grouped files provide meaningful design descriptions, but they do not demonstrate that all 87 building entries satisfy every mandatory standard field. The current evidence is insufficient to close OD-014.
+
+## 4. Required closure work
+
+For each of the 87 IDs, create or complete a normalized building record containing the standard fields above. Use a role-based accountable owner (not an invented person's name), and identify the authoritative service or explicitly mark the binding conceptual. Do not infer a permission from a district, building, relationship, visual control, or agent role.
+
+The closure pass must also:
+
+- Verify every ID, parent, neighborhood, alias and typed relationship against the canonical registries.
+- Identify one authoritative owner for every command, data store and event stream; city projections remain read-only.
+- Separate proposed design, approved design, implemented, commissioned and operational states.
+- Mark future tests as **planned**, not passed; attach exact test IDs and evidence only after execution.
+- Record data classification, allowed operations, approval gates, resource envelope and external egress for every relevant facility/service.
+- Record failure, timeout, stale-input, dependency-loss, degraded-mode, recovery and rollback behavior.
+- Preserve existing IDs. No bulk renaming or path migration is allowed while OD-032 remains open.
+
+## 5. Acceptance criteria for OD-014
+
+OD-014 may be closed only when:
+
+- 87/87 catalog entries map to exactly one canonical detailed record.
+- 100% of applicable mandatory fields are populated or explicitly marked not applicable with rationale.
+- Every service binding has an owner and a truthful binding type.
+- Every data/permission/resource/dependency/lifecycle/failure field is explicit.
+- Every building has measurable acceptance criteria and planned/executed verification status.
+- All references, IDs, parent relationships and aliases resolve without collision.
+- The audit is reproducible against a named Git tree SHA and reviewed by the owner.
+
+## 6. Decisions that remain separate
+
+- **OD-031 — District-count semantics:** still requires owner confirmation whether JVC-00 Central Citadel is a hub outside the 12 principal districts or part of the counted set. Preserve all existing IDs and labels until decided.
+- **OD-032 — Identifier semantics:** the current canonical registry uses district-scoped IDs and stores neighborhood/complex hierarchy separately; the historical source proposes nested path-like IDs. Preserve existing canonical IDs; no renaming or migration until the owner confirms the canonical-vs-alias rule.
+
+Neither decision is silently resolved by this audit.
+
+## 7. Final status
+
+- Registry inventory: **87/87 entries present**.
+- Grouped blueprint files: **14/14 present**.
+- Mandatory per-building decomposition: **NOT CLOSED**.
+- OD-014: **OPEN — audit confirms further normalization is required**.
+- OD-031 / OD-032: **OPEN — owner decisions required**.
+- Implementation/operational readiness: **NOT CLAIMED**.
