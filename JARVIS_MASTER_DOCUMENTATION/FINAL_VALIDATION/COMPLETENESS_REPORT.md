@@ -1,13 +1,13 @@
 # Documentation Completeness Report
 
-**As of:** 2026-12-03  
-**Verified working-branch inventory:** 429 tracked files on `docs/adr-expansion-2026-12-03` (recursive Git tree; PR #1 Draft, unmerged).  
+**As of:** 2026-12-04  
+**Verified working-branch inventory:** 432 tracked files on `docs/adr-expansion-2026-12-03` (recursive Git tree; PR #1 Draft, unmerged).  
 **Status:** Broad design baseline with detailed subsystem coverage; final completeness is **not yet certified**.
 
 ## Structural coverage
 - 27 canonical capability dossiers.
 - 12 principal City district blueprints plus Expansion Frontier.
-- 87 canonical building registry entries and 14 detailed building blueprint files.
+- 87 canonical building registry entries, 14 grouped blueprint files, and a normalized register containing 87/87 source-backed building records.
 - Six specialist-domain playbooks and six tool catalogs.
 - 47 JSON Schema files and 13 critical sequence/data-flow diagrams.
 - Product vision/requirements; master architecture and service ownership; voice and experience; Idea Workspace; Civilization City; agent workforce; missions and Personal OS; data/memory/knowledge; governance/security; infrastructure/runtime; simulation/evolution; visual/spatial; implementation roadmap; acceptance/testing; operations/recovery; ADRs; schemas/contracts; traceability; OpenCode handoff.
@@ -95,3 +95,12 @@ The Batch 03 cumulative archive contains a separate 13-block Documentation Index
 ## Post-audit inventory refresh — 2026-12-04
 
 The addition of `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` increased the working-branch inventory from the preceding 429-file audit checkpoint to **430 tracked files**. The Documentation Manifest records 430; the Git blob integrity manifest contains 429 entries because it self-excludes. The recursive tree is not truncated, and the post-refresh integrity comparison reports zero missing, zero mismatched and zero unlisted files. PR #1 remains Draft and unmerged. This inventory refresh does not close OD-014, OD-031/OD-032 or the remaining independent release gates.
+
+
+## Latest building decomposition and owner-decision checkpoint — 2026-12-04
+
+- The normalized decomposition register contains 87/87 canonical records matched to 87/87 source building sections, with zero missing sections or catalog/name mismatches.
+- This closes record coverage only. Owner roles, concrete service IDs/bindings, workforce, field-level data classification, resource envelopes, typed dependencies, health sources, full failure/recovery mappings and exact test/evidence references remain unresolved. All unverified bindings are `CONCEPTUAL_ONLY`; OD-014 remains OPEN.
+- OD-031 is CLOSED by owner approval. OD-032 remains OPEN; an explicit decision brief recommends immutable district-scoped canonical IDs with separate hierarchy/navigation paths and verified historical aliases. No migration occurred.
+- Working branch inventory is 432 tracked blobs, with 431 integrity entries excluding the integrity manifest. Latest tree is not truncated; exact comparison of all non-self blobs reports zero missing, mismatched or extra entries.
+- PR #1 remains Draft, open and unmerged. Release remains NOT FINAL / NOT RELEASED.
