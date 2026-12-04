@@ -155,3 +155,14 @@ Read FINAL_VALIDATION/OD-032_DECISION_RECORD.md for the owner-approved rule: cur
 - `03_CIVILIZATION_BLUEPRINT/BUILDING_RESOURCE_ENVELOPE_BASELINE.md` — qualitative resource profiles and admission/degradation rules; not measured budgets.
 
 All three cover 87/87 buildings and remain design proposals pending owner/security/architecture validation. OD-014 remains OPEN.
+
+
+## Complete OD-014 review baseline set
+
+- `BUILDING_TO_SERVICE_OWNERSHIP_CANDIDATE_CROSSWALK.md` — candidate logical service ownership and catalog gaps (87 rows).
+- `BUILDING_DATA_CLASSIFICATION_AND_ACCESS_BASELINE.md` — proposed data classes and access boundaries (87 rows; not enforced ACLs).
+- `BUILDING_RESOURCE_ENVELOPE_BASELINE.md` — qualitative resource/admission profiles (87 rows; not measured budgets).
+- `BUILDING_FAILURE_AND_RECOVERY_BASELINE.md` — safe failure/recovery profiles (87 rows; not tested).
+- `BUILDING_STEWARDSHIP_AND_WORKFORCE_ROLE_BASELINE.md` — accountable role and skill proposals (87 rows; no assigned people or staffing counts).
+
+Together with the normalized register and lifecycle standard, these provide the current OD-014 design-review package. OD-014 remains OPEN until owner/service confirmation, facility-level contracts, measured resources, typed dependencies, authoritative health/recovery, accessibility and acceptance evidence are complete.
