@@ -71,7 +71,7 @@ OD-031 is CLOSED by owner approval (2026-12-04): JVC-00 is the Central Hub outsi
 
 ## OD-032 owner decision brief — 2026-12-04
 
-See [`OD-032_OWNER_DECISION_BRIEF.md`](OD-032_OWNER_DECISION_BRIEF.md) for the explicit options, recommended resolution, consequences, migration safeguards and verification criteria. Recommendation for owner review: retain existing district-scoped IDs as the only canonical identities; store neighborhood/complex hierarchy as separate spatial fields/navigation paths; retain historical nested IDs only as verified one-to-one compatibility aliases. This recommendation is **not approved** and does not change the OPEN state. No ID rename, alias promotion or migration is authorized.
+The owner-decision brief is retained as historical provenance only. Its Option A recommendation was explicitly approved on 2026-12-05 and OD-032 is CLOSED. The binding rule is in `OD-032_DECISION_RECORD.md`; no ID rename, bulk alias promotion or migration is authorized.
 
 
 ## Owner decision closure — OD-032 (2026-12-05)
