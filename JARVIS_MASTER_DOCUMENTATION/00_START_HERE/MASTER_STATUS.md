@@ -1,6 +1,6 @@
 # Master Status — 2026-12-05
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 438 tracked files; 437 integrity entries (self-excluded); recursive tree not truncated.  
+**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 439 tracked files; 438 integrity entries (self-excluded); recursive tree not truncated.  
 **Status:** Detailed design baseline published. Registered Batch 01–08 historical source reconciliation is CLOSED; Batch 01–06 accounts for 2,407/2,407 distinct source blocks, and ten Batch 07–08 Markdown documents were manually content-reconciled. Independent repository validation and human release approval remain open; not released.
 
 ## Locked and approved product decisions
@@ -434,3 +434,8 @@ Added five 87-row design baselines alongside the normalized building register:
 **OD-014 remains OPEN.** The expanded documents make candidate design decisions explicit but still require owner confirmation, authoritative service IDs/contracts, facility-level field maps, measured budgets, typed dependency validation, authoritative health/recovery sources, accessibility evidence and executed acceptance tests. All runtime bindings remain CONCEPTUAL_ONLY.
 
 **Current release boundary:** 438 tracked files; integrity manifest self-excludes one entry. PR #1 remains Draft/unmerged. No implementation, service activation, host remediation, permission/policy change or release approval occurred.
+
+
+## OD-014 facility inventory checkpoint — 2026-12-05
+
+Added `BUILDING_FACILITY_INVENTORY_AND_GAP_REGISTER.md`: all 87 building source descriptions checked; 19 explicitly enumerate facilities and 68 do not. The 68 are recorded as gaps requiring design decomposition or a reasoned projection-only/not-applicable disposition. No facility IDs or runtime bindings were invented. OD-014 remains OPEN.
