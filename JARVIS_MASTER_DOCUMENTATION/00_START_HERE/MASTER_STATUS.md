@@ -374,7 +374,7 @@ The consolidated Batch 90 source reconciliation report is at BATCH_COMPLETION_RE
 - JSON Schema status remains syntax/dialect and bounded static inspection only (47/47 parse; Draft 2020-12; unique IDs; earlier basic checks zero findings). Official meta-schema validation, positive/negative instance fixtures, cross-field/policy invariants, migration and runtime-consumer tests remain unverified.
 - API/event documents define logical operations and delivery semantics, but concrete transport bindings, consumer inventories, compatibility matrices and migration/contract-test evidence remain incomplete.
 - Specialist domain framework and playbooks exist; canonical reference entries with verified edition/version, license/terms, retrieval date, checksum and held-out benchmark fixtures are not yet evidenced comprehensively.
-- OD-031 is CLOSED by owner approval on 2026-12-04: JVC-00 is the Central Hub outside the 12 principal districts JVC-01..JVC-12; JVC-∞ is the separate Expansion Frontier. OD-032 remains OPEN for canonical ID versus navigational path/alias semantics (three Batch 02 source blocks). Preserve existing IDs; no silent renumbering, merging or migration. Technology choices, target-hardware measurements, host security/P3 and implementation approvals remain outside this documentation closure.
+- OD-031 is CLOSED by owner approval on 2026-12-04: JVC-00 is the Central Hub outside the 12 principal districts JVC-01..JVC-12; JVC-∞ is the separate Expansion Frontier. OD-032 was open at this historical checkpoint and was subsequently CLOSED by owner approval on 2026-12-05 (Option A). All three Batch 02 source blocks are now resolved. Preserve existing IDs; no silent renumbering, merging or migration. Technology choices, target-hardware measurements, host security/P3 and implementation approvals remain outside this documentation closure.
 - Final release remains BLOCKED until the unresolved owner decisions are resolved or explicitly deferred by the owner, the listed validation gates have evidence, a reproducible snapshot is produced, and the owner explicitly approves release.
 
 
@@ -392,7 +392,7 @@ The addition of `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` increased the
 
 
 ## Batch 02 owner-decision accounting update — 2026-12-04
-OD-031 closure resolves the eight Batch 02 source blocks previously held for district-count semantics: two blocks in Batch 72 and six blocks in Batch 74. Batch 02's cumulative 592/592 source-block disposition remains intact; the current disposition is 589 resolved and three remaining owner-decision blocks under OD-032. Historical completion reports retain their original as-of-time counts as provenance.
+OD-031 closure resolved eight Batch 02 source blocks previously held for district-count semantics: two blocks in Batch 72 and six blocks in Batch 74. Subsequent OD-032 approval resolved the remaining three canonical-ID/path/alias blocks. Batch 02 is now 592/592 resolved. Historical completion reports retain their original as-of-time counts as provenance.
 
 
 ## 2026-12-04 — normalized building decomposition pass
