@@ -500,3 +500,9 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - Added `FINAL_VALIDATION/OD-032_OWNER_DECISION_BRIEF.md` with three options, recommended canonical-ID/path/alias semantics, consequences, migration safeguards and closure tests.
 - Recommendation: retain existing district-scoped building IDs as canonical; store neighborhood/complex hierarchy separately as spatial fields/navigation paths; treat historical nested IDs only as verified one-to-one compatibility aliases.
 - The recommendation is not approved. OD-032 remains OPEN pending the owner's explicit decision; no identifier changes, alias promotion or migration occurred.
+
+
+## 2026-12-04 — finalization navigation and handoff refresh
+- Updated OpenCode Read Order and Documentation Index to require the new 87-building decomposition register and OD-032 owner decision brief.
+- Updated Completeness Report, Release Manifest and Cross-Document Validation Checklist with the latest 87/87 record-coverage checkpoint, unresolved OD-014 fields, OD-032 proposal and current NOT FINAL / NOT RELEASED state.
+- No implementation, migration, test execution, operational activation or release approval occurred.
