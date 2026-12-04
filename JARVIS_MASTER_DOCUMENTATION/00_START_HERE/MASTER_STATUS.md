@@ -40,7 +40,7 @@ Documentation work only. No source changes, deployment, dependency installation,
 A separate host security validation gate remains open following a reported security incident. Incident evidence is intentionally kept outside this documentation repository. Do not resume P3 or Windows Sandbox until the owner has reviewed the separate validation report and explicitly approved resumption.
 
 ## Remaining documentation validation
-Registered Batch 01–08 historical source reconciliation is CLOSED. Remaining gates are: per-building decomposition audit (OD-014); requirement-to-component/test/evidence traceability; official JSON Schema Draft 2020-12 meta-schema and positive/negative instance validation; API/event consumer compatibility and migration tests; full-repository link/anchor/ID/ownership/dependency-cycle/contradiction checks; licensed specialist references and held-out benchmarks; target-hardware measurements; explicit owner decisions OD-031/OD-032; reproducible release snapshot and human release approval. The Git blob integrity manifest currently matches the 429-file tree (428 entries, self-excluded, zero missing/mismatched/unlisted). Host security/P3 remains a separate blocked gate.
+Registered Batch 01–08 historical source reconciliation is CLOSED. Remaining gates are: per-building decomposition audit (OD-014); requirement-to-component/test/evidence traceability; official JSON Schema Draft 2020-12 meta-schema and positive/negative instance validation; API/event consumer compatibility and migration tests; full-repository link/anchor/ID/ownership/dependency-cycle/contradiction checks; licensed specialist references and held-out benchmarks; target-hardware measurements; explicit owner decision OD-032 (OD-031 closed 2026-12-04); reproducible release snapshot and human release approval. The Git blob integrity manifest currently matches the 429-file tree (428 entries, self-excluded, zero missing/mismatched/unlisted). Host security/P3 remains a separate blocked gate.
 
 
 ## Batch 57 — Historical source inventory
@@ -381,3 +381,11 @@ The consolidated Batch 90 source reconciliation report is at BATCH_COMPLETION_RE
 ## Post-audit inventory refresh — 2026-12-04
 
 The addition of `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` increased the working-branch inventory from the preceding 429-file audit checkpoint to **430 tracked files**. The Documentation Manifest records 430; the Git blob integrity manifest contains 429 entries because it self-excludes. The recursive tree is not truncated, and the post-refresh integrity comparison reports zero missing, zero mismatched and zero unlisted files. PR #1 remains Draft and unmerged. This inventory refresh does not close OD-014, OD-031/OD-032 or the remaining independent release gates.
+
+
+## Owner decision closure — OD-031 (2026-12-04)
+- Approved: JVC-00 Central Citadel is the Central Hub, outside the count of 12 principal districts.
+- Principal districts: JVC-01 through JVC-12 (exactly 12).
+- Expansion Frontier: JVC-∞, separate from the 12 principal districts.
+- Existing IDs, neighborhoods, buildings and historical source records are preserved; no renumbering, deletion or migration.
+- OD-031 is CLOSED. OD-032 remains OPEN and is not implied to be resolved.
