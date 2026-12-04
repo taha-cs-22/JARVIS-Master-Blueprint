@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "repository": "taha-cs-22/JARVIS-Master-Blueprint",
   "branch": "docs/adr-expansion-2026-12-03",
-  "baseline_tree_sha": "7867b7392557b1e70a49d822b6ae3c8fd8cd83c2",
-  "baseline_commit": "e16a4a25f73fb6489d031d78fec02451ff766deb",
+  "baseline_tree_sha": "1a65fb892b2ebdfbae27ddba40b6ae663add5dd4",
+  "baseline_commit": "8ee5a90fae56782e556975ed7105b536a3ce3731",
   "baseline_tracked_files": 442,
   "self_excluded_path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json",
   "hash_semantics": "Git blob object SHA-1 and size from Git Trees API; not SHA-256 of raw bytes.",
@@ -2095,12 +2095,12 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/COMPLETENESS_REPORT.md",
-      "git_blob_sha": "e6a1d7c6b8f9454ca32468946b4d7442a10bde2c",
+      "git_blob_sha": "4f66fd5a8a9c172bcba7758583aa2c0e675cf885",
       "size_bytes": 18184
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/CONSISTENCY_REPORT.md",
-      "git_blob_sha": "87508dffd316d7157ac565c99a53c64d03ac28cf",
+      "git_blob_sha": "91ee55f3b5a3c9fe7ea797dddede66e3900a3e77",
       "size_bytes": 14785
     },
     {
@@ -2125,12 +2125,12 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/OPEN_DECISIONS_REGISTER.md",
-      "git_blob_sha": "2f5e1634b839617d4ab4fafeeba46fefc318bee3",
-      "size_bytes": 11793
+      "git_blob_sha": "522cdbde88d49e95661245a2d27c216290ab9ea4",
+      "size_bytes": 11802
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/RELEASE_MANIFEST.md",
-      "git_blob_sha": "e34904d713fc2ad384524f6b0a36946213bb16bd",
+      "git_blob_sha": "35bfbcf443ada73860021bc5f9e9fa574a48a1fb",
       "size_bytes": 33288
     },
     {
@@ -2216,7 +2216,7 @@
   ],
   "updated": "2026-12-05",
   "verification": {
-    "tree_sha": "7867b7392557b1e70a49d822b6ae3c8fd8cd83c2",
+    "tree_sha": "1a65fb892b2ebdfbae27ddba40b6ae663add5dd4",
     "tracked_blob_count": 442,
     "manifest_entry_count": 441,
     "missing": 0,
