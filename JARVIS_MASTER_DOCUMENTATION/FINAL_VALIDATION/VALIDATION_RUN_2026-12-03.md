@@ -181,3 +181,28 @@ After adding the consolidated Batch 90 report and updating the OpenCode Read Ord
 ### Final inventory refresh after consolidated handoff records
 
 The consolidated Batch 01–08 source closure and final static-check records are included in the current tree. Latest tracked inventory: 429 Git blobs; recursive tree not truncated. The Git blob integrity manifest contains 428 entries and excludes itself. The final verification result is recorded in the integrity manifest and current PR description.
+
+
+## Finalization audit addendum — 2026-12-04
+
+### Verified on the current working branch
+- Recursive Git tree: 429 tracked blobs; not truncated.
+- Structural counts: 27 capability dossiers, 87 building registry entries, 14 grouped building-blueprint files, 47 JSON Schemas, six domain playbooks and six tool catalogs.
+- All 27 capability dossiers were inspected at heading/structure level; each contains a dedicated Acceptance section. This does not establish implementation or test completion.
+- All 14 grouped building-blueprint files were inspected. Coverage is uneven: several districts provide per-building purpose/controls/acceptance prose, while a number of entries omit mandatory standard fields such as accountable owner, explicit facilities/interfaces, data classes/permissions, resource envelope, dependencies, lifecycle/health source and failure/recovery behavior. OD-014 remains OPEN.
+- The canonical building catalog contains 87 IDs in district-scoped form. Do not treat catalog presence as operational existence or acceptance evidence.
+- Traceability baseline contains 35 REQ rows with design mapping and verification descriptions; component IDs, exact test IDs, evidence artifact references and human acceptance are not complete.
+- The top-level Master Status inconsistency about Batch 06 / historical reconciliation was corrected. Registered Batch 01–08 source reconciliation remains closed; this does not close independent validation.
+
+### Not run / not proven by this audit
+- Full-repository Markdown link and anchor validation.
+- Global uniqueness and cross-reference checks for every requirement, capability, district, neighborhood, building, facility, service and event ID.
+- Complete dependency-cycle, duplicate authoritative ownership, semantic contradiction and authority-boundary scan.
+- Official JSON Schema Draft 2020-12 meta-schema validation; positive/negative instances; cross-field, policy, compatibility and migration tests.
+- API/event consumer compatibility and migration tests.
+- Per-building completion against every mandatory standard field.
+- Licensed reference-by-reference verification and held-out benchmark execution.
+- Target-hardware measurements, host security clearance, P3/Sandbox approval or implementation readiness.
+
+### Decision and release state
+OD-031 and OD-032 remain OPEN — owner decision required. Existing IDs and taxonomy are preserved; no renumbering or migration was performed. PR #1 remains Draft and unmerged. Release remains NOT FINAL / NOT RELEASED.
