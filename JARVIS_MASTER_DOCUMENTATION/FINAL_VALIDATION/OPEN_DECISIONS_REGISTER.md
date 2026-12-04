@@ -67,3 +67,8 @@ OD-002 is closed for the registered historical Batch 01–08 source set. OD-031 
 
 ### Decision and release state
 OD-031 is CLOSED by owner approval (2026-12-04): JVC-00 is the Central Hub outside the 12 principal districts JVC-01..JVC-12; JVC-∞ is the separate Expansion Frontier. Eight Batch 02 source blocks formerly held under OD-031 are now resolved. OD-032 remains OPEN for three source blocks — owner decision required on canonical ID versus navigational path/alias semantics. Existing IDs are preserved; no renumbering or migration was performed. PR #1 remains Draft and unmerged. Release remains NOT FINAL / NOT RELEASED.
+
+
+## OD-032 owner decision brief — 2026-12-04
+
+See [`OD-032_OWNER_DECISION_BRIEF.md`](OD-032_OWNER_DECISION_BRIEF.md) for the explicit options, recommended resolution, consequences, migration safeguards and verification criteria. Recommendation for owner review: retain existing district-scoped IDs as the only canonical identities; store neighborhood/complex hierarchy as separate spatial fields/navigation paths; retain historical nested IDs only as verified one-to-one compatibility aliases. This recommendation is **not approved** and does not change the OPEN state. No ID rename, alias promotion or migration is authorized.
