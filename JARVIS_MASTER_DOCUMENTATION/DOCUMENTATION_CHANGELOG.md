@@ -537,3 +537,9 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - Preserved the 19 source-explicit Facilities lists separately; all 87 buildings now have either explicit source facility inventory or proposed conceptual groupings.
 - No facility IDs, service owners, processes, bindings or runtime activation were invented. Proposed groupings require review and may be merged, split or rejected.
 - Updated the facility inventory, building register, OD-014 audit, open-decision register, index, OpenCode read order and completeness report. OD-014 remains OPEN.
+
+
+## 2026-12-05 — Requirement/capability/acceptance traceability
+- Added `18_REQUIREMENT_TRACEABILITY/REQUIREMENT_CAPABILITY_ACCEPTANCE_TRACEABILITY_MATRIX.md`, mapping all 35 canonical requirements to capability IDs and acceptance test groups.
+- Linked the matrix from Traceability Baseline, Documentation Index, OpenCode Read Order, Cross-Document Validation Checklist, Completeness Report and Release Manifest.
+- No executable test IDs, implementation links, test results or human acceptance were invented. All 35 mappings remain DESIGN_ONLY / NOT_EXECUTED.
