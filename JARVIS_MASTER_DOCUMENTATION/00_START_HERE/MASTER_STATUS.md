@@ -1,7 +1,7 @@
 # Master Status — 2026-12-03
 
 **Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 429 tracked files; 428 integrity entries (self-excluded).  
-**Status:** Broad detailed design baseline published; Batch 59 resolved Batch 01 FR/NFR identifier preservation at identifier level; Batch 61 reconciled all 79 Product Vision source blocks. Batch 01 paragraph-level source reconciliation is closed (598/598 blocks). Batch 02 source-block accounting is closed (592/592 blocks dispositioned; 581 resolved; 11 owner decisions remain under OD-031/OD-032). Batch 03 source accounting is closed at 311/311 distinct blocks (298 new voice/experience specs + 13-block index version; manifest 10/10 verified). Batch 04 source accounting is also closed (405/405 blocks dispositioned; manifest 14/14 verified). Batch 05 source accounting is also closed (281/281 blocks dispositioned; manifest 12/12 verified). Batch 06 and remaining historical source reconciliation plus final release validation remain open; not released.
+**Status:** Detailed design baseline published. Registered Batch 01–08 historical source reconciliation is CLOSED; Batch 01–06 accounts for 2,407/2,407 distinct source blocks, and ten Batch 07–08 Markdown documents were manually content-reconciled. Independent repository validation and human release approval remain open; not released.
 
 ## Locked and approved product decisions
 - JARVIS is a local-first personal desktop intelligent operations platform, not a generic chatbot or web app.
@@ -361,3 +361,18 @@ The consolidated Batch 90 source reconciliation report is at BATCH_COMPLETION_RE
 - Updated OpenCode Read Order so completed historical source reconciliation is not repeated; next work is independent final validation while preserving OD-031/OD-032.
 - Latest inventory after these updates: 429 tracked files; 428 integrity entries (manifest self-excluded).
 - PR #1 remains Draft and unmerged. No implementation, host/P3/Sandbox authorization or final release approval.
+
+
+## Finalization audit — 2026-12-04
+
+- Registered Batch 01–08 historical source reconciliation remains CLOSED: 2,407/2,407 distinct Batch 01–06 source blocks dispositioned; the ten Batch 07–08 Markdown source documents were manually compared in full with substantive content preserved (formatting/serialization differences only; byte identity is not claimed).
+- Current working branch: `docs/adr-expansion-2026-12-03`; PR #1 remains Draft, open and unmerged. Recursive Git tree checkpoint: 429 tracked blobs, not truncated; integrity manifest has 428 entries because it excludes itself.
+- Structural coverage reconfirmed: 27 capability dossiers; 87 canonical building registry entries across 14 grouped building-blueprint files; 47 JSON Schemas; six domain playbooks and six tool catalogs.
+- All 27 capability dossiers have an acceptance section and identify a mission/scope or equivalent capability contract. This is a structural dossier check, not implementation or test evidence.
+- Building decomposition is NOT closed: the 14 grouped files do not consistently provide every mandatory per-building field in the Building Blueprint and Lifecycle Standard (notably named accountable owner, service/interface bindings, data/permission classification, resource envelope, dependencies, lifecycle/health source and failure/recovery evidence). The 87 registry rows are not proof of complete operational blueprints.
+- Requirement traceability remains design-level: 35 REQ rows map to design documents and verification descriptions, but component IDs, executable test IDs, evidence artifacts and human acceptance are not populated as completed evidence.
+- JSON Schema status remains syntax/dialect and bounded static inspection only (47/47 parse; Draft 2020-12; unique IDs; earlier basic checks zero findings). Official meta-schema validation, positive/negative instance fixtures, cross-field/policy invariants, migration and runtime-consumer tests remain unverified.
+- API/event documents define logical operations and delivery semantics, but concrete transport bindings, consumer inventories, compatibility matrices and migration/contract-test evidence remain incomplete.
+- Specialist domain framework and playbooks exist; canonical reference entries with verified edition/version, license/terms, retrieval date, checksum and held-out benchmark fixtures are not yet evidenced comprehensively.
+- OD-031 and OD-032 remain owner decisions. Existing IDs and taxonomy must not be silently renumbered, merged or migrated. Technology choices, target-hardware measurements, host security/P3 and implementation approvals remain outside this documentation closure.
+- Final release remains BLOCKED until the unresolved owner decisions are resolved or explicitly deferred by the owner, the listed validation gates have evidence, a reproducible snapshot is produced, and the owner explicitly approves release.
