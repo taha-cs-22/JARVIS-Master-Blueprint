@@ -125,3 +125,8 @@ Read these five 87-row baselines with the normalized register and lifecycle stan
 ## Facility decomposition
 
 Read `03_CIVILIZATION_BLUEPRINT/BUILDING_FACILITY_INVENTORY_AND_GAP_REGISTER.md`. It identifies the 19 buildings with source-explicit Facilities lists and the 68 buildings that need a structured facility decomposition or justified projection-only/not-applicable decision. Do not invent facility IDs or assume one facility equals one service/process.
+
+
+## Proposed facility decomposition
+
+Read `03_CIVILIZATION_BLUEPRINT/PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md` for conceptual functional groupings derived from the 68 source descriptions that lacked a structured Facilities list. Treat every grouping as a proposal only; do not mint facility IDs or assume a new process/service. Review, consolidate/reject, then assign owner/service/contracts only after approval.
