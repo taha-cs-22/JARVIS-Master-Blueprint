@@ -171,3 +171,8 @@ Together with the normalized register and lifecycle standard, these provide the 
 ## Facility enumeration gap register
 
 - `03_CIVILIZATION_BLUEPRINT/BUILDING_FACILITY_INVENTORY_AND_GAP_REGISTER.md` — 87/87 source descriptions checked; 19 explicitly enumerate facilities, 68 require decomposition or a justified projection-only/not-applicable disposition. No facility IDs were invented.
+
+
+## Proposed facility decomposition for the 68 source gaps
+
+- `03_CIVILIZATION_BLUEPRINT/PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md` — conceptual facility groupings for all 68 buildings lacking structured source Facilities lists. No IDs or service bindings assigned; owner review required.
