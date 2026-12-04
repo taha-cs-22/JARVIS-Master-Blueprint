@@ -65,3 +65,29 @@ Before further work, read:
 - `FINAL_VALIDATION/CROSS_DOCUMENT_VALIDATION_CHECKLIST.md`
 
 Batch 01–08 source reconciliation is complete for the registered source set. The next work is independent final validation: full-repository links/anchors, global stable IDs and requirement-to-acceptance traceability, dependency cycles and semantic contradictions, formal JSON Schema Draft 2020-12 meta-validation plus instance fixtures, API/event consumer compatibility and migration tests, specialist references/benchmarks, license/consent review, reproducible release snapshot and human approval. Preserve OD-031/OD-032 as unresolved owner decisions. No implementation or host/P3/Sandbox authorization is implied.
+
+
+
+## Finalization audit — 2026-12-04
+
+- Registered Batch 01–08 historical source reconciliation remains CLOSED: 2,407/2,407 distinct Batch 01–06 source blocks dispositioned; the ten Batch 07–08 Markdown source documents were manually compared in full with substantive content preserved (formatting/serialization differences only; byte identity is not claimed).
+- Current working branch: `docs/adr-expansion-2026-12-03`; PR #1 remains Draft, open and unmerged. Recursive Git tree checkpoint: 429 tracked blobs, not truncated; integrity manifest has 428 entries because it excludes itself.
+- Structural coverage reconfirmed: 27 capability dossiers; 87 canonical building registry entries across 14 grouped building-blueprint files; 47 JSON Schemas; six domain playbooks and six tool catalogs.
+- All 27 capability dossiers have an acceptance section and identify a mission/scope or equivalent capability contract. This is a structural dossier check, not implementation or test evidence.
+- Building decomposition is NOT closed: the 14 grouped files do not consistently provide every mandatory per-building field in the Building Blueprint and Lifecycle Standard (notably named accountable owner, service/interface bindings, data/permission classification, resource envelope, dependencies, lifecycle/health source and failure/recovery evidence). The 87 registry rows are not proof of complete operational blueprints.
+- Requirement traceability remains design-level: 35 REQ rows map to design documents and verification descriptions, but component IDs, executable test IDs, evidence artifacts and human acceptance are not populated as completed evidence.
+- JSON Schema status remains syntax/dialect and bounded static inspection only (47/47 parse; Draft 2020-12; unique IDs; earlier basic checks zero findings). Official meta-schema validation, positive/negative instance fixtures, cross-field/policy invariants, migration and runtime-consumer tests remain unverified.
+- API/event documents define logical operations and delivery semantics, but concrete transport bindings, consumer inventories, compatibility matrices and migration/contract-test evidence remain incomplete.
+- Specialist domain framework and playbooks exist; canonical reference entries with verified edition/version, license/terms, retrieval date, checksum and held-out benchmark fixtures are not yet evidenced comprehensively.
+- OD-031 and OD-032 remain owner decisions. Existing IDs and taxonomy must not be silently renumbered, merged or migrated. Technology choices, target-hardware measurements, host security/P3 and implementation approvals remain outside this documentation closure.
+- Final release remains BLOCKED until the unresolved owner decisions are resolved or explicitly deferred by the owner, the listed validation gates have evidence, a reproducible snapshot is produced, and the owner explicitly approves release.
+
+## Work order for remaining closure
+1. Complete the per-building decomposition audit and normalize every building record against the mandatory blueprint standard without changing stable IDs.
+2. Close requirement-to-component/test/evidence traceability with explicit NOT IMPLEMENTED / NOT TESTED states where evidence does not exist.
+3. Run official JSON Schema validation and instance/compatibility fixtures in a controlled validation environment.
+4. Complete API/event consumer and migration contract tests.
+5. Verify all local links/anchors, IDs, ownership, dependency cycles and semantic authority invariants across the full tree.
+6. Populate licensed reference records and held-out benchmark fixtures; verify terms before use.
+7. Re-measure target hardware and preserve host-security/P3 gates separately.
+8. Generate a reproducible release snapshot and obtain explicit owner release approval.
