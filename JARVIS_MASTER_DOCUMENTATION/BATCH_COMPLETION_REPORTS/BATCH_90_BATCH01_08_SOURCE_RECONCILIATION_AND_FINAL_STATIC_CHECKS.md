@@ -87,3 +87,7 @@ This batch is documentation and bounded static validation only. It does not auth
 - changes to identity, policy, permissions, approval mode or autonomy.
 
 The host's separate security-remediation state must be assessed independently. PR #1 remains Draft and unmerged. This report is not final release approval.
+
+
+## Owner decision update — OD-031 closed (2026-12-04)
+The owner approved JVC-00 Central Citadel as the Central Hub outside the 12 principal districts. JVC-01..JVC-12 are the 12 principal districts; JVC-∞ is the separate Expansion Frontier. This resolves the eight source blocks previously held under OD-031 (two in Batch 72 and six in Batch 74). Batch 02 remains 592/592 dispositioned, with the current disposition at 589 resolved and three remaining under OD-032. Historical batch counts above are preserved as contemporaneous evidence, not current unresolved status. No IDs were changed.
