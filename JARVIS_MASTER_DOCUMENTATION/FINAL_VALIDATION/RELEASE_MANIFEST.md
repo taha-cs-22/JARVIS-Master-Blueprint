@@ -313,3 +313,8 @@ The 19 source-explicit facility lists are preserved. The remaining 68 buildings 
 
 Read `REQUIREMENT_CAPABILITY_ACCEPTANCE_TRACEABILITY_MATRIX.md` for a 35/35 requirement mapping to canonical capability IDs and acceptance groups. This is design-level mapping only; exact executable test IDs, fixtures, build/environment references, execution results and human acceptance remain pending. All 35 rows are DESIGN_ONLY / NOT_EXECUTED.
 Requirement traceability matrix: 35/35 requirement rows mapped to canonical capability IDs and acceptance themes. All mappings remain DESIGN_ONLY / NOT_EXECUTED; no executable test IDs, test passes or human acceptance are claimed.
+
+
+## API/event contract traceability update — 2026-12-05
+
+A new matrix maps the 24 logical SVC catalog entries to candidate building consumers. This does not provide concrete endpoint/IPC bindings, event producer-consumer mappings, schema compatibility or executed contract tests. OD-017 remains OPEN pending those items.
