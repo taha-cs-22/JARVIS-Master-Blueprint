@@ -155,3 +155,8 @@ The 19 source-explicit Facilities lists remain preserved. For the 68 buildings w
 
 Read `REQUIREMENT_CAPABILITY_ACCEPTANCE_TRACEABILITY_MATRIX.md` for a 35/35 requirement mapping to canonical capability IDs and acceptance groups. This is design-level mapping only; exact executable test IDs, fixtures, build/environment references, execution results and human acceptance remain pending. All 35 rows are DESIGN_ONLY / NOT_EXECUTED.
 Requirement traceability now has a 35-row requirement-to-capability-to-acceptance matrix. It improves mapping completeness only; exact test IDs, implementation links, execution evidence and human acceptance remain pending.
+
+
+## Service contract traceability update — 2026-12-05
+
+Added `SERVICE_CONTRACT_CONSUMER_TRACEABILITY_MATRIX.md`, mapping 24 logical services to candidate City building consumers (326 candidate service mentions). SVC-SKL and SVC-WFL currently have no building consumer mapping. Concrete endpoint/event contracts, producer-consumer bindings, auth scopes, idempotency/retry/cancellation/health semantics, compatibility and migration tests remain outstanding. OD-017 remains OPEN.
