@@ -77,3 +77,6 @@ The owner-decision brief is retained as historical provenance only. Its Option A
 ## Owner decision closure — OD-032 (2026-12-05)
 
 The owner approved Option A: retain existing district-scoped building IDs as the sole immutable canonical identities; represent neighborhood/complex hierarchy through separate typed spatial relationships and navigable paths; accept historical nested identifiers only as verified one-to-one compatibility aliases. The three Batch 02 source blocks formerly held under OD-032 are dispositioned; Batch 02 is 592/592 resolved. No existing IDs changed, no aliases were bulk promoted, and no schema migration or implementation was performed. See `OD-032_DECISION_RECORD.md`. OD-014 and independent validation/release gates remain open.
+
+
+**Facility proposal update:** the 68 source gaps now have conceptual facility groupings in `PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md`; 19 source-explicit Facilities lists remain preserved. No facility IDs or bindings assigned. Owner/architecture review is still required.
