@@ -23,7 +23,7 @@
 - Rendering, device/OS integration, installation/updates, scaling, resource/cost and deployment/recovery profiles.
 
 ## Verification basis and limitations
-- The validation run report records an earlier 373-file checkpoint; subsequent documented additions and reconciliations are included in the current 426-file working-branch tree.
+- The validation run report records an earlier 373-file checkpoint; subsequent documented additions and reconciliations are included in the current 429-file working-branch tree.
 - All 47 schema files parse as JSON and declare Draft 2020-12; meta-schema, reference and instance validation remain open.
 - Seven key navigation documents passed local link checks; a full-repository scan remains open.
 - The current working-branch recursive Git tree and integrity manifest are tracked separately in the current branch inventory; repository remains private.
@@ -74,3 +74,19 @@ The registered Batch 01–08 historical source set now has documented source-to-
 ## Batch 90 — Batch 03 distinct index source accounting
 
 The Batch 03 cumulative archive contains a separate 13-block Documentation Index version in addition to the ten new subsystem specifications. All 13 blocks are dispositioned; Batch 03 total distinct source accounting is 311/311. Batch 01–06 total is 2,407/2,407. This is historical source closure, not final validation.
+
+
+
+## Finalization audit — 2026-12-04
+
+- Registered Batch 01–08 historical source reconciliation remains CLOSED: 2,407/2,407 distinct Batch 01–06 source blocks dispositioned; the ten Batch 07–08 Markdown source documents were manually compared in full with substantive content preserved (formatting/serialization differences only; byte identity is not claimed).
+- Current working branch: `docs/adr-expansion-2026-12-03`; PR #1 remains Draft, open and unmerged. Recursive Git tree checkpoint: 429 tracked blobs, not truncated; integrity manifest has 428 entries because it excludes itself.
+- Structural coverage reconfirmed: 27 capability dossiers; 87 canonical building registry entries across 14 grouped building-blueprint files; 47 JSON Schemas; six domain playbooks and six tool catalogs.
+- All 27 capability dossiers have an acceptance section and identify a mission/scope or equivalent capability contract. This is a structural dossier check, not implementation or test evidence.
+- Building decomposition is NOT closed: the 14 grouped files do not consistently provide every mandatory per-building field in the Building Blueprint and Lifecycle Standard (notably named accountable owner, service/interface bindings, data/permission classification, resource envelope, dependencies, lifecycle/health source and failure/recovery evidence). The 87 registry rows are not proof of complete operational blueprints.
+- Requirement traceability remains design-level: 35 REQ rows map to design documents and verification descriptions, but component IDs, executable test IDs, evidence artifacts and human acceptance are not populated as completed evidence.
+- JSON Schema status remains syntax/dialect and bounded static inspection only (47/47 parse; Draft 2020-12; unique IDs; earlier basic checks zero findings). Official meta-schema validation, positive/negative instance fixtures, cross-field/policy invariants, migration and runtime-consumer tests remain unverified.
+- API/event documents define logical operations and delivery semantics, but concrete transport bindings, consumer inventories, compatibility matrices and migration/contract-test evidence remain incomplete.
+- Specialist domain framework and playbooks exist; canonical reference entries with verified edition/version, license/terms, retrieval date, checksum and held-out benchmark fixtures are not yet evidenced comprehensively.
+- OD-031 and OD-032 remain owner decisions. Existing IDs and taxonomy must not be silently renumbered, merged or migrated. Technology choices, target-hardware measurements, host security/P3 and implementation approvals remain outside this documentation closure.
+- Final release remains BLOCKED until the unresolved owner decisions are resolved or explicitly deferred by the owner, the listed validation gates have evidence, a reproducible snapshot is produced, and the owner explicitly approves release.
