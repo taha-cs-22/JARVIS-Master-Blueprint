@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "repository": "taha-cs-22/JARVIS-Master-Blueprint",
   "branch": "docs/adr-expansion-2026-12-03",
-  "baseline_tree_sha": "a55938822adf73fe0367f26b70cdc5a0274887b9",
+  "baseline_tree_sha": "360df6ee2be8f3d933945f33fc2d8321321b5e53",
   "baseline_tracked_files": 433,
   "self_excluded_path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json",
   "hash_semantics": "Git blob object SHA-1 and size as returned by the Git Trees API; this is not a SHA-256 digest of raw file bytes.",
@@ -2169,16 +2169,16 @@
     }
   ],
   "updated": "2026-12-05",
-  "baseline_commit": "ddffd1c32c6e30028dcb9442fdb13b501b87eb7f",
+  "baseline_commit": "4b12a07863e0b7b95cb18902aaa7569b78a9e4a6",
   "verification": {
-    "tree_sha": "a55938822adf73fe0367f26b70cdc5a0274887b9",
+    "tree_sha": "360df6ee2be8f3d933945f33fc2d8321321b5e53",
     "tracked_blob_count": 433,
     "manifest_entry_count": 432,
     "missing": 0,
-    "mismatch": 5,
+    "mismatch": 0,
     "extra": 0,
     "recursive_tree_truncated": false,
     "verified_at": "2026-12-05",
-    "note": "Generated from the recursive Git tree; this manifest excludes its own blob to avoid self-reference."
+    "note": "All non-self entries were compared directly with the current recursive Git tree; this manifest's own blob is excluded to avoid self-reference. The recorded tree SHA is the pre-write snapshot; the integrity-manifest update changes only its own excluded blob."
   }
 }
