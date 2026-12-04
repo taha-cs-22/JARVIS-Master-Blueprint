@@ -2,11 +2,15 @@
 
 **Status:** Normalized design register; not an implementation or commissioning record. **Audited against branch:** `docs/adr-expansion-2026-12-03`. **Catalog scope:** 87 entries across 14 grouped blueprint files.
 
+## Approved identity and spatial-path rule — OD-032
+
+The owner approved Option A on 2026-12-05. The existing district-scoped ID copied from the master catalog is the sole immutable canonical identity. Spatial parent fields (district, neighborhood, complex and deeper levels) are independent typed relationships; a navigation path is derived from the current hierarchy and is not a primary key. Historical nested forms are not automatically aliases: each requires source provenance, collision-free status and exactly-one-canonical-target verification before use. No ID, alias or path grants authority or permission. No migration was authorized. See ../FINAL_VALIDATION/OD-032_DECISION_RECORD.md.
+
 ## Reading and authority rules
 
 This register creates one normalized record for every canonical building ID and preserves each source blueprint's existing building-level description. It does not invent services, agents, owners, measured budgets, data classes, health signals, test IDs or runtime status. Unknown values are explicit blockers, not implied defaults.
 
-- Canonical IDs and names are copied from `MASTER_BUILDING_CATALOG.md`; no ID is changed, migrated or promoted from an alias.
+- Canonical IDs and names are copied from MASTER_BUILDING_CATALOG.md; under approved OD-032, each existing district-scoped ID is the sole canonical identity. No ID is changed, migrated or promoted from an alias.
 - Each building's existing source description is preserved verbatim in its record. The added normalized envelope makes gaps visible and consistent.
 - `CONCEPTUAL_ONLY` is the current binding for every building in this design-only repository unless a concrete authoritative reference is later verified. It is not evidence of implementation.
 - All source acceptance criteria remain planned; no tests, commissioning or operational health are claimed.
