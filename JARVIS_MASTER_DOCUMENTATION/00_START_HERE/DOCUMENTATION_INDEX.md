@@ -166,3 +166,8 @@ All three cover 87/87 buildings and remain design proposals pending owner/securi
 - `BUILDING_STEWARDSHIP_AND_WORKFORCE_ROLE_BASELINE.md` — accountable role and skill proposals (87 rows; no assigned people or staffing counts).
 
 Together with the normalized register and lifecycle standard, these provide the current OD-014 design-review package. OD-014 remains OPEN until owner/service confirmation, facility-level contracts, measured resources, typed dependencies, authoritative health/recovery, accessibility and acceptance evidence are complete.
+
+
+## Facility enumeration gap register
+
+- `03_CIVILIZATION_BLUEPRINT/BUILDING_FACILITY_INVENTORY_AND_GAP_REGISTER.md` — 87/87 source descriptions checked; 19 explicitly enumerate facilities, 68 require decomposition or a justified projection-only/not-applicable disposition. No facility IDs were invented.
