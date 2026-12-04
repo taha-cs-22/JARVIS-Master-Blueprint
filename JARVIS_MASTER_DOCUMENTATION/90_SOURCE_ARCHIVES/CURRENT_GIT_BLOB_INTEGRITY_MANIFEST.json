@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "repository": "taha-cs-22/JARVIS-Master-Blueprint",
   "branch": "docs/adr-expansion-2026-12-03",
-  "baseline_tree_sha": "360df6ee2be8f3d933945f33fc2d8321321b5e53",
+  "baseline_tree_sha": "26e23d0f085f1f486085ff86c6a9d0b96a552bba",
   "baseline_tracked_files": 433,
   "self_excluded_path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json",
   "hash_semantics": "Git blob object SHA-1 and size as returned by the Git Trees API; this is not a SHA-256 digest of raw file bytes.",
@@ -14,8 +14,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/DOCUMENTATION_INDEX.md",
-      "git_blob_sha": "89c36687d11e879878d1995624e81e97b298f1df",
-      "size_bytes": 12841
+      "git_blob_sha": "2e52c6a0ed42d67d1f3483e62abafeb958deff07",
+      "size_bytes": 12965
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/DOCUMENTATION_RULES.md",
@@ -29,8 +29,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/MASTER_STATUS.md",
-      "git_blob_sha": "f4b0475c4643c4bef7b7c7229958357af2c857c7",
-      "size_bytes": 43445
+      "git_blob_sha": "f6142ec131772593f22a39ced27fcebbbbc9af66",
+      "size_bytes": 43455
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_CONTINUOUS_PHASE_EXECUTION_AND_P0_BASELINE.md",
@@ -54,8 +54,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_READ_ORDER.md",
-      "git_blob_sha": "c396578e9839be73c5b98c39b2147735f4d39716",
-      "size_bytes": 15660
+      "git_blob_sha": "9ec57c14a724059a78be98e02b99870b383980aa",
+      "size_bytes": 15796
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/README.md",
@@ -2169,9 +2169,9 @@
     }
   ],
   "updated": "2026-12-05",
-  "baseline_commit": "4b12a07863e0b7b95cb18902aaa7569b78a9e4a6",
+  "baseline_commit": "a13e6e6c65646cf13800c3080cd019e7ada02381",
   "verification": {
-    "tree_sha": "360df6ee2be8f3d933945f33fc2d8321321b5e53",
+    "tree_sha": "26e23d0f085f1f486085ff86c6a9d0b96a552bba",
     "tracked_blob_count": 433,
     "manifest_entry_count": 432,
     "missing": 0,
@@ -2179,6 +2179,6 @@
     "extra": 0,
     "recursive_tree_truncated": false,
     "verified_at": "2026-12-05",
-    "note": "All non-self entries were compared directly with the current recursive Git tree; this manifest's own blob is excluded to avoid self-reference. The recorded tree SHA is the pre-write snapshot; the integrity-manifest update changes only its own excluded blob."
+    "note": "Generated from the complete recursive Git tree. Every non-self entry is represented exactly once; the manifest's own blob is excluded to avoid self-reference."
   }
 }
