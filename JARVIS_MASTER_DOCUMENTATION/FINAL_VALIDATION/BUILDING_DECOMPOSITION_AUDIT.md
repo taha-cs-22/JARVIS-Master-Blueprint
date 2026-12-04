@@ -139,3 +139,12 @@ Added [`03_CIVILIZATION_BLUEPRINT/BUILDING_TO_SERVICE_OWNERSHIP_CANDIDATE_CROSSW
 The crosswalk exposed missing or inconsistent catalog identities for Runtime Supervisor, Device Gateway, storage/persistence, network/IPC, simulation/twin/branching, sandbox execution, privacy/rights, backup/recovery, threat intelligence/defensive operations, asset/license provenance, partner collaboration, Personal OS, learning, attention/notification, routines, world handoff and quarantine. These are architectural reconciliation items; they do not automatically justify one new service per building.
 
 **OD-014 progress:** building-to-service candidate mapping is now documented for all 87 records. Owner confirmation, final service IDs/contracts, facility-level data classification and permissions, resource envelopes, typed dependencies, health and failure/recovery sources, accessibility evidence, and exact acceptance-test fixtures remain unresolved. OD-014 stays OPEN. All candidate bindings remain non-authoritative and conceptual.
+
+
+## 10. Data classification and resource baselines — 2026-12-05
+
+Added two further 87-row design baselines:
+- [`BUILDING_DATA_CLASSIFICATION_AND_ACCESS_BASELINE.md`](../03_CIVILIZATION_BLUEPRINT/BUILDING_DATA_CLASSIFICATION_AND_ACCESS_BASELINE.md) defines proposed minimum class floors and interaction boundaries for all 87 buildings. These are not enforced ACLs; field-level flows, retention and legal/contract constraints require review.
+- [`BUILDING_RESOURCE_ENVELOPE_BASELINE.md`](../03_CIVILIZATION_BLUEPRINT/BUILDING_RESOURCE_ENVELOPE_BASELINE.md) assigns qualitative P0–P5 resource profiles to all 87 buildings, with local constrained-hardware degradation. No numeric budgets or measurements are claimed.
+
+Together with the service-ownership candidate crosswalk, this establishes three reviewable 87-row baselines. They do not close OD-014: owner confirmation, facility-level contracts, workforce, typed dependencies, authoritative health/failure/recovery, accessibility and executed acceptance evidence remain open.
