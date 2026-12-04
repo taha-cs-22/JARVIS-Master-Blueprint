@@ -138,3 +138,11 @@ Read `FINAL_VALIDATION/OD-032_DECISION_RECORD.md` for the owner-approved and CLO
 ## Owner decision — OD-032 (CLOSED)
 
 Read FINAL_VALIDATION/OD-032_DECISION_RECORD.md for the owner-approved rule: current district-scoped building IDs are the only canonical identities; spatial hierarchy is represented separately; historical nested identifiers are compatibility aliases only after individual one-to-one verification. OD-032 is CLOSED. No IDs or schemas were migrated. OD-014 remains open.
+
+
+## City building decomposition and service ownership
+
+- `03_CIVILIZATION_BLUEPRINT/BUILDING_DECOMPOSITION_REGISTER.md` — 87/87 source-backed normalized building records; explicit unknowns remain blockers.
+- `03_CIVILIZATION_BLUEPRINT/BUILDING_TO_SERVICE_OWNERSHIP_CANDIDATE_CROSSWALK.md` — 87-row candidate mapping to existing logical services, with projection boundaries and service-catalog gaps. Candidate mappings are not authoritative runtime bindings.
+- `03_CIVILIZATION_BLUEPRINT/BUILDING_BLUEPRINT_AND_LIFECYCLE_STANDARD.md` — mandatory per-building design/lifecycle requirements.
+- `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` — OD-014 findings, closure criteria and current status. OD-014 remains OPEN.
