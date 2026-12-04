@@ -94,7 +94,7 @@ OD-014 may be closed only when:
 
 ## 6. Decisions that remain separate
 
-- **OD-031 — District-count semantics:** still requires owner confirmation whether JVC-00 Central Citadel is a hub outside the 12 principal districts or part of the counted set. Preserve all existing IDs and labels until decided.
+- **OD-031 — District-count semantics: CLOSED (owner approved 2026-12-04).** JVC-00 Central Citadel is the Central Hub outside the 12 principal districts; JVC-01..JVC-12 are the 12 principal districts; JVC-∞ is the separate Expansion Frontier. Preserve all existing IDs; no renumbering or migration.
 - **OD-032 — Identifier semantics:** the current canonical registry uses district-scoped IDs and stores neighborhood/complex hierarchy separately; the historical source proposes nested path-like IDs. Preserve existing canonical IDs; no renaming or migration until the owner confirms the canonical-vs-alias rule.
 
 Neither decision is silently resolved by this audit.
@@ -105,5 +105,5 @@ Neither decision is silently resolved by this audit.
 - Grouped blueprint files: **14/14 present**.
 - Mandatory per-building decomposition: **NOT CLOSED**.
 - OD-014: **OPEN — audit confirms further normalization is required**.
-- OD-031 / OD-032: **OPEN — owner decisions required**.
+- OD-031: **CLOSED — owner approved 2026-12-04**. OD-032: **OPEN — owner decision required**.
 - Implementation/operational readiness: **NOT CLAIMED**.
