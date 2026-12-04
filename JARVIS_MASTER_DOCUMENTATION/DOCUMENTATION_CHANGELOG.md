@@ -550,3 +550,9 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - Explicitly identified SVC-SKL and SVC-WFL as having no current building consumer mapping.
 - Documented missing concrete transport/endpoint, event producer-consumer, auth, idempotency/retry/cancel, health/freshness, compatibility and migration details.
 - Updated OD-017, Documentation Index, OpenCode Read Order, validation checklist, completeness/release records and Master Status. No endpoints, runtime bindings or compatibility-test passes were invented.
+
+
+## 2026-12-05 — Service consumer crosswalk refinement
+- Added candidate SVC-SKL consumers for Professional Domain Academy, Software Foundry, Agent Society Commons and Specialist World Gateways.
+- Added candidate SVC-WFL consumers for Orchestration Plaza, Software Foundry, Product Factory, Runtime Station, Defensive Operations, Recovery Foundry, Cross-World Transit and New World Incubator.
+- Regenerated the service contract/consumer matrix: 24 logical services, 337 candidate links, zero coded SVC services without a candidate building consumer. All links remain unconfirmed proposals; concrete contracts and compatibility tests remain open.
