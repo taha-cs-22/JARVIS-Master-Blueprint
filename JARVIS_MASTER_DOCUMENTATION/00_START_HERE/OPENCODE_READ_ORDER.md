@@ -130,3 +130,7 @@ Read `03_CIVILIZATION_BLUEPRINT/BUILDING_FACILITY_INVENTORY_AND_GAP_REGISTER.md`
 ## Proposed facility decomposition
 
 Read `03_CIVILIZATION_BLUEPRINT/PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md` for conceptual functional groupings derived from the 68 source descriptions that lacked a structured Facilities list. Treat every grouping as a proposal only; do not mint facility IDs or assume a new process/service. Review, consolidate/reject, then assign owner/service/contracts only after approval.
+
+
+## Proposed facility decomposition for the 68 source gaps
+Read `03_CIVILIZATION_BLUEPRINT/PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md` with the facility inventory. Treat all groupings as CONCEPTUAL_ONLY proposals derived from source responsibilities. No facility IDs, service bindings or runtime components are assigned. Obtain owner/architecture review before adopting, merging or splitting them.
