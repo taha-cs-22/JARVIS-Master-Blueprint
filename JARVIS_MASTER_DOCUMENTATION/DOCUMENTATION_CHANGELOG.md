@@ -530,3 +530,10 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - 19/87 buildings explicitly contain a structured Facilities list; 68/87 do not enumerate facilities in that form and are recorded as design gaps.
 - No facility IDs, service bindings or operational facilities were invented. The 68 gaps require an approved decomposition or a justified projection-only/not-applicable disposition.
 - Updated the register, OD-014 audit, open-decision register, index, OpenCode read order and completeness report. OD-014 remains OPEN.
+
+
+## 2026-12-05 — Proposed facility decomposition for 68 buildings
+- Added `PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md` with conceptual functional facility groupings for the 68 buildings that lacked structured source Facilities lists.
+- Preserved the 19 source-explicit Facilities lists separately; all 87 buildings now have either explicit source facility inventory or proposed conceptual groupings.
+- No facility IDs, service owners, processes, bindings or runtime activation were invented. Proposed groupings require review and may be merged, split or rejected.
+- Updated the facility inventory, building register, OD-014 audit, open-decision register, index, OpenCode read order and completeness report. OD-014 remains OPEN.
