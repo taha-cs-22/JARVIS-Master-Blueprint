@@ -78,7 +78,7 @@ The closure pass must also:
 - Mark future tests as **planned**, not passed; attach exact test IDs and evidence only after execution.
 - Record data classification, allowed operations, approval gates, resource envelope and external egress for every relevant facility/service.
 - Record failure, timeout, stale-input, dependency-loss, degraded-mode, recovery and rollback behavior.
-- Preserve existing IDs. No bulk renaming or path migration is allowed while OD-032 remains open.
+- Preserve existing IDs under the CLOSED OD-032 decision. No bulk renaming, alias promotion or path migration is authorized.
 
 ## 5. Acceptance criteria for OD-014
 
@@ -95,7 +95,7 @@ OD-014 may be closed only when:
 ## 6. Decisions that remain separate
 
 - **OD-031 — District-count semantics: CLOSED (owner approved 2026-12-04).** JVC-00 Central Citadel is the Central Hub outside the 12 principal districts; JVC-01..JVC-12 are the 12 principal districts; JVC-∞ is the separate Expansion Frontier. Preserve all existing IDs; no renumbering or migration.
-- **OD-032 — Identifier semantics:** the current canonical registry uses district-scoped IDs and stores neighborhood/complex hierarchy separately; the historical source proposes nested path-like IDs. Preserve existing canonical IDs; no renaming or migration until the owner confirms the canonical-vs-alias rule.
+- **OD-032 — Identifier semantics: CLOSED (owner approved 2026-12-05).** Existing district-scoped IDs are the sole immutable canonical identities; spatial hierarchy/navigation paths are separate; historical nested IDs are aliases only after individual provenance and collision-free one-to-one verification. No ID change or migration occurred.
 
 Neither decision is silently resolved by this audit.
 
@@ -105,7 +105,7 @@ Neither decision is silently resolved by this audit.
 - Grouped blueprint files: **14/14 present**.
 - Mandatory per-building decomposition: **NOT CLOSED**.
 - OD-014: **OPEN — audit confirms further normalization is required**.
-- OD-031: **CLOSED — owner approved 2026-12-04**. OD-032: **OPEN — owner decision required**.
+- OD-031: **CLOSED — owner approved 2026-12-04**. OD-032: **CLOSED — owner approved 2026-12-05**.
 - Implementation/operational readiness: **NOT CLAIMED**.
 
 
@@ -129,4 +129,13 @@ This closes the one-record-per-catalog-entry coverage subtask, not OD-014 itself
 
 The owner approved Option A. Existing district-scoped building IDs are the sole immutable canonical identities; neighborhood/complex hierarchy is stored separately as typed spatial relationships and navigation paths are derived, mutable locators. Historical nested identifiers remain source-history text unless individually verified as collision-free one-to-one aliases. No ID was renamed, no alias was bulk promoted and no schema migration occurred. The three Batch 02 source blocks formerly held under OD-032 are now dispositioned; Batch 02 is 592/592 resolved. The binding decision is recorded in OD-032_DECISION_RECORD.md.
 
-This closes OD-032 only. **OD-014 remains OPEN** because the 87 building records still contain unresolved TBD owner, service, data, resource, dependency, health, failure/recovery, accessibility and test-evidence fields. All bindings remain CONCEPTUAL_ONLY; no implementation, commissioning or operational readiness is claimed.
+This closes OD-032 only. **OD-014 remains OPEN** because the 87 building records still contain unresolved owner, service, data, resource, dependency, health, failure/recovery, accessibility and test-evidence fields. All bindings remain CONCEPTUAL_ONLY; no implementation, commissioning or operational readiness is claimed.
+
+
+## 9. Service ownership candidate crosswalk — 2026-12-05
+
+Added [`03_CIVILIZATION_BLUEPRINT/BUILDING_TO_SERVICE_OWNERSHIP_CANDIDATE_CROSSWALK.md`](../03_CIVILIZATION_BLUEPRINT/BUILDING_TO_SERVICE_OWNERSHIP_CANDIDATE_CROSSWALK.md), covering **87/87** canonical building IDs. It maps each source-backed building responsibility to candidate existing logical services and supporting services, while explicitly distinguishing projection-only buildings, candidate mappings and service-catalog gaps. It creates no SVC IDs and asserts no live binding.
+
+The crosswalk exposed missing or inconsistent catalog identities for Runtime Supervisor, Device Gateway, storage/persistence, network/IPC, simulation/twin/branching, sandbox execution, privacy/rights, backup/recovery, threat intelligence/defensive operations, asset/license provenance, partner collaboration, Personal OS, learning, attention/notification, routines, world handoff and quarantine. These are architectural reconciliation items; they do not automatically justify one new service per building.
+
+**OD-014 progress:** building-to-service candidate mapping is now documented for all 87 records. Owner confirmation, final service IDs/contracts, facility-level data classification and permissions, resource envelopes, typed dependencies, health and failure/recovery sources, accessibility evidence, and exact acceptance-test fixtures remain unresolved. OD-014 stays OPEN. All candidate bindings remain non-authoritative and conceptual.
