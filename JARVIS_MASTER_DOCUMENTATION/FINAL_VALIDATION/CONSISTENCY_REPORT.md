@@ -1,7 +1,7 @@
 # Consistency Report
 
 **Date:** 2026-12-03  
-**Status:** Preliminary review; not final acceptance. Current working-branch inventory is maintained in the Documentation Manifest and Git blob integrity manifest; the latest Batch 90 checkpoint contains 429 tracked files (428 integrity entries; the integrity manifest excludes itself).
+**Status:** Preliminary review; not final acceptance. Current working-branch inventory is maintained in the Documentation Manifest and Git blob integrity manifest; the latest verified tree checkpoint contains 438 tracked files (437 integrity entries; the integrity manifest excludes itself).
 
 ## Cross-document invariants
 - Suggest autonomy remains default; explicit scoped approval is required for execution, delegation, external effects and consequential actions.
@@ -23,7 +23,7 @@
 JVC-04 Civilization District is the canonical registry/lifecycle/agent-society/economy/history/archives district. JVC-11 Living Systems District is the user-directed Personal OS/learning/mastery/attention/accessibility/routines district. The district/neighborhood directory was updated to align with the detailed district and building blueprints. This resolves a prior taxonomy mismatch in the directory's JVC-04/JVC-11 mission and neighborhood blocks.
 
 ## Phase 07 and source provenance
-The Phase 07 master and focused documents define candidate-only technology evaluation, adapter boundaries, work packages, benchmark and approval gates. OpenJarvis, Hindsight production backend, Pipecat/LiveKit, openWakeWord, faster-whisper, OpenHands SDK, Qdrant and Composio remain candidates/conditional options—not approved adoptions. Registered Batch 01–08 source reconciliation is complete: Batch 01–06 source blocks have explicit dispositions, and the ten Batch 07–08 Markdown source documents were manually compared in full with canonical counterparts. Substantive content is preserved; formatting/serialization differences only; byte identity is not claimed. OD-031/OD-032 remain owner decisions.
+The Phase 07 master and focused documents define candidate-only technology evaluation, adapter boundaries, work packages, benchmark and approval gates. OpenJarvis, Hindsight production backend, Pipecat/LiveKit, openWakeWord, faster-whisper, OpenHands SDK, Qdrant and Composio remain candidates/conditional options—not approved adoptions. Registered Batch 01–08 source reconciliation is complete: Batch 01–06 source blocks have explicit dispositions, and the ten Batch 07–08 Markdown source documents were manually compared in full with canonical counterparts. Substantive content is preserved; formatting/serialization differences only; byte identity is not claimed. OD-031 and OD-032 are CLOSED by explicit owner approval.
 
 ## Optional voice identity boundary
 Speaker recognition/voice identity is an explored optional feature only. It is not approved or locked, remains disabled by default, and cannot act as authentication, authorization or approval. Any future enrollment requires explicit user decision and privacy review.
@@ -98,7 +98,7 @@ The Batch 03 cumulative archive contains a distinct 13-block Documentation Index
 - Target-hardware measurements, host security clearance, P3/Sandbox approval or implementation readiness.
 
 ### Decision and release state
-OD-031 and OD-032 remain OPEN — owner decision required. Existing IDs and taxonomy are preserved; no renumbering or migration was performed. PR #1 remains Draft and unmerged. Release remains NOT FINAL / NOT RELEASED.
+OD-031 and OD-032 are CLOSED by owner approval. Existing IDs and taxonomy are preserved; no renumbering or migration was performed. PR #1 remains Draft and unmerged. Release remains NOT FINAL / NOT RELEASED.
 
 
 ## Post-audit inventory refresh — 2026-12-04
@@ -108,3 +108,14 @@ The addition of `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` increased the
 
 ## Owner decision consistency update — 2026-12-05
 OD-031 and OD-032 are CLOSED by explicit owner approvals. OD-032 establishes the sole canonical identity rule: existing district-scoped building IDs remain immutable; spatial hierarchy and navigation paths are separate; historical nested IDs are aliases only after provenance and collision-free one-to-one verification. Batch 02 is 592/592 resolved. OD-014 and all independent validation/release gates remain open. No IDs, schemas, runtime bindings, policies or permissions were changed.
+
+
+## OD-014 five-baseline expansion — 2026-12-05
+
+All 87 building IDs now have a normalized record plus five 87-row design baselines: candidate service ownership, proposed data-class/access floors, qualitative resource profile, failure/recovery profile and stewardship/workforce role candidate. These improve design traceability and expose service-catalog gaps, but do not assert owner confirmation, runtime bindings, enforced ACLs, numeric budgets, staffed agents, health endpoints or executed tests. OD-014 remains OPEN.
+
+## Bounded revalidation — 2026-12-05
+
+- All 47 JSON Schemas were re-fetched individually and parsed successfully; all declare Draft 2020-12 and the set contains no `$ref` keywords. Official meta-schema and instance fixtures remain outstanding.
+- Ten key City/decomposition/navigation documents had seven relative Markdown links checked; no broken target was found. This is not a full-repository link/anchor scan.
+- The 87-row service, data/access, resource, failure/recovery and stewardship matrices were compared with the catalog ID set: each has exactly 87 unique IDs, with no missing or extra building IDs.
