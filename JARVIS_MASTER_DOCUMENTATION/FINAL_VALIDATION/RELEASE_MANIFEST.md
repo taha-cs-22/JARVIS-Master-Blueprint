@@ -255,7 +255,7 @@ The consolidated report `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_REC
 ## Current finalization audit — 2026-12-04
 
 - Current working branch: `docs/adr-expansion-2026-12-03`; PR #1 remains Draft, open and unmerged.
-- Recursive Git tree: 430 tracked files, not truncated. The integrity manifest contains 429 entries (self-excluded) and was checked against the prior 429-file tree before this audit file was added; it must be refreshed after this commit.
+- Recursive Git tree: 430 tracked files, not truncated. The integrity manifest was refreshed for this 430-file tree and contains 429 entries (self-excluded); the post-refresh comparison reports zero missing, zero mismatched and zero unlisted files.
 - Registered Batch 01–08 historical source reconciliation is closed. No additional historical source import or repeated reconciliation is required for the registered set.
 - The 27 capability dossiers have acceptance sections; this is design-level structural coverage, not implementation evidence.
 - The 87 building entries are represented in 14 grouped blueprint files. The grouped documents do not consistently satisfy every mandatory per-building field; OD-014 remains open.
