@@ -144,3 +144,8 @@ Facility inventory checkpoint: 87/87 source descriptions checked; 19 explicitly 
 ## Facility inventory update — 2026-12-05
 
 All 87 source-backed building records were checked for explicitly enumerated facilities. Nineteen include a structured `Facilities:` list; 68 do not and are recorded as facility-decomposition gaps. No facility IDs or bindings were invented. OD-014 remains OPEN until facility decomposition, ownership/contracts and remaining technical/evidence fields are complete.
+
+
+## Facility decomposition proposal update — 2026-12-05
+
+The 19 source-explicit Facilities lists remain preserved. For the 68 buildings whose source descriptions lacked a structured Facilities list, `PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md` now supplies conceptual functional groupings derived from their documented responsibilities. No facility IDs, owners, services or runtime bindings are assigned. These proposals require owner/architecture review and may be merged, split or rejected. This advances design coverage but does not close OD-014.
