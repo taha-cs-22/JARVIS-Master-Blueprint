@@ -1,3 +1,8 @@
+## 2026-12-04 — Batch 02 owner-decision accounting after OD-031 closure
+- Owner approval closes OD-031 and resolves eight source blocks: two from Batch 72 and six from Batch 74.
+- Batch 02 remains 592/592 dispositioned; current disposition is 589 resolved and three still open under OD-032.
+- Historical batch reports preserve their original status at the time of authoring; current state is maintained in the decision register, Master Status and release records.
+
 ## 2026-12-04 — Owner decision closure: OD-031
 - Recorded the owner's approval that JVC-00 Central Citadel is the Central Hub outside the 12 principal districts; JVC-01..JVC-12 are the 12 principal districts; JVC-∞ remains a separate Expansion Frontier.
 - Closed OD-031 in the decision register and updated the current canonical city master blueprint, district directory, building decomposition audit, Master Status and release gate record.
