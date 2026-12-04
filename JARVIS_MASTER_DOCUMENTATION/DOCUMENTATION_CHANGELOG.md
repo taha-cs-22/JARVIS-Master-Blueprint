@@ -523,3 +523,10 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - Added an 87-row stewardship/workforce role baseline; no human identities, permanent agent population or staffing figures are invented.
 - Updated the building register, OD-014 audit, open-decision register, documentation index, OpenCode read order, completeness report and documentation manifest.
 - OD-014 remains OPEN pending owner/service confirmation, facility-level contracts, measured resources, typed dependencies, health/recovery evidence, accessibility and acceptance tests. No implementation or release approval occurred.
+
+
+## 2026-12-05 — Facility enumeration audit
+- Added `BUILDING_FACILITY_INVENTORY_AND_GAP_REGISTER.md` after checking all 87 normalized building source descriptions.
+- 19/87 buildings explicitly contain a structured Facilities list; 68/87 do not enumerate facilities in that form and are recorded as design gaps.
+- No facility IDs, service bindings or operational facilities were invented. The 68 gaps require an approved decomposition or a justified projection-only/not-applicable disposition.
+- Updated the register, OD-014 audit, open-decision register, index, OpenCode read order and completeness report. OD-014 remains OPEN.
