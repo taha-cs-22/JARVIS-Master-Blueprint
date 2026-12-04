@@ -74,3 +74,28 @@ The distinct updated Batch 03 Documentation Index version contains 13 non-empty 
 ## Batch 90 — Distinct Batch 03 index version
 
 The Batch 03 cumulative archive contains a distinct 13-block Documentation Index version; all 13 blocks are explicitly reconciled. Batch 03 therefore totals 311/311 distinct source blocks, not only the 298 blocks in its ten new subsystem specifications.
+
+
+## Finalization audit addendum — 2026-12-04
+
+### Verified on the current working branch
+- Recursive Git tree: 429 tracked blobs; not truncated.
+- Structural counts: 27 capability dossiers, 87 building registry entries, 14 grouped building-blueprint files, 47 JSON Schemas, six domain playbooks and six tool catalogs.
+- All 27 capability dossiers were inspected at heading/structure level; each contains a dedicated Acceptance section. This does not establish implementation or test completion.
+- All 14 grouped building-blueprint files were inspected. Coverage is uneven: several districts provide per-building purpose/controls/acceptance prose, while a number of entries omit mandatory standard fields such as accountable owner, explicit facilities/interfaces, data classes/permissions, resource envelope, dependencies, lifecycle/health source and failure/recovery behavior. OD-014 remains OPEN.
+- The canonical building catalog contains 87 IDs in district-scoped form. Do not treat catalog presence as operational existence or acceptance evidence.
+- Traceability baseline contains 35 REQ rows with design mapping and verification descriptions; component IDs, exact test IDs, evidence artifact references and human acceptance are not complete.
+- The top-level Master Status inconsistency about Batch 06 / historical reconciliation was corrected. Registered Batch 01–08 source reconciliation remains closed; this does not close independent validation.
+
+### Not run / not proven by this audit
+- Full-repository Markdown link and anchor validation.
+- Global uniqueness and cross-reference checks for every requirement, capability, district, neighborhood, building, facility, service and event ID.
+- Complete dependency-cycle, duplicate authoritative ownership, semantic contradiction and authority-boundary scan.
+- Official JSON Schema Draft 2020-12 meta-schema validation; positive/negative instances; cross-field, policy, compatibility and migration tests.
+- API/event consumer compatibility and migration tests.
+- Per-building completion against every mandatory standard field.
+- Licensed reference-by-reference verification and held-out benchmark execution.
+- Target-hardware measurements, host security clearance, P3/Sandbox approval or implementation readiness.
+
+### Decision and release state
+OD-031 and OD-032 remain OPEN — owner decision required. Existing IDs and taxonomy are preserved; no renumbering or migration was performed. PR #1 remains Draft and unmerged. Release remains NOT FINAL / NOT RELEASED.
