@@ -95,3 +95,9 @@ Batch 01–08 source reconciliation is complete for the registered source set. T
 
 ## Building decomposition audit
 Before claiming City building readiness, read `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md`. It confirms 87 catalog entries and 14 grouped blueprint files are present, but OD-014 remains open because mandatory per-building fields are not consistently complete. Preserve all IDs while OD-032 remains open.
+
+
+## Normalized building records and OD-032 decision
+Read `03_CIVILIZATION_BLUEPRINT/BUILDING_DECOMPOSITION_REGISTER.md` in full alongside `03_CIVILIZATION_BLUEPRINT/BUILDING_BLUEPRINT_AND_LIFECYCLE_STANDARD.md`, the master building catalog and all 14 grouped source blueprints. The register contains 87/87 normalized source-backed records; `TBD_*` fields are unresolved blockers, not completed values. OD-014 remains open.
+
+Read `FINAL_VALIDATION/OD-032_OWNER_DECISION_BRIEF.md` and obtain the owner's explicit decision before changing identifier semantics. The recommended rule is district-scoped immutable canonical IDs, separate hierarchy/navigation paths and verified historical aliases only. Until approval, preserve every existing ID and do not migrate.
