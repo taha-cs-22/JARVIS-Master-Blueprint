@@ -453,4 +453,9 @@ Added `REQUIREMENT_CAPABILITY_ACCEPTANCE_TRACEABILITY_MATRIX.md`, mapping 35/35 
 
 ## API/event contract traceability expansion — 2026-12-05
 
-Added `SERVICE_CONTRACT_CONSUMER_TRACEABILITY_MATRIX.md`: 24 logical services mapped to candidate City building consumers (326 candidate service mentions). SVC-SKL and SVC-WFL currently lack building consumer mapping. This is logical design traceability only; concrete endpoint/event bindings, authorization scopes, idempotency, timeout/cancellation/retry/health semantics, consumer compatibility and migration tests remain pending. OD-017 remains OPEN.
+Added `SERVICE_CONTRACT_CONSUMER_TRACEABILITY_MATRIX.md`: 24 logical services mapped to candidate City building consumers (337 candidate service/building links); every coded SVC ID now has at least one candidate consumer. All remain unconfirmed design relationships. This is logical design traceability only; concrete endpoint/event bindings, authorization scopes, idempotency, timeout/cancellation/retry/health semantics, consumer compatibility and migration tests remain pending. OD-017 remains OPEN.
+
+
+## Service consumer mapping correction — 2026-12-05
+
+Refined the 87-building crosswalk to include candidate consumers for SVC-SKL (Skill Registry) and SVC-WFL (Workflow Service). The refreshed 24-service matrix now contains 337 candidate service/building links, and all 24 coded SVC IDs have at least one candidate building consumer. These are still proposals, not owner-confirmed dependencies or live bindings.
