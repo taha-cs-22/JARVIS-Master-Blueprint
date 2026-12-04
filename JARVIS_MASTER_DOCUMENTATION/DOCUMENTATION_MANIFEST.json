@@ -115,19 +115,20 @@
     "raw_zip_github_import": "not performed",
     "authored_specs": "newly-authored/integrated; not verbatim originals",
     "design_approval": "not implementation authorization",
-    "batch_01_08_source_reconciliation": "CLOSED for the registered historical source set. OD-031 and OD-032 are closed by owner approval; Batch 02 is 592/592 resolved. Independent final validation remains open.",
+    "batch_01_08_source_reconciliation": "CLOSED for the registered historical source set. Batch 01–06 source blocks have per-batch disposition reports and archive/manifest evidence; Batch 07–08 ten Markdown documents manually compared in full with substantive content preserved and formatting/serialization-only differences. OD-031 and OD-032 are closed by owner approval; Batch 02 is 592/592 resolved.",
     "batch_02_master_map_reconciliation": "Historical source discrepancy resolved by owner approval (2026-12-04): JVC-00 Central Hub is outside the 12 principal districts JVC-01..JVC-12; JVC-∞ remains separate Expansion Frontier. No IDs changed.",
     "batch_02_district_directory_reconciliation": "Current disposition: 78/78 source blocks dispositioned; six district-count blocks formerly held under OD-031 are resolved by owner approval (2026-12-04).",
-    "batch_02_source_accounting": "CLOSED: 592/592 original Batch 02 Markdown blocks dispositioned; current disposition 589 resolved and three remain under OD-032; zero unaccounted blocks. Historical reports retain original as-of-time counts.",
+    "batch_02_source_accounting": "CLOSED: 592/592 original Batch 02 Markdown blocks dispositioned and resolved; zero unaccounted and zero owner-decision blocks remain. OD-031 and OD-032 owner approvals resolved the eight district-count and three canonical-ID/path/alias blocks respectively.",
     "owner_decisions_closed": [
       "OD-031",
       "OD-032"
     ],
-    "owner_decision_source_block_accounting": "Batch 02: 592/592 blocks dispositioned and resolved; OD-031 closure resolved eight district-count blocks; OD-032 closure resolved three canonical-ID/path/alias blocks.",
-    "integrity_manifest_entries": "pending final tree refresh; expected tracked blobs minus the integrity manifest itself",
+    "owner_decision_source_block_accounting": "Batch 02: 592/592 dispositioned and resolved; OD-031 closure resolved eight former district-count blocks (two Batch 72, six Batch 74); OD-032 closure resolved three canonical-ID/path/alias blocks.",
+    "integrity_manifest_entries": "432 entries; manifest self-excluded; verified against recursive Git tree with zero missing, mismatched or extra entries.",
     "od032_recommendation": "APPROVED Option A (2026-12-05): district-scoped IDs are the sole immutable canonical identities; spatial hierarchy/navigation paths are separate; historical nested identifiers are aliases only after verified one-to-one provenance/collision checks.",
     "od032_decision_record": "FINAL_VALIDATION/OD-032_DECISION_RECORD.md",
-    "release_status": "not-final-not-released"
+    "release_status": "not-final-not-released",
+    "batch_02_neighborhood_directory_reconciliation": "36/36 source blocks explicitly dispositioned; historical JVC-04/JVC-11 neighborhood allocations mapped to later canonical detailed blueprints and specialist services; no IDs changed or capabilities dropped. Batch 02 total 592/592 resolved."
   },
   "validation": {
     "repository_tree_inventory": "verified",
