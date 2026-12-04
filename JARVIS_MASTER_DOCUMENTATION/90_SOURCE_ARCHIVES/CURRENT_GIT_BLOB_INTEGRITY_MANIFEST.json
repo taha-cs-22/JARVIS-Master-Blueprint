@@ -2,10 +2,11 @@
   "schema_version": "1.0",
   "repository": "taha-cs-22/JARVIS-Master-Blueprint",
   "branch": "docs/adr-expansion-2026-12-03",
-  "baseline_tree_sha": "26e23d0f085f1f486085ff86c6a9d0b96a552bba",
-  "baseline_tracked_files": 433,
+  "baseline_tree_sha": "6cdf56783b007ce5f0d25d81db00a58c06616f03",
+  "baseline_commit": "dc5a36fa1db6aaebe2cc861a11b10301511ed930",
+  "baseline_tracked_files": 440,
   "self_excluded_path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json",
-  "hash_semantics": "Git blob object SHA-1 and size as returned by the Git Trees API; this is not a SHA-256 digest of raw file bytes.",
+  "hash_semantics": "Git blob object SHA-1 and size from Git Trees API; not SHA-256 of raw bytes.",
   "entries": [
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/DECISION_STATUS_AND_EVIDENCE_TAXONOMY.md",
@@ -14,8 +15,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/DOCUMENTATION_INDEX.md",
-      "git_blob_sha": "2e52c6a0ed42d67d1f3483e62abafeb958deff07",
-      "size_bytes": 12965
+      "git_blob_sha": "2a7e5e6d1b85ddc859a364fd25c2c20b4f6126f9",
+      "size_bytes": 16165
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/DOCUMENTATION_RULES.md",
@@ -29,8 +30,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/MASTER_STATUS.md",
-      "git_blob_sha": "f6142ec131772593f22a39ced27fcebbbbc9af66",
-      "size_bytes": 43455
+      "git_blob_sha": "56df3bbf0f62ed28f14631223c0d9e807ff1dd76",
+      "size_bytes": 45684
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_CONTINUOUS_PHASE_EXECUTION_AND_P0_BASELINE.md",
@@ -54,8 +55,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_READ_ORDER.md",
-      "git_blob_sha": "9ec57c14a724059a78be98e02b99870b383980aa",
-      "size_bytes": 15796
+      "git_blob_sha": "6b88b6bd345063d88d88c36d236cd69ec6b003c4",
+      "size_bytes": 18731
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/README.md",
@@ -213,9 +214,39 @@
       "size_bytes": 2218
     },
     {
+      "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/BUILDING_DATA_CLASSIFICATION_AND_ACCESS_BASELINE.md",
+      "git_blob_sha": "f1eed45b18be2efa87125205e74f1a91cf09ab86",
+      "size_bytes": 16839
+    },
+    {
       "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/BUILDING_DECOMPOSITION_REGISTER.md",
-      "git_blob_sha": "1bf58de67a334317ba59435465e0eace3ee5875e",
-      "size_bytes": 282861
+      "git_blob_sha": "033352e492d8cacf30345c68634aba71ae8264dd",
+      "size_bytes": 286583
+    },
+    {
+      "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/BUILDING_FACILITY_INVENTORY_AND_GAP_REGISTER.md",
+      "git_blob_sha": "af9e22775ff049f3a2fbe8d4bde5f07cc1e81940",
+      "size_bytes": 19610
+    },
+    {
+      "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/BUILDING_FAILURE_AND_RECOVERY_BASELINE.md",
+      "git_blob_sha": "b1193c0d300a238c95072d337fda2ae9fa5dd61f",
+      "size_bytes": 24692
+    },
+    {
+      "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/BUILDING_RESOURCE_ENVELOPE_BASELINE.md",
+      "git_blob_sha": "4d3f76fb7f40e6a72e09c4364448e28133821891",
+      "size_bytes": 16286
+    },
+    {
+      "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/BUILDING_STEWARDSHIP_AND_WORKFORCE_ROLE_BASELINE.md",
+      "git_blob_sha": "b0d09e634991a6375712cb579f9557ffed83729d",
+      "size_bytes": 11952
+    },
+    {
+      "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/BUILDING_TO_SERVICE_OWNERSHIP_CANDIDATE_CROSSWALK.md",
+      "git_blob_sha": "a6907288c269392474b995239ddb70d6a72de2fc",
+      "size_bytes": 16053
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/CITY_ACTIVITY_WEATHER_AND_EVENT_MODEL.md",
@@ -456,6 +487,11 @@
       "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/PRODUCT_FACTORY_SPECIFICATION.md",
       "git_blob_sha": "0c53d07f505b05191fe4197eaa12b1691fc3d6ef",
       "size_bytes": 5359
+    },
+    {
+      "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md",
+      "git_blob_sha": "5fe32ea2764104a73ba290b160202b593c18b44b",
+      "size_bytes": 22919
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/03_CIVILIZATION_BLUEPRINT/SPECIAL_CITY_SYSTEMS_NEXUS_UNKNOWN_VAULT_AND_REGENERATION.md",
@@ -2034,38 +2070,38 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_CHANGELOG.md",
-      "git_blob_sha": "02bd1480a33e31e0919ca6a2fde1b5c98ad48639",
-      "size_bytes": 58753
+      "git_blob_sha": "44658b0e3f51a33c073d938d105a84d5d42dcec4",
+      "size_bytes": 61324
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_MANIFEST.json",
-      "git_blob_sha": "1c85ff7da251a92ba0c69387d2fe230fd99fb64b",
-      "size_bytes": 40006
+      "git_blob_sha": "e6d733126409ccb7431f44bf0b03b1620e449293",
+      "size_bytes": 41052
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md",
-      "git_blob_sha": "5615a2b7ec06bdb8482e47fe13aee5d4cec653cd",
-      "size_bytes": 12467
+      "git_blob_sha": "8610c7112dfa3bddfe92f89eb07e7f7d871f9be7",
+      "size_bytes": 17879
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/COMPLETENESS_REPORT.md",
-      "git_blob_sha": "9f31c99c8aa6824eb86332fa71f1087c64ababbc",
-      "size_bytes": 12772
+      "git_blob_sha": "713d14f9740e6dbf423d90dd88f5260c453bf762",
+      "size_bytes": 17072
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/CONSISTENCY_REPORT.md",
-      "git_blob_sha": "bcc0364d59d3128af3e4bc6071b1509349074f83",
-      "size_bytes": 12635
+      "git_blob_sha": "bafbaeef7cc8b5c54300b680edab2b723a8618be",
+      "size_bytes": 14456
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/CROSS_DOCUMENT_VALIDATION_CHECKLIST.md",
-      "git_blob_sha": "7319753349a35253f4ef3068022af64b3981317b",
-      "size_bytes": 11110
+      "git_blob_sha": "9c010b6572ed088f593f856c8d5b38d535f75ff3",
+      "size_bytes": 14327
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/JSON_SCHEMA_VALIDATION_REPORT.md",
-      "git_blob_sha": "085cd71d0f00f1c49f99c372973284397c1ba5df",
-      "size_bytes": 2435
+      "git_blob_sha": "26326a6c9d6968aeafd59adad206073cdb348502",
+      "size_bytes": 3079
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/OD-032_DECISION_RECORD.md",
@@ -2079,13 +2115,13 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/OPEN_DECISIONS_REGISTER.md",
-      "git_blob_sha": "bfff94cc4093d614aef5e66c6342c6512cf84ad9",
-      "size_bytes": 10732
+      "git_blob_sha": "4f22993f7e922630d4059f2df73ba32e3bfa4348",
+      "size_bytes": 11277
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/RELEASE_MANIFEST.md",
-      "git_blob_sha": "ec2355e1e479c1153b424f8c122da27403b90e3b",
-      "size_bytes": 30593
+      "git_blob_sha": "a6b98da89bbf064bdcc326cb5611746f6cf71202",
+      "size_bytes": 32324
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md",
@@ -2169,16 +2205,15 @@
     }
   ],
   "updated": "2026-12-05",
-  "baseline_commit": "a13e6e6c65646cf13800c3080cd019e7ada02381",
   "verification": {
-    "tree_sha": "26e23d0f085f1f486085ff86c6a9d0b96a552bba",
-    "tracked_blob_count": 433,
-    "manifest_entry_count": 432,
+    "tree_sha": "6cdf56783b007ce5f0d25d81db00a58c06616f03",
+    "tracked_blob_count": 440,
+    "manifest_entry_count": 439,
     "missing": 0,
     "mismatch": 0,
     "extra": 0,
     "recursive_tree_truncated": false,
     "verified_at": "2026-12-05",
-    "note": "Generated from the complete recursive Git tree. Every non-self entry is represented exactly once; the manifest's own blob is excluded to avoid self-reference."
+    "note": "Generated from the complete recursive Git tree. Every non-self blob appears exactly once; this manifest excludes its own blob to avoid self-reference."
   }
 }
