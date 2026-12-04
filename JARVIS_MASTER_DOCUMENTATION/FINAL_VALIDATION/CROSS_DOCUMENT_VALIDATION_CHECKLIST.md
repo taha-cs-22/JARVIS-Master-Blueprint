@@ -129,3 +129,17 @@ OD-031 and OD-032 remain OPEN — owner decision required. Existing IDs and taxo
 
 ## Current owner and release state
 OD-031 is CLOSED by owner approval (2026-12-04). OD-032 remains OPEN pending the decision brief. PR #1 remains Draft/open/unmerged. Release remains NOT FINAL / NOT RELEASED.
+
+
+## OD-032 owner decision closure — 2026-12-05
+- [x] Owner-approved canonical building identity rule recorded in OD-032_DECISION_RECORD.md.
+- [x] Existing district-scoped IDs retained as sole immutable canonical identities; no renumbering.
+- [x] Spatial hierarchy/navigation paths separated from canonical identity.
+- [x] Historical nested identifiers constrained to individually verified one-to-one aliases; no bulk promotion.
+- [x] Three remaining Batch 02 source blocks dispositioned; Batch 02 592/592 resolved.
+- [ ] Individual historical alias provenance/collision/target verification before any alias is accepted.
+- [ ] Parent existence/type and acyclic hierarchy validation; canonical-ID uniqueness scan.
+- [ ] Positive/negative fixtures for canonical IDs, aliases, unknown aliases, collisions and moved-parent paths.
+- [ ] No schema migration until separate plan, compatibility tests and rollback are reviewed.
+
+OD-032 is CLOSED as an owner policy decision. These technical verification tasks remain prerequisites to using aliases or changing schemas; they do not reopen the owner decision. OD-014 remains OPEN.
