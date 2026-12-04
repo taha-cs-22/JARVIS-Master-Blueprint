@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "repository": "taha-cs-22/JARVIS-Master-Blueprint",
   "branch": "docs/adr-expansion-2026-12-03",
-  "baseline_tree_sha": "5e6a257b3b528197a86427c9df83069ae69c1ab7",
+  "baseline_tree_sha": "4890dd8d304b2d2f529e08bfb81e1c332d77a6a7",
   "baseline_tracked_files": 432,
   "self_excluded_path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json",
   "hash_semantics": "Git blob object SHA-1 as returned by the Git Trees API; this is not a SHA-256 digest of the raw file bytes.",
@@ -14,8 +14,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/DOCUMENTATION_INDEX.md",
-      "git_blob_sha": "c638e39b52ae6610886b4d95be7d29acf7f499a0",
-      "size_bytes": 11800
+      "git_blob_sha": "a48d15f96286c4aa33620ed1fa53a4d7d461a595",
+      "size_bytes": 12431
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/DOCUMENTATION_RULES.md",
@@ -54,8 +54,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_READ_ORDER.md",
-      "git_blob_sha": "b6c788374bec390c44c76dd273b12d9201e3653a",
-      "size_bytes": 14325
+      "git_blob_sha": "0339b2bd6139e0fe3c4825ba397432c614d3834a",
+      "size_bytes": 15086
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/README.md",
@@ -2034,13 +2034,13 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_CHANGELOG.md",
-      "git_blob_sha": "bd0593e5e763ab0035a49061304d824eeddad959",
-      "size_bytes": 57404
+      "git_blob_sha": "f0d5a667121e019b8266269dd2ae935ab46c471c",
+      "size_bytes": 57934
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_MANIFEST.json",
-      "git_blob_sha": "565a6b4f7dc80ae9b0bb919ded327edeacdcb392",
-      "size_bytes": 38470
+      "git_blob_sha": "7487e70567a0c95eb074498a7f809b1d492c9ab2",
+      "size_bytes": 38681
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md",
@@ -2049,8 +2049,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/COMPLETENESS_REPORT.md",
-      "git_blob_sha": "874b1f6482849added3dbb6445071947a214d262",
-      "size_bytes": 10638
+      "git_blob_sha": "fb2c9517cb7f99aae9fb1c002c2cd480b8aac0d5",
+      "size_bytes": 11833
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/CONSISTENCY_REPORT.md",
@@ -2059,8 +2059,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/CROSS_DOCUMENT_VALIDATION_CHECKLIST.md",
-      "git_blob_sha": "8da2877b0254b17a53aa218258f3590f2dac793a",
-      "size_bytes": 9203
+      "git_blob_sha": "eb9983ad11d43b380ef4444e58c5ae5d43bda595",
+      "size_bytes": 9987
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/JSON_SCHEMA_VALIDATION_REPORT.md",
@@ -2079,8 +2079,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/RELEASE_MANIFEST.md",
-      "git_blob_sha": "f7ed7b7ef904576440280e62fc7b5b0e8da64f83",
-      "size_bytes": 28852
+      "git_blob_sha": "17df0f5580196f7c1b42bb826fad6812c9a87d66",
+      "size_bytes": 29755
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md",
@@ -2166,7 +2166,7 @@
   "updated": "2026-12-04",
   "baseline_commit": "85d7bc47ac98ed3c72f04a52b23efe68ec45aa02",
   "verification": {
-    "tree_sha": "5e6a257b3b528197a86427c9df83069ae69c1ab7",
+    "tree_sha": "4890dd8d304b2d2f529e08bfb81e1c332d77a6a7",
     "tracked_blob_count": 432,
     "manifest_entry_count": 431,
     "missing": 0,
