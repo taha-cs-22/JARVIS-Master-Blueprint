@@ -139,3 +139,8 @@ Read `03_CIVILIZATION_BLUEPRINT/PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md`
 ## Requirement traceability handoff
 
 Read `18_REQUIREMENT_TRACEABILITY/REQUIREMENT_CAPABILITY_ACCEPTANCE_TRACEABILITY_MATRIX.md` with `TRACEABILITY_BASELINE.md`, `PRODUCT_AND_FUNCTIONAL_ID_TRACEABILITY.md`, `13_TESTING_AND_ACCEPTANCE/CAPABILITY_ACCEPTANCE_MATRIX.md` and `MASTER_ACCEPTANCE_TEST_CATALOG.md`. The matrix maps 35 requirements to capabilities and test themes, but exact executable test IDs, fixtures, evidence and human acceptance are still missing. Do not treat test themes as executed tests.
+
+
+## Service/API/event contract traceability
+
+Read `17_SCHEMAS_AND_CONTRACTS/SERVICE_CONTRACT_CONSUMER_TRACEABILITY_MATRIX.md` with `03_TECHNICAL_DATA_ARCHITECTURE/02_SERVICE_BOUNDARIES_AND_COMPONENT_CATALOG.md`, `20_API_EVENT_CONTRACTS_AND_FAILURE_SEMANTICS.md`, the event catalog and all relevant schemas. It maps 24 logical services to candidate building consumers but does not define concrete transport endpoints, producer/consumer event bindings or compatibility evidence. Resolve consumer gaps and exact contracts before implementation.
