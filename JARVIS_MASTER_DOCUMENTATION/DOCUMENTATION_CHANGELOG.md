@@ -1,3 +1,8 @@
+## 2026-12-04 — 87-building decomposition audit
+- Added `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` after reviewing the building standard, 87-entry catalog and all 14 grouped blueprint files.
+- Confirmed registry/file inventory coverage but did not claim all buildings meet the mandatory operational blueprint fields; OD-014 remains open with explicit closure criteria.
+- Preserved OD-031/OD-032 and all existing IDs; no renumbering, implementation or operational-readiness claim.
+
 ## 2026-12-04 — Finalization audit and status correction
 - Corrected the Master Status top-level state to reflect Batch 01–08 source reconciliation closure and the still-open independent validation/release gates.
 - Added a current evidence-based finalization audit to Master Status, Completeness Report and OpenCode Read Order.
