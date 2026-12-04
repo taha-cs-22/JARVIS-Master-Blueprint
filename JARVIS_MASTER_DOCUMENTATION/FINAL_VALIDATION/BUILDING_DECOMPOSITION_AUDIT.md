@@ -157,3 +157,10 @@ Added two further 87-row design baselines:
 - [`BUILDING_STEWARDSHIP_AND_WORKFORCE_ROLE_BASELINE.md`](../03_CIVILIZATION_BLUEPRINT/BUILDING_STEWARDSHIP_AND_WORKFORCE_ROLE_BASELINE.md) proposes accountable role titles and skill categories for all 87 buildings. It invents no person, agent population, staffing number or permission.
 
 **Current OD-014 design coverage:** normalized records 87/87; candidate service mapping 87/87; data-class/access baseline 87/87; qualitative resource profile 87/87; failure/recovery profile 87/87; stewardship/workforce role proposal 87/87. These are structural/design baselines, not authoritative owner confirmations, implementation evidence or executed acceptance. OD-014 remains OPEN.
+
+
+## 12. Facility enumeration audit — 2026-12-05
+
+Added [`BUILDING_FACILITY_INVENTORY_AND_GAP_REGISTER.md`](../03_CIVILIZATION_BLUEPRINT/BUILDING_FACILITY_INVENTORY_AND_GAP_REGISTER.md), which checks all 87 source-backed building records. **19/87** contain an explicitly labeled `Facilities:` list; **68/87** do not enumerate facilities in a structured source field. The missing lists are recorded as gaps, not silently inferred or fabricated. No facility IDs were created.
+
+This gives OD-014 a measurable facility-enumeration baseline. The 19 explicit lists still need facility IDs, ownership, interfaces and lifecycle details; the 68 missing lists require an approved decomposition or a reasoned projection-only/not-applicable disposition. OD-014 remains OPEN.
