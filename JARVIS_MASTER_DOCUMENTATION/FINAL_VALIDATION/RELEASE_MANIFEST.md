@@ -224,7 +224,7 @@ All 220 non-empty blocks across the 16 new Batch 06 Infrastructure, Deployment a
 
 ## Batch 90 — Registered Batch 01–08 source reconciliation closure
 
-All registered Batch 01–08 source material has documented source-to-canonical disposition. Batch 01–06 block totals and archive/manifest verification are recorded in their completion reports; the ten Batch 07–08 Markdown source documents were manually compared in full, with substantive content preserved and formatting/serialization differences only. Byte identity is not claimed. OD-031/OD-032 remain open owner decisions. Full repository link/schema/contract/consistency validation and human release approval remain outstanding.
+All registered Batch 01–08 source material has documented source-to-canonical disposition. Batch 01–06 block totals and archive/manifest verification are recorded in their completion reports; the ten Batch 07–08 Markdown source documents were manually compared in full, with substantive content preserved and formatting/serialization differences only. Byte identity is not claimed. OD-032 remains open for three source blocks; OD-031 was closed by owner approval on 2026-12-04. Full repository link/schema/contract/consistency validation and human release approval remain outstanding.
 
 
 ## Batch 90 — Batch 03 Documentation Index version closure
@@ -234,7 +234,7 @@ The distinct updated Batch 03 Documentation Index source member contains 13 non-
 
 ## Batch 90 — Batch 03 distinct Documentation Index version
 
-The Batch 03 cumulative archive contains a distinct 13-block Documentation Index version. All 13 blocks have explicit dispositions in the Batch 90 supplemental report. Batch 03 totals 311/311 distinct source blocks (298 new specifications + 13 index blocks); Batch 01–06 totals 2,407/2,407, matching the deduplicated source inventory. OD-031/OD-032 and independent final validation remain open.
+The Batch 03 cumulative archive contains a distinct 13-block Documentation Index version. All 13 blocks have explicit dispositions in the Batch 90 supplemental report. Batch 03 totals 311/311 distinct source blocks (298 new specifications + 13 index blocks); Batch 01–06 totals 2,407/2,407, matching the deduplicated source inventory. OD-032 (three source blocks) and independent final validation remain open; OD-031 was closed by owner approval on 2026-12-04.
 
 
 ## Batch 90 — Selected static validation evidence
@@ -271,3 +271,7 @@ The consolidated report `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_REC
 ## Owner decision closure — OD-031 (2026-12-04)
 
 The owner approved the canonical district-count interpretation: **JVC-00 Central Citadel is the Central Hub and is not counted among the 12 principal districts; JVC-01 through JVC-12 are the 12 principal districts; JVC-∞ / Expansion Frontier is a separate expansion domain.** All existing IDs and historical source records remain unchanged. No renumbering, deletion, migration or implementation authorization follows from this decision. OD-031 is CLOSED; OD-032 remains OPEN. This is not final release approval.
+
+
+## Batch 02 disposition update after OD-031 closure — 2026-12-04
+The owner decision resolves eight previously open district-count source blocks: two in Batch 72 and six in Batch 74. Cumulative Batch 02 accounting remains 592/592 blocks dispositioned; current disposition is **589 resolved, three remaining under OD-032**. Historical batch reports retain their original contemporaneous status as provenance. No source blocks are unaccounted for, and no IDs were changed.
