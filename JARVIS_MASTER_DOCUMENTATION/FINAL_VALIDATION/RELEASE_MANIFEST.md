@@ -3,7 +3,7 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 440 tracked files (integrity inventory contains 439 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 442 tracked files (integrity inventory contains 441 entries and self-excludes itself).  
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -281,7 +281,7 @@ The owner decision resolves eight previously open district-count source blocks: 
 - The normalized register contains 87/87 source-backed records; no catalog IDs changed.
 - Per-building operational completeness is not certified: owner/service/data/resource/dependency/health/test fields retain explicit unresolved markers; all bindings remain `CONCEPTUAL_ONLY`. OD-014 remains OPEN.
 - OD-032 remains OPEN pending the owner decision in `OD-032_OWNER_DECISION_BRIEF.md`. Recommended option: preserve district-scoped canonical IDs and represent spatial hierarchy as separate navigation paths; historical nested identifiers may be verified aliases only.
-- Current inventory: 440 tracked Git blobs, 439 integrity entries (self-excluded), recursive tree not truncated; comparison reports zero missing, mismatched or extra entries.
+- Current inventory: 442 tracked Git blobs, 441 integrity entries (self-excluded), recursive tree not truncated; comparison reports zero missing, mismatched or extra entries.
 - PR #1 remains Draft and unmerged. Release remains NOT FINAL / NOT RELEASED.
 
 
