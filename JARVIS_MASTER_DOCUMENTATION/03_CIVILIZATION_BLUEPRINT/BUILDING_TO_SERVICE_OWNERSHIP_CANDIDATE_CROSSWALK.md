@@ -20,7 +20,7 @@
 | Canonical ID | Building | Primary candidate | Supporting service candidates | Boundary / gap |
 |---|---|---|---|---|
 | `JVC-00-B01` | Core Chamber | SVC-CIV projection | Runtime Supervisor; SVC-OBS; SVC-MDL | Read-only; runtime health remains authoritative elsewhere |
-| `JVC-00-B02` | Orchestration Plaza | SVC-CIV projection | SVC-MIS; SVC-PLN; SVC-AGT; SVC-APR; SVC-EVL | No dispatch or approval authority |
+| `JVC-00-B02` | Orchestration Plaza | SVC-CIV projection | SVC-MIS; SVC-PLN; SVC-WFL; SVC-AGT; SVC-APR; SVC-EVL | No dispatch or approval authority |
 | `JVC-00-B03` | Identity Atrium | SVC-CIV projection | SVC-IDN; SVC-APR; SVC-AUD | Identity authority remains SVC-IDN |
 | `JVC-00-B04` | Policy Hall | SVC-CIV projection | SVC-POL; SVC-AUD | Read-only; no policy authoring |
 | `JVC-00-B05` | Approval Forum | SVC-CIV projection | SVC-APR; SVC-POL; SVC-AUD | Exact-scope approval only through SVC-APR |
@@ -37,14 +37,14 @@
 | `JVC-01-B04` | Model Gateway Exchange | SVC-MDL | SVC-RSC; SVC-POL; SVC-AUD | Cannot authorize or widen data access |
 | `JVC-01-B05` | Verification Observatory | SVC-EVL | SVC-KNW; SVC-AUD | Evidence assessment only |
 | `JVC-01-B06` | Decision Studio | SVC-REA | SVC-PLN; SVC-KNW; SVC-RSC | Recommendation only; user decides |
-| `JVC-01-B07` | Professional Domain Academy | SVC-PRJ | SVC-KNW; SVC-EVL; SVC-TOL | Competence requires evidence |
+| `JVC-01-B07` | Professional Domain Academy | SVC-PRJ | SVC-KNW; SVC-EVL; SVC-TOL; SVC-SKL | Competence requires evidence |
 
 ### JVC-02
 
 | Canonical ID | Building | Primary candidate | Supporting service candidates | Boundary / gap |
 |---|---|---|---|---|
-| `JVC-02-B01` | Software Foundry | SVC-PRJ | SVC-MIS; SVC-TOL; SVC-AGT; SVC-EVL; SVC-RSC | Writes only in approved isolated work package |
-| `JVC-02-B02` | Product Factory | SVC-PRJ | SVC-PLN; SVC-MIS; SVC-EVL; SVC-APR | Human release decision |
+| `JVC-02-B01` | Software Foundry | SVC-PRJ | SVC-MIS; SVC-WFL; SVC-TOL; SVC-AGT; SVC-SKL; SVC-EVL; SVC-RSC | Writes only in approved isolated work package |
+| `JVC-02-B02` | Product Factory | SVC-PRJ | SVC-PLN; SVC-WFL; SVC-WFL; SVC-MIS; SVC-EVL; SVC-APR | Human release decision |
 | `JVC-02-B03` | Design Atelier | SVC-VIS | SVC-PRJ; SVC-EVL | Prototype is not implementation |
 | `JVC-02-B04` | Engineering Workshop | SVC-TOL candidate | SVC-RSC; SVC-PRJ; SVC-EVL | Dedicated sandbox execution service missing |
 | `JVC-02-B05` | Quality Works | SVC-EVL | SVC-TOL; SVC-PRJ | Test pass grants no release authority |
@@ -67,7 +67,7 @@
 |---|---|---|---|---|
 | `JVC-04-B01` | Capability Registry Hall | SVC-CIV | SVC-KNW; SVC-AUD | Duplicate resolution requires human review |
 | `JVC-04-B02` | Lifecycle Quarter | SVC-CIV | SVC-APR; SVC-EVL; SVC-AUD | No self-activation |
-| `JVC-04-B03` | Agent Society Commons | SVC-AGT | SVC-MIS; SVC-RSC; SVC-EVL | Counts from authoritative registry/scheduler only |
+| `JVC-04-B03` | Agent Society Commons | SVC-AGT | SVC-MIS; SVC-SKL; SVC-RSC; SVC-EVL | Counts from authoritative registry/scheduler only |
 | `JVC-04-B04` | Economy Exchange | SVC-RSC | SVC-OBS; SVC-MDL | No budget creation or spending authority |
 | `JVC-04-B05` | City History Museum | SVC-EVT | SVC-AUD; SVC-CIV | Projection is not audit source of truth |
 | `JVC-04-B06` | Archive and Regeneration Complex | SVC-DEL | SVC-PRJ; SVC-CIV; SVC-EVL | No automatic reactivation |
@@ -87,7 +87,7 @@
 
 | Canonical ID | Building | Primary candidate | Supporting service candidates | Boundary / gap |
 |---|---|---|---|---|
-| `JVC-06-B01` | Runtime Station | Runtime Supervisor (no SVC ID) | SVC-OBS; SVC-EVT | Named in ownership overview, absent from coded service catalog |
+| `JVC-06-B01` | Runtime Station | Runtime Supervisor (no SVC ID) | SVC-WFL; SVC-OBS; SVC-EVT | Named in ownership overview, absent from coded service catalog |
 | `JVC-06-B02` | Compute Campus | SVC-RSC | SVC-AGT; SVC-MDL; SVC-OBS | Target hardware capacity unmeasured |
 | `JVC-06-B03` | Storage District | SVC-DEL candidate | SVC-MEM; SVC-KNW; SVC-AUD | No dedicated storage/persistence service ID |
 | `JVC-06-B04` | Network Exchange | SVC-TOL candidate | SVC-IDN; SVC-POL; SVC-OBS | No dedicated network/IPC service ID |
@@ -110,7 +110,7 @@
 | Canonical ID | Building | Primary candidate | Supporting service candidates | Boundary / gap |
 |---|---|---|---|---|
 | `JVC-08-B01` | Threat Intelligence Bastion | SVC-KNW candidate | SVC-TOL; SVC-EVL; SVC-OBS | No dedicated threat-intelligence service |
-| `JVC-08-B02` | Defensive Operations Center | SVC-MIS candidate | SVC-TOL; SVC-POL; SVC-APR; SVC-AUD | No dedicated defensive-operations service; exact-target approval |
+| `JVC-08-B02` | Defensive Operations Center | SVC-MIS candidate | SVC-WFL; SVC-TOL; SVC-POL; SVC-APR; SVC-AUD | No dedicated defensive-operations service; exact-target approval |
 | `JVC-08-B03` | Backup Sanctuary | SVC-DEL candidate | SVC-RSC; SVC-AUD; SVC-IDN | No dedicated backup/immutable storage service |
 | `JVC-08-B04` | Recovery Foundry | SVC-DEL candidate | SVC-MIS; SVC-EVL; SVC-APR | No dedicated recovery orchestrator |
 | `JVC-08-B05` | Continuity Watch | SVC-OBS | SVC-EVT; SVC-RSC | Observed vs inferred incident distinct |
@@ -154,9 +154,9 @@
 
 | Canonical ID | Building | Primary candidate | Supporting service candidates | Boundary / gap |
 |---|---|---|---|---|
-| `JVC-12-B01` | Specialist World Gateways | SVC-CIV | SVC-IDN; SVC-POL; SVC-EVL | Unknown/revoked world denied |
+| `JVC-12-B01` | Specialist World Gateways | SVC-CIV | SVC-SKL; SVC-IDN; SVC-POL; SVC-EVL | Unknown/revoked world denied |
 | `JVC-12-B02` | Domain Network | SVC-KNW | SVC-PRJ; SVC-EVT | Edges never confer authority |
-| `JVC-12-B03` | Cross-World Transit | SVC-MIS candidate | SVC-CTX; SVC-IDN; SVC-POL; SVC-APR | No dedicated handoff service; receiver revalidates |
+| `JVC-12-B03` | Cross-World Transit | SVC-MIS candidate | SVC-WFL; SVC-CTX; SVC-IDN; SVC-POL; SVC-APR | No dedicated handoff service; receiver revalidates |
 | `JVC-12-B04` | Shared Research Nexus | SVC-KNW | SVC-PRJ; SVC-EVL | License/sensitivity/provenance preserved |
 | `JVC-12-B05` | Federation Trust Exchange | SVC-IDN | SVC-POL; SVC-AUD | No privilege escalation |
 | `JVC-12-B06` | World Lifecycle Observatory | SVC-CIV | SVC-EVL; SVC-RSC; SVC-APR | Activation needs approval and compatibility review |
@@ -167,7 +167,7 @@
 |---|---|---|---|---|
 | `JVC-XF-B01` | Unmapped Territories | SVC-KNW | SVC-EVL; SVC-INT | Unknowns quarantined from execution |
 | `JVC-XF-B02` | Possibility Observatory | SVC-REA | SVC-PLN; SVC-KNW; SVC-RSC | Hypotheses only |
-| `JVC-XF-B03` | New World Incubator | SVC-PRJ candidate | SVC-CIV; SVC-PLN; SVC-EVL | No dedicated world-design service |
+| `JVC-XF-B03` | New World Incubator | SVC-PRJ candidate | SVC-WFL; SVC-CIV; SVC-PLN; SVC-EVL | No dedicated world-design service |
 | `JVC-XF-B04` | Frontier Quarantine Zone | SVC-TOL candidate | SVC-KNW; SVC-EVL; SVC-POL | No dedicated quarantine/sandbox service |
 | `JVC-XF-B05` | Frontier Review Council | SVC-APR | SVC-POL; SVC-EVL; SVC-AUD | Human-led approval |
 | `JVC-XF-B06` | Expansion Registry | SVC-CIV | SVC-APR; SVC-AUD; SVC-EVL | Accepted proposals enter Proposed, not Active |
