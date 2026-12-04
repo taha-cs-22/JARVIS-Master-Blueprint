@@ -198,3 +198,15 @@ Proposal coverage is not approval or implementation. OD-014 remains OPEN.
 - [ ] Human acceptance recorded per requirement/capability.
 
 The new matrix is design-level only; no implementation or test pass is claimed.
+
+
+## Service contract consumer mapping — 2026-12-05
+- [x] Parse 24 logical service definitions from the component catalog.
+- [x] Map candidate building consumers from the 87-row crosswalk (326 service mentions).
+- [x] Explicitly flag SVC-SKL and SVC-WFL with no current building consumer mapping.
+- [ ] Confirm service owners and candidate consumers.
+- [ ] Define concrete endpoint/IPC transport, request/response schemas, event producers/consumers and versions.
+- [ ] Define auth scopes, idempotency, retries, cancellation, timeout, health/freshness and failure semantics per operation.
+- [ ] Execute consumer contract, compatibility, migration and rollback tests.
+
+OD-017 remains OPEN; this matrix is logical design traceability only.
