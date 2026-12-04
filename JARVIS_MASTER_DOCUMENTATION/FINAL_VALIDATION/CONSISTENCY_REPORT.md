@@ -104,3 +104,7 @@ OD-031 and OD-032 remain OPEN — owner decision required. Existing IDs and taxo
 ## Post-audit inventory refresh — 2026-12-04
 
 The addition of `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` increased the working-branch inventory from the preceding 429-file audit checkpoint to **430 tracked files**. The Documentation Manifest records 430; the Git blob integrity manifest contains 429 entries because it self-excludes. The recursive tree is not truncated, and the post-refresh integrity comparison reports zero missing, zero mismatched and zero unlisted files. PR #1 remains Draft and unmerged. This inventory refresh does not close OD-014, OD-031/OD-032 or the remaining independent release gates.
+
+
+## Owner decision consistency update — 2026-12-05
+OD-031 and OD-032 are CLOSED by explicit owner approvals. OD-032 establishes the sole canonical identity rule: existing district-scoped building IDs remain immutable; spatial hierarchy and navigation paths are separate; historical nested IDs are aliases only after provenance and collision-free one-to-one verification. Batch 02 is 592/592 resolved. OD-014 and all independent validation/release gates remain open. No IDs, schemas, runtime bindings, policies or permissions were changed.
