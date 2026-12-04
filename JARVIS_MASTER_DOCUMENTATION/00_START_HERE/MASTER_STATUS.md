@@ -12,7 +12,7 @@
 - Energy Core, Holographic Avatar and Hybrid are adaptive presentation forms only; they cannot change identity, persona, voice, memory, permissions or approval policy.
 - Idea Workspace is collaborative split-screen design; approval is required before creating execution work packages.
 - “Show work” opens JARVIS City. City is a runtime projection/read model, never an independent authority.
-- City scale is logically infinite; urban planning and personality are hybrid; 12 districts plus Expansion Frontier and three spatial layers are approved.
+- City scale is logically infinite; urban planning and personality are hybrid; the owner-approved canonical taxonomy is JVC-00 Central Hub (outside the count), JVC-01..JVC-12 (12 principal districts), and JVC-∞ Expansion Frontier (separate), with three spatial layers.
 - Continuous evolution is Observe → Discover → Challenge/Simulate → Propose → Human Approval → Execute → Evaluate/Learn. Meta-Architecture cannot self-authorize.
 - Design approval is not implementation authorization.
 
@@ -321,7 +321,7 @@ Batch 89 is documentation-only. No runtime, host configuration, Sandbox, P3, pro
 ## Batch 90 — Registered Batch 01–08 source reconciliation closure
 - Batch 01–06 source blocks all have explicit canonical dispositions, with per-batch completion reports and verified archive/manifest evidence.
 - Batch 07–08: all ten registered source Markdown documents were manually compared in full with canonical counterparts; substantive sections, requirements, decisions and acceptance content are preserved, with formatting/serialization differences only. Byte identity is not claimed.
-- The registered historical source set is reconciled. OD-031 and OD-032 remain owner decisions; they are preserved and must not be silently resolved or renumbered.
+- The registered historical source set is reconciled. At the time of this historical entry, OD-031 and OD-032 remained owner decisions; subsequent owner approval closed OD-031 on 2026-12-04. OD-032 remains open and existing IDs are preserved.
 - Independent repository validation remains open: full Markdown link/anchor scan, requirement/ID traceability, semantic contradiction/dependency checks, schema meta/instance validation, API/event consumer compatibility, benchmarks/licenses/consent, reproducible release snapshot and human review.
 - Current working-branch inventory: 429 tracked files; 428 integrity entries (manifest self-excluded).
 
@@ -374,13 +374,13 @@ The consolidated Batch 90 source reconciliation report is at BATCH_COMPLETION_RE
 - JSON Schema status remains syntax/dialect and bounded static inspection only (47/47 parse; Draft 2020-12; unique IDs; earlier basic checks zero findings). Official meta-schema validation, positive/negative instance fixtures, cross-field/policy invariants, migration and runtime-consumer tests remain unverified.
 - API/event documents define logical operations and delivery semantics, but concrete transport bindings, consumer inventories, compatibility matrices and migration/contract-test evidence remain incomplete.
 - Specialist domain framework and playbooks exist; canonical reference entries with verified edition/version, license/terms, retrieval date, checksum and held-out benchmark fixtures are not yet evidenced comprehensively.
-- OD-031 and OD-032 remain owner decisions. Existing IDs and taxonomy must not be silently renumbered, merged or migrated. Technology choices, target-hardware measurements, host security/P3 and implementation approvals remain outside this documentation closure.
+- OD-031 is CLOSED by owner approval on 2026-12-04: JVC-00 is the Central Hub outside the 12 principal districts JVC-01..JVC-12; JVC-∞ is the separate Expansion Frontier. OD-032 remains OPEN for canonical ID versus navigational path/alias semantics (three Batch 02 source blocks). Preserve existing IDs; no silent renumbering, merging or migration. Technology choices, target-hardware measurements, host security/P3 and implementation approvals remain outside this documentation closure.
 - Final release remains BLOCKED until the unresolved owner decisions are resolved or explicitly deferred by the owner, the listed validation gates have evidence, a reproducible snapshot is produced, and the owner explicitly approves release.
 
 
 ## Post-audit inventory refresh — 2026-12-04
 
-The addition of `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` increased the working-branch inventory from the preceding 429-file audit checkpoint to **430 tracked files**. The Documentation Manifest records 430; the Git blob integrity manifest contains 429 entries because it self-excludes. The recursive tree is not truncated, and the post-refresh integrity comparison reports zero missing, zero mismatched and zero unlisted files. PR #1 remains Draft and unmerged. This inventory refresh does not close OD-014, OD-031/OD-032 or the remaining independent release gates.
+The addition of `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` increased the working-branch inventory from the preceding 429-file audit checkpoint to **430 tracked files**. The Documentation Manifest records 430; the Git blob integrity manifest contains 429 entries because it self-excludes. The recursive tree is not truncated, and the post-refresh integrity comparison reports zero missing, zero mismatched and zero unlisted files. PR #1 remains Draft and unmerged. This inventory refresh does not close OD-014, OD-032 or the remaining independent release gates; OD-031 is closed by the owner as recorded below.
 
 
 ## Owner decision closure — OD-031 (2026-12-04)
