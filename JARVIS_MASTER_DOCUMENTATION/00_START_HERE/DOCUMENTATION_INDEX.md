@@ -181,3 +181,9 @@ Together with the normalized register and lifecycle standard, these provide the 
 ## Proposed facility decomposition
 
 - `03_CIVILIZATION_BLUEPRINT/PROPOSED_FACILITY_DECOMPOSITION_68_BUILDINGS.md` — conceptual functional facility groupings for 68 buildings lacking structured source Facilities lists; no IDs or bindings assigned.
+
+
+## Requirement-to-acceptance traceability
+
+- `18_REQUIREMENT_TRACEABILITY/TRACEABILITY_BASELINE.md` — 35 canonical requirement rows.
+- `18_REQUIREMENT_TRACEABILITY/REQUIREMENT_CAPABILITY_ACCEPTANCE_TRACEABILITY_MATRIX.md` — 35/35 requirements mapped to capabilities and acceptance groups; no executable test IDs or passes claimed.
