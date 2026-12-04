@@ -543,3 +543,10 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 - Added `18_REQUIREMENT_TRACEABILITY/REQUIREMENT_CAPABILITY_ACCEPTANCE_TRACEABILITY_MATRIX.md`, mapping all 35 canonical requirements to capability IDs and acceptance test groups.
 - Linked the matrix from Traceability Baseline, Documentation Index, OpenCode Read Order, Cross-Document Validation Checklist, Completeness Report and Release Manifest.
 - No executable test IDs, implementation links, test results or human acceptance were invented. All 35 mappings remain DESIGN_ONLY / NOT_EXECUTED.
+
+
+## 2026-12-05 — Service/API/event consumer traceability
+- Added `17_SCHEMAS_AND_CONTRACTS/SERVICE_CONTRACT_CONSUMER_TRACEABILITY_MATRIX.md` mapping 24 logical service catalog entries to candidate City building consumers (326 candidate mentions).
+- Explicitly identified SVC-SKL and SVC-WFL as having no current building consumer mapping.
+- Documented missing concrete transport/endpoint, event producer-consumer, auth, idempotency/retry/cancel, health/freshness, compatibility and migration details.
+- Updated OD-017, Documentation Index, OpenCode Read Order, validation checklist, completeness/release records and Master Status. No endpoints, runtime bindings or compatibility-test passes were invented.
